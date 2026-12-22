@@ -1,0 +1,1750 @@
+Front,Back,Tag
+How do you prove 1/n → 0?,"Given ε, take N = ⌈1/ε⌉; then n > N ⇒ 1/n < ε.",Real_Analysis_deep_dive_(1_of_3)
+Why does an increasing bounded sequence converge?,Completeness: it converges to its supremum.,Real_Analysis_deep_dive_(1_of_3)
+Prove Σ rᵏ = 1/(1 − r).,"Sₙ − rSₙ = 1 − rⁿ, so Sₙ = (1 − rⁿ)/(1 − r) → 1/(1 − r) for |r| < 1.",Real_Analysis_deep_dive_(1_of_3)
+Why does the harmonic series diverge?,"Blocks of 2, 4, 8, … terms each sum to at least ½.",Real_Analysis_deep_dive_(1_of_3)
+Derive (eˣ)′.,eˣ(eʰ − 1)/h → eˣ since (eʰ − 1)/h → 1.,Real_Analysis_deep_dive_(1_of_3)
+How is the squeeze theorem used for sin x / x?,cos x ≤ sin x / x ≤ 1 from areas; both bounds → 1.,Real_Analysis_deep_dive_(1_of_3)
+Closed-form price of an n-year annual bond?,(c/y)(1 − (1 + y)⁻ⁿ) + 100(1 + y)⁻ⁿ.,Real_Analysis_deep_dive_(2_of_3)
+Price of the 4% 5y bond at 5%?,95.67.,Real_Analysis_deep_dive_(2_of_3)
+Modified duration in terms of Macaulay?,D_mod = D_mac / (1 + y).,Real_Analysis_deep_dive_(2_of_3)
+Duration–convexity formula?,ΔP/P ≈ −D Δy + ½ C Δy².,Real_Analysis_deep_dive_(2_of_3)
+Discount factor from forwards?,"P(0, T) = exp(−∫₀ᵀ f(t) dt); the zero rate is the average forward.",Real_Analysis_deep_dive_(2_of_3)
+What does ∂²C/∂K² equal?,e^{−rT} times the risk-neutral density at K (Breeden–Litzenberger).,Real_Analysis_deep_dive_(2_of_3)
+State the Lagrange remainder.,Rₙ = f⁽ⁿ⁺¹⁾(ξ)(x − a)ⁿ⁺¹/(n + 1)! for some ξ between a and x.,Real_Analysis_deep_dive_(3_of_3)
+Size of the Jensen gap?,≈ ½ f″(E X) Var X.,Real_Analysis_deep_dive_(3_of_3)
+Geometric versus arithmetic mean return?,g ≈ μ − ½σ² (volatility drag).,Real_Analysis_deep_dive_(3_of_3)
+Chebyshev bound at 3σ?,1/9 ≈ 11.1%.,Real_Analysis_deep_dive_(3_of_3)
+Why does the moving spike break limit–integral swaps?,No integrable dominating function; area 1 escapes into the spike.,Real_Analysis_deep_dive_(3_of_3)
+Contraction error bound after k steps?,"qᵏ/(1 − q) · d(x₁, x₀).",Real_Analysis_deep_dive_(3_of_3)
+"Why does f(x) = x have no maximum on (0, 1)?",The set is not closed: the supremum 1 is a limit point that was removed.,Topology_(1_of_3)
+State the extreme value theorem.,A continuous function on a compact set attains its maximum and minimum.,Topology_(1_of_3)
+T v = 2 + 0.6v: fixed point and error after 10 steps from 0?,v* = 5; error 5 × 0.6¹⁰ ≈ 0.03.,Topology_(1_of_3)
+Why is the Bellman operator a contraction?,"|max − max| ≤ max |difference| and transition probabilities sum to 1, so |TV − TW|∞ ≤ γ|V − W|∞.",Topology_(1_of_3)
+Brouwer in one dimension?,"f: [0,1] → [0,1] continuous; f(x) − x is ≥ 0 at 0 and ≤ 0 at 1, so the IVT gives a fixed point.",Topology_(1_of_3)
+Why does Brouwer fail on an annulus?,A rotation moves every point; the hole breaks the theorem.,Topology_(1_of_3)
+Mixed equilibrium of matching pennies?,"Each plays heads with probability ½, making the other indifferent.",Topology_(1_of_3)
+"Cournot with P = 100 − Q, c = 10?","q = 30 each, price 40, profit 900 each.",Topology_(2_of_3)
+"Eisenberg–Noe chain A→B→C, owing 10 each, assets 4, 3, 2?","Payments 4, 7, 9; the outside creditor recovers 9.",Topology_(2_of_3)
+State Borsuk–Ulam.,A continuous f: Sⁿ → ℝⁿ has some x with f(x) = f(−x).,Topology_(2_of_3)
+How many cuts split a necklace with k bead types between two thieves?,At most k.,Topology_(2_of_3)
+"When can preferences be aggregated continuously, anonymously and unanimously?",Exactly when the space of preferences is contractible (Chichilnisky–Heal).,Topology_(2_of_3)
+What does Donsker's theorem say?,"Scaled random walks converge weakly to Brownian motion in C[0, 1].",Topology_(2_of_3)
+Why do barrier trees converge erratically?,"The barrier payoff is a discontinuous functional of the path, so weak convergence gives no rate.",Topology_(2_of_3)
+"Two-state stock 100 → 120 or 90, r = 0: state prices?","q_u = 1/3, q_d = 2/3.",Topology_(3_of_3)
+What is the FTAP in geometric terms?,Zero-cost payoffs miss the positive orthant ⇔ a strictly positive separating functional exists.,Topology_(3_of_3)
+Euler characteristic of a hollow triangle and of a cube surface?,"0 (one piece, one loop) and 2.",Topology_(3_of_3)
+What do long bars in a barcode mean?,Holes that persist over many scales: real structure rather than noise.,Topology_(3_of_3)
+What did Gidea and Katz find?,Persistence landscape norms of four US index returns rose for about 250 trading days before 2000 and 2008.,Topology_(3_of_3)
+Robust yet fragile?,Dense interbank networks absorb small shocks but transmit large ones.,Topology_(3_of_3)
+Why does an annuity formula follow from the perpetuity formula?,An N-year annuity is a perpetuity today minus a perpetuity that starts at N: (C/y)(1 − (1+y)^{−N}).,Real_Analysis
+Why does an implied volatility always exist and is unique?,"Black–Scholes price is continuous and strictly increasing in σ; IVT gives existence, monotonicity uniqueness.",Real_Analysis
+What do duration and convexity correspond to mathematically?,The first and second Taylor coefficients of the price–yield function (scaled by price).,Real_Analysis
+When can you differentiate inside an expectation?,When the derivative is dominated by an integrable function (DCT). Fails for digital payoffs.,Real_Analysis
+Why is option time value non-negative?,"Jensen: the payoff is convex, so E[(S−K)^+] ≥ (E[S] − K)^+.",Real_Analysis
+"Why are central-difference Greeks preferred, and what is a good bump?","Error O(h²) vs O(h); optimal h ≈ ε^{1/3} relative to the scale, about 10⁻⁵.",Real_Analysis
+Why is the gradient the steepest direction?,"D_u f = ∇f·u ≤ ‖∇f‖ by Cauchy–Schwarz, with equality for u ∥ ∇f.",Multivariable_deep_dive_(1_of_2)
+Why is ∇f perpendicular to contours?,"Along a contour f is constant, so ∇f·r′ = 0.",Multivariable_deep_dive_(1_of_2)
+Derive multivariate Taylor.,"Apply 1-D Taylor to g(t) = f(x + th): g′ = ∇fᵀh, g″ = hᵀHh.",Multivariable_deep_dive_(1_of_2)
+Jacobian of a composition?,J_f(g(x))·J_g(x).,Multivariable_deep_dive_(1_of_2)
+Density of Y = g(X)?,f_X(g⁻¹(y))·|dg⁻¹/dy|; |det J| in many dimensions.,Multivariable_deep_dive_(1_of_2)
+Geometric reason for ∇f = λ∇g?,At the optimum the contour of f is tangent to the constraint.,Multivariable_deep_dive_(1_of_2)
+Marginal contribution to risk?,Σw/σₚ; contributions wᵢ·MCRᵢ sum to σₚ (Euler).,Multivariable_deep_dive_(2_of_2)
+Key-rate DV01 with continuous zeros?,tₖ·PVₖ·10⁻⁴.,Multivariable_deep_dive_(2_of_2)
+Expected gamma P&L with a covariance of moves?,½ tr(Γ Σ).,Multivariable_deep_dive_(2_of_2)
+Convert zero-rate risk to par-rate risk?,∂V/∂s = (∂V/∂z)·J⁻¹ with J = ∂s/∂z.,Multivariable_deep_dive_(2_of_2)
+Sensitivity of implied vol to price?,1/vega (implicit function theorem).,Multivariable_deep_dive_(2_of_2)
+Two-asset minimum-variance weight w₁?,(σ₂² − ρσ₁σ₂)/(σ₁² + σ₂² − 2ρσ₁σ₂).,Multivariable_deep_dive_(2_of_2)
+Why is the gradient perpendicular to contour lines?,"Along a contour f is constant, so the directional derivative ∇f·u = 0: u is orthogonal to ∇f.",Multivariable_Calculus
+What do the Hessian's eigenvalues tell you at a critical point?,All > 0: minimum. All < 0: maximum. Mixed signs: saddle.,Multivariable_Calculus
+Why is AAD so efficient for Greeks?,Reverse-mode chain rule: one backward sweep gives the full gradient at a few times the pricing cost.,Multivariable_Calculus
+Where does the r in r dr dθ come from?,"The Jacobian determinant of (r, θ) → (r cos θ, r sin θ) equals r.",Multivariable_Calculus
+What does a Lagrange multiplier measure?,The rate of change of the optimal value as the constraint level changes: the shadow price.,Multivariable_Calculus
+Prove Euler's formula two ways.,Power series splits into cos and sin; or z′ = iz means unit-speed circular motion.,Complex_Analysis_deep_dive_(1_of_2)
+Why do roots of unity sum to zero?,Geometric series (ωⁿ − 1)/(ω − 1) = 0.,Complex_Analysis_deep_dive_(1_of_2)
+FFT recursion?,"X_k = E_k ± ω^{−k}O_k: two half-size DFTs, O(N log N).",Complex_Analysis_deep_dive_(1_of_2)
+Cauchy–Riemann?,"uₓ = v_y, u_y = −vₓ: same derivative from every direction.",Complex_Analysis_deep_dive_(1_of_2)
+∮ zⁿ dz on the unit circle?,"2πi if n = −1, otherwise 0.",Complex_Analysis_deep_dive_(1_of_2)
+Residue at a simple pole of g/h?,g(a)/h′(a).,Complex_Analysis_deep_dive_(1_of_2)
+Fourier transform of e^{−x²/2}?,√(2π)e^{−ω²/2}: complete the square.,Complex_Analysis_deep_dive_(2_of_2)
+"Characteristic function of N(μ, σ²)?",exp(iμt − ½σ²t²).,Complex_Analysis_deep_dive_(2_of_2)
+CLT in one line?,φ(t/√n)ⁿ = (1 − t²/2n + …)ⁿ → e^{−t²/2}.,Complex_Analysis_deep_dive_(2_of_2)
+Why damp the call in Carr–Madan?,"C → S₀ as k → −∞, so it is not integrable; e^{αk} fixes it.",Complex_Analysis_deep_dive_(2_of_2)
+FFT grid constraint?,λη = 2π/N.,Complex_Analysis_deep_dive_(2_of_2)
+AR stability in root language?,Lag-polynomial roots outside the unit circle; companion eigenvalues inside.,Complex_Analysis_deep_dive_(2_of_2)
+Why does e^{it} stay on the unit circle?,"Its velocity i·e^{it} is perpendicular to its position, so d|z|²/dt = 0; speed 1 means angle = t.",Transforms_(1_of_2)
+What does the real part of s do in e^{st}?,Sets growth (σ > 0) or decay (σ < 0); the imaginary part sets the spin rate.,Transforms_(1_of_2)
+How do you find the nth Fourier coefficient?,"Multiply by e^{−2πint} so arrow n stands still, then average over a period; every other arrow averages to zero.",Transforms_(1_of_2)
+What is the Gibbs overshoot of a square wave?,"About 9% of the jump (peak 1.179 for a jump from −1 to 1), however many terms you use.",Transforms_(1_of_2)
+Why does heat smooth sharp features first?,Mode n decays like e^{−n²π²t}: high modes vanish fastest.,Transforms_(1_of_2)
+State the uncertainty principle for Fourier transforms.,"σ_t σ_ξ ≥ 1/(4π), with equality for Gaussians.",Transforms_(1_of_2)
+A 0.8 cycle-per-day wave sampled daily looks like what?,A 0.2 cycle-per-day wave: aliasing folds f to 1 − f above Nyquist.,Transforms_(1_of_2)
+"Why is Gaussian + Gaussian Gaussian, without algebra?","The joint density is round; the diagonal slice x + y = s is a rotated vertical slice, so its area is ∝ e^{−s²/2}.",Transforms_(1_of_2)
+Sketch the CLT proof with characteristic functions.,φ(u/√n)ⁿ = (1 − u²/2n + o(1/n))ⁿ → e^{−u²/2}; Lévy continuity gives convergence in distribution.,Transforms_(2_of_2)
+What is L{f′}?,sF(s) − f(0).,Transforms_(2_of_2)
+Where are the poles of L{cos ωt}?,At s = ±iω.,Transforms_(2_of_2)
+Present value of e^{gt} at rate r?,"1/(r − g), the Laplace transform at s = r; a pole at r = g.",Transforms_(2_of_2)
+E e^{−λτ} for Brownian motion hitting level a?,e^{−a√(2λ)}.,Transforms_(2_of_2)
+"Perpetual American put, K 100, r 5%, σ 20%: boundary and value at 100?","β = 2.5, S* = 71.43, value 12.32.",Transforms_(2_of_2)
+How does the z-transform relate to Laplace?,"z = e^{sΔ}: the left half-plane maps inside the unit disc, so stable discrete poles have |z| < 1.",Transforms_(2_of_2)
+What does a wavelet transform add to Fourier?,Time location: which frequencies are present when.,Wavelets
+Why must a wavelet have zero mean?,Admissibility (ψ̂(0) = 0); it then responds to change and ignores level.,Wavelets
+"Haar-transform 4, 6, 10, 12 (one level).","Averages 5, 11; details −1, −1.",Wavelets
+What does a vertical streak at small scales in a scalogram mean?,A jump or outlier at that time.,Wavelets
+"Universal threshold for n = 512, σ = 0.45?",λ = 0.45√(2 ln 512) ≈ 1.59.,Wavelets
+Why estimate σ by median|d₁|/0.6745?,Finest details are mostly noise; the median is robust to the few large jump coefficients.,Wavelets
+What does multiplying by e^{iθ} do geometrically?,Rotates by angle θ without changing length.,Complex_Analysis
+Why does the Taylor series of 1/(1+x²) stop converging at |x| = 1?,The complex poles at ±i are at distance 1 from the origin; radius = distance to the nearest singularity.,Complex_Analysis
+State the residue theorem.,∮f dz = 2πi × (sum of residues of f at poles inside the contour).,Complex_Analysis
+Why can characteristic functions handle sums of independent variables easily?,E[e^{iu(X+Y)}] = E[e^{iuX}]E[e^{iuY}]: convolution becomes multiplication.,Complex_Analysis
+Why does Carr–Madan multiply the call price by e^{αk}?,The call price tends to S₀ as k → −∞ so it is not integrable; damping makes its Fourier transform exist.,Complex_Analysis
+When is an AR(p) process stationary?,When all roots of 1 − φ₁z − … − φ_p z^p lie outside the unit circle.,Complex_Analysis
+What are the columns of a matrix?,Where the basis vectors land.,Linear_Algebra_deep_dive_(1_of_2)
+Why is (AB)ᵢⱼ = row i · column j?,Forced by composition: (AB)x = A(Bx).,Linear_Algebra_deep_dive_(1_of_2)
+Derive det of a 2×2.,Bounding box minus corner pieces: ad − bc.,Linear_Algebra_deep_dive_(1_of_2)
+Normal equations?,Residual ⟂ columns: XᵀXβ = Xᵀy.,Linear_Algebra_deep_dive_(1_of_2)
+Why are symmetric eigenvalues real?,v̄ᵀAv equals its own conjugate.,Linear_Algebra_deep_dive_(1_of_2)
+SVD from what?,"Eigen-decomposition of AᵀA; σ = √λ, u = Av/σ.",Linear_Algebra_deep_dive_(1_of_2)
+Bootstrapping is which solve?,Lower-triangular forward substitution.,Linear_Algebra_deep_dive_(2_of_2)
+Correlation as geometry?,Cosine of the angle between de-meaned vectors.,Linear_Algebra_deep_dive_(2_of_2)
+2×2 Cholesky?,"[[1, 0], [ρ, √(1 − ρ²)]].",Linear_Algebra_deep_dive_(2_of_2)
+Error of the best rank-k approximation?,σ_{k+1} (spectral); √Σ_{i>k}σᵢ² (Frobenius).,Linear_Algebra_deep_dive_(2_of_2)
+Condition number of XᵀX?,"κ(X)², so use QR or SVD.",Linear_Algebra_deep_dive_(2_of_2)
+∂ ln det Σ / ∂Σ?,Σ⁻¹ (for symmetric Σ).,Linear_Algebra_deep_dive_(2_of_2)
+What does the Riesz theorem say about linear prices?,A continuous linear price is π(X) = E[mX] for a unique m: the stochastic discount factor.,Functional_analysis
+"State prices 0.40 and 0.55, probabilities ½: m and the bond price?","m = 0.80, 1.10; bond = 0.95.",Functional_analysis
+Hansen–Jagannathan bound?,σ(m)/E[m] ≥ |Sharpe ratio| of any excess return.,Functional_analysis
+Why is E[Y | G] a projection?,It minimises E[(Y − Z)²] over G-measurable Z; the error is orthogonal to every such Z.,Functional_analysis
+"σ_Y 25%, σ_X 20%, ρ 0.8: hedge ratio and residual vol?",h = 1.0; residual 15%.,Functional_analysis
+Variance share of Brownian motion's first KL mode?,8/π² ≈ 81%.,Functional_analysis
+State the representer theorem.,"The regularised minimiser over an RKHS is f = Σ αᵢ k(xᵢ, ·).",Functional_analysis
+How does a GP posterior mean relate to kernel ridge?,"Identical, with λ = noise variance σ².",Functional_analysis
+What do the columns of a matrix represent?,"The images of the basis vectors: where î, ĵ, … land after the transformation.",Linear_Algebra
+Why is a matrix with zero determinant not invertible?,"It flattens space onto a lower dimension; different inputs map to the same output, so no inverse exists.",Linear_Algebra
+What does the null space of a risk matrix represent?,Portfolios with zero sensitivity to every modelled factor: free hedges or unmodelled basis risk.,Linear_Algebra
+Why must a covariance matrix be positive semidefinite?,"wᵀΣw is the variance of a portfolio, which cannot be negative for any weights w.",Linear_Algebra
+How do you simulate correlated normals?,"Cholesky Σ = LLᵀ, draw z ~ N(0, I), set x = Lz.",Linear_Algebra
+"What does SVD do geometrically, and what are singular values?","Rotate, stretch along axes, rotate. Singular values are the stretch factors (ellipse semi-axes).",Linear_Algebra
+Bayes in odds form?,Posterior odds = prior odds × likelihood ratio.,Probability_deep_dive_(1_of_2)
+Beta–binomial update?,"Beta(α, β) + k of n ⇒ Beta(α + k, β + n − k).",Probability_deep_dive_(1_of_2)
+E X for X ≥ 0 via the tail?,∫ P(X > x) dx.,Probability_deep_dive_(1_of_2)
+Why does the normal integrate to one?,"Square it, polar coordinates: I² = 2π.",Probability_deep_dive_(1_of_2)
+Law of total variance?,Var X = E Var(X | Y) + Var E[X | Y].,Probability_deep_dive_(1_of_2)
+Girsanov for one normal?,"Tilt e^{θZ − θ²/2} makes Z ~ N(θ, 1).",Probability_deep_dive_(1_of_2)
+Diversification floor with equal correlation?,σₚ → √ρ σ.,Probability_deep_dive_(2_of_2)
+ATM Bachelier option value?,0.399 σ√T.,Probability_deep_dive_(2_of_2)
+Credit triangle?,s ≈ λ(1 − R).,Probability_deep_dive_(2_of_2)
+Volatility drag?,g ≈ a − ½σ².,Probability_deep_dive_(2_of_2)
+Sharpe ratio standard error?,√((1 + ½SR²)/T).,Probability_deep_dive_(2_of_2)
+Vasicek conditional PD?,Φ((Φ⁻¹(p) − √ρ M)/√(1 − ρ)).,Probability_deep_dive_(2_of_2)
+What are the three axioms of a σ-algebra?,Contains Ω; closed under complement; closed under countable unions.,Measure_theory_(1_of_2)
+"Why can't every subset of [0,1] have a length?",Vitali sets: no translation-invariant countably additive length exists on all subsets.,Measure_theory_(1_of_2)
+"Two tosses ×1.1/×0.9 from 100, p = ½: E[S₂ | first toss H]?","110, equal to S₁: a martingale.",Measure_theory_(1_of_2)
+"Is ""the day before the maximum"" a stopping time?",No: you need the future to know it.,Measure_theory_(1_of_2)
+"Lebesgue integral of the Dirichlet function on [0,1]?",0: the rationals have measure zero.,Measure_theory_(1_of_2)
+"Why can't we swap lim and ∫ for n·1(0,1/n)?",No integrable dominating function; area 1 escapes in the limit.,Measure_theory_(1_of_2)
+Why does pathwise delta fail for a digital?,"The payoff jumps, so difference quotients are not dominated; pathwise gives 0.",Measure_theory_(2_of_2)
+"P(up) 0.6, Q(up) 0.5: dQ/dP on up and down?",0.833 and 1.25.,Measure_theory_(2_of_2)
+Hoeffding bound for P(mean of 100 flips ≥ 0.6)?,e^{−2} ≈ 0.135 (exact 0.028).,Measure_theory_(2_of_2)
+"Data needed for 1,000 strategies, ε = 5%, δ = 5%?","About 2,120 observations.",Measure_theory_(2_of_2)
+Cramér rate for a fair coin at a = 0.6?,I = 0.6 ln 1.2 + 0.4 ln 0.8 ≈ 0.0201.,Measure_theory_(2_of_2)
+How does large deviations choose an importance sampler?,Tilt to θ* with Λ′(θ*) = a so the rare event becomes typical.,Measure_theory_(2_of_2)
+A test flags 80% of defaulters and 20% of non-defaulters; base rate 10%. P(default | flag)?,0.08 / (0.08 + 0.18) ≈ 31%.,Probability
+What is the variance of an average of n equicorrelated risks?,ρσ² + (1 − ρ)σ²/n; it never falls below ρσ².,Probability
+Why is the mean of a lognormal above its median?,E[e^X] = e^{m + s²/2}: Jensen's inequality on the convex exponential.,Probability
+Which inequality explains option time value and convexity adjustments?,Jensen: E g(X) ≥ g(E X) for convex g.,Probability
+Why can a Gaussian copula understate joint crashes?,It has zero tail dependence even with high correlation.,Probability
+How do you reduce a Monte Carlo error by 10×?,Use 100× more paths (error ∝ 1/√N) or variance reduction.,Probability
+Why n − 1 in s²?,E Σ(xᵢ − x̄)² = (n − 1)σ²: one df spent on x̄.,Statistics_deep_dive_(1_of_2)
+MSE decomposition?,Variance + bias².,Statistics_deep_dive_(1_of_2)
+Cramér–Rao bound?,Var θ̂ ≥ 1/(nI₁): Cauchy–Schwarz with the score.,Statistics_deep_dive_(1_of_2)
+Hazard MLE with censoring?,Defaults / total exposure time.,Statistics_deep_dive_(1_of_2)
+Normal–normal posterior?,Precisions add; mean is precision-weighted.,Statistics_deep_dive_(1_of_2)
+Sandwich variance?,(XᵀX)⁻¹ XᵀΩX (XᵀX)⁻¹.,Statistics_deep_dive_(1_of_2)
+Rule of three?,Zero events in n: 95% upper bound ≈ 3/n.,Statistics_deep_dive_(2_of_2)
+Sample size for power?,n = ((z_α + z_β)σ/δ)².,Statistics_deep_dive_(2_of_2)
+Sharpe t-stat?,SR√T (annual units).,Statistics_deep_dive_(2_of_2)
+Expected best of N noise Sharpes?,√(2 ln N/T).,Statistics_deep_dive_(2_of_2)
+P(≥ 1 false positive in 20 tests)?,1 − 0.95²⁰ = 64%.,Statistics_deep_dive_(2_of_2)
+Out-of-bag share in a bootstrap?,e⁻¹ ≈ 37%.,Statistics_deep_dive_(2_of_2)
+Why divide by n − 1 in the sample variance?,One degree of freedom is used to estimate the mean; dividing by n − 1 makes E[s²] = σ².,Statistics
+A strategy has Sharpe 1.0 over 4 years. What is its t-stat?,t ≈ 1.0 × √4 = 2.,Statistics
+What does p = 0.03 mean?,"If H₀ were true, data this extreme would occur 3% of the time. It is not P(H₀ false) = 97%.",Statistics
+Why do highly correlated regressors give unstable coefficients?,Each has little unique variation; VIF = 1/(1 − Rⱼ²) inflates the variance.,Statistics
+"What is the Beta posterior after k defaults in n, prior Beta(a, b)?","Beta(a + k, b + n − k).",Statistics
+Why use Newey–West standard errors with overlapping returns?,Overlap creates autocorrelated residuals; naive standard errors are far too small.,Statistics
+"Gambler's ruin, fair game?",P(hit N before 0 | start k) = k/N; E τ = k(N − k).,Markov_Chains_deep_dive
+Reflection principle?,P(max W ≥ a) = 2P(W_t ≥ a).,Markov_Chains_deep_dive
+Stationary distribution of a two-state chain?,Balance flows: π₁p₁₂ = π₂p₂₁.,Markov_Chains_deep_dive
+Fundamental matrix?,N = (I − Q)⁻¹; time to absorption N1; absorption probs NR.,Markov_Chains_deep_dive
+MH acceptance probability?,"min(1, π(x′)q(x | x′)/(π(x)q(x′ | x))).",Markov_Chains_deep_dive
+Effective sample size with AR(1) autocorrelation ρ?,n(1 − ρ)/(1 + ρ).,Markov_Chains_deep_dive
+"Daily vol is 1%. What is annual vol under the √t rule, and when does it fail?",About 16% (×√252). Fails with autocorrelation or mean reversion.,Markov_chains
+How do you get a 5-year migration matrix from a 1-year one?,"P⁵, assuming time-homogeneous Markov dynamics.",Markov_chains
+How is the stationary distribution found?,Solve πP = π with Σπᵢ = 1: the left eigenvector for eigenvalue 1.,Markov_chains
+What does N = (I − Q)⁻¹ give in an absorbing chain?,Expected visits to each transient state; N1 is expected time to absorption.,Markov_chains
+First-to-default time of independent names with hazards λᵢ?,Exponential with rate Σλᵢ (Poisson superposition).,Markov_chains
+Why does MCMC not need the normalising constant?,"Acceptance uses the ratio π(y)/π(x), in which the constant cancels.",Markov_chains
+Why are PCs eigenvectors?,"Lagrange on max wᵀΣw, wᵀw = 1 gives Σw = λw.",PCA_and_factor_models_deep_dive
+PCA from the SVD?,"X_c = UΣVᵀ: directions V, variances s²/(n − 1), scores UΣ.",PCA_and_factor_models_deep_dive
+Factor-neutral hedge?,h = −(BᵀH)⁻¹Bᵀg.,PCA_and_factor_models_deep_dive
+CAPM in one line?,"μᵢ − r_f = βᵢ(μ_M − r_f), β = Cov/Var.",PCA_and_factor_models_deep_dive
+Marchenko–Pastur edges?,(1 ± √(N/T))².,PCA_and_factor_models_deep_dive
+Linear autoencoder learns?,The top-k PCA subspace.,PCA_and_factor_models_deep_dive
+MP edges for q = 0.4?,(1 ± 0.632)² = 0.13 and 2.66.,Random_matrices
+Variance of the MP bulk?,q.,Random_matrices
+BBP detection threshold?,True excess eigenvalue ℓ must exceed √q.,Random_matrices
+Where does a spike ℓ = 4 appear at q = 0.4?,(1 + 4)(1 + 0.1) = 5.5.,Random_matrices
+"Squared overlap at ℓ = 4, q = 0.4?",(1 − 0.025)/1.1 ≈ 0.89.,Random_matrices
+In-sample variance bias of a minimum-variance portfolio?,About (1 − q) of the truth; realised about 1/(1 − q).,Random_matrices
+What does clipping do?,"Keeps eigenvalues above λ₊ and replaces the bulk by its average, preserving the trace.",Random_matrices
+What does Ledoit–Wolf do?,"Blends the sample matrix with a target, (1 − δ)S + δσ̄²I.",Random_matrices
+"What is the first principal component, mathematically?",The eigenvector of the covariance matrix with the largest eigenvalue; its variance is λ₁.,PCA_and_factors
+Name the three yield-curve PCs and rough variance shares.,"Level (~85%), slope (~10%), curvature (~2%).",PCA_and_factors
+How do you build a curvature-only butterfly?,Choose wing weights so the trade is orthogonal to the level and slope loadings.,PCA_and_factors
+Why shrink a sample covariance matrix?,Sample eigenvalues are over-dispersed when N/T is not small; optimisers exploit the noise.,PCA_and_factors
+"With N = 100, T = 400, where is the noise edge?",λ₊ = (1 + √0.25)² = 2.25.,PCA_and_factors
+How does PCA relate to an autoencoder?,A linear autoencoder with squared-error loss learns the PCA subspace.,PCA_and_factors
+Why is a linear programme optimum at a vertex?,"The feasible set is a convex polyhedron and the objective is a constant tilt, so it keeps improving until a corner (or ties along a face).",Optimisation
+"What is a simplex pivot, geometrically?","A move along an improving edge to the adjacent vertex: one active constraint leaves, another enters.",Optimisation
+What does the Klee–Minty cube show?,"Textbook simplex can visit all 2ⁿ vertices (7 for n = 3, about 1 million for n = 20): exponential worst case, though fast in practice.",Optimisation
+What is the central path?,The minimisers of cᵀx − μΣ log(slack) as μ → 0; interior-point methods follow it to the optimum in about 20 to 60 Newton steps.,Optimisation
+"Shadow prices for max 3x + 2y, x + y ≤ 4, x ≤ 3?","c = (3, 2) = 2·(1, 1) + 1·(1, 0): duals 2 and 1, optimum (3, 1) with value 11.",Optimisation
+Second-order test?,"Hessian PD ⇒ min, ND ⇒ max, indefinite ⇒ saddle.",optimisation_deep_dive
+Meaning of λ?,Shadow price: df*/dc.,optimisation_deep_dive
+Tangency portfolio?,"Σ⁻¹(μ − r_f), normalised.",optimisation_deep_dive
+GD rate on a quadratic?,(κ − 1)/(κ + 1) with step 2/(L + μ).,optimisation_deep_dive
+Gauss–Newton step?,JᵀJδ = −Jᵀr; LM adds λI.,optimisation_deep_dive
+"Lasso, orthonormal design?",Soft-threshold: sign(z)(|z| − λ)₊.,optimisation_deep_dive
+"W₁ between {0, 1, 3} and {1, 2, 5}?",Pair sorted: (1 + 1 + 2)/3 = 1.33.,Transport_and_games
+"W₂² between N(0, 1) and N(1, 4)?",1 + 1 = 2.,Transport_and_games
+What is a Sinkhorn iteration?,Alternately rescale rows and columns of e^{−C/ε} to match the two marginals.,Transport_and_games
+Spread option range with normal vols 20 and 30?,0.399 × 10 = 3.99 (ρ = +1) to 0.399 × 50 = 19.95 (ρ = −1).,Transport_and_games
+"Value of A = [[2, −1], [−1, 1]]?","p = 0.4, v = 0.2.",Transport_and_games
+First-price bid with five uniform bidders?,80% of value; expected revenue 0.667.,Transport_and_games
+"Kyle λ with σ_v = 1, σ_u = 2?",0.25; a net order of 3 moves the price 0.75.,Transport_and_games
+"Glosten–Milgrom spread with 20% informed, v = 99 or 101?",100.2 − 99.8 = 0.4.,Transport_and_games
+What does a Lagrange multiplier measure?,The marginal change in the optimal objective per unit relaxation of the constraint (shadow price).,Optimisation
+State complementary slackness.,μᵢhᵢ(x*) = 0: either the constraint binds or its multiplier is zero.,Optimisation
+Give the minimum-variance fully invested portfolio.,w = Σ⁻¹1 / (1ᵀΣ⁻¹1).,Optimisation
+Why does gradient descent zig-zag in narrow valleys?,"High Hessian condition number: the steepest direction points across, not along, the valley.",Optimisation
+What does λ do in Levenberg–Marquardt?,Small λ ⇒ Gauss–Newton; large λ ⇒ short gradient steps. It damps untrusted linearisations.,Optimisation
+Why does lasso produce exact zeros?,"The L1 ball has corners on the axes, where the loss contours usually first touch.",Optimisation
+Softmax cross-entropy gradient?,p − y.,machine_learning_deep_dive
+Bias–variance decomposition?,Bias² + variance + noise.,machine_learning_deep_dive
+Random forest variance?,ρσ² + (1 − ρ)σ²/B.,machine_learning_deep_dive
+XGBoost leaf weight?,−G/(H + λ).,machine_learning_deep_dive
+Why divide by √d in attention?,Var(qᵀk) = d; keeps softmax from saturating.,machine_learning_deep_dive
+Fundamental law?,IR ≈ IC × √breadth.,machine_learning_deep_dive
+"Which rank gives q̂ for n = 300, α = 0.1?",⌈301 × 0.9⌉ = 271st smallest score.,Conformal_prediction
+What assumption does coverage need?,Exchangeability of calibration and test points.,Conformal_prediction
+Upper bound on coverage?,1 − α + 1/(n + 1).,Conformal_prediction
+Why is the guarantee only marginal?,It averages over x; some regions can be under-covered.,Conformal_prediction
+What does CQR add?,"Width that varies with x, from quantile regression, while keeping the guarantee.",Conformal_prediction
+"Set for p̂ = (0.6, 0.3, 0.1) with q̂ = 0.75?","Classes with p̂ ≥ 0.25: {A, B}.",Conformal_prediction
+"ACI update after a miss, α = 0.1, γ = 0.01?","α falls by 0.009, so the band widens.",Conformal_prediction
+"Which statistic does each loss target: squared, absolute, pinball(τ)?","Conditional mean, median and τ-quantile.",Machine_Learning_(1_of_2)
+Why does adding trees to a random forest not overfit?,It only removes the (1 − ρ)σ²/B term; variance converges to ρσ².,Machine_Learning_(1_of_2)
+What is AUC in words?,The probability a random positive is scored above a random negative.,Machine_Learning_(1_of_2)
+Why purge and embargo in financial CV?,Overlapping labels and autocorrelation leak test information into training.,Machine_Learning_(1_of_2)
+What Bayesian prior does lasso correspond to?,A Laplace (double-exponential) prior on each coefficient.,Machine_Learning_(1_of_2)
+What is the gradient of softmax + cross-entropy with respect to logits?,p − y.,Machine_Learning_(1_of_2)
+Why do deep sigmoid networks suffer vanishing gradients?,Each layer multiplies the gradient by σ' ≤ 0.25.,Machine_Learning_(2_of_2)
+Why divide by √d in attention?,Dot products of d-dimensional vectors have variance ∝ d; scaling keeps softmax from saturating.,Machine_Learning_(2_of_2)
+How is backprop related to AAD for Greeks?,Both are reverse-mode differentiation: all sensitivities for a few times the cost of one evaluation.,Machine_Learning_(2_of_2)
+What does the LSTM forget gate do?,Controls how much of the cell state is kept; fₜ ≈ 1 preserves long memory.,Machine_Learning_(2_of_2)
+How is Bermudan exercise a Bellman equation?,"V = max(exercise value, discounted expected continuation value).",Machine_Learning_(2_of_2)
+What does deep hedging optimise?,"A convex risk measure (e.g. CVaR) of hedged P&L including costs, over network hedge policies.",Machine_Learning_(2_of_2)
+Optimal forward-difference bump?,h ≈ √ε ≈ 10⁻⁸ (relative).,numerical_methods_deep_dive
+ATM implied vol shortcut?,σ ≈ C/(0.4 S√T).,numerical_methods_deep_dive
+Control variate saving?,Variance × (1 − ρ²).,numerical_methods_deep_dive
+QMC error rate?,≈ (log N)^d / N.,numerical_methods_deep_dive
+Explicit FD stability?,aΔt/Δx² ≤ ½.,numerical_methods_deep_dive
+Reverse-mode AD cost?,All gradients for ≤ ~4× one evaluation.,numerical_methods_deep_dive
+Why can a tiny bump give a worse Greek than a moderate one?,Round-off error ε/h grows as h shrinks; total error is V-shaped.,Numerical_methods
+"When does Newton for implied vol fail, and what is the fix?",When vega ≈ 0; bracket with bisection/Brent or use a rational initial guess.,Numerical_methods
+Why do linear zero rates give saw-tooth forwards?,f = r + t r' and r' jumps at every pillar.,Numerical_methods
+How many paths for 10× less MC error?,"100× more, unless you reduce variance or use QMC.",Numerical_methods
+Variance reduction from a control variate with correlation 0.95?,Factor 1 − 0.95² ≈ 0.10: about 10× fewer paths.,Numerical_methods
+Why is AAD ideal for risk?,"All sensitivities for a few times one valuation, independent of the number of inputs.",Numerical_methods
+What does the second Taylor term of a bond price represent?,"Convexity: ½ × convexity × (Δy)², always positive for option-free bonds.",Revision
+Why is the OLS fit a projection?,ŷ = Py with P = X(XᵀX)⁻¹Xᵀ; residuals are orthogonal to every regressor.,Revision
+What does a zero determinant mean geometrically?,Space is squashed into a lower dimension; the map is not invertible.,Revision
+How do you simulate correlated normals?,Draw iid z and set x = Lz with Σ = LLᵀ (Cholesky).,Revision
+What is the stationary distribution of a Markov chain?,"The left eigenvector of P with eigenvalue 1, normalised to sum to 1.",Revision
+What do the first three yield-curve PCs look like?,"Level (flat), slope (tilt), curvature (bow); about 95–99% of variance.",Revision
+Why does lasso set coefficients to zero?,"The L1 constraint has corners on the axes, where contours first touch.",Revision
+What is the Lagrange multiplier economically?,The shadow price: change in optimum per unit relaxation of the constraint.,Revision
+Why is E[e^X] = e^{μ + σ²/2} for normal X?,Normal MGF: E[e^{tX}] = e^{tμ + t²σ²/2} at t = 1. Jensen explains why it exceeds e^μ.,Revision
+What is the MC standard error and how do you cut it?,"σ/√N; reduce σ by control variates, antithetics or QMC.",Revision
+What does Euler's formula say geometrically?,e^{iθ} is the point at angle θ on the unit circle: multiplying rotates.,Revision
+Why do random forests decorrelate trees?,Ensemble variance has floor ρσ²; lowering ρ lowers the floor.,Revision
+What is the gradient of softmax + cross-entropy?,p − y: predicted minus actual.,Revision
+Why is AAD cheap for many Greeks?,One reverse pass gives all sensitivities for a few times the cost of one price.,Revision
+What is the Marchenko–Pastur band used for?,Eigenvalues inside it are noise; clean the covariance by flattening them.,Revision
+State the bias–variance decomposition.,Test MSE = bias² + variance + irreducible noise.,Revision
+What does |λ₂| control in a Markov chain?,The speed of convergence to stationarity: error ∝ |λ₂|ⁿ.,Revision
+How is a characteristic function used in pricing?,Invert it by Fourier transform (FFT/COS) to get prices for many strikes.,Revision
+Why does Itô's lemma have an extra ½f″σ² term?,Because (dW)² = dt is not negligible: the second-order Taylor term survives (15.2–15.4).,Revision
+"What does Girsanov change, and what does it leave alone?",It shifts the drift of Brownian motion by reweighting paths; the volatility is unchanged.,Revision
+Why does the Black–Scholes PDE not contain μ?,Holding Δ = V_S shares cancels the dW risk and with it the drift; the book must earn r.,Revision
+What is the Vasicek bond-price form?,P = A(τ)e^{−B(τ)r} with B = (1 − e^{−κτ})/κ: affine in the short rate.,Revision
+What does HJM say about forward-rate drifts?,"Under Q the drift is fixed by the vols: α = σ∫σ du. Choose σ, the drift follows.",Revision
+How is survival linked to the force of mortality?,S(t) = exp(−∫μ ds): the same formula as default intensity in credit.,Revision
+What does Thiele's equation say?,dV/dt = δV + P − μ(S − V): interest plus premium minus hazard × sum at risk.,Revision
+Mean and variance of a compound Poisson sum?,E S = λE X; Var S = λE[X²]. Relative risk falls like 1/√λ.,Revision
+What does the adjustment coefficient R give?,Lundberg bound ψ(u) ≤ e^{−Ru}; for exponential claims R = θ/((1 + θ)μ).,Revision
+Why must η < 2/L in gradient descent?,Along the steepest direction the error is multiplied by 1 − ηL; |1 − ηL| < 1 needs η < 2/L.,Revision
+What is the logistic-regression gradient?,"Σ(p − y)x: prediction minus label, times input.",Revision
+Why does Adam need bias correction?,"Its moving averages start at zero, so early estimates are scaled down by 1 − βᵏ.",Revision
+Why should initial weights have variance 1/n?,Var(z) = n Var(w) Var(x): keep each layer's gain near one (2/n for ReLU).,Revision
+Decompose cross-entropy.,"H(p, q) = H(p) + KL(p‖q): irreducible noise plus model waste. Minimising it = MLE.",Revision
+Why is KL never negative?,Jensen: −KL = E log(q/p) ≤ log E(q/p) = log 1 = 0.,Revision
+Why does EM never decrease the likelihood?,The ELBO touches log p at the current guess; raising the ELBO raises log p.,Revision
+Why does the normalising constant not matter in MCMC?,"Metropolis uses π(y)/π(x), so the constant cancels.",Revision
+What is the effective sample size of an AR(1)-like chain?,"ESS = N(1 − ρ)/(1 + ρ); ρ = 0.9 turns 10,000 draws into about 500.",Revision
+When is the explicit finite-difference scheme stable?,"When λ = Δt/Δx² ≤ ½, so every weight is non-negative.",Revision
+How does Longstaff–Schwartz find the exercise rule?,Regress discounted future cash flows on functions of S to estimate continuation value.,Revision
+Why price from the characteristic function?,Affine models give φ in closed form; prices are Fourier integrals that converge fast.,Revision
+What is the cost of a layer of reinsurance?,E[X ∧ top] − E[X ∧ bottom] = ∫ S(x) dx between attachment and exhaustion.,Revision
+Why prefer TVaR to VaR?,TVaR averages the tail and is subadditive (coherent); VaR ignores tail size.,Revision
+What is the Bornhuetter–Ferguson ultimate?,Reported + prior × (1 − 1/CDF): a credibility blend with Z = 1/CDF.,Revision
+State the duration gap and why it matters.,"D_A − (L/A)D_L; equity duration ≈ gap × leverage, so small gaps make big equity swings.",Revision
+Why do deposits create franchise value?,"The bank earns the market rate on balances it pays at β·r; value ≈ D(1 − β)r − cost, capitalised.",Revision
+Why are expected returns hard to estimate?,se(μ̂) = σ/√T depends only on the span: 20% vol over 10 years gives ±6.3%.,Revision
+What is a risk contribution?,RCᵢ = wᵢ(Σw)ᵢ/σₚ; contributions add up to σₚ (Euler).,Revision
+Why is a floating leg worth par?,Each coupon is P(tᵢ₋₁) − P(tᵢ); the sum telescopes to 1 − P(T).,Revision
+What is the credit triangle?,Spread ≈ λ(1 − R): set premium and protection legs equal.,Revision
+Why is causal inference a missing-data problem?,Each unit shows only one potential outcome.,Causal_inference
+Naive difference decomposes into?,ATT plus selection bias E[Y(0)|T=1] − E[Y(0)|T=0].,Causal_inference
+"Regime example: naive edge 1.4, adjusted?",0.5.,Causal_inference
+Should you adjust for a collider?,No: it opens a spurious path (survivorship bias).,Causal_inference
+"DiD with 14 → 19 treated, 10 → 12 control?",3.,Causal_inference
+"IV with reduced form 0.6, first stage 0.3?",2; needs relevance and exclusion.,Causal_inference
+What does double ML regress?,Residualised Y on residualised treatment.,Causal_inference
+Does Granger causality prove causation?,No: it shows predictive precedence only.,Causal_inference
+What does a 95% confidence interval mean?,The procedure covers the true value in 95% of repeat samples; a given interval either contains it or not.,Statistical_inference
+Why divide the sample variance by n − 1?,"Deviations are measured from x̄, which uses one degree of freedom: E Σ(x − x̄)² = (n − 1)σ².",Statistical_inference
+What sample size gives 80% power at 5% for effect δ?,n ≈ 7.85 σ²/δ²; halving δ quadruples n.,Statistical_inference
+How many years to show Sharpe 0.5 is significant at t = 2?,(2/0.5)² = 16 years.,Statistical_inference
+Name the likelihood trinity and what each needs.,"LR (both fits), Wald (unrestricted fit only), score/LM (restricted fit only); all ~ χ²ᵣ.",Statistical_inference
+What does the Mann–Whitney U statistic estimate?,"P(X > Y), the same as the ROC AUC.",Statistical_inference
+Non-parametric alternative to the paired t-test?,Wilcoxon signed-rank (or the sign test).,Statistical_inference_II
+Non-parametric alternative to one-way ANOVA?,Kruskal–Wallis.,Statistical_inference_II
+Jarque–Bera statistic?,"n/6 · (S² + (K − 3)²/4), approximately χ²₂.",Statistical_inference_II
+"Kupiec test: what does it check, and what does it miss?",Whether the VaR exception rate equals 1 − confidence; it ignores clustering of exceptions.,Statistical_inference_II
+How does Benjamini–Hochberg choose discoveries?,Sort p-values; keep all up to the largest k with p₍ₖ₎ ≤ kq/m.,Statistical_inference_II
+How do you bootstrap a time series?,Resample blocks (moving or stationary bootstrap) to preserve dependence.,Statistical_inference_II
+Define weak stationarity.,Constant mean and variance; autocovariance depends only on the lag.,Time_series
+"AR(1) variance, ACF and half-life?",σ²/(1 − φ²); φᵏ; ln 0.5/ln φ.,Time_series
+How do ACF and PACF identify AR and MA orders?,AR(p): PACF cuts off after p. MA(q): ACF cuts off after q.,Time_series
+Why are Dickey–Fuller critical values non-standard?,"Under a unit root the regressor is a random walk; the t-stat converges to a functional of Brownian motion, skewed left.",Time_series
+What is spurious regression and its symptom?,Regressing independent random walks gives significant t-stats; R² high with Durbin–Watson near zero.,Time_series
+What does cointegration mean for a pair?,A linear combination is stationary: the spread mean-reverts though each price wanders.,Time_series
+"GARCH(1,1) long-run variance and persistence?",ω/(1 − α − β); α + β.,Time_series_II
+How is EWMA related to GARCH?,EWMA is GARCH with ω = 0 and α + β = 1: no mean reversion in vol.,Time_series_II
+What does the Kalman gain balance?,Prior uncertainty against measurement noise: K = P⁻/(P⁻ + r).,Time_series_II
+h-step AR(1) forecast?,"μ + φʰ(xₜ − μ), error variance σ²(1 − φ²ʰ)/(1 − φ²).",Time_series_II
+How does an OU process relate to an AR(1)?,Sampled every Δ it is AR(1) with φ = e^{−κΔ} and noise variance σ²(1 − e^{−2κΔ})/(2κ).,Time_series_II
+What is 2π f(0)?,"The long-run variance, estimated by Newey–West for HAC standard errors.",Time_series_II
+D_t(W_T²)?,2W_T.,Malliavin_and_rough_paths
+Clark–Ocone in words?,Any claim = its mean plus a stochastic integral of its expected Malliavin derivative.,Malliavin_and_rough_paths
+Malliavin delta weight in Black–Scholes?,Z/(S₀σ√T).,Malliavin_and_rough_paths
+"True ATM digital delta, σ = 20%, T = 1?",≈ 0.0198.,Malliavin_and_rough_paths
+"Lévy area of (0,0) → (1,0) → (1,1)?",½.,Malliavin_and_rough_paths
+"Signature features for d = 2, depth 3?",2 + 4 + 8 = 14.,Malliavin_and_rough_paths
+Neighbouring fBM increment correlation at H = 0.1?,2^{−0.8} − 1 ≈ −0.43.,Malliavin_and_rough_paths
+Rough-vol skew ratio 1Y versus 1M?,12^{−0.4} ≈ 0.37.,Malliavin_and_rough_paths
+Why step √Δt in a random walk?,It is the only scaling that keeps variance equal to t as Δt → 0.,Stochastic_calculus
+"Quadratic variation of W on [0, t]?",t. Smooth functions have zero QV.,Stochastic_calculus
+"State Itô's lemma for f(t, X), dX = μdt + σdW.",df = (fₜ + μfₓ + ½σ²fₓₓ)dt + σfₓdW.,Stochastic_calculus
+∫₀ᵀ W dW = ?,½W(T)² − ½T.,Stochastic_calculus
+Median and mean of GBM at T?,Median S₀e^{(μ − σ²/2)T}; mean S₀e^{μT}.,Stochastic_calculus
+What does Girsanov change and not change?,Changes drift by λ; leaves volatility unchanged.,Stochastic_calculus
+State the first and second FTAP.,No arbitrage ⇔ an equivalent martingale measure exists; complete ⇔ it is unique.,Rates_models
+Why does μ vanish from Black–Scholes?,"Delta hedging removes the dW term, leaving a riskless portfolio that must earn r.",Rates_models
+Under which measure is a forward rate driftless?,The forward measure of its payment date (zero bond numeraire).,Rates_models
+Vasicek B(τ) and its limit?,"(1 − e^{−κτ})/κ, tending to 1/κ.",Rates_models
+Feller condition for CIR?,2κθ ≥ σ²: the rate never hits zero.,Rates_models
+HJM drift condition?,"α(t, T) = σ(t, T)∫ₜᵀσ(t, u)du.",Rates_models
+Survival function from the force of mortality?,ₜpₓ = exp(−∫₀ᵗ μₓ₊ₛ ds).,Insurance_processes
+"Constant force μ = 2%, δ = 4%: Ā, ā, premium?","1/3, 16.67, 0.02.",Insurance_processes
+State Thiele's differential equation.,dV/dt = δV + P − μ(S − V).,Insurance_processes
+Kolmogorov forward equation in matrix form?,"P′(t) = P(t)Q, P(0) = I.",Insurance_processes
+NCD chain with p = 0.1 and three levels: stationary π?,"(0.10, 0.09, 0.81).",Insurance_processes
+Why do mixed Poisson counts show overdispersion?,Var N = E Λ + Var Λ: extra variance from heterogeneity in rates.,Insurance_processes
+Mean and variance of compound Poisson S?,λE X and λE X².,Ruin_and_reserving
+Panjer recursion for Poisson?,"gₛ = (λ/s)Σⱼ j fⱼ gₛ₋ⱼ, g₀ = e^{−λ(1 − f₀)}.",Ruin_and_reserving
+Lundberg equation and inequality?,λ(M_X(R) − 1) = cR; ψ(u) ≤ e^{−Ru}.,Ruin_and_reserving
+Ruin probability with exponential claims?,ψ(u) = e^{−θu/((1 + θ)μ)}/(1 + θ).,Ruin_and_reserving
+What is ψ(0) for any claim distribution?,1/(1 + θ).,Ruin_and_reserving
+Chain-ladder development factor?,"fⱼ = ΣCᵢ,ⱼ₊₁/ΣCᵢ,ⱼ over rows with both entries.",Ruin_and_reserving
+Gradient descent update?,θ ← θ − η∇L(θ).,Optimisation_I
+Stability condition on a quadratic?,0 < η < 2/λ_max.,Optimisation_I
+Iterations of GD to reduce error by factor 1/ε?,"About κ ln(1/ε), κ = L/μ.",Optimisation_I
+Why standardise features?,Lowers the condition number of XᵀX so GD stops zig-zagging.,Optimisation_I
+Logistic regression gradient and Hessian?,mean((p − y)x); mean(p(1 − p)xxᵀ) ⪰ 0.,Optimisation_I
+What does backprop compute and at what cost?,"All partial derivatives by the chain rule in reverse, ≈ 2–3 forward passes.",Optimisation_I
+Momentum update and effective step?,"v ← βv + g, θ ← θ − ηv; η/(1 − β).",Optimisation_II
+RMSProp in one line?,Divide each coordinate's step by √(EWMA of g²).,Optimisation_II
+Why does Adam bias-correct?,"EWMAs start at 0, so E mₖ = (1 − βᵏ)E g; divide to unbias.",Optimisation_II
+Why warm-up?,Early gradient statistics are unreliable; small η avoids destructive first steps.,Optimisation_II
+He initialisation?,Var w = 2/n_in for ReLU layers.,Optimisation_II
+Early stopping is approximately?,Ridge with λ ≈ 1/(ηk).,Optimisation_II
+Entropy of a coin with p = 0.9?,0.469 bits.,Information_theory
+"Relationship between cross-entropy, entropy and KL?","H(p, q) = H(p) + KL(p‖q).",Information_theory
+Why is KL non-negative?,Jensen on the concave log: −KL = E log(q/p) ≤ log E(q/p) = 0.,Information_theory
+Mutual information of two Gaussians with correlation ρ?,−½ ln(1 − ρ²).,Information_theory
+Maximum-entropy distribution with fixed mean and variance?,The normal.,Information_theory
+What does AIC estimate?,"Expected out-of-sample KL (relative), correcting the optimism of in-sample likelihood by k.",Information_theory
+State the ELBO decomposition.,"log p(x) = ELBO(q, θ) + KL(q ‖ p(z | x; θ)).",EM
+What do the E- and M-steps do?,E: set q to the posterior of z. M: maximise expected complete-data log-likelihood.,EM
+Why does EM never decrease the likelihood?,"E closes the gap, M raises the bound, KL ≥ 0.",EM
+GMM responsibility formula?,"rᵢₖ = πₖN(xᵢ; μₖ, σₖ²)/Σⱼ πⱼN(xᵢ; μⱼ, σⱼ²).",EM
+What is Baum–Welch?,EM for HMMs using forward–backward recursions.,EM
+Main weakness of variational inference?,Reverse KL is mode-seeking: posterior variance is underestimated.,EM
+Monte Carlo standard error?,"σ_f/√N, independent of dimension.",Sampling
+Rejection sampling acceptance rate?,"1/M, where p ≤ Mg.",Sampling
+Importance sampling estimator?,Mean of f(Xᵢ)p(Xᵢ)/q(Xᵢ) with Xᵢ ~ q.,Sampling
+Optimal importance density?,q ∝ |f|p.,Sampling
+Weight effective sample size?,(Σwᵢ)²/Σwᵢ².,Sampling
+Why does rejection sampling fail in high dimensions?,"M grows exponentially, so acceptance collapses.",Sampling
+State detailed balance.,"π(x)K(x, y) = π(y)K(y, x).",MCMC
+Metropolis–Hastings acceptance probability?,"min(1, π(y)q(y, x)/(π(x)q(x, y))).",MCMC
+Optimal random-walk acceptance rate?,"About 23% in high dimensions, 44% in one.",MCMC
+Why is Gibbs slow for correlated parameters?,Axis-parallel moves are short; autocorrelation ρ² per sweep.,MCMC
+What does R-hat compare?,Between-chain and within-chain variance across several chains.,MCMC
+What makes HMC efficient?,Gradient-guided momentum gives long moves with high acceptance.,MCMC
+CRR up factor and risk-neutral probability?,"u = e^(σ√Δt), d = 1/u, p = (e^(rΔt) − d)/(u − d).",Trees_and_PDEs
+Why do tree prices oscillate with n?,The strike alternates between sitting on and between nodes.,Trees_and_PDEs
+Explicit scheme stability condition?,Δt ≲ ΔS²/(σ²S²); otherwise errors grow each step.,Trees_and_PDEs
+Crank–Nicolson accuracy and weakness?,Second order in time and space; oscillates near payoff kinks (use Rannacher).,Trees_and_PDEs
+Cost of solving a tridiagonal system?,O(N) with the Thomas algorithm.,Trees_and_PDEs
+What does ADI do?,Splits a 2-D implicit step into 1-D tridiagonal sweeps.,Trees_and_PDEs
+Strong and weak order of Euler–Maruyama?,"Strong ½, weak 1.",Monte_Carlo_and_Fourier
+Milstein correction term?,½σσ'(ΔW² − Δt).,Monte_Carlo_and_Fourier
+Brownian bridge mean and variance at s?,sW_T/T and s(T − s)/T.,Monte_Carlo_and_Fourier
+Why is Longstaff–Schwartz biased low?,Its estimated exercise rule is suboptimal.,Monte_Carlo_and_Fourier
+Which MC Greek method suits digital options?,"Likelihood ratio (or payoff smoothing), not pathwise.",Monte_Carlo_and_Fourier
+What do Fourier methods need from the model?,The characteristic function of log S_T.,Monte_Carlo_and_Fourier
+Expected cost of layer L xs A?,Area under the survival function from A to A + L.,Severity_and_risk
+"Pareto(α, θ) mean and mean excess at d?",θ/(α − 1) and (θ + d)/(α − 1).,Severity_and_risk
+Why does inflation leverage excess layers?,"Losses grow while the deductible is fixed, so excess cost grows faster.",Severity_and_risk
+Which property does VaR fail?,"Subadditivity, for heavy-tailed or concentrated risks.",Severity_and_risk
+Normal 99% VaR and TVaR in σ units?,2.326 and 2.665.,Severity_and_risk
+What does GPD shape ξ > 0 imply?,Power-law tail with index 1/ξ; moments exist only below 1/ξ.,Severity_and_risk
+Role of the exposure offset in a Poisson GLM?,log(exposure) with coefficient one: claims proportional to time on risk.,"Pricing,_reserving,_capital"
+Tweedie power range for pure premium?,1 < p < 2: compound Poisson–gamma.,"Pricing,_reserving,_capital"
+BF IBNR formula?,(1 − 1/CDF) × ELR × premium.,"Pricing,_reserving,_capital"
+What is the CSM?,"Unearned day-one profit, released as service is provided.","Pricing,_reserving,_capital"
+Gaussian copula tail dependence?,Zero: joint extremes become independent in the limit.,"Pricing,_reserving,_capital"
+How is standard-formula SCR aggregated?,√(sᵀCs) with a correlation matrix C.,"Pricing,_reserving,_capital"
+Difference between NII and EVE sensitivity?,NII: 12-month earnings change. EVE: change in PV of all cash flows.,Rate_risk
+Duration gap formula?,D_A − (L/A)D_L; ΔE ≈ −D_gap × A × Δy/(1 + y).,Rate_risk
+Six Basel IRRBB shocks?,"Parallel up/down, steepener, flattener, short up/down.",Rate_risk
+USD shock sizes?,"Parallel 200bp, short 300bp, long 150bp.",Rate_risk
+Supervisory outlier test?,Worst ΔEVE loss over 15% of Tier 1 capital.,Rate_risk
+Why do mortgages have negative convexity?,"Prepayments rise as rates fall, shortening duration when it would help.",Rate_risk
+What is a deposit beta?,Share of a market-rate move passed to deposit rates.,Deposits_and_liquidity
+Basel caps for retail transactional core NMD?,"Core up to 90%, average maturity up to 5 years.",Deposits_and_liquidity
+What does a replicating portfolio do?,Finds tranche weights whose moving-average yields track the deposit rate.,Deposits_and_liquidity
+Back-of-envelope franchise value per unit?,(r(1 − β) − c)/(r + λ).,Deposits_and_liquidity
+What does FTP isolate?,"The commercial margin, net of matched-maturity funding, liquidity and option costs.",Deposits_and_liquidity
+LCR outflow rates for stable vs less-stable retail?,5% and 10%.,Deposits_and_liquidity
+Weights of the global minimum-variance portfolio?,Σ⁻¹1 / (1ᵀΣ⁻¹1); variance 1/A.,Mean–variance
+Maximum squared Sharpe ratio?,(μ − r_f)ᵀΣ⁻¹(μ − r_f).,Mean–variance
+"Why is mean–variance an ""error maximiser""?",It overweights assets whose means are overestimated; SE(μ̂) = σ/√T is huge.,Mean–variance
+Black–Litterman implied returns?,π = γΣw_mkt (reverse optimisation).,Mean–variance
+Effect of Ω = PτΣPᵀ in Black–Litterman?,Equal confidence: the posterior moves halfway to the view.,Mean–variance
+Ledoit–Wolf shrinkage formula?,"Σ̂ = δF + (1 − δ)S, δ* = estimation variance / total squared error.",Mean–variance
+Risk contribution of asset i?,wᵢ(Σw)ᵢ/σ_p; contributions sum to σ_p (Euler).,Risk_and_factors
+ERC weights when all correlations are equal?,Inverse volatility: wᵢ ∝ 1/σᵢ.,Risk_and_factors
+Factor model covariance?,"Σ = BFBᵀ + Δ, Δ diagonal specific variances.",Risk_and_factors
+Fama–MacBeth standard error of a premium?,Std dev of the T cross-sectional slopes / √T.,Risk_and_factors
+Fundamental law of active management?,IR ≈ IC × √breadth × transfer coefficient.,Risk_and_factors
+Kelly fraction and growth?,f* = μ/σ²; g* = r + SR²/2; 2× Kelly gives zero growth.,Risk_and_factors
+Instantaneous forward from discount factors?,"f(0,T) = −∂ ln P(0,T)/∂T.",Curves
+Par swap rate formula?,"(1 − P(0,Tₙ)) / Σ τᵢ P(0,Tᵢ).",Curves
+Why is a single-curve floating leg worth 1 − P(Tₙ)?,Each τFP = P(T_{i−1}) − P(Tᵢ); the sum telescopes.,Curves
+Which interpolation gives piecewise-flat forwards?,Linear in log discount factors.,Curves
+Why discount collateralised swaps on OIS?,"The collateral earns the overnight rate, so that is the funding rate.",Curves
+"What do Nelson–Siegel β₀, β₁, β₂ represent?","Level, slope (β₀ + β₁ = short rate) and curvature (hump).",Curves
+Modified duration from Macaulay?,D_mod = D_mac/(1 + y/m).,Bond_risk
+Second-order price change?,ΔP/P ≈ −D Δy + ½ C Δy².,Bond_risk
+What do key-rate durations sum to?,The parallel (effective) duration.,Bond_risk
+Z-spread definition?,Constant shift of the zero curve that reprices the bond.,Bond_risk
+Return on an unchanged curve?,The forward rate: carry plus roll-down.,Bond_risk
+Futures–forward convexity adjustment (Ho–Lee)?,½ σ² T₁ T₂; futures rate is higher.,Bond_risk
+What is a discount factor?,The price today of 1 paid at time t.,"fixed_income_securities,_part_1"
+Forward rate from d(1) and d(2)?,d(1)/d(2) − 1.,"fixed_income_securities,_part_1"
+Par yield formula?,(1 − d_T)/Σ d(t).,"fixed_income_securities,_part_1"
+Newton step for yield?,"y − (P(y) − P_mkt)/P′(y), with P′ = −dollar duration.","fixed_income_securities,_part_1"
+Nelson–Siegel parameters?,"β₀ level, β₁ slope (short − long), β₂ curvature, τ hump location.","fixed_income_securities,_part_1"
+Why weight price residuals by 1/DV01²?,To turn price errors into yield errors so long bonds do not dominate.,"fixed_income_securities,_part_1"
+DV01 of a 10y par bond at 4%?,About 0.081 per 100 face.,"fixed_income_securities,_part_2"
+What does a DV01 hedge leave?,Slope and curvature risk.,"fixed_income_securities,_part_2"
+Barbell vs bullet?,Barbell has more convexity and less yield; wins if realised vol exceeds the breakeven.,"fixed_income_securities,_part_2"
+What makes a bond special?,High demand to borrow it: its repo rate falls below GC.,"fixed_income_securities,_part_2"
+Futures vs forward rate?,Futures higher by about ½σ²T₁T₂.,"fixed_income_securities,_part_2"
+Why are MBS negatively convex?,Borrowers prepay when rates fall: the investor is short a call.,"fixed_income_securities,_part_2"
+Expected loss formula?,EL = PD × LGD × EAD.,Credit_models
+Credit triangle?,Spread ≈ hazard rate × (1 − recovery).,Credit_models
+"In Merton, what is equity?","A call option on firm assets, strike = face value of debt.",Credit_models
+Why do Merton short-dated spreads go to zero?,Diffusive asset paths cannot reach the default point instantly.,Credit_models
+Duffie–Singleton risky discount rate (RMV)?,r + λL: credit adds λ × loss rate to the short rate.,Credit_models
+CDS par spread?,Protection leg PV / risky annuity (RPV01).,Credit_models
+Vasicek conditional PD?,N((N⁻¹(p) − √ρ Y)/√(1 − ρ)).,Portfolio_credit
+Why does IRB subtract PD?,Capital covers unexpected loss; EL is provisioned.,Portfolio_credit
+Range of IRB corporate asset correlation?,12% (high PD) to 24% (low PD).,Portfolio_credit
+Is an equity tranche long or short correlation?,Long: higher correlation raises the chance of no losses.,Portfolio_credit
+IFRS 9 Stage 1 vs Stage 2 provision?,12-month ECL vs lifetime ECL.,Portfolio_credit
+Gini from AUC?,Gini = 2 × AUC − 1.,Portfolio_credit
+Risk-neutral density from call prices?,"q(K) = e^(rT) ∂²C/∂K², a butterfly divided by h².","volatility_models,_part_1"
+Parkinson estimator?,(ln H/L)²/(4 ln 2): about five times as efficient as squared closes.,"volatility_models,_part_1"
+Why not sample RV every second?,Microstructure noise adds 2nE[u²]; use about 5-minute returns.,"volatility_models,_part_1"
+GARCH half-life?,ln 0.5 / ln(α + β).,"volatility_models,_part_1"
+FX 25-delta call vol from quotes?,ATM + BF + ½RR.,"volatility_models,_part_1"
+Local vs implied skew?,Local skew is about twice implied skew.,"volatility_models,_part_1"
+Heston parameters and their jobs?,"v₀ short level, θ long level, κ speed, ρ skew, ξ curvature.","volatility_models,_part_2"
+SABR backbone?,ATM vol ≈ αF^(β−1).,"volatility_models,_part_2"
+Why is the vol swap strike below √K_var?,Concavity of √ (Jensen): convexity adjustment Var(σ²)/(8K^(3/2)).,"volatility_models,_part_2"
+Delta-hedged option P&L rate?,½ΓS²(σ²_real − σ²_imp) dt.,"volatility_models,_part_2"
+Implied correlation?,(σ_I² − Σw²σ²)/Σᵢ≠ⱼ wᵢwⱼσᵢσⱼ.,"volatility_models,_part_2"
+Variance risk premium sign?,Implied variance exceeds realised on average.,"volatility_models,_part_2"
+Normal 97.5% ES in units of σ?,2.338: almost equal to 99% VaR (2.326).,"market_risk_and_xva,_part_1"
+Which coherence axiom does VaR fail?,Subadditivity.,"market_risk_and_xva,_part_1"
+Filtered historical simulation?,Scale each past return by today's vol over that day's vol.,"market_risk_and_xva,_part_1"
+Kupiec test statistic?,−2 ln[L(p)/L(p̂)] ~ χ²₁; zero exceptions can also fail.,"market_risk_and_xva,_part_1"
+Why is ES hard to backtest?,It is not elicitable alone; jointly with VaR it is.,"market_risk_and_xva,_part_1"
+FRTB liquidity horizons?,"10, 20, 40, 60, 120 days by risk factor.","market_risk_and_xva,_part_1"
+Expected exposure of an at-market forward?,0.4Nσ√t.,"market_risk_and_xva,_part_2"
+Where does a swap's exposure peak?,Around T/3.,"market_risk_and_xva,_part_2"
+Hazard rate from a CDS spread?,λ = s/(1 − R).,"market_risk_and_xva,_part_2"
+CVA shortcut and hedge?,CVA ≈ s × EPE × annuity; buy CDS protection ≈ EPE.,"market_risk_and_xva,_part_2"
+Margin period of risk?,"10 days bilateral, 5 cleared, 20 for large or illiquid sets.","market_risk_and_xva,_part_2"
+SA-CCR EAD?,1.4 × (RC + multiplier × add-on).,"market_risk_and_xva,_part_2"
+Define α and β.,α = P(reject | H₀ true); β = P(keep | H₁ true).,"hypothesis_testing,_part_1"
+Distribution of p under H₀?,"Uniform(0, 1) for a continuous statistic.","hypothesis_testing,_part_1"
+Sample size formula?,n = ((z_α/2 + z_β)/δ)².,"hypothesis_testing,_part_1"
+Neyman–Pearson lemma?,"For simple H₀ vs H₁, the LR test is most powerful at its level.","hypothesis_testing,_part_1"
+Wilks' theorem?,2[ℓ(θ̂) − ℓ(θ̂₀)] → χ² with df = number of restrictions.,"hypothesis_testing,_part_1"
+Which of LR/Wald/score is invariant?,LR (and score); Wald changes with reparametrisation.,"hypothesis_testing,_part_1"
+CI–test duality?,A 1 − α CI = set of θ₀ not rejected at level α.,"hypothesis_testing,_part_2"
+How to show equivalence?,TOST: both one-sided tests reject; 90% CI inside ±Δ.,"hypothesis_testing,_part_2"
+Why does peeking inflate α?,The running z is a random walk that eventually crosses any fixed line.,"hypothesis_testing,_part_2"
+Holm vs Bonferroni?,Holm steps down α/(m − k + 1); always at least as powerful.,"hypothesis_testing,_part_2"
+What does BH control?,FDR = E[V/R] ≤ q for independent or positively dependent tests.,"hypothesis_testing,_part_2"
+Expected best Sharpe of N noise strategies?,"≈ SE × √(2 ln N); 100 trials, 5 years → ≈ 1.1.","hypothesis_testing,_part_2"
+Normal equations?,Xᵀ(y − Xβ̂) = 0: residuals orthogonal to every column.,"regression,_anova_and_linear_models,_part_1"
+Why divide SSE by n − k?,Residuals live in n − k dimensions (trace(I − H) = n − k).,"regression,_anova_and_linear_models,_part_1"
+Gauss–Markov conclusion?,OLS is BLUE under E[ε|X] = 0 and Var(ε|X) = σ²I.,"regression,_anova_and_linear_models,_part_1"
+Frisch–Waugh–Lovell?,β̂₁ = regression of M₂y on M₂x₁.,"regression,_anova_and_linear_models,_part_1"
+Leverage of point i?,hᵢᵢ = xᵢᵀ(XᵀX)⁻¹xᵢ; average k/n.,"regression,_anova_and_linear_models,_part_1"
+Breusch–Pagan statistic?,nR² from regressing e² on X; χ²(k − 1).,"regression,_anova_and_linear_models,_part_1"
+Effect of correlation 0.9 between regressors?,VIF 5.3: SEs × 2.3.,"regression,_anova_and_linear_models,_part_2"
+Omitted-variable bias formula?,β₂ × slope of x₂ on x₁.,"regression,_anova_and_linear_models,_part_2"
+Measurement error in x?,Slope attenuated by σₓ²/(σₓ² + σᵤ²).,"regression,_anova_and_linear_models,_part_2"
+AIC vs BIC?,"AIC: 2k, best prediction. BIC: k ln n, consistent model choice.","regression,_anova_and_linear_models,_part_2"
+DiD key assumption?,Parallel trends without treatment.,"regression,_anova_and_linear_models,_part_2"
+IV estimand?,LATE: effect for compliers moved by the instrument.,"regression,_anova_and_linear_models,_part_2"
+Four levels of measurement?,"Nominal, ordinal, interval, ratio.",data_types_and_parametric_tests
+Breakdown point of the median?,50%: half the data can be corrupted before it breaks.,data_types_and_parametric_tests
+Robust estimate of σ from the MAD?,1.4826 × MAD.,data_types_and_parametric_tests
+Why t instead of z?,"σ is estimated by s, which adds randomness: T = Z/√(χ²/ν).",data_types_and_parametric_tests
+Welch degrees of freedom?,SE⁴ / Σ[(sᵢ²/nᵢ)²/(nᵢ − 1)] (Satterthwaite).,data_types_and_parametric_tests
+Why pair?,Var(d) = σ₁² + σ₂² − 2ρσ₁σ₂ removes shared noise.,data_types_and_parametric_tests
+Mann–Whitney U from rank sum?,U = R_A − n_A(n_A + 1)/2; U/(n_A n_B) = P(A > B).,rank_tests_and_goodness_of_fit
+Kruskal–Wallis null distribution?,χ² with G − 1 df.,rank_tests_and_goodness_of_fit
+Permutation test requirement?,Exchangeability under the null.,rank_tests_and_goodness_of_fit
+χ² GOF degrees of freedom?,Cells − 1 − estimated parameters.,rank_tests_and_goodness_of_fit
+Why is KS distribution-free?,The PIT makes F₀(X) uniform for any continuous F₀.,rank_tests_and_goodness_of_fit
+Which test emphasises the tails?,"Anderson–Darling, weight 1/[F₀(1 − F₀)].",rank_tests_and_goodness_of_fit
+"Why model log-odds, not p?","Log-odds span the real line, so a linear predictor never gives impossible probabilities.","categorical_data,_glms_and_logistic_regression,_part_1"
+df for an I × J independence test?,(I − 1)(J − 1).,"categorical_data,_glms_and_logistic_regression,_part_1"
+Fisher exact null distribution?,Hypergeometric for n₁₁ given both margins.,"categorical_data,_glms_and_logistic_regression,_part_1"
+What is the canonical link?,"g(μ) = θ, the natural parameter: logit for binomial, log for Poisson.","categorical_data,_glms_and_logistic_regression,_part_1"
+Logistic score equations?,Xᵀ(y − p̂) = 0: predicted totals equal observed totals.,"categorical_data,_glms_and_logistic_regression,_part_1"
+Deviance?,2[ℓ(saturated) − ℓ(model)].,"categorical_data,_glms_and_logistic_regression,_part_1"
+AUC as a probability?,P(score of a random defaulter > score of a random survivor).,"categorical_data,_glms_and_logistic_regression,_part_2"
+What does separation do?,MLE does not exist; coefficients diverge. Use Firth or penalties.,"categorical_data,_glms_and_logistic_regression,_part_2"
+Offset in Poisson regression?,log exposure with coefficient fixed at 1: models a rate.,"categorical_data,_glms_and_logistic_regression,_part_2"
+Quasi-Poisson fix?,"Multiply SEs by √φ̂, φ̂ = X²/(n − k).","categorical_data,_glms_and_logistic_regression,_part_2"
+Proportional-odds assumption?,One β for all cumulative logits.,"categorical_data,_glms_and_logistic_regression,_part_2"
+GEE vs GLMM β?,GEE population-average; GLMM subject-specific; β_PA smaller in logistic.,"categorical_data,_glms_and_logistic_regression,_part_2"
+Softmax with K = 2?,The sigmoid: logistic regression is the two-class softmax.,"categorical_data,_glms_and_logistic_regression,_part_2"
+Why subtract max z before softmax?,Shift-invariance; avoids overflow (log-sum-exp trick).,"categorical_data,_glms_and_logistic_regression,_part_2"
+Posterior odds?,Likelihood ratio × prior odds.,"bayesian_statistics,_part_1"
+"Beta(a, b) prior + k of n?","Beta(a + k, b + n − k).","bayesian_statistics,_part_1"
+Normal–Normal posterior mean?,Precision-weighted average of prior mean and x̄.,"bayesian_statistics,_part_1"
+Why is the predictive wider than plug-in?,It adds parameter uncertainty: Var = E Var + Var E.,"bayesian_statistics,_part_1"
+Credibility factor?,Z = n/(n + v/a).,"bayesian_statistics,_part_1"
+Credible vs confidence interval?,Credible: P(θ ∈ I | y); confidence: coverage of the procedure.,"bayesian_statistics,_part_1"
+Ridge as Bayes?,"MAP with Gaussian prior, λ = σ²/τ².","bayesian_statistics,_part_2"
+Lindley's paradox?,Large n: p < 0.05 while BF favours H₀.,"bayesian_statistics,_part_2"
+Why does MH not need p(y)?,Acceptance uses posterior ratios; the constant cancels.,"bayesian_statistics,_part_2"
+ELBO identity?,log p(y) = ELBO + KL(q‖p).,"bayesian_statistics,_part_2"
+Black–Litterman with no views?,Posterior = equilibrium π; hold the market.,"bayesian_statistics,_part_2"
+James–Stein needs?,p ≥ 3 means; shrink by (p − 2)/‖y‖².,"bayesian_statistics,_part_2"
+Why guess e^{λt}?,"Each derivative multiplies by λ, so the ODE becomes a polynomial in λ.","differential_equations,_part_1"
+Half-life of mean reversion?,ln 2/κ.,"differential_equations,_part_1"
+When is x' = Ax stable?,All eigenvalues have negative real part.,"differential_equations,_part_1"
+Trace–determinant saddle condition?,det A < 0.,"differential_equations,_part_1"
+Laplace transform of y'?,sY(s) − y(0).,"differential_equations,_part_1"
+What is a Green's function?,The response to a unit impulse; output = G ∗ input.,"differential_equations,_part_1"
+Heat-equation solution for initial data f?,Convolve f with the Gaussian kernel of variance 2Dt.,"differential_equations,_part_2"
+Why do high-frequency modes vanish first?,Mode k decays like e^{−Dk²t}.,"differential_equations,_part_2"
+Feynman–Kac in one line?,The solution of a backward parabolic PDE is a discounted expectation over the diffusion.,"differential_equations,_part_2"
+Which change of variables maps BS to heat?,"x = ln S, τ = ½σ²(T − t), and an exponential factor e^{αx+βτ}.","differential_equations,_part_2"
+Explicit FD stability?,DΔt/Δx² ≤ ½.,"differential_equations,_part_2"
+Why Crank–Nicolson?,Unconditionally stable and second order in both Δt and Δx.,"differential_equations,_part_2"
+Instantaneous forward from P?,"f(0,T) = −∂ ln P(0,T)/∂T.","interest_rate_models,_part_1"
+Why is Black exact for one caplet?,The forward is a martingale under the T₂-forward measure.,"interest_rate_models,_part_1"
+Vasicek long yield?,θ − σ²/(2κ²).,"interest_rate_models,_part_1"
+Feller condition?,2κθ ≥ σ² keeps CIR strictly positive.,"interest_rate_models,_part_1"
+What does θ(t) do in Hull–White?,Makes the model reprice today's discount curve exactly.,"interest_rate_models,_part_1"
+Jamshidian's trick?,In a one-factor model an option on a coupon bond is a sum of options on zeros.,"interest_rate_models,_part_1"
+HJM drift condition?,"α(t,T) = σ(t,T)∫_t^T σ(t,u)du under Q.","interest_rate_models,_part_2"
+Why do LMM forwards have drifts?,They are martingales only under their own forward measure; a common measure adds drift corrections.,"interest_rate_models,_part_2"
+Role of β in SABR?,Sets the backbone: how ATM vol moves with the forward.,"interest_rate_models,_part_2"
+Role of ρ and ν?,ρ: skew (slope); ν: curvature (smile).,"interest_rate_models,_part_2"
+Why multi-curve?,Collateralised trades discount at OIS; index forwards come from separate projection curves.,"interest_rate_models,_part_2"
+Futures vs FRA?,Futures rate > FRA rate by a convexity term (≈ ½σ²T₁T₂).,"interest_rate_models,_part_2"
+Name the five elements of a sequential decision problem.,"State Sₜ, decision xₜ, exogenous information Wₜ₊₁, transition S^M, and the objective (expected total contribution).","stochastic_control_and_RL,_part_3"
+What is optimised: decisions or policies?,"Policies X^π(S), rules mapping any state to a decision, evaluated by simulation or in the field.","stochastic_control_and_RL,_part_3"
+"What are PFA, CFA, VFA and DLA?","Policy function approximation (a rule), cost function approximation (tuned deterministic optimisation), value function approximation (Bellman with approximate V), direct lookahead (rolling horizon).","stochastic_control_and_RL,_part_3"
+Why is an LP re-solved each day with a buffer a policy?,"It maps today's state to a decision; its buffer θ is a tunable parameter, so it is a CFA and should be tuned by simulation.","stochastic_control_and_RL,_part_3"
+"Treasury example: outflows mean 100, σ 30, holding 0.01, shortfall 1. Best buffer?",θ ≈ 2.33σ (newsvendor ratio 1/1.01); cost falls from 12.1 a day at θ = 0 to 0.80.,"stochastic_control_and_RL,_part_3"
+Principle of optimality?,Any tail of an optimal policy is optimal for the sub-problem it starts.,"stochastic_control_and_rl,_part_1"
+Bellman optimality equation?,"V*(s) = max_a{r(s,a) + γΣp(s'|s,a)V*(s')}.","stochastic_control_and_rl,_part_1"
+How is HJB derived?,Bellman over dt plus Itô's lemma; divide by dt.,"stochastic_control_and_rl,_part_1"
+Merton fraction?,(μ − r)/(γσ²).,"stochastic_control_and_rl,_part_1"
+Why does value iteration converge?,The Bellman operator is a γ-contraction in the sup norm.,"stochastic_control_and_rl,_part_1"
+LQR optimal control?,"Linear feedback u = −(b/ρ)P x, with P from a Riccati equation.","stochastic_control_and_rl,_part_1"
+TD error?,δ = r + γV(s') − V(s).,"stochastic_control_and_rl,_part_2"
+Q-learning vs SARSA?,Q-learning targets max Q (off-policy); SARSA uses the action taken (on-policy).,"stochastic_control_and_rl,_part_2"
+Why experience replay?,Breaks correlation between successive samples; reuses data.,"stochastic_control_and_rl,_part_2"
+UCB idea?,Choose the arm with the highest optimistic estimate: mean plus uncertainty bonus.,"stochastic_control_and_rl,_part_2"
+Policy gradient formula?,∇J = E[∇ln π(a|s)·(G − b)].,"stochastic_control_and_rl,_part_2"
+Almgren–Chriss schedule?,"x(t) = X sinh(κ(T − t))/sinh(κT), κ = √(λσ²/η).","stochastic_control_and_rl,_part_2"
+Poisson gap distribution?,"Exponential(λ), memoryless.","point_processes,_survival_and_extremes,_part_1"
+Point-process log-likelihood?,Σ ln λ(tᵢ) − ∫₀ᵀ λ(t)dt.,"point_processes,_survival_and_extremes,_part_1"
+Hawkes branching ratio?,n = ∫kernel = α/β; stationary if n < 1.,"point_processes,_survival_and_extremes,_part_1"
+Hawkes mean intensity?,μ/(1 − n).,"point_processes,_survival_and_extremes,_part_1"
+Time-rescaling theorem?,Gaps of Λ(tᵢ) are i.i.d. Exp(1) under the true model.,"point_processes,_survival_and_extremes,_part_1"
+Cox process survival?,"E[exp(−∫λ)], like a bond price with λ as the short rate.","point_processes,_survival_and_extremes,_part_1"
+Hazard–survival relation?,S(t) = exp(−∫₀ᵗ h).,"point_processes,_survival_and_extremes,_part_2"
+Kaplan–Meier?,Ŝ(t) = ∏(1 − dⱼ/nⱼ) over event times ≤ t.,"point_processes,_survival_and_extremes,_part_2"
+Why does Cox not need h₀?,It cancels in the conditional probability of who fails at each event time.,"point_processes,_survival_and_extremes,_part_2"
+Three GEV types?,"Fréchet (ξ > 0), Gumbel (ξ = 0), Weibull (ξ < 0).","point_processes,_survival_and_extremes,_part_2"
+Mean-excess for GPD?,Linear in u: (β + ξu)/(1 − ξ).,"point_processes,_survival_and_extremes,_part_2"
+ES/VaR ratio for heavy tails?,→ 1/(1 − ξ).,"point_processes,_survival_and_extremes,_part_2"
+Deductive versus inductive model?,Deductive derives behaviour from assumptions; inductive estimates it from data.,"mathematical_and_statistical_models,_part_1"
+Drift under Q?,"The risk-free rate r, for every traded asset.","mathematical_and_statistical_models,_part_1"
+What does Girsanov change?,"The drift, by the market price of risk times σ; never the volatility.","mathematical_and_statistical_models,_part_1"
+Calibration versus estimation?,Calibration fits Q-parameters to today's prices; estimation fits P-parameters to history.,"mathematical_and_statistical_models,_part_1"
+What fixes ρ and ξ in Heston?,"The smile: skew for ρ, curvature for ξ. The ATM term structure fixes v₀, κ, θ.","mathematical_and_statistical_models,_part_1"
+Feller condition?,2κθ > ξ²: variance never reaches zero.,"mathematical_and_statistical_models,_part_1"
+s-score?,(X − m)/σ_eq for the cumulated residual fitted as an OU process.,"mathematical_and_statistical_models,_part_2"
+Stambaugh bias?,Persistent predictor with correlated shocks biases β̂ and inflates t-statistics.,"mathematical_and_statistical_models,_part_2"
+Out-of-sample R²?,"1 − SSE(forecast)/SSE(historical mean), using only past data at each date.","mathematical_and_statistical_models,_part_2"
+Grinold's rule?,α = IC × σ × z.,"mathematical_and_statistical_models,_part_2"
+Optimal trade with quadratic costs?,w* = (α + λw₀)/(γσ² + λ): part of the way to the aim.,"mathematical_and_statistical_models,_part_2"
+Best Sharpe of 100 worthless 5-year backtests?,About 1.13.,"mathematical_and_statistical_models,_part_2"
+Cov(Ax)?,AΣAᵀ.,"multivariate_statistics_and_random_matrices,_part_1"
+Conditional mean of x₁ given x₂?,μ₁ + Σ₁₂Σ₂₂⁻¹(x₂ − μ₂): the regression line.,"multivariate_statistics_and_random_matrices,_part_1"
+Conditional variance in two dimensions?,"σ₁²(1 − ρ²), whatever value was observed.","multivariate_statistics_and_random_matrices,_part_1"
+Distribution of Mahalanobis d²?,χ² with p degrees of freedom.,"multivariate_statistics_and_random_matrices,_part_1"
+What is a Wishart matrix?,"A sum of n outer products xxᵀ of N(0, Σ) vectors.","multivariate_statistics_and_random_matrices,_part_1"
+Why is S⁻¹ biased?,Inversion is convex (Jensen); factor (n − 1)/(n − p − 2).,"multivariate_statistics_and_random_matrices,_part_1"
+Hotelling T² to F?,"Multiply by (n − p)/(p(n − 1)); d.f. (p, n − p).","multivariate_statistics_and_random_matrices,_part_2"
+Four MANOVA statistics?,"Wilks, Pillai, Lawley–Hotelling, Roy: all functions of eig(E⁻¹H).","multivariate_statistics_and_random_matrices,_part_2"
+LDA direction?,Σ⁻¹(μ₂ − μ₁).,"multivariate_statistics_and_random_matrices,_part_2"
+What does a zero in Σ⁻¹ mean?,Conditional independence given all other variables.,"multivariate_statistics_and_random_matrices,_part_2"
+Marchenko–Pastur edges?,(1 ± √q)² with q = p/n.,"multivariate_statistics_and_random_matrices,_part_2"
+When is a factor detectable?,True eigenvalue above 1 + √q.,"multivariate_statistics_and_random_matrices,_part_2"
+What does row i of P contain?,The distribution of the next state given the current state i; it sums to 1.,"stochastic_processes_and_transition_matrices,_part_1"
+What is π?,"The left eigenvector of P for eigenvalue 1, normalised to sum to 1.","stochastic_processes_and_transition_matrices,_part_1"
+What controls the speed of convergence?,The second-largest eigenvalue modulus; error shrinks like |λ₂|ⁿ.,"stochastic_processes_and_transition_matrices,_part_1"
+Detailed balance?,πᵢPᵢⱼ = πⱼPⱼᵢ for every pair; implies stationarity.,"stochastic_processes_and_transition_matrices,_part_1"
+Mean return time to state j?,1/πⱼ (Kac).,"stochastic_processes_and_transition_matrices,_part_1"
+"Fair gambler, start i, target N?",Ruin 1 − i/N; duration i(N − i).,"stochastic_processes_and_transition_matrices,_part_1"
+What is a generator?,Matrix of jump rates; rows sum to zero; P(t) = exp(Qt).,"stochastic_processes_and_transition_matrices,_part_2"
+Why can log P fail?,Zeros in P force negative rates: the embedding problem.,"stochastic_processes_and_transition_matrices,_part_2"
+M/M/1 mean number in system?,ρ/(1 − ρ) with ρ = λ/μ.,"stochastic_processes_and_transition_matrices,_part_2"
+When is extinction certain?,Mean offspring m ≤ 1.,"stochastic_processes_and_transition_matrices,_part_2"
+Inspection paradox?,A random observer lands in a long gap; wait = E[X²]/(2E[X]).,"stochastic_processes_and_transition_matrices,_part_2"
+Hamilton filter in two steps?,Predict ξP; update by multiplying by each regime density and normalising.,"stochastic_processes_and_transition_matrices,_part_2"
+Force of mortality?,The hazard rate μₓ: ₜpₓ = exp(−∫μ).,"life_contingencies,_mortality_and_reserving,_part_1"
+Gompertz doubling time with c = 1.124?,About 5.9 years.,"life_contingencies,_mortality_and_reserving,_part_1"
+Lee–Carter fitting method?,"aₓ as average log rates; SVD of the centred matrix for bₓ, kₜ; refit kₜ to deaths.","life_contingencies,_mortality_and_reserving,_part_1"
+CBD is designed for which ages?,"Pension ages, about 60–90, where logit q is linear in age.","life_contingencies,_mortality_and_reserving,_part_1"
+Indemnity vs index longevity swap?,"Indemnity: own members, no basis risk. Index: national data, liquid, basis risk.","life_contingencies,_mortality_and_reserving,_part_1"
+One extra year of e₆₅ is worth?,About 3% of the annuity value at 3%.,"life_contingencies,_mortality_and_reserving,_part_1"
+Key identity for assurances and annuities?,A = 1 − dä.,"life_contingencies,_mortality_and_reserving,_part_2"
+Woolhouse monthly adjustment?,Subtract (m − 1)/2m = 11/24.,"life_contingencies,_mortality_and_reserving,_part_2"
+Thiele's cost-of-insurance term?,μ(S − V): death rate times sum at risk.,"life_contingencies,_mortality_and_reserving,_part_2"
+What does Zillmer do?,Lowers early reserves to recover initial expenses from future loadings.,"life_contingencies,_mortality_and_reserving,_part_2"
+VIF components?,PVFP − TVOG − FCRC − CNHR.,"life_contingencies,_mortality_and_reserving,_part_2"
+Why is a ratchet guarantee dearer than a maturity guarantee?,"It is a series of annual puts that lock in gains, not one put at maturity.","life_contingencies,_mortality_and_reserving,_part_2"
+What option is a GMAB?,A European put on the account value at the guarantee base.,"variable_annuities,_indexed_annuities_and_guarantees,_part_1"
+Why does a higher fee raise the guarantee cost?,"It acts as a dividend yield, lowering the fund’s forward and deepening the put.","variable_annuities,_indexed_annuities_and_guarantees,_part_1"
+When does a GLWB start to cost the insurer?,Only after the account value is exhausted; then it pays the withdrawal for life.,"variable_annuities,_indexed_annuities_and_guarantees,_part_1"
+What is dynamic lapse?,Lapse rates that fall as the guarantee moves into the money.,"variable_annuities,_indexed_annuities_and_guarantees,_part_1"
+Risk-neutral vs real-world ESG use?,Q for market-consistent value and hedging; P for CTE reserves and capital.,"variable_annuities,_indexed_annuities_and_guarantees,_part_1"
+What does a martingale test check?,That deflated simulated prices average to today’s price within Monte Carlo error.,"variable_annuities,_indexed_annuities_and_guarantees,_part_1"
+What is LSMC?,Regression of one-path inner payoffs on basis functions of outer risk factors to estimate values.,"variable_annuities,_indexed_annuities_and_guarantees,_part_2"
+FIA cap with a 4% budget at 16% vol?,About 9.8% with a 0% floor.,"variable_annuities,_indexed_annuities_and_guarantees,_part_2"
+How does a RILA buffer raise the cap?,"The saver sells the insurer an OTM put, adding its premium to the budget.","variable_annuities,_indexed_annuities_and_guarantees,_part_2"
+VM-21 reserve and C3P2 capital measures?,CTE70 and CTE98 (less the reserve).,"variable_annuities,_indexed_annuities_and_guarantees,_part_2"
+IFRS 17 VFA treatment of guarantee changes?,"They adjust the CSM rather than profit, unless risk mitigation applies.","variable_annuities,_indexed_annuities_and_guarantees,_part_2"
+Main residual risks after hedging?,"Fund basis, gap and vol moves, behaviour and own credit.","variable_annuities,_indexed_annuities_and_guarantees,_part_2"
+What does the SCR measure?,The 99.5% one-year VaR of the change in own funds.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_1"
+How is the standard-formula BSCR aggregated?,Square root of vᵀρv over module SCRs.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_1"
+What is the risk margin?,"Cost of capital (6%, UK 4%) on projected non-hedgeable SCR, discounted.","insurance_balance-sheet,_p&c_and_catastrophe_models,_part_1"
+What does the CSM represent?,"Unearned profit, released as coverage is provided.","insurance_balance-sheet,_p&c_and_catastrophe_models,_part_1"
+When is PAA allowed?,Short contracts (one year or less) or where it approximates GMM.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_1"
+How does the matching adjustment work?,It adds part of the spread of held-to-maturity matching assets to the liability discount rate.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_1"
+Chain-ladder development factor?,ΣC_{j+1}/ΣC_j over accident years with both values.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_2"
+Why use BF for recent years?,The chain-ladder leverages a thin latest value; BF uses a prior loss ratio for the unreported part.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_2"
+What does the ODP bootstrap do?,Resamples GLM residuals to simulate a full reserve distribution.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_2"
+Credibility factor?,"Z = n/(n + k), k = expected process variance / variance of hypothetical means.","insurance_balance-sheet,_p&c_and_catastrophe_models,_part_2"
+OEP versus AEP?,Largest single event in a year versus total annual loss.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_2"
+Rate on line?,Reinsurance premium divided by the layer limit.,"insurance_balance-sheet,_p&c_and_catastrophe_models,_part_2"
+Merton: what option is equity?,A call on the firm's assets struck at the face of debt.,"single-name_credit_models,_part_1"
+Why do Merton spreads vanish at short maturities?,A diffusion cannot jump below the default point in a very short time.,"single-name_credit_models,_part_1"
+Black–Cox vs Merton PD?,First passage counts touches before maturity; roughly double here.,"single-name_credit_models,_part_1"
+What is distance to default?,Standard deviations of asset value between expected assets and the default point.,"single-name_credit_models,_part_1"
+Credit triangle?,s ≈ λ(1 − R).,"single-name_credit_models,_part_1"
+Which recovery convention gives r + λL discounting?,Recovery of market value (Duffie–Singleton).,"single-name_credit_models,_part_1"
+CDS par spread condition?,Premium leg (S × RPV01) equals protection leg.,"single-name_credit_models,_part_2"
+Upfront with a standard coupon?,(S − C) × RPV01(S).,"single-name_credit_models,_part_2"
+What is front-end protection?,Index option holders collect defaults before expiry; single-name options knock out.,"single-name_credit_models,_part_2"
+What is the CDS–bond basis?,CDS spread minus the bond's spread; negative when bonds are cheap.,"single-name_credit_models,_part_2"
+How do ratings migrate in JLT?,"A Markov chain with generator Q, risk-adjusted to fit spreads.","single-name_credit_models,_part_2"
+Wrong-way risk example?,Buying protection on a bank from a highly correlated bank.,"single-name_credit_models,_part_2"
+Vasicek conditional default probability?,N((N⁻¹(p) − √ρZ)/√(1 − ρ)).,"portfolio_credit_and_expected-loss_models,_part_1"
+What quantile does IRB use?,The 99.9% worst economic factor; capital is conditional loss minus EL.,"portfolio_credit_and_expected-loss_models,_part_1"
+"IRB RW for PD 1%, LGD 45%, M 2.5?",About 92%.,"portfolio_credit_and_expected-loss_models,_part_1"
+Is equity tranche long or short correlation?,Long: higher correlation lowers its expected loss.,"portfolio_credit_and_expected-loss_models,_part_1"
+Why base correlation?,Mezzanine tranches may have no unique implied correlation; base tranches do.,"portfolio_credit_and_expected-loss_models,_part_1"
+What does the ASB recursion compute?,"The exact conditional distribution of the number of defaults, name by name.","portfolio_credit_and_expected-loss_models,_part_1"
+CreditRisk+ structure?,Poisson defaults with a gamma common rate: negative-binomial losses.,"portfolio_credit_and_expected-loss_models,_part_2"
+What happens when a CLO OC test fails?,Interest is diverted to pay down senior notes.,"portfolio_credit_and_expected-loss_models,_part_2"
+CLO equity return driver?,Leveraged excess spread minus losses.,"portfolio_credit_and_expected-loss_models,_part_2"
+SEC-IRBA RW below K_IRB?,"1,250%.","portfolio_credit_and_expected-loss_models,_part_2"
+IFRS 9 Stage 2 provision?,Lifetime expected credit loss.,"portfolio_credit_and_expected-loss_models,_part_2"
+Why weight scenarios in ECL?,"ECL is convex in the macro factor, so the average exceeds the base case.","portfolio_credit_and_expected-loss_models,_part_2"
+What discounts a fully cash-collateralised trade?,The rate paid on the collateral.,"curves,_collateral_and_discounting,_part_1"
+Forward of compounded SOFR?,(P(T₁)/P(T₂) − 1)/τ from the OIS curve.,"curves,_collateral_and_discounting,_part_1"
+3m USD LIBOR fallback spread?,26.161 bp over compounded SOFR.,"curves,_collateral_and_discounting,_part_1"
+What is the CTD option?,The poster's right to choose the collateral currency: the receiver discounts at the max rate.,"curves,_collateral_and_discounting,_part_1"
+FX forward with basis?,S·exp((r_d − r_f − b)T).,"curves,_collateral_and_discounting,_part_1"
+Why is EUR/USD basis negative?,Demand for dollar funding and balance-sheet limits on arbitrage.,"curves,_collateral_and_discounting,_part_1"
+Ho–Lee futures convexity?,½σ²T₁T₂.,"curves,_collateral_and_discounting,_part_2"
+Effect of mean reversion on convexity?,"Reduces it, especially at long expiries.","curves,_collateral_and_discounting,_part_2"
+Why meeting-date curves?,Overnight rates only change at policy meetings.,"curves,_collateral_and_discounting,_part_2"
+What does the Jacobian do?,Maps zero-rate risk to par-instrument risk: J⁻ᵀ.,"curves,_collateral_and_discounting,_part_2"
+Cross gamma of an xccy swap?,∂²V/∂S∂r_f = foreign PV01.,"curves,_collateral_and_discounting,_part_2"
+How to hedge cross gamma?,Dynamic rebalancing or options with offsetting cross gamma.,"curves,_collateral_and_discounting,_part_2"
+ATM Bachelier swaption price?,Annuity × σN × √(T/2π).,"rate_volatility_models,_part_1"
+Convert 25% Black vol at 4% forward?,About 100 bp normal.,"rate_volatility_models,_part_1"
+What does ν do in SABR?,Curves the smile (vol of vol).,"rate_volatility_models,_part_1"
+Where does Hagan SABR fail?,"Low strikes, long expiries, high ν: negative density.","rate_volatility_models,_part_1"
+Two fixes for SABR arbitrage?,"PDE / free-boundary SABR, or mixture SABR.","rate_volatility_models,_part_1"
+Effect of mean reversion on HW swaption vols?,They fall with expiry.,"rate_volatility_models,_part_1"
+Why G2++ instead of HW?,To decorrelate rates along the curve.,"rate_volatility_models,_part_2"
+LMM drift under spot measure?,σ_k Σ_{j≤k} τ_jρ_kjσ_jF_j/(1 + τ_jF_j).,"rate_volatility_models,_part_2"
+What is co-terminal calibration?,Calibrating to all Europeans into swaps ending at the Bermudan's final date.,"rate_volatility_models,_part_2"
+Why does the Bermudan rise with a?,Lower correlation between exercise dates increases the switch value.,"rate_volatility_models,_part_2"
+How is the cube built?,"ATM matrix plus SABR smiles per node, smoothly interpolated.","rate_volatility_models,_part_2"
+Sticky moneyness means?,The smile moves with the forward.,"rate_volatility_models,_part_2"
+Why is the CMS rate above the forward swap rate?,Paid when annuity is small: the annuity-measure re-weighting adds convexity.,"exotic_rates_engines,_part_1"
+What replicates a CMS caplet?,A strip of payer swaptions weighted by G and its derivatives.,"exotic_rates_engines,_part_1"
+Size of the 10y CMS adjustment fixing in 5y at 95 bp?,About 18 bp.,"exotic_rates_engines,_part_1"
+Spread option correlation exposure?,Short correlation.,"exotic_rates_engines,_part_1"
+LSM gives which bound?,A lower bound; duality gives an upper bound.,"exotic_rates_engines,_part_1"
+Best LSM regressors?,"Exercise value, remaining swap rates, best European value.","exotic_rates_engines,_part_1"
+Range accrual decomposition?,"Daily range digitals, each two call spreads.","exotic_rates_engines,_part_2"
+Callable range accrual investor position?,"Long RA, short a Bermudan on the remaining stream.","exotic_rates_engines,_part_2"
+Inverse floater duration?,About twice a fixed bond's.,"exotic_rates_engines,_part_2"
+Effect of vol on TARN life?,Longer expected life.,"exotic_rates_engines,_part_2"
+Why is a snowball long vol?,Zero floor plus coupon memory: each coupon is an option on the last.,"exotic_rates_engines,_part_2"
+How to reserve for mean reversion?,"Half the price range across plausible values, or a conservative quantile.","exotic_rates_engines,_part_2"
+What is total implied variance?,w = σ²T as a function of log-moneyness k = ln(K/F) and maturity.,"implied_volatility_surfaces,_part_1"
+Calendar arbitrage condition?,"w(k, T) non-decreasing in T at fixed k.","implied_volatility_surfaces,_part_1"
+Butterfly arbitrage condition?,"Durrleman g(k) ≥ 0, equivalent to a positive density.","implied_volatility_surfaces,_part_1"
+What does Lee's formula say?,Wing slope of w is at most 2 and relates to the highest finite moment.,"implied_volatility_surfaces,_part_1"
+Five raw SVI parameters?,"a level, b angle, ρ rotation, m shift, σ ATM curvature.","implied_volatility_surfaces,_part_1"
+SSVI butterfly conditions?,θφ(1+|ρ|) < 4 and θφ²(1+|ρ|) ≤ 4.,"implied_volatility_surfaces,_part_1"
+How to get the forward from options?,Put–call parity C − P = D(F − K) across strikes.,"implied_volatility_surfaces,_part_2"
+Why does an escrowed model need a higher vol?,Spot vol applies to the full stock before the dividend is paid; the escrowed base is smaller.,"implied_volatility_surfaces,_part_2"
+What is the Buehler dividend model?,S = (F − D̄)X + D̄ with X a positive martingale.,"implied_volatility_surfaces,_part_2"
+Define the skew stickiness ratio.,dσ_ATM/d ln S divided by the ATM skew ∂σ/∂ ln K.,"implied_volatility_surfaces,_part_2"
+"SSR of sticky strike, sticky delta, local vol?","1, 0 and about 2.","implied_volatility_surfaces,_part_2"
+Typical index SSR?,"About 1.5, rising in sell-offs.","implied_volatility_surfaces,_part_2"
+What does Dupire's formula compute?,Local variance = (∂_T C + drift terms)/(½K²∂_KK C).,"local,_stochastic_and_rough_volatility,_part_1"
+Rule of two?,"Near the money, local-vol skew ≈ twice implied skew.","local,_stochastic_and_rough_volatility,_part_1"
+Main weakness of local vol?,Forward smiles flatten; wrong smile dynamics (SSR ≈ 2).,"local,_stochastic_and_rough_volatility,_part_1"
+Heston parameters?,"v₀, κ, θ, ξ, ρ.","local,_stochastic_and_rough_volatility,_part_1"
+Feller condition?,2κθ ≥ ξ²; usually violated in equity calibrations.,"local,_stochastic_and_rough_volatility,_part_1"
+Heston short skew approximation?,ρξ/(4σ₀).,"local,_stochastic_and_rough_volatility,_part_1"
+What is the QE scheme?,"Andersen's moment-matched sampling of Heston variance, quadratic or exponential.","local,_stochastic_and_rough_volatility,_part_2"
+What is forward variance?,"ξ_t^u = E_t[v_u], read from variance swaps.","local,_stochastic_and_rough_volatility,_part_2"
+SLV leverage function?,"L(t,S) = σ_LV(S,t)/√E[v|S].","local,_stochastic_and_rough_volatility,_part_2"
+What is the mixing fraction?,"Scale of vol of vol between LV (0) and SV (1), calibrated to barriers.","local,_stochastic_and_rough_volatility,_part_2"
+Why add jumps?,Steep short-dated skew and crash risk.,"local,_stochastic_and_rough_volatility,_part_2"
+Rough-vol skew scaling?,∝ T^{H−½} ≈ T^{−0.4}.,"local,_stochastic_and_rough_volatility,_part_2"
+How is implied correlation computed?,Solve index variance = Σw²σ² + Σ_{i≠j}wwρσσ for one ρ.,"multi-asset_and_hybrid_equity_models,_part_1"
+Quick approximation?,ρ̄ ≈ (σ_I/Σwσ)².,"multi-asset_and_hybrid_equity_models,_part_1"
+Correlation skew?,Implied correlation higher for low strikes.,"multi-asset_and_hybrid_equity_models,_part_1"
+Levy basket approximation?,Lognormal with matched first two moments.,"multi-asset_and_hybrid_equity_models,_part_1"
+When does moment matching fail?,"Negative weights, very different vols, deep OTM or long dates.","multi-asset_and_hybrid_equity_models,_part_1"
+Worst-of put correlation sign?,Short correlation: value falls as ρ rises.,"multi-asset_and_hybrid_equity_models,_part_1"
+Worst-of put bounds?,Between the largest single put and the sum of puts.,"multi-asset_and_hybrid_equity_models,_part_2"
+Dealer correlation position in worst-of autocallables?,"Long the WO put, so short correlation: loses when ρ rises.","multi-asset_and_hybrid_equity_models,_part_2"
+Quanto drift adjustment?,−ρσ_Sσ_X.,"multi-asset_and_hybrid_equity_models,_part_2"
+Composite vol?,√(σ_S² + σ_X² + 2ρσ_Sσ_X).,"multi-asset_and_hybrid_equity_models,_part_2"
+Why do rates matter for 10-year equity options?,"The forward carries bond-price vol σ_r B(t,T).","multi-asset_and_hybrid_equity_models,_part_2"
+Jump-to-default equity model?,Hazard depending on S; S → 0 at default.,"multi-asset_and_hybrid_equity_models,_part_2"
+Why use range estimators?,They use the whole day's path: 5–10× more efficient than close-to-close.,"volatility_modelling_across_asset_classes,_part_1"
+What do range estimators miss?,Overnight gaps; discrete highs and lows bias them down.,"volatility_modelling_across_asset_classes,_part_1"
+What is the Yang–Zhang estimator?,Overnight variance + k·open-to-close + (1 − k)·Rogers–Satchell.,"volatility_modelling_across_asset_classes,_part_1"
+What is a signature plot?,Mean realised vol against sampling interval; shows noise bias at high frequency.,"volatility_modelling_across_asset_classes,_part_1"
+How to separate jumps?,Bipower variation for the continuous part; RV − BV for jumps.,"volatility_modelling_across_asset_classes,_part_1"
+GARCH long-run variance?,ω/(1 − α − β).,"volatility_modelling_across_asset_classes,_part_1"
+GARCH half-life?,ln ½ / ln(α + β).,"volatility_modelling_across_asset_classes,_part_2"
+Difference between EWMA and GARCH?,EWMA has no constant and no mean reversion.,"volatility_modelling_across_asset_classes,_part_2"
+What is HAR-RV?,"Regression of RV on daily, weekly and monthly RV averages.","volatility_modelling_across_asset_classes,_part_2"
+Forward variance formula?,(σ₂²T₂ − σ₁²T₁)/(T₂ − T₁).,"volatility_modelling_across_asset_classes,_part_2"
+Define 25-delta risk reversal.,Vol of 25Δ call minus vol of 25Δ put.,"volatility_modelling_across_asset_classes,_part_2"
+Why does the VRP exist?,Investors pay to insure against crashes when wealth is low.,"volatility_modelling_across_asset_classes,_part_2"
+Why fit copulas on ranks?,"Ranks are invariant to increasing transforms, so the dependence estimate does not depend on getting the marginals right (pseudo-likelihood).",correlation_models
+"Kendall τ = 0.4: Gaussian ρ, Clayton θ, Gumbel θ?",ρ = sin(πτ/2) = 0.588; Clayton 2τ/(1 − τ) = 1.33; Gumbel 1/(1 − τ) = 1.67 (Frank ≈ 4.16).,correlation_models
+Which families have which tails?,"Gaussian and Frank: none; t: both, symmetric; Clayton: lower; Gumbel: upper.",correlation_models
+Write the three-dimensional pair-copula construction.,"c₁₂₃ = c₁₂ · c₂₃ · c₁₃|₂(F₁|₂, F₃|₂), with conditionals from h-functions ∂C/∂u.",correlation_models
+How many pair copulas for 10 risks?,"d(d − 1)/2 = 45; truncated after tree 1, only d − 1 = 9.",correlation_models
+Standard error of a sample correlation?,≈ (1 − ρ²)/√n.,"correlation_models,_part_1"
+Marchenko–Pastur edges?,(1 ± √(N/T))².,"correlation_models,_part_1"
+What does eigenvalue clipping do?,"Replaces noise eigenvalues by their average, keeping the trace.","correlation_models,_part_1"
+Ledoit–Wolf shrinkage?,Optimal blend of sample matrix and a structured target.,"correlation_models,_part_1"
+What is Higham's algorithm?,Alternating projections to the nearest PSD unit-diagonal matrix.,"correlation_models,_part_1"
+DCC-GARCH idea?,"Univariate GARCH for vols, a GARCH-like recursion for correlations.","correlation_models,_part_1"
+Implied correlation from an FX triangle?,ρ = (σ_cross² − σ₁² − σ₂²)/(2σ₁σ₂).,"correlation_models,_part_2"
+What is local correlation?,"Correlation depending on the index level, calibrated to index smiles.","correlation_models,_part_2"
+Why use a Jacobi process?,"Mean-reverting and bounded in (−1, 1).","correlation_models,_part_2"
+Gaussian copula tail dependence?,Zero.,"correlation_models,_part_2"
+t copula tail dependence formula?,2t_{ν+1}(−√((ν+1)(1 − ρ)/(1 + ρ))).,"correlation_models,_part_2"
+Why is there a correlation premium?,Diversification fails in crashes; investors pay to hedge it.,"correlation_models,_part_2"
+Index variance identity?,σ_I² = Σw²σ² + Σ_{i≠j}wwρσσ.,"dispersion_models,_part_1"
+Variance-implied correlation for 32% names and 20% index (50 names)?,About 0.378.,"dispersion_models,_part_1"
+What is long dispersion?,"Long single-name vol, short index vol.","dispersion_models,_part_1"
+Theta-weighted condition?,Σ N_i K_i² = N_I K_I² (zero carry).,"dispersion_models,_part_1"
+Theta-weighted exposure?,Short correlation scaled by vol².,"dispersion_models,_part_1"
+Vega-weighted residual?,Long the vol level.,"dispersion_models,_part_1"
+Correlation swap payoff?,N(realised average pairwise ρ − K).,"dispersion_models,_part_2"
+Why do corr swap strikes trade below var-implied ρ?,Vol and correlation co-move; dispersion weights ρ by vol².,"dispersion_models,_part_2"
+Covariance swap replication?,"Variance swaps on 1, 2 and 1 + 2.","dispersion_models,_part_2"
+Main P&L buckets?,"Single-name vol, correlation, cross terms (plus vega re-marks).","dispersion_models,_part_2"
+FX dispersion trade?,"Buy leg vols, sell cross vol.","dispersion_models,_part_2"
+Key dispersion risks?,"Crisis correlation spikes, events, rebalances, liquidity.","dispersion_models,_part_2"
+Parity?,Conversion ratio × share price.,"convertible_bonds,_part_1"
+Bond floor?,Value as a straight bond (coupons and face at the credit-risky yield).,"convertible_bonds,_part_1"
+Why does the call lower the price?,"Issuer can force conversion, capping the holder's option.","convertible_bonds,_part_1"
+JtD risk-neutral share drift?,r + λ.,"convertible_bonds,_part_1"
+TF discounting?,Equity part at r; cash part at r + spread.,"convertible_bonds,_part_1"
+Bond-like regime delta?,"Low (about 0.2), credit sensitive.","convertible_bonds,_part_1"
+Balanced regime?,"Gamma and vega largest, delta about 0.5–0.7.","convertible_bonds,_part_2"
+Convert arb P&L sources?,"Gamma, carry, credit, and vol re-marks.","convertible_bonds,_part_2"
+Mandatory replication?,Share − call(K₁) + (K₁/K₂) call(K₂).,"convertible_bonds,_part_2"
+Exchangeable?,Converts into another company's shares.,"convertible_bonds,_part_2"
+CoCo pricing shortcut?,Trigger intensity × loss at trigger.,"convertible_bonds,_part_2"
+Credit Suisse 2023 lesson?,AT1 can be written down ahead of equity.,"convertible_bonds,_part_2"
+Three factors in FX–rates?,"Spot FX, domestic short rate, foreign short rate.","hybrid_models_and_hybrid_capital,_part_1"
+Why does long-dated FX vol rise?,"Rate vol accumulates through B(t,T).","hybrid_models_and_hybrid_capital,_part_1"
+Effect of positive rate–rate correlation?,Lowers FX-forward vol.,"hybrid_models_and_hybrid_capital,_part_1"
+Jarrow–Yildirim?,Inflation as FX between nominal and real economies.,"hybrid_models_and_hybrid_capital,_part_1"
+Calibration order?,"Legs, then correlations, then PSD repair.","hybrid_models_and_hybrid_capital,_part_1"
+Why re-solve local vol with stochastic rates?,Otherwise vanillas no longer fit.,"hybrid_models_and_hybrid_capital,_part_1"
+Economic call rule for AT1?,Call if reset coupon > new issue coupon.,"hybrid_models_and_hybrid_capital,_part_2"
+What happens to AT1 duration when spreads widen?,Jumps from to-call to perpetual (4.1 → 10.2).,"hybrid_models_and_hybrid_capital,_part_2"
+AT1 vs Tier 2?,AT1 perpetual with discretionary coupons and trigger; T2 dated.,"hybrid_models_and_hybrid_capital,_part_2"
+RT1?,Insurer equivalent of AT1 under Solvency II.,"hybrid_models_and_hybrid_capital,_part_2"
+Corporate hybrid call driver?,Step-ups and rating-agency equity credit.,"hybrid_models_and_hybrid_capital,_part_2"
+Preferred price formula?,c/y capped by call price.,"hybrid_models_and_hybrid_capital,_part_2"
+Digital with skew?,N(d₂) − vega·∂σ/∂K: 0.46 → 0.52 for −3 vol points of 90–110 skew.,skew_modelling
+Carr–Madan in one line?,Any European payoff = bond + forward + strip of OTM options weighted by f''(K).,skew_modelling
+SVI parameters?,"a level, b wing angle, ρ tilt, m shift, s ATM smoothness.",skew_modelling
+SABR ATM skew (β = 1)?,ρν/2; ν also sets curvature; β is the backbone.,skew_modelling
+Heston short-dated skew?,ρξ/(4√v₀) = −0.44 per unit log-strike here (4.4 points per 10%).,skew_modelling
+Market skew term structure?,"About T^(−1/2); rough vol T^(H−1/2), Heston too flat short, too fast long.",skew_modelling
+ATM delta: sticky strike / moneyness / local vol?,0.54 / 0.60 / 0.48 with skew −0.15.,skew_modelling
+Skew stickiness ratio for equity indices?,"About 1.5 (sticky strike 1, local vol 2).",skew_modelling
+Vanna–volga in one line?,"BS + p × (vanna × RR cost + volga × BF cost), p ≈ P(no touch).",skew_modelling
+Which payoffs need forward skew?,"Cliquets, Napoleons, forward starts, autocalls and snowballs.",skew_modelling
+"ATM call, spot 100, 20% vol, 1y?",0.4 × 100 × 0.2 = 8.0 (exact 7.97); straddle 16 (15.93).,black–scholes_and_payoff_shortcuts
+"ATM gamma, vega and theta rules?",Γ ≈ 0.4/(Sσ√T) = 0.020; vega ≈ 0.4S√T = 0.40 per point; Θ = −½Γσ²S² ≈ −0.011 a day.,black–scholes_and_payoff_shortcuts
+What does doubling vol do to the gamma profile?,"Halves ATM gamma, doubles the width of the hump; theta at the money doubles; OTM deltas rise towards 0.5.",black–scholes_and_payoff_shortcuts
+What happens to gamma from 1 year to 1 week?,Rises by √52 ≈ 7.2 (0.020 → 0.144); theta per day −0.011 → −0.079; delta becomes a step.,black–scholes_and_payoff_shortcuts
+Butterfly and call-spread rules?,Spread ≈ width × digital at midpoint (3.67 vs 3.65); fly ≈ density × width² (1.95 vs 1.98).,black–scholes_and_payoff_shortcuts
+"Asian, lookback and cliquet scaling?",Asian vol σ/√3 (4.62); fixed lookback ≈ 2 × ATM (16.1); n resets ≈ √n × ATM (27.6).,black–scholes_and_payoff_shortcuts
+Digital as a call derivative?,D = −∂C/∂K.,"digitals,_touches_and_barriers,_part_1"
+Skew effect on a cash digital?,Downward skew raises it: −vega × ∂σ/∂K.,"digitals,_touches_and_barriers,_part_1"
+How to hedge a digital?,"Tight call spread, overhedged.","digitals,_touches_and_barriers,_part_1"
+Reflection principle?,P(max ≥ b) = 2P(W_T ≥ b) without drift.,"digitals,_touches_and_barriers,_part_1"
+One-touch rule of thumb?,About twice the digital at the barrier.,"digitals,_touches_and_barriers,_part_1"
+No-touch?,Discount factor minus one-touch.,"digitals,_touches_and_barriers,_part_1"
+DNT one-term rule?,(4/π)exp(−π²σ²T/(2w²)).,"digitals,_touches_and_barriers,_part_2"
+Why is a 1y 90/110 DNT nearly worthless at 20% vol?,Exit time h²/σ² ≈ 0.25 years.,"digitals,_touches_and_barriers,_part_2"
+Reverse vs regular barrier?,Reverse sits where the option is in the money.,"digitals,_touches_and_barriers,_part_2"
+In–out parity?,In + out = vanilla.,"digitals,_touches_and_barriers,_part_2"
+BGK constant?,0.5826: B·e^{±0.5826σ√Δt}.,"digitals,_touches_and_barriers,_part_2"
+Why SLV for barriers?,LV and SV disagree on touch probabilities; SLV is calibrated to touches.,"digitals,_touches_and_barriers,_part_2"
+Effective vol of a full-life average?,σ/√3.,"averages,_lookbacks,_cliquets_and_timers,_part_1"
+Why is the geometric Asian a lower bound?,Geometric mean ≤ arithmetic mean.,"averages,_lookbacks,_cliquets_and_timers,_part_1"
+How does Asian delta behave over time?,Decays as fixings lock in.,"averages,_lookbacks,_cliquets_and_timers,_part_1"
+Expected running maximum of BM?,σ√(2T/π).,"averages,_lookbacks,_cliquets_and_timers,_part_1"
+Lookback vs vanilla?,About twice an ATM call.,"averages,_lookbacks,_cliquets_and_timers,_part_1"
+Floating-strike lookback call?,Pays S_T − min.,"averages,_lookbacks,_cliquets_and_timers,_part_1"
+Forward vol formula?,(σ₂²T₂ − σ₁²T₁)/(T₂ − T₁).,"averages,_lookbacks,_cliquets_and_timers,_part_2"
+Cliquet key risk?,Forward skew.,"averages,_lookbacks,_cliquets_and_timers,_part_2"
+Why does local vol underprice cliquets?,It flattens future skews.,"averages,_lookbacks,_cliquets_and_timers,_part_2"
+Napoleon?,Fixed coupon plus worst periodic return.,"averages,_lookbacks,_cliquets_and_timers,_part_2"
+Timer price at r = 0?,BS with total variance V*.,"averages,_lookbacks,_cliquets_and_timers,_part_2"
+"Timer maturity at 30% realised, budget 0.04?",0.44 years.,"averages,_lookbacks,_cliquets_and_timers,_part_2"
+Vol swap strike rule?,√K_var − Var(σ²)/(8K_var^1.5); base 20.05 → 18.80.,volatility_payoff_shortcuts
+What drives the vol–variance gap?,Vol of vol: ξ 0.3 / 0.5 / 0.8 → 19.2 / 18.8 / 14.3.,volatility_payoff_shortcuts
+Corridor variance strike rule?,σ² × expected fraction of time inside; fraction ≈ average of P(inside) at T/3 and T/2.,volatility_payoff_shortcuts
+Down-corridor below 100 at 20% flat?,"Fraction 0.527, strike 14.5 vol; with skew 16.7.",volatility_payoff_shortcuts
+Timer option price at zero rates?,"Black–Scholes with total vol √V, exactly, by time change.",volatility_payoff_shortcuts
+Timer with rates?,Discount the strike over E[τ]: 11.2 vs MC 11.7 at 5%.,volatility_payoff_shortcuts
+Option on a 10% vol-target index?,About BS at 10%: 4.04 vs 3.99; raw asset 7.23.,volatility_payoff_shortcuts
+What remains on vol-target puts?,Gap and skew from estimation lag: 90 put 0.80 vs 0.71.,volatility_payoff_shortcuts
+Variance swap replication weights?,1/K² on OTM options.,"variance,_vol,_gamma_and_corridor_swaps,_part_1"
+Why does skew raise the variance strike?,Puts carry most weight and are dearer.,"variance,_vol,_gamma_and_corridor_swaps,_part_1"
+Skew rule?,K_var ≈ σ_ATM²(1 + 3Tb²).,"variance,_vol,_gamma_and_corridor_swaps,_part_1"
+Standard variance cap?,2.5² × strike variance.,"variance,_vol,_gamma_and_corridor_swaps,_part_1"
+Effect of jumps on replication?,Strip under-replicates crash variance.,"variance,_vol,_gamma_and_corridor_swaps,_part_1"
+Vol swap convexity adjustment?,Var(V)/(8K_var^{3/2}).,"variance,_vol,_gamma_and_corridor_swaps,_part_1"
+Gamma swap weights?,1/K; price-weighted variance.,"variance,_vol,_gamma_and_corridor_swaps,_part_2"
+Corridor variance strike?,"Strip restricted to [L, U].","variance,_vol,_gamma_and_corridor_swaps,_part_2"
+Forward variance formula?,(K₂T₂ − K₁T₁)/(T₂ − T₁).,"variance,_vol,_gamma_and_corridor_swaps,_part_2"
+Why are VIX futures below √FV?,Concavity of the square root.,"variance,_vol,_gamma_and_corridor_swaps,_part_2"
+Vega notional?,N_vega = 2K N_var.,"variance,_vol,_gamma_and_corridor_swaps,_part_2"
+Seasoned variance swap MTM?,"Blend realised and new strike by time, minus K.","variance,_vol,_gamma_and_corridor_swaps,_part_2"
+"Zero-cost accumulator strike (KO 105, L2, 20%)?","88.3, a 12% discount; P(survive the year) 0.24.",structured-product_shortcuts
+Expected life of that accumulator?,98 of 252 days by Monte Carlo; the continuous-touch rule gives 88.,structured-product_shortcuts
+TARF expected fixings vs naive rule?,"4.2 vs 1.9; it runs to maturity 13% of the time, mostly when the client loses.",structured-product_shortcuts
+First-call probability of an annual ATM autocall?,N(−σ√t/2) = N(−0.1) = 0.46.,structured-product_shortcuts
+Autocall value decomposition?,100 + coupons (8% × 1.137 = 9.1) − KI loss 7.15 ≈ 102.,structured-product_shortcuts
+Autocall vol sensitivity?,About −0.8 points per vol point: 102.1 / 98.2 / 94.4 at 20 / 25 / 30%.,structured-product_shortcuts
+"Fair coupon, plain vs memory Phoenix (70 / 60 / 5y)?",3.64% vs 3.37%: memory worth about 0.27% a year.,"memory,_snowball_and_popular_payoffs"
+P(coupon in year 1) above a 70% barrier at 20%?,N(1.68) = 0.95.,"memory,_snowball_and_popular_payoffs"
+Step-down autocall effect?,"P(never called) 0.33 → 0.25: shorter life, lower coupon.","memory,_snowball_and_popular_payoffs"
+"Snowball fair coupon (2y, KO 103, KI 75, 25% vol)?","19.5% a year; P(KO) 0.76, P(loss) 0.23, life 0.86y.","memory,_snowball_and_popular_payoffs"
+Bonus certificate 115 / 75?,S + down-and-out put: 111.3; P(no touch) 0.84.,"memory,_snowball_and_popular_payoffs"
+"Discount certificate, cap 110?",S − call(110) = 95.7.,"memory,_snowball_and_popular_payoffs"
+CPPI gap risk?,Floor breaks only if a gap exceeds 1/m between rebalances.,"memory,_snowball_and_popular_payoffs"
+Napoleon fair coupon?,About 1.63σ√Δt = 9.4% at 20% monthly.,"memory,_snowball_and_popular_payoffs"
+Everest vs Himalaya correlation?,Everest (worst-of) short correlation; Himalaya (best removed) long.,"memory,_snowball_and_popular_payoffs"
+Inverse floater a − bL duration?,About (1 + b) × bond duration.,"memory,_snowball_and_popular_payoffs"
+Accumulator risk profile?,"Capped gains, levered losses.","accumulators,_tarfs_and_autocallables,_part_1"
+Why does the accumulator strike look generous?,Client sells 2× puts and a KO cap.,"accumulators,_tarfs_and_autocallables,_part_1"
+TARF target role?,Ends the trade once gains reach it.,"accumulators,_tarfs_and_autocallables,_part_1"
+Why does the naive TARF strip fail?,Survival correlates with losing paths.,"accumulators,_tarfs_and_autocallables,_part_1"
+Autocall approximation?,Digital strip plus knock-in put.,"accumulators,_tarfs_and_autocallables,_part_1"
+Autocall investor vega?,Short vol (value falls as vol rises).,"accumulators,_tarfs_and_autocallables,_part_1"
+Worst-of autocall correlation exposure?,Investor long correlation.,"accumulators,_tarfs_and_autocallables,_part_2"
+Range accrual decomposition?,Sum of daily corridor digitals.,"accumulators,_tarfs_and_autocallables,_part_2"
+Margrabe vol?,√(σ₁² + σ₂² − 2ρσ₁σ₂).,"accumulators,_tarfs_and_autocallables,_part_2"
+When use Bachelier for spreads?,When the spread can go negative.,"accumulators,_tarfs_and_autocallables,_part_2"
+Futures–forward rate difference?,≈ ½σ²T₁T₂.,"accumulators,_tarfs_and_autocallables,_part_2"
+Universal convexity formula?,"Cov(X, N/M)/E[N/M].","accumulators,_tarfs_and_autocallables,_part_2"
+Par swap rate formula?,PV(float) / annuity.,"linear_rates,_part_1"
+Why OIS discounting?,Collateral earns OIS; the trade is funded at it.,"linear_rates,_part_1"
+Who is short the collateral option?,The collateral receiver.,"linear_rates,_part_1"
+Sign of futures convexity?,Futures rate above forward rate.,"linear_rates,_part_1"
+Discount DV01 of a par swap?,"Zero, until rates move.","linear_rates,_part_1"
+Size of 10y futures convexity at 1% vol?,About 51bp.,"linear_rates,_part_1"
+ASW for a bond near par?,≈ z-spread ≈ yield − par swap rate.,"linear_rates,_part_2"
+Negative cross-currency basis means?,Dollars are expensive to borrow via FX swaps.,"linear_rates,_part_2"
+CTD when yields are below the notional?,Shortest duration bond.,"linear_rates,_part_2"
+CTD when yields are above the notional?,Longest duration bond.,"linear_rates,_part_2"
+Futures DV01?,CTD DV01 / conversion factor.,"linear_rates,_part_2"
+Why do negative swap spreads exist?,Balance-sheet and repo cost of holding bonds.,"linear_rates,_part_2"
+Cap decomposition?,Strip of caplets.,"rate_options,_part_1"
+Swaption numeraire?,The annuity.,"rate_options,_part_1"
+ATM swaption rule?,0.4 σ_N √T × annuity.,"rate_options,_part_1"
+Normal vol from Black vol?,σ_N ≈ σ_B × F.,"rate_options,_part_1"
+Payer minus receiver?,Forward-starting payer swap.,"rate_options,_part_1"
+Vega of $100m 5y5y?,About $32.4k per bp.,"rate_options,_part_1"
+Bermudan lower bound?,Max of coterminal Europeans.,"rate_options,_part_2"
+Effect of higher mean reversion (calibrated)?,Raises the Bermudan.,"rate_options,_part_2"
+Callable bond decomposition?,Straight bond − Bermudan receiver.,"rate_options,_part_2"
+Why negative convexity?,Price capped near call as rates fall.,"rate_options,_part_2"
+SABR β role?,Backbone: how vol moves with rates.,"rate_options,_part_2"
+Bermudan unhedgeable parameter?,Mean reversion (rate correlation).,"rate_options,_part_2"
+Sign of CMS convexity?,Positive: CMS rate above forward.,"rates_exotics,_part_1"
+CMS replication instrument?,Swaptions across strikes.,"rates_exotics,_part_1"
+Spread option correlation exposure?,Short correlation.,"rates_exotics,_part_1"
+"Spread vol at ρ 0.85, 100/90bp?",52.9bp.,"rates_exotics,_part_1"
+Range accrual building block?,Daily corridor digital.,"rates_exotics,_part_1"
+Who benefits from the RA call?,The issuer.,"rates_exotics,_part_1"
+Inverse floater replication?,(1 + m) fixed − m FRN + m caps.,"rates_exotics,_part_2"
+Inverse floater duration multiple?,About 1 + m.,"rates_exotics,_part_2"
+Snowball MC vs forward plug?,MC higher (floor options).,"rates_exotics,_part_2"
+TARN analogue?,TARF (60.2).,"rates_exotics,_part_2"
+Mid-curve vol needs?,Correlation of long and short rates.,"rates_exotics,_part_2"
+Average-rate vol rule?,σ/√3.,"rates_exotics,_part_2"
+Fisher equation?,(1 + n) = (1 + r)(1 + i).,"inflation,_part_1"
+ZC inflation leg?,I(T)/I(0) − 1.,"inflation,_part_1"
+Why does YoY need a model?,The ratio is paid at the wrong time (convexity).,"inflation,_part_1"
+JY analogy?,CPI = FX rate between nominal and real.,"inflation,_part_1"
+US TIPS indexation lag?,"Three months, interpolated.","inflation,_part_1"
+Why are short inflation swaps saw-toothed?,Seasonality.,"inflation,_part_1"
+YoY 0% floor vs ZC 0% floor?,YoY much dearer (one bad year suffices).,"inflation,_part_2"
+TIPS principal floor is?,A ZC floor at 0%.,"inflation,_part_2"
+Breakeven decomposition?,E[π] + risk premium − liquidity premium.,"inflation,_part_2"
+Linker carry?,Real yield + monthly index change.,"inflation,_part_2"
+Breakeven trade?,"Long linker, short nominal.","inflation,_part_2"
+UK 2022 LDI trigger?,Real-yield spike with leveraged hedges.,"inflation,_part_2"
+CIP forward formula?,F = S e^{(r_d − r_f)T}.,"fx_vanillas_and_the_smile,_part_1"
+Higher-yielding currency forward?,Trades at a forward discount.,"fx_vanillas_and_the_smile,_part_1"
+NDF settlement?,Difference to fixing paid in USD.,"fx_vanillas_and_the_smile,_part_1"
+GK foreign rate role?,Like a dividend yield.,"fx_vanillas_and_the_smile,_part_1"
+ATM rule of thumb?,0.4 σ √T × S × DF.,"fx_vanillas_and_the_smile,_part_1"
+Premium-adjusted delta?,Spot delta − premium / S.,"fx_vanillas_and_the_smile,_part_1"
+ATM DNS strike (no pa)?,F e^{½σ²T}.,"fx_vanillas_and_the_smile,_part_2"
+25Δ call vol?,ATM + BF + RR/2.,"fx_vanillas_and_the_smile,_part_2"
+Negative EURUSD RR means?,EUR puts dearer than calls.,"fx_vanillas_and_the_smile,_part_2"
+Butterfly measures?,Wing curvature / fat tails.,"fx_vanillas_and_the_smile,_part_2"
+Vanna–volga hedges?,"Vega, vanna and volga.","fx_vanillas_and_the_smile,_part_2"
+FX smile dynamics norm?,Sticky delta.,"fx_vanillas_and_the_smile,_part_2"
+One-touch vs digital?,About twice the digital.,"fx_exotics,_part_1"
+Why do LV and SV disagree on barriers?,Different forward smile / route of spot.,"fx_exotics,_part_1"
+LSV calibration knob?,Mixing fraction.,"fx_exotics,_part_1"
+Exporter TARF bad scenario?,"EUR rallies: 2× losses, no target.","fx_exotics,_part_1"
+Why is the TARF strike so good?,Client sells 2× calls and caps gains.,"fx_exotics,_part_1"
+KIKO lesson?,"Knock-in triggered, knock-out never.","fx_exotics,_part_1"
+DCD decomposition?,Deposit + sold put on the alternate currency.,"fx_exotics,_part_2"
+DCD conversion when?,Spot below strike at expiry.,"fx_exotics,_part_2"
+Asian vol rule?,σ/√3.,"fx_exotics,_part_2"
+Composite vol formula?,√(σ_S² + σ_X² + 2ρσ_Sσ_X).,"fx_exotics,_part_2"
+Long-dated FX model?,Stochastic rates (three-factor).,"fx_exotics,_part_2"
+Model reserve?,Difference between two models.,"fx_exotics,_part_2"
+Why does long-dated FX vol rise?,Rate vol enters the forward.,"long-dated_and_em_fx,_part_1"
+Effect of higher rate–rate correlation?,Lowers forward FX vol.,"long-dated_and_em_fx,_part_1"
+PRDC coupon decomposition?,Scaled call on USDJPY.,"long-dated_and_em_fx,_part_1"
+PRDC investor vol position?,Long long-dated FX vol.,"long-dated_and_em_fx,_part_1"
+Who owns the PRDC call?,The issuer.,"long-dated_and_em_fx,_part_1"
+Main dealer PRDC risks?,"Long-dated vega, correlation, cross gamma.","long-dated_and_em_fx,_part_1"
+Pegged currency smile?,"Tiny ATM vol, huge risk reversal.","long-dated_and_em_fx,_part_2"
+Forward above carry implies?,Risk-neutral devaluation expectation.,"long-dated_and_em_fx,_part_2"
+Implied devaluation intensity?,(F − carry)/(S J T).,"long-dated_and_em_fx,_part_2"
+CNH vs CNY?,Offshore vs onshore renminbi.,"long-dated_and_em_fx,_part_2"
+EURCHF 2015?,Floor abandoned: 20% jump.,"long-dated_and_em_fx,_part_2"
+NDF special risk?,Fixing disruption / convertibility.,"long-dated_and_em_fx,_part_2"
+Equity forward formula?,S e^{(r − q − b)T}.,"equity_delta_one,_part_1"
+"Why a band, not a price?",Costs of arbitrage.,"equity_delta_one,_part_1"
+Implied financing rate?,ln(F/S)/T + q.,"equity_delta_one,_part_1"
+What does the basis spike at quarter-end show?,Balance-sheet cost.,"equity_delta_one,_part_1"
+TRS legs?,Total return vs SOFR + spread.,"equity_delta_one,_part_1"
+Synthetic prime tool?,TRS.,"equity_delta_one,_part_1"
+Who is long dividends?,Structured-product issuers.,"equity_delta_one,_part_2"
+Why are long-dated dividends cheap?,Issuers sell them to hedge.,"equity_delta_one,_part_2"
+Effect of borrow fee?,Lowers forward like a dividend.,"equity_delta_one,_part_2"
+How to read implied borrow?,Put–call parity.,"equity_delta_one,_part_2"
+What anchors an ETF?,Creation and redemption.,"equity_delta_one,_part_2"
+March 2020 bond ETFs?,Traded below NAV.,"equity_delta_one,_part_2"
+Hedged option P&L?,½ΓS²(σ_r² − σ_i²)dt.,"equity_volatility_trading,_part_1"
+Breakeven daily move?,σ_i/√252.,"equity_volatility_trading,_part_1"
+When does gamma earn most?,"Near strike, near expiry.","equity_volatility_trading,_part_1"
+Risk reversal skew position?,Long call/short put = short skew.,"equity_volatility_trading,_part_1"
+Sticky strike vs sticky delta?,How smile moves with spot.,"equity_volatility_trading,_part_1"
+Why is equity skew rich?,Crash premium.,"equity_volatility_trading,_part_1"
+Why K_var > ATM?,1/K² weights rich downside.,"equity_volatility_trading,_part_2"
+Vol vs var strike?,Vol below √K_var.,"equity_volatility_trading,_part_2"
+VIX definition?,30-day var-swap vol.,"equity_volatility_trading,_part_2"
+Long VIX ETP problem?,Contango roll.,"equity_volatility_trading,_part_2"
+Dispersion is short what?,Correlation and crash.,"equity_volatility_trading,_part_2"
+Vol targeting effect?,Sells when vol rises.,"equity_volatility_trading,_part_2"
+Reverse convertible decomposition?,Bond + coupon − put.,"equity_structured_products,_part_1"
+Effect of a knock-in barrier?,"Cheaper put, lower coupon.","equity_structured_products,_part_1"
+Why is a shark fin cheap?,Knock-out likely.,"equity_structured_products,_part_1"
+Cliquet model need?,"Forward smile, SV.","equity_structured_products,_part_1"
+Dealer autocall dividend position?,Long dividends.,"equity_structured_products,_part_1"
+2015–16 ELS event?,"HSCEI fall, knock-ins.","equity_structured_products,_part_1"
+OBPI participation?,(100 − ZCB)/Call.,"equity_structured_products,_part_2"
+CPPI exposure?,m × cushion.,"equity_structured_products,_part_2"
+CPPI gap threshold?,1/m.,"equity_structured_products,_part_2"
+Convert arb exposures?,"Long Γ, short credit.","equity_structured_products,_part_2"
+Warrant dilution factor?,N/(N + M).,"equity_structured_products,_part_2"
+Why issue notes?,Funding at the issuer spread.,"equity_structured_products,_part_2"
+Credit triangle?,λ ≈ s/(1 − R).,"credit_trading,_part_1"
+Standard CDS coupons?,100 or 500bp plus upfront.,"credit_trading,_part_1"
+Why is upfront concave?,RPV01 falls as spread rises.,"credit_trading,_part_1"
+CS01 vs JTD?,Daily spread vs one-off default.,"credit_trading,_part_1"
+CDS compares to which bond spread?,z-spread.,"credit_trading,_part_1"
+Restructuring clause issue?,Cheapest to deliver.,"credit_trading,_part_1"
+Front-end protection?,Defaults before option expiry.,"credit_trading,_part_2"
+Index skew?,Index vs intrinsic.,"credit_trading,_part_2"
+Negative basis trade?,Buy bond + buy CDS.,"credit_trading,_part_2"
+2008 basis?,About −300bp from funding.,"credit_trading,_part_2"
+Loan discount margin?,s + OID/WAL.,"credit_trading,_part_2"
+Loan vs bond recovery?,~70% vs ~40%.,"credit_trading,_part_2"
+Tranche payoff?,Call spread on loss.,"structured_credit,_part_1"
+Equity tranche correlation position?,Long correlation.,"structured_credit,_part_1"
+Senior tranche correlation position?,Short correlation.,"structured_credit,_part_1"
+Base correlation purpose?,Quote tranches consistently.,"structured_credit,_part_1"
+Bespoke pricing issue?,Mapping to index.,"structured_credit,_part_1"
+Tranche leverage?,Delta / notional.,"structured_credit,_part_1"
+CLO equity driver?,Excess spread minus losses.,"structured_credit,_part_2"
+What do OC tests do?,Divert cash to seniors.,"structured_credit,_part_2"
+CCC basket effect?,Haircut in OC test.,"structured_credit,_part_2"
+SRT value test?,Cost below cost of equity.,"structured_credit,_part_2"
+BET assumption?,Independent diversity names.,"structured_credit,_part_2"
+CDO² lesson?,"Layered model risk, cliffs.","structured_credit,_part_2"
+SMM from CPR?,1 − (1 − CPR)^{1/12}.,"agency_mbs,_part_1"
+S-curve driver?,Incentive WAC − mortgage rate.,"agency_mbs,_part_1"
+Burnout?,Remaining borrowers less sensitive.,"agency_mbs,_part_1"
+TBA delivery?,Cheapest pools.,"agency_mbs,_part_1"
+Specified pool pay-up?,Slower prepayments.,"agency_mbs,_part_1"
+Dollar roll special when?,Implied financing < repo.,"agency_mbs,_part_1"
+OAS definition?,Spread over rate paths after the option.,"agency_mbs,_part_2"
+Option cost?,ZV spread − OAS.,"agency_mbs,_part_2"
+MBS convexity sign?,Negative.,"agency_mbs,_part_2"
+IO duration sign?,Negative.,"agency_mbs,_part_2"
+MSR behaves like?,An IO strip.,"agency_mbs,_part_2"
+CRT structure?,Tranche on reference pool loss.,"agency_mbs,_part_2"
+Value from NOI?,NOI / cap rate.,"commercial_mortgages_and_cmbs,_part_1"
+DSCR?,NOI / debt service.,"commercial_mortgages_and_cmbs,_part_1"
+Debt yield?,NOI / loan.,"commercial_mortgages_and_cmbs,_part_1"
+Conduit vs SASB?,Many loans vs one asset.,"commercial_mortgages_and_cmbs,_part_1"
+Who controls special servicing?,B-piece / controlling class.,"commercial_mortgages_and_cmbs,_part_1"
+CMBS risk retention?,5%.,"commercial_mortgages_and_cmbs,_part_1"
+When do CMBS losses happen?,Mostly at maturity.,"commercial_mortgages_and_cmbs,_part_2"
+Maturity default test?,Refi capacity < balance.,"commercial_mortgages_and_cmbs,_part_2"
+Defeasance?,Replace loan with Treasuries.,"commercial_mortgages_and_cmbs,_part_2"
+Yield maintenance?,PV at Treasury + spread − balance.,"commercial_mortgages_and_cmbs,_part_2"
+CRE CLO loans?,Floating transitional.,"commercial_mortgages_and_cmbs,_part_2"
+Bridge loan protection?,Rate caps.,"commercial_mortgages_and_cmbs,_part_2"
+Card excess spread?,Yield − CO − funding − servicing.,"other_abs_and_covered_bonds,_part_1"
+Early amortisation trigger?,3m average XS < 0.,"other_abs_and_covered_bonds,_part_1"
+Card revolving period?,Principal reinvested.,"other_abs_and_covered_bonds,_part_1"
+Auto ABS metric?,CE / expected CNL.,"other_abs_and_covered_bonds,_part_1"
+FFELP risk?,Extension and basis.,"other_abs_and_covered_bonds,_part_1"
+Loss curve use?,Project vintage losses.,"other_abs_and_covered_bonds,_part_1"
+Covered bond recourse?,Dual: issuer + pool.,"other_abs_and_covered_bonds,_part_2"
+Soft bullet?,12-month extension.,"other_abs_and_covered_bonds,_part_2"
+Covered bond regulation?,"LCR eligible, 10% RW.","other_abs_and_covered_bonds,_part_2"
+UK RMBS call feature?,Step-up and call.,"other_abs_and_covered_bonds,_part_2"
+Warehouse risk?,"Margin calls, market closure.","other_abs_and_covered_bonds,_part_2"
+Whole-loan valuation?,DCF with CPR/CDR/severity.,"other_abs_and_covered_bonds,_part_2"
+Cost of carry with storage?,S e^{(r + u − y)T}.,"commodity_foundations,_part_1"
+When backwardation?,Convenience yield > r + u.,"commodity_foundations,_part_1"
+Super-contango 2020?,Storage full; WTI negative.,"commodity_foundations,_part_1"
+Samuelson effect?,Vol rises near delivery.,"commodity_foundations,_part_1"
+Schwartz–Smith factors?,"Short-term χ, long-term ξ.","commodity_foundations,_part_1"
+Multi-factor curve basis?,PCA of forward returns.,"commodity_foundations,_part_1"
+Black-76 underlier?,Futures price.,"commodity_foundations,_part_2"
+APO cheaper because?,Average less volatile.,"commodity_foundations,_part_2"
+Kirk is for?,Spread options.,"commodity_foundations,_part_2"
+Spread option correlation sign?,Short correlation.,"commodity_foundations,_part_2"
+Clean spark?,P − HR·G − EF·C.,"commodity_foundations,_part_2"
+3:2:1 crack?,(2 gasoline + diesel)/3 − crude.,"commodity_foundations,_part_2"
+Why power spikes?,Non-storable; steep merit order.,"power,_part_1"
+MRJD ingredients?,Mean reversion + decaying jumps.,"power,_part_1"
+Regime switching uses?,Markov chain normal/spike.,"power,_part_1"
+HPFC?,Forward × hourly shape.,"power,_part_1"
+Load-following cost driver?,Price–volume correlation.,"power,_part_1"
+Plant valuation?,Strip of spark calls with DP.,"power,_part_1"
+Swing option?,Multi-exercise with volume limit.,"power,_part_2"
+Capture rate falls because?,Cannibalisation.,"power,_part_2"
+Negative prices cause?,"Inflexibility, subsidies.","power,_part_2"
+Battery value driver?,Daily spread × efficiency.,"power,_part_2"
+Capacity market pays?,Available MW.,"power,_part_2"
+FTR pays?,LMP difference × quantity.,"power,_part_2"
+Storage intrinsic?,LP on today's curve.,"gas_and_lng,_part_1"
+Rolling intrinsic?,Re-solve and re-hedge: lower bound.,"gas_and_lng,_part_1"
+LSM state variables?,Price and inventory.,"gas_and_lng,_part_1"
+Ratchet?,Rate limit depends on inventory.,"gas_and_lng,_part_1"
+Storage delta?,"Long summer, short winter.","gas_and_lng,_part_1"
+Take-or-pay?,Pay for minimum annual volume.,"gas_and_lng,_part_1"
+Pipeline value?,Strip of location spread calls.,"gas_and_lng,_part_2"
+LNG diversion model?,Margrabe on netbacks.,"gas_and_lng,_part_2"
+US LNG offtake option?,Hub − 1.15·HH − fee.,"gas_and_lng,_part_2"
+Oil-indexed S-curve?,Embedded collar.,"gas_and_lng,_part_2"
+HDD definition?,"Σ max(65°F − T, 0).","gas_and_lng,_part_2"
+Weather option model?,Burn analysis / Bachelier.,"gas_and_lng,_part_2"
+Backwardation signals?,Tight inventories.,"oil,_part_1"
+WTI–Brent bound?,Transport cost.,"oil,_part_1"
+3:2:1 crack?,"2 gasoline + 1 diesel − 3 crude, per bbl.","oil,_part_1"
+Crack option model?,"Kirk, high ρ.","oil,_part_1"
+Why APOs?,Producers sell monthly.,"oil,_part_1"
+Zero-cost collar?,Put financed by call.,"oil,_part_1"
+Three-way risk?,No cover below sold put.,"oil,_part_2"
+Extendible gives away?,Call on year-2 swap.,"oil,_part_2"
+Airline seagull risk?,Sold put in a crash.,"oil,_part_2"
+Airline hedge components?,Crude options + jet crack.,"oil,_part_2"
+Carry trade profit?,Contango − financing − storage.,"oil,_part_2"
+Intermediation?,Bank owns refinery inventory.,"oil,_part_2"
+Gold forward formula?,S e^{(r − l)T}.,"metals,_ags,_freight_and_carbon,_part_1"
+GOFO?,r − lease rate.,"metals,_ags,_freight_and_carbon,_part_1"
+Gold loan?,"Borrow oz, repay in oz.","metals,_ags,_freight_and_carbon,_part_1"
+LME tightness gauge?,Cash–3M spread.,"metals,_ags,_freight_and_carbon,_part_1"
+TAPO?,Exchange-traded average-price option.,"metals,_ags,_freight_and_carbon,_part_1"
+PGM features?,"Concentrated supply, high vol.","metals,_ags,_freight_and_carbon,_part_1"
+Basis?,Cash − futures.,"metals,_ags,_freight_and_carbon,_part_2"
+Crop-year effect?,Curve steps at harvest.,"metals,_ags,_freight_and_carbon,_part_2"
+Freight carry?,None: not storable.,"metals,_ags,_freight_and_carbon,_part_2"
+EUA forward?,S e^{rT}.,"metals,_ags,_freight_and_carbon,_part_2"
+CCA floor?,Auction reserve price.,"metals,_ags,_freight_and_carbon,_part_2"
+Stream behaves like?,Deep ITM gold call.,"metals,_ags,_freight_and_carbon,_part_2"
+Gas skew sign?,Call skew.,"commodity_vol_and_exotics,_part_1"
+Crude skew sign?,Often put skew.,"commodity_vol_and_exotics,_part_1"
+Why call skew?,Supply shocks: inverse leverage.,"commodity_vol_and_exotics,_part_1"
+Seasonal vol?,"Winter gas, summer power higher.","commodity_vol_and_exotics,_part_1"
+Unspanned vol?,Vol risk not hedgeable with futures.,"commodity_vol_and_exotics,_part_1"
+Vol backbone?,SABR/SVI per contract + factor model.,"commodity_vol_and_exotics,_part_1"
+TARF client is short?,2× put strip.,"commodity_vol_and_exotics,_part_2"
+Quanto adjustment?,−ρσ_Sσ_X T.,"commodity_vol_and_exotics,_part_2"
+Roll yield in contango?,Negative.,"commodity_vol_and_exotics,_part_2"
+Index return parts?,"Spot, roll, collateral.","commodity_vol_and_exotics,_part_2"
+Producer swap WWR?,Mostly right-way.,"commodity_vol_and_exotics,_part_2"
+Prepay risk?,Wrong-way.,"commodity_vol_and_exotics,_part_2"
+EE definition?,E[V⁺] at each future date.,"exposure,_sa-ccr_and_simm,_part_1"
+Swap EE shape?,Hump near T/3.,"exposure,_sa-ccr_and_simm,_part_1"
+PFE use?,Credit limits.,"exposure,_sa-ccr_and_simm,_part_1"
+EEPE?,One-year average of effective EE.,"exposure,_sa-ccr_and_simm,_part_1"
+Netting effect?,"max(ΣV, 0) ≤ Σ max(V, 0).","exposure,_sa-ccr_and_simm,_part_1"
+MPOR?,Days to close out after default (10).,"exposure,_sa-ccr_and_simm,_part_1"
+SA-CCR EAD?,1.4 (RC + mult × AddOn).,"exposure,_sa-ccr_and_simm,_part_2"
+Margined MF?,1.5 √(MPOR/250).,"exposure,_sa-ccr_and_simm,_part_2"
+SIMM inputs?,"Delta, vega, curvature sensitivities.","exposure,_sa-ccr_and_simm,_part_2"
+CCP IM basis?,"Historical VaR/ES, 5 days.","exposure,_sa-ccr_and_simm,_part_2"
+IM projection method?,Regression or run-off.,"exposure,_sa-ccr_and_simm,_part_2"
+MVA?,Funding cost of IM.,"exposure,_sa-ccr_and_simm,_part_2"
+CVA formula?,LGD ∫ EE · DF · dPD.,"xva,_part_1"
+Hazard from spread?,λ ≈ s/LGD.,"xva,_part_1"
+DVA?,Value of own default.,"xva,_part_1"
+FCA vs FBA?,"Cost on EE, benefit on ENE.","xva,_part_1"
+Why FVA?,Funding uncollateralised hedges.,"xva,_part_1"
+MVA?,Cost of funding IM.,"xva,_part_1"
+KVA?,Hurdle × capital over life.,"xva,_part_2"
+Wrong-way example?,EM bank cross-currency swap.,"xva,_part_2"
+Right-way example?,Producer oil swap.,"xva,_part_2"
+SA-CVA basis?,"Sensitivities, FRTB-like.","xva,_part_2"
+CVA hedge instruments?,CDS and swaps.,"xva,_part_2"
+Why AAD?,All XVA Greeks in one run.,"xva,_part_2"
+CET1 consists of?,Equity less deductions.,"bank_capital_framework,_part_1"
+AT1 feature?,"Perpetual, trigger, cancellable coupons.","bank_capital_framework,_part_1"
+RWA from K?,12.5 × K.,"bank_capital_framework,_part_1"
+MDA meaning?,Distribution restrictions threshold.,"bank_capital_framework,_part_1"
+Leverage minimum?,3% + ½ G-SIB buffer.,"bank_capital_framework,_part_1"
+Output floor?,72.5% of SA RWA.,"bank_capital_framework,_part_1"
+US SCB?,"Stress loss + 4 quarters dividends, min 2.5%.","bank_capital_framework,_part_2"
+P2R?,Supervisory add-on for unmodelled risks.,"bank_capital_framework,_part_2"
+ICAAP?,Bank's own capital assessment.,"bank_capital_framework,_part_2"
+TLAC minimum?,"18% RWA, 6.75% LRE.","bank_capital_framework,_part_2"
+Bail-in order?,"CET1, AT1, T2, senior NP.","bank_capital_framework,_part_2"
+Large exposure limit?,25% of Tier 1.,"bank_capital_framework,_part_2"
+VaR definition?,Loss quantile at confidence α.,"var_and_es_models,_part_1"
+ES definition?,Mean loss beyond VaR.,"var_and_es_models,_part_1"
+Why ES 97.5%?,Matches VaR 99% under normality.,"var_and_es_models,_part_1"
+Coherent measure?,ES (subadditive).,"var_and_es_models,_part_1"
+Filtered HS?,Rescale history by GARCH vol.,"var_and_es_models,_part_1"
+Monte Carlo VaR need?,Options and path dependence.,"var_and_es_models,_part_1"
+Euler property?,Components sum to total.,"var_and_es_models,_part_2"
+Incremental VaR use?,Pricing new trades.,"var_and_es_models,_part_2"
+Traffic-light zones?,"Green ≤4, amber 5–9, red ≥10.","var_and_es_models,_part_2"
+Christoffersen tests?,Independence of exceptions.,"var_and_es_models,_part_2"
+Credit VaR confidence?,"99.9%, one year.","var_and_es_models,_part_2"
+RAROC?,(Revenue − EL − cost)/EC.,"var_and_es_models,_part_2"
+FRTB risk measure?,ES 97.5%.,"frtb_and_grid_modelling,_part_1"
+Liquidity horizons?,"10, 20, 40, 60, 120 days.","frtb_and_grid_modelling,_part_1"
+PLA metrics?,Spearman and KS.,"frtb_and_grid_modelling,_part_1"
+Desk fails PLA red?,Moves to SA.,"frtb_and_grid_modelling,_part_1"
+m_c?,1.5 plus backtesting add-on.,"frtb_and_grid_modelling,_part_1"
+NMRF definition?,Fewer than 24 real prices a year.,"frtb_and_grid_modelling,_part_1"
+SbM components?,"Delta, vega, curvature.","frtb_and_grid_modelling,_part_2"
+Three scenarios?,"Low, medium, high correlations.","frtb_and_grid_modelling,_part_2"
+DRC?,Jump-to-default capital.,"frtb_and_grid_modelling,_part_2"
+RRAO?,Residual risk add-on.,"frtb_and_grid_modelling,_part_2"
+IMCC ρ?,0.5.,"frtb_and_grid_modelling,_part_2"
+Grids trade-off?,Speed vs edge accuracy.,"frtb_and_grid_modelling,_part_2"
+SA RWA formula?,Σ EAD × RW.,"credit_rwa:_standardised,_part_1"
+BBB corporate RW (B3.1)?,75%.,"credit_rwa:_standardised,_part_1"
+Unrated corporate RW?,100%.,"credit_rwa:_standardised,_part_1"
+Retail RW?,75% (transactors 45%).,"credit_rwa:_standardised,_part_1"
+Mortgage 70% LTV?,30%.,"credit_rwa:_standardised,_part_1"
+Equity RW?,250%.,"credit_rwa:_standardised,_part_1"
+UCC CCF?,10%.,"credit_rwa:_standardised,_part_2"
+Other commitment CCF?,40%.,"credit_rwa:_standardised,_part_2"
+Main-index equity haircut?,20%.,"credit_rwa:_standardised,_part_2"
+Guarantee treatment?,Substitution.,"credit_rwa:_standardised,_part_2"
+Tranche below K_A?,1250%.,"credit_rwa:_standardised,_part_2"
+SEC hierarchy?,IRBA → ERBA → SA.,"credit_rwa:_standardised,_part_2"
+IRB confidence level?,99.9%.,"irb_credit_capital,_part_1"
+N⁻¹(0.999)?,3.09.,"irb_credit_capital,_part_1"
+Corporate R range?,0.12 to 0.24.,"irb_credit_capital,_part_1"
+"RW at PD 1%, LGD 45%?",92%.,"irb_credit_capital,_part_1"
+Mortgage R?,0.15.,"irb_credit_capital,_part_1"
+QRRE R?,0.04.,"irb_credit_capital,_part_1"
+F-IRB senior LGD (B3.1)?,40%.,"irb_credit_capital,_part_2"
+Corporate PD floor?,0.05%.,"irb_credit_capital,_part_2"
+Unsecured LGD floor?,25%.,"irb_credit_capital,_part_2"
+EL shortfall treatment?,CET1 deduction.,"irb_credit_capital,_part_2"
+Output floor?,72.5% of SA.,"irb_credit_capital,_part_2"
+Who is F-IRB only?,"Large corporates, FIs.","irb_credit_capital,_part_2"
+BI components?,"ILDC, SC, FC.","operational_risk_capital,_part_1"
+BIC coefficients?,"12%, 15%, 18%.","operational_risk_capital,_part_1"
+Bucket edges?,€1bn and €30bn.,"operational_risk_capital,_part_1"
+LC multiple?,15 × average loss.,"operational_risk_capital,_part_1"
+ILM when LC = BIC?,1.,"operational_risk_capital,_part_1"
+EU/UK ILM?,Set to 1.,"operational_risk_capital,_part_1"
+Loss data years?,10.,"operational_risk_capital,_part_2"
+Basel event types?,Seven.,"operational_risk_capital,_part_2"
+LDA frequency?,Poisson.,"operational_risk_capital,_part_2"
+SLA idea?,One loss dominates.,"operational_risk_capital,_part_2"
+Insurance offset in SMA?,None.,"operational_risk_capital,_part_2"
+Why AMA withdrawn?,Model variability.,"operational_risk_capital,_part_2"
+US stress horizon?,9 quarters.,"bank_stress-testing_models,_part_1"
+EBA balance sheet?,Static.,"bank_stress-testing_models,_part_1"
+What sets the US SCB?,Drawdown + 4Q dividends.,"bank_stress-testing_models,_part_1"
+SCB floor?,2.5%.,"bank_stress-testing_models,_part_1"
+Reverse stress test?,Scenario that breaks the bank.,"bank_stress-testing_models,_part_1"
+PPNR?,NII + fees − costs.,"bank_stress-testing_models,_part_1"
+Satellite model?,"Macro → PD, LGD.","bank_stress-testing_models,_part_2"
+Z-factor PD formula?,N((N⁻¹PD − √ρZ)/√(1 − ρ)).,"bank_stress-testing_models,_part_2"
+Mortgage LGD driver?,House prices.,"bank_stress-testing_models,_part_2"
+GMS timing?,Instantaneous.,"bank_stress-testing_models,_part_2"
+Climate scenario set?,NGFS.,"bank_stress-testing_models,_part_2"
+US model-risk guidance?,SR 11-7.,"bank_stress-testing_models,_part_2"
+EVE SOT?,15% of Tier 1.,"bank_alm_and_treasury_models,_part_1"
+EBA NII SOT?,5% of Tier 1.,"bank_alm_and_treasury_models,_part_1"
+Number of IRRBB scenarios?,Six.,"bank_alm_and_treasury_models,_part_1"
+Deposit beta meaning?,Pass-through of rate moves.,"bank_alm_and_treasury_models,_part_1"
+Basel cap on core NMD maturity?,5 years average.,"bank_alm_and_treasury_models,_part_1"
+CPR 8% as SMM?,0.69%.,"bank_alm_and_treasury_models,_part_1"
+FTP components?,Swap + LP + option + buffer.,"bank_alm_and_treasury_models,_part_2"
+LCR horizon?,30 days.,"bank_alm_and_treasury_models,_part_2"
+Inflow cap in LCR?,75% of outflows.,"bank_alm_and_treasury_models,_part_2"
+Level 2 cap?,40% of HQLA.,"bank_alm_and_treasury_models,_part_2"
+NSFR horizon?,One year.,"bank_alm_and_treasury_models,_part_2"
+Cash-flow hedge reserve?,OCI.,"bank_alm_and_treasury_models,_part_2"
+Solvency II calibration?,99.5% one-year VaR.,"standardised_insurance_capital,_part_1"
+Type 1 equity shock?,39%.,"standardised_insurance_capital,_part_1"
+Mortality shock?,+15%.,"standardised_insurance_capital,_part_1"
+Longevity shock?,−20%.,"standardised_insurance_capital,_part_1"
+Mass lapse shock?,40%.,"standardised_insurance_capital,_part_1"
+Risk margin CoC after review?,4%.,"standardised_insurance_capital,_part_1"
+MCR corridor?,25–45% of SCR.,"standardised_insurance_capital,_part_2"
+ACL as share of RBC?,50%.,"standardised_insurance_capital,_part_2"
+Company action level?,200% of ACL.,"standardised_insurance_capital,_part_2"
+Bermuda BSCR measure?,99% TVaR.,"standardised_insurance_capital,_part_2"
+ICS adopted?,2024.,"standardised_insurance_capital,_part_2"
+S&P AAA confidence?,99.95%.,"standardised_insurance_capital,_part_2"
+Internal model horizon?,One year.,"insurance_internal_models,_part_1"
+Confidence level?,99.5%.,"insurance_internal_models,_part_1"
+ESG for valuing guarantees?,Risk-neutral.,"insurance_internal_models,_part_1"
+ESG for the year ahead?,Real-world.,"insurance_internal_models,_part_1"
+Martingale test checks?,E^Q[DS] = S0.,"insurance_internal_models,_part_1"
+Why LSMC?,Avoid nested simulation.,"insurance_internal_models,_part_1"
+Copula with tail dependence?,Student t.,"insurance_internal_models,_part_2"
+Euler property?,Allocations add up.,"insurance_internal_models,_part_2"
+Typical diversification?,30–50%.,"insurance_internal_models,_part_2"
+P&L attribution purpose?,Find missing risks.,"insurance_internal_models,_part_2"
+ORSA horizon?,3–5 years.,"insurance_internal_models,_part_2"
+Typical SII target range?,150–180%.,"insurance_internal_models,_part_2"
+Tangency weights formula?,"Σ⁻¹(μ − r_f), normalised.","portfolio_management,_part_1"
+Risk parity condition?,Equal risk contributions.,"portfolio_management,_part_1"
+BL prior?,π = δΣw_mkt.,"portfolio_management,_part_1"
+Why MVO fragile?,Σ⁻¹ amplifies errors in μ.,"portfolio_management,_part_1"
+Ledoit–Wolf idea?,Shrink S towards a target.,"portfolio_management,_part_1"
+Square-root impact?,Yσ√(Q/ADV).,"portfolio_management,_part_1"
+CVaR optimisation form?,Linear programme.,"portfolio_management,_part_2"
+Funding ratio?,A/L.,"portfolio_management,_part_2"
+Hedge ratio?,DV01_A/DV01_L.,"portfolio_management,_part_2"
+2022 lesson?,Collateral buffers.,"portfolio_management,_part_2"
+Brinson components?,"Allocation, selection, interaction.","portfolio_management,_part_2"
+Fundamental law?,IR = IC√breadth.,"portfolio_management,_part_2"
+US MRM guidance?,SR 11-7.,"model_risk_and_p&l_explain,_part_1"
+UK MRM guidance?,PRA SS1/23.,"model_risk_and_p&l_explain,_part_1"
+Why exotic prices differ?,Forward smile dynamics.,"model_risk_and_p&l_explain,_part_1"
+Cont measure?,sup − inf over models.,"model_risk_and_p&l_explain,_part_1"
+Bid-offer reserve?,½ spread × net risk.,"model_risk_and_p&l_explain,_part_1"
+AVA confidence?,90%.,"model_risk_and_p&l_explain,_part_1"
+AVA categories?,Nine.,"model_risk_and_p&l_explain,_part_2"
+AVA treatment?,CET1 deduction.,"model_risk_and_p&l_explain,_part_2"
+Day-one P&L for Level 3?,Deferred.,"model_risk_and_p&l_explain,_part_2"
+P&L explain terms?,"Delta, gamma, vega, theta.","model_risk_and_p&l_explain,_part_2"
+Unexplained P&L meaning?,Missing factors or errors.,"model_risk_and_p&l_explain,_part_2"
+Calibration stabiliser?,Regularisation penalty.,"model_risk_and_p&l_explain,_part_2"
+Fair value definition?,Exit price.,"fair_value_and_valuation_governance,_part_1"
+Level 3?,Significant unobservable inputs.,"fair_value_and_valuation_governance,_part_1"
+Day-one P&L for Level 3?,Deferred.,"fair_value_and_valuation_governance,_part_1"
+Portfolio exception?,Measure net risk of a group.,"fair_value_and_valuation_governance,_part_1"
+DVA on own liabilities (IFRS 9)?,OCI.,"fair_value_and_valuation_governance,_part_1"
+FV hedge P&L?,Swap + item basis adjustment.,"fair_value_and_valuation_governance,_part_1"
+CF hedge effective part?,"OCI, recycled.","fair_value_and_valuation_governance,_part_2"
+Lower-of test?,Smaller cumulative change.,"fair_value_and_valuation_governance,_part_2"
+NIH reserve?,Translation reserve.,"fair_value_and_valuation_governance,_part_2"
+IFRS 9 effectiveness?,Economic relationship.,"fair_value_and_valuation_governance,_part_2"
+Consensus service?,Totem.,"fair_value_and_valuation_governance,_part_2"
+IPV owner?,Product control.,"fair_value_and_valuation_governance,_part_2"
+FCFF formula?,EBIT(1−t)+D&A−capex−ΔNWC.,"corporate,_project_and_infrastructure_finance,_part_1"
+WACC?,Blend of ke and after-tax kd.,"corporate,_project_and_infrastructure_finance,_part_1"
+Gordon TV?,FCF(1+g)/(W−g).,"corporate,_project_and_infrastructure_finance,_part_1"
+TV share in example?,78%.,"corporate,_project_and_infrastructure_finance,_part_1"
+EV to equity?,Less net debt and other claims.,"corporate,_project_and_infrastructure_finance,_part_1"
+LBO MOIC?,2.08×.,"corporate,_project_and_infrastructure_finance,_part_1"
+LBO bridge parts?,"Growth, deleveraging, multiple.","corporate,_project_and_infrastructure_finance,_part_2"
+DSCR?,CFADS / debt service.,"corporate,_project_and_infrastructure_finance,_part_2"
+LLCR?,PV CFADS / debt.,"corporate,_project_and_infrastructure_finance,_part_2"
+DSRA?,Six months debt service.,"corporate,_project_and_infrastructure_finance,_part_2"
+DC yield on cost?,13.3%.,"corporate,_project_and_infrastructure_finance,_part_2"
+DC binding constraint?,70% loan to cost.,"corporate,_project_and_infrastructure_finance,_part_2"
+Call rule in T–A?,RC × undrawn.,"private_markets_and_private_credit,_part_1"
+Distribution rule?,(t/L)^B × NAV(1+G).,"private_markets_and_private_credit,_part_1"
+TVPI?,(Σ D + NAV)/Σ C.,"private_markets_and_private_credit,_part_1"
+J-curve trough?,−79.3.,"private_markets_and_private_credit,_part_1"
+PME > 1 means?,Beat the index.,"private_markets_and_private_credit,_part_1"
+Sub line effect?,"Raises IRR, not MOIC.","private_markets_and_private_credit,_part_1"
+Secondary IRR at 85?,19.4%.,"private_markets_and_private_credit,_part_2"
+Private credit net?,9.9%.,"private_markets_and_private_credit,_part_2"
+Unitranche?,Senior + junior in one loan.,"private_markets_and_private_credit,_part_2"
+Cap rate +1pt?,−15.4%.,"private_markets_and_private_credit,_part_2"
+Geltner factor φ 0.6?,2.,"private_markets_and_private_credit,_part_2"
+Why smoothing?,Appraisal anchoring.,"private_markets_and_private_credit,_part_2"
+Yield decomposition?,Expectations + term premium.,"macro-finance,_part_1"
+ACM model?,"Affine, yield PCs, regressions.","macro-finance,_part_1"
+Taylor coefficients?,0.5 on inflation gap and output gap.,"macro-finance,_part_1"
+Total inflation response?,1.5.,"macro-finance,_part_1"
+Shadow rate?,Rate below zero bound.,"macro-finance,_part_1"
+Kalman gain?,P/(P+R).,"macro-finance,_part_1"
+UIP failure?,"Forward premium puzzle, carry.","macro-finance,_part_2"
+PPP half-life?,3–5 years.,"macro-finance,_part_2"
+pb* formula?,(r−g)/(1+g) × d.,"macro-finance,_part_2"
+GFN warning?,15–20% of GDP.,"macro-finance,_part_2"
+Duration of regime?,1/(1−p).,"macro-finance,_part_2"
+Filter for regimes?,Hamilton.,"macro-finance,_part_2"
+Transition risk channel?,Carbon cost cuts V.,"climate,_crypto_and_defi,_part_1"
+NGFS scenario types?,"Orderly, disorderly, hot house.","climate,_crypto_and_defi,_part_1"
+AAL?,Area under EP curve.,"climate,_crypto_and_defi,_part_1"
+Funding interval?,8 hours.,"climate,_crypto_and_defi,_part_1"
+Who pays when perp > spot?,Longs.,"climate,_crypto_and_defi,_part_1"
+Inverse contract settles in?,Coin.,"climate,_crypto_and_defi,_part_1"
+AMM invariant?,x·y = k.,"climate,_crypto_and_defi,_part_2"
+IL at r = 2?,−5.7%.,"climate,_crypto_and_defi,_part_2"
+LP gamma?,Short.,"climate,_crypto_and_defi,_part_2"
+LVR rate?,≈ σ²/8.,"climate,_crypto_and_defi,_part_2"
+DAI min CR?,≈ 150%.,"climate,_crypto_and_defi,_part_2"
+UST failure?,Algorithmic death spiral.,"climate,_crypto_and_defi,_part_2"
+Matching rule?,Price then time.,"market_microstructure,_part_1"
+Microprice leans to?,Thin side.,"market_microstructure,_part_1"
+Queue position value?,Fill probability.,"market_microstructure,_part_1"
+Roll sign?,Negative autocovariance.,"market_microstructure,_part_1"
+GM spread source?,Adverse selection.,"market_microstructure,_part_1"
+Kyle λ?,σ_v / 2σ_u.,"market_microstructure,_part_1"
+"Square-root impact at 1% ADV, 2% vol?",20bp.,"market_microstructure,_part_2"
+Permanent share of impact?,½–⅔.,"market_microstructure,_part_2"
+OFI slope?,1/depth.,"market_microstructure,_part_2"
+Hawkes branching n?,α/β.,"market_microstructure,_part_2"
+Mean Hawkes rate?,μ/(1−n).,"market_microstructure,_part_2"
+Trade signs memory?,Long memory.,"market_microstructure,_part_2"
+AC objective?,E[C] + λ Var[C].,"optimal_execution_and_market_making,_part_1"
+κ?,√(λσ²/η).,"optimal_execution_and_market_making,_part_1"
+κ → 0 schedule?,TWAP.,"optimal_execution_and_market_making,_part_1"
+Permanent impact effect on schedule?,None (linear).,"optimal_execution_and_market_making,_part_1"
+Obizhaeva–Wang optimum?,Blocks at ends + continuous.,"optimal_execution_and_market_making,_part_1"
+IS benchmark?,Arrival price.,"optimal_execution_and_market_making,_part_1"
+Reservation price?,s − qγσ²(T−t).,"optimal_execution_and_market_making,_part_2"
+Fill intensity?,A e^{−kδ}.,"optimal_execution_and_market_making,_part_2"
+Toxic markout sign?,Negative.,"optimal_execution_and_market_making,_part_2"
+IEX feature?,Speed bump.,"optimal_execution_and_market_making,_part_2"
+RFQ objective?,max p(s)·s.,"optimal_execution_and_market_making,_part_2"
+Winner's curse fix?,Subtract E[adverse | win].,"optimal_execution_and_market_making,_part_2"
+Pairs test?,Engle–Granger or Johansen.,"signals,_statistical_arbitrage_and_backtesting,_part_1"
+Half-life?,ln2/θ.,"signals,_statistical_arbitrage_and_backtesting,_part_1"
+AL entry threshold?,±1.25.,"signals,_statistical_arbitrage_and_backtesting,_part_1"
+PCA stat arb residual?,Stock minus eigenportfolios.,"signals,_statistical_arbitrage_and_backtesting,_part_1"
+IC?,"corr(signal, next return).","signals,_statistical_arbitrage_and_backtesting,_part_1"
+IR law?,IC √breadth.,"signals,_statistical_arbitrage_and_backtesting,_part_1"
+TC?,Transfer coefficient.,"signals,_statistical_arbitrage_and_backtesting,_part_2"
+IS parts?,"Delay, impact, fees, opportunity.","signals,_statistical_arbitrage_and_backtesting,_part_2"
+"Best of 100 nulls, 5y?",≈ 1.13.,"signals,_statistical_arbitrage_and_backtesting,_part_2"
+Purging?,Drop overlapping labels + embargo.,"signals,_statistical_arbitrage_and_backtesting,_part_2"
+PBO?,P(in-sample best below OOS median).,"signals,_statistical_arbitrage_and_backtesting,_part_2"
+LVR?,≈ σ²/8 of pool value.,"signals,_statistical_arbitrage_and_backtesting,_part_2"
+Ridge orthonormal?,β/(1+λ).,"supervised_learning_for_financial_data,_part_1"
+Lasso orthonormal?,Soft threshold.,"supervised_learning_for_financial_data,_part_1"
+Forest variance?,ρσ² + (1−ρ)σ²/B.,"supervised_learning_for_financial_data,_part_1"
+Boosting fits?,Negative gradient.,"supervised_learning_for_financial_data,_part_1"
+Triple barrier parts?,"Upper, lower, time.","supervised_learning_for_financial_data,_part_1"
+Meta-labelling?,Model 2 decides size.,"supervised_learning_for_financial_data,_part_1"
+Frac diff aim?,Stationary with memory.,"supervised_learning_for_financial_data,_part_2"
+Gini?,2AUC − 1.,"supervised_learning_for_financial_data,_part_2"
+Fraud precision?,18.4%.,"supervised_learning_for_financial_data,_part_2"
+SHAP linear?,β(x − Ex).,"supervised_learning_for_financial_data,_part_2"
+Scorecard factor?,PDO/ln2 = 28.85.,"supervised_learning_for_financial_data,_part_2"
+GKX result?,ML doubles R².,"supervised_learning_for_financial_data,_part_2"
+Universal approximation?,One wide layer suffices.,"deep_learning_in_finance,_part_1"
+Backprop uses?,Chain rule.,"deep_learning_in_finance,_part_1"
+Attention scaling?,1/√d.,"deep_learning_in_finance,_part_1"
+Transformer layer params?,≈ 12d².,"deep_learning_in_finance,_part_1"
+LSTM purpose?,Gated memory.,"deep_learning_in_finance,_part_1"
+VAE objective?,ELBO.,"deep_learning_in_finance,_part_1"
+GAN failure mode?,Mode collapse.,"deep_learning_in_finance,_part_2"
+Diffusion trains to predict?,Noise ε.,"deep_learning_in_finance,_part_2"
+PINN needs grid?,No: collocation points.,"deep_learning_in_finance,_part_2"
+Deep BSDE learns?,Z = σ∇V.,"deep_learning_in_finance,_part_2"
+Deep hedging with costs learns?,No-trade band.,"deep_learning_in_finance,_part_2"
+Differential ML labels?,Pathwise derivatives.,"deep_learning_in_finance,_part_2"
+GP posterior mean?,k*ᵀ(K+σ²I)⁻¹y.,"probabilistic,_causal_and_language_models,_part_1"
+Epistemic uncertainty tool?,Deep ensembles.,"probabilistic,_causal_and_language_models,_part_1"
+Conformal assumption?,Exchangeability.,"probabilistic,_causal_and_language_models,_part_1"
+Pinball loss for?,Quantiles.,"probabilistic,_causal_and_language_models,_part_1"
+ATE?,E[Y(1) − Y(0)].,"probabilistic,_causal_and_language_models,_part_1"
+Do not condition on?,Colliders.,"probabilistic,_causal_and_language_models,_part_1"
+DiD assumption?,Parallel trends.,"probabilistic,_causal_and_language_models,_part_2"
+IV needs?,Relevance + exclusion.,"probabilistic,_causal_and_language_models,_part_2"
+DML trick?,Cross-fitting.,"probabilistic,_causal_and_language_models,_part_2"
+GNN pitfall?,Over-smoothing.,"probabilistic,_causal_and_language_models,_part_2"
+Chinchilla tokens?,≈ 20 per parameter.,"probabilistic,_causal_and_language_models,_part_2"
+RAG retrieves by?,Embedding similarity.,"probabilistic,_causal_and_language_models,_part_2"
+MDP ingredients?,"S, A, P, r, γ.","reinforcement_learning_in_finance,_part_1"
+Effective horizon?,1/(1−γ).,"reinforcement_learning_in_finance,_part_1"
+TD error?,r + γ max Q′ − Q.,"reinforcement_learning_in_finance,_part_1"
+DQN stabilisers?,"Replay buffer, target network.","reinforcement_learning_in_finance,_part_1"
+PPO idea?,Clip the policy ratio.,"reinforcement_learning_in_finance,_part_1"
+Advantage?,Q − V.,"reinforcement_learning_in_finance,_part_1"
+RL execution recovers?,Almgren–Chriss.,"reinforcement_learning_in_finance,_part_2"
+UCB bonus?,√(2 ln t / n).,"reinforcement_learning_in_finance,_part_2"
+Thompson samples from?,Posterior (Beta).,"reinforcement_learning_in_finance,_part_2"
+Offline RL danger?,Overvaluing unseen actions.,"reinforcement_learning_in_finance,_part_2"
+OPE robust estimator?,Doubly robust.,"reinforcement_learning_in_finance,_part_2"
+Safe RL constraint?,CVaR / drawdown limits.,"reinforcement_learning_in_finance,_part_2"
+Ch 41 · Gompertz doubling time with c = 1.124?,About 5.9 years.,Vol_13
+Ch 41 · Indemnity vs index longevity swap?,"Indemnity: own members, no basis risk. Index: national data, liquid, basis risk.",Vol_13
+Ch 42 · Why does a higher fee raise the guarantee cost?,"It acts as a dividend yield, lowering the fund’s forward and deepening the put.",Vol_13
+Ch 42 · Risk-neutral vs real-world ESG use?,Q for market-consistent value and hedging; P for CTE reserves and capital.,Vol_13
+Ch 43 · How is the standard-formula BSCR aggregated?,Square root of vᵀρv over module SCRs.,Vol_13
+Ch 43 · When is PAA allowed?,Short contracts (one year or less) or where it approximates GMM.,Vol_13
+Ch 44 · Why do Merton spreads vanish at short maturities?,A diffusion cannot jump below the default point in a very short time.,Vol_14
+Ch 44 · Credit triangle?,s ≈ λ(1 − R).,Vol_14
+Ch 44 · Upfront with a standard coupon?,(S − C) × RPV01(S).,Vol_14
+Ch 45 · What quantile does IRB use?,The 99.9% worst economic factor; capital is conditional loss minus EL.,Vol_14
+Ch 45 · Why base correlation?,Mezzanine tranches may have no unique implied correlation; base tranches do.,Vol_14
+Ch 45 · What happens when a CLO OC test fails?,Interest is diverted to pay down senior notes.,Vol_14
+Ch 46 · Forward of compounded SOFR?,(P(T₁)/P(T₂) − 1)/τ from the OIS curve.,Vol_15
+Ch 46 · FX forward with basis?,S·exp((r_d − r_f − b)T).,Vol_15
+Ch 47 · Convert 25% Black vol at 4% forward?,About 100 bp normal.,Vol_15
+Ch 47 · Two fixes for SABR arbitrage?,"PDE / free-boundary SABR, or mixture SABR.",Vol_15
+Ch 48 · What replicates a CMS caplet?,A strip of payer swaptions weighted by G and its derivatives.,Vol_15
+Ch 48 · LSM gives which bound?,A lower bound; duality gives an upper bound.,Vol_15
+Ch 49 · Calendar arbitrage condition?,"w(k, T) non-decreasing in T at fixed k.",Vol_16
+Ch 49 · Five raw SVI parameters?,"a level, b angle, ρ rotation, m shift, σ ATM curvature.",Vol_16
+Ch 50 · Rule of two?,"Near the money, local-vol skew ≈ twice implied skew.",Vol_16
+Ch 50 · Feller condition?,2κθ ≥ ξ²; usually violated in equity calibrations.,Vol_16
+Ch 51 · Quick approximation?,ρ̄ ≈ (σ_I/Σwσ)².,Vol_16
+Ch 51 · When does moment matching fail?,"Negative weights, very different vols, deep OTM or long dates.",Vol_16
+Ch 52 · What do range estimators miss?,Overnight gaps; discrete highs and lows bias them down.,Vol_17
+Ch 52 · How to separate jumps?,Bipower variation for the continuous part; RV − BV for jumps.,Vol_17
+Ch 53 · Marchenko–Pastur edges?,(1 ± √(N/T))².,Vol_17
+Ch 53 · What is Higham's algorithm?,Alternating projections to the nearest PSD unit-diagonal matrix.,Vol_17
+Ch 54 · Variance-implied correlation for 32% names and 20% index (50 names)?,About 0.378.,Vol_17
+Ch 54 · Theta-weighted exposure?,Short correlation scaled by vol².,Vol_17
+Ch 55 · Bond floor?,Value as a straight bond (coupons and face at the credit-risky yield).,Vol_18
+Ch 55 · TF discounting?,Equity part at r; cash part at r + spread.,Vol_18
+Ch 55 · Convert arb P&L sources?,"Gamma, carry, credit, and vol re-marks.",Vol_18
+Ch 56 · Why does long-dated FX vol rise?,"Rate vol accumulates through B(t,T).",Vol_18
+Ch 56 · Calibration order?,"Legs, then correlations, then PSD repair.",Vol_18
+Ch 56 · What happens to AT1 duration when spreads widen?,Jumps from to-call to perpetual (4.1 → 10.2).,Vol_18
+Ch 57 · Skew effect on a cash digital?,Downward skew raises it: −vega × ∂σ/∂K.,Vol_19
+Ch 58 · Why is the geometric Asian a lower bound?,Geometric mean ≤ arithmetic mean.,Vol_19
+Ch 59 · Why does skew raise the variance strike?,Puts carry most weight and are dearer.,Vol_19
+Ch 60 · Why does the accumulator strike look generous?,Client sells 2× puts and a KO cap.,Vol_19
+Ch 57 · One-touch rule of thumb?,About twice the digital at the barrier.,Vol_19
+Ch 58 · Lookback vs vanilla?,About twice an ATM call.,Vol_19
+Ch 61 · Why OIS discounting?,Collateral earns OIS; the trade is funded at it.,Vol_20
+Ch 62 · Swaption numeraire?,The annuity.,Vol_20
+Ch 63 · CMS replication instrument?,Swaptions across strikes.,Vol_20
+Ch 64 · ZC inflation leg?,I(T)/I(0) − 1.,Vol_20
+Ch 61 · Discount DV01 of a par swap?,"Zero, until rates move.",Vol_20
+Ch 62 · Payer minus receiver?,Forward-starting payer swap.,Vol_20
+Ch 65 · Higher-yielding currency forward?,Trades at a forward discount.,Vol_21
+Ch 65 · ATM rule of thumb?,0.4 σ √T × S × DF.,Vol_21
+Ch 66 · Why do LV and SV disagree on barriers?,Different forward smile / route of spot.,Vol_21
+Ch 66 · Why is the TARF strike so good?,Client sells 2× calls and caps gains.,Vol_21
+Ch 67 · Effect of higher rate–rate correlation?,Lowers forward FX vol.,Vol_21
+Ch 67 · Who owns the PRDC call?,The issuer.,Vol_21
+"Ch 68 · Why a band, not a price?",Costs of arbitrage.,Vol_22
+Ch 68 · TRS legs?,Total return vs SOFR + spread.,Vol_22
+Ch 69 · Breakeven daily move?,σ_i/√252.,Vol_22
+Ch 69 · Sticky strike vs sticky delta?,How smile moves with spot.,Vol_22
+Ch 70 · Effect of a knock-in barrier?,"Cheaper put, lower coupon.",Vol_22
+Ch 70 · Dealer autocall dividend position?,Long dividends.,Vol_22
+Ch 71 · Standard CDS coupons?,100 or 500bp plus upfront.,Vol_23
+Ch 71 · CDS compares to which bond spread?,z-spread.,Vol_23
+Ch 71 · Index skew?,Index vs intrinsic.,Vol_23
+Ch 72 · Equity tranche correlation position?,Long correlation.,Vol_23
+Ch 72 · Bespoke pricing issue?,Mapping to index.,Vol_23
+Ch 72 · What do OC tests do?,Divert cash to seniors.,Vol_23
+Ch 73 · S-curve driver?,Incentive WAC − mortgage rate.,Vol_24
+Ch 73 · Specified pool pay-up?,Slower prepayments.,Vol_24
+Ch 74 · DSCR?,NOI / debt service.,Vol_24
+Ch 74 · Who controls special servicing?,B-piece / controlling class.,Vol_24
+Ch 75 · Early amortisation trigger?,3m average XS < 0.,Vol_24
+Ch 75 · FFELP risk?,Extension and basis.,Vol_24
+Ch 76 · When backwardation?,Convenience yield > r + u.,Vol_25
+Ch 77 · MRJD ingredients?,Mean reversion + decaying jumps.,Vol_25
+Ch 78 · Rolling intrinsic?,Re-solve and re-hedge: lower bound.,Vol_25
+Ch 79 · WTI–Brent bound?,Transport cost.,Vol_25
+Ch 80 · GOFO?,r − lease rate.,Vol_25
+Ch 81 · Crude skew sign?,Often put skew.,Vol_25
+Ch 82 · Swap EE shape?,Hump near T/3.,Vol_26
+Ch 82 · Netting effect?,"max(ΣV, 0) ≤ Σ max(V, 0).",Vol_26
+Ch 82 · Margined MF?,1.5 √(MPOR/250).,Vol_26
+Ch 83 · Hazard from spread?,λ ≈ s/LGD.,Vol_26
+Ch 83 · Why FVA?,Funding uncollateralised hedges.,Vol_26
+Ch 83 · Wrong-way example?,EM bank cross-currency swap.,Vol_26
+Ch 84 · AT1 feature?,"Perpetual, trigger, cancellable coupons.",Vol_27
+Ch 85 · ES definition?,Mean loss beyond VaR.,Vol_27
+Ch 86 · Liquidity horizons?,"10, 20, 40, 60, 120 days.",Vol_27
+Ch 87 · BBB corporate RW (B3.1)?,75%.,Vol_27
+Ch 88 · N⁻¹(0.999)?,3.09.,Vol_27
+Ch 89 · BIC coefficients?,"12%, 15%, 18%.",Vol_27
+Ch 90 · EBA balance sheet?,Static.,Vol_28
+Ch 90 · Reverse stress test?,Scenario that breaks the bank.,Vol_28
+Ch 90 · Z-factor PD formula?,N((N⁻¹PD − √ρZ)/√(1 − ρ)).,Vol_28
+Ch 91 · EBA NII SOT?,5% of Tier 1.,Vol_28
+Ch 91 · Basel cap on core NMD maturity?,5 years average.,Vol_28
+Ch 91 · LCR horizon?,30 days.,Vol_28
+Ch 92 · Type 1 equity shock?,39%.,Vol_29
+Ch 92 · Mass lapse shock?,40%.,Vol_29
+Ch 92 · ACL as share of RBC?,50%.,Vol_29
+Ch 93 · Confidence level?,99.5%.,Vol_29
+Ch 93 · Martingale test checks?,E^Q[DS] = S0.,Vol_29
+Ch 93 · Euler property?,Allocations add up.,Vol_29
+Ch 94 · Risk parity condition?,Equal risk contributions.,Vol_30
+Ch 94 · Ledoit–Wolf idea?,Shrink S towards a target.,Vol_30
+Ch 94 · Funding ratio?,A/L.,Vol_30
+Ch 95 · UK MRM guidance?,PRA SS1/23.,Vol_30
+Ch 95 · Bid-offer reserve?,½ spread × net risk.,Vol_30
+Ch 95 · AVA treatment?,CET1 deduction.,Vol_30
+Ch 96 · Level 3?,Significant unobservable inputs.,Vol_31
+Ch 97 · WACC?,Blend of ke and after-tax kd.,Vol_31
+Ch 98 · Distribution rule?,(t/L)^B × NAV(1+G).,Vol_31
+Ch 99 · ACM model?,"Affine, yield PCs, regressions.",Vol_31
+Ch 100 · NGFS scenario types?,"Orderly, disorderly, hot house.",Vol_31
+Ch 96 · DVA on own liabilities (IFRS 9)?,OCI.,Vol_31
+Ch 101 · Microprice leans to?,Thin side.,Vol_32
+Ch 101 · GM spread source?,Adverse selection.,Vol_32
+Ch 102 · κ?,√(λσ²/η).,Vol_32
+Ch 102 · Obizhaeva–Wang optimum?,Blocks at ends + continuous.,Vol_32
+Ch 103 · Half-life?,ln2/θ.,Vol_32
+Ch 103 · IC?,"corr(signal, next return).",Vol_32
+Ch 104 · Lasso orthonormal?,Soft threshold.,Vol_33
+Ch 105 · Backprop uses?,Chain rule.,Vol_33
+Ch 106 · Epistemic uncertainty tool?,Deep ensembles.,Vol_33
+Ch 107 · Effective horizon?,1/(1−γ).,Vol_33
+Ch 104 · Triple barrier parts?,"Upper, lower, time.",Vol_33
+Ch 105 · LSTM purpose?,Gated memory.,Vol_33
+Pricing formula?,E^Q[discount × payoff].,"applied_summary_and_revision,_part_1"
+Long-gamma earns when?,Realised > implied.,"applied_summary_and_revision,_part_1"
+Var swap replicated by?,1/K² strip of options.,"applied_summary_and_revision,_part_1"
+Bermudan model?,Hull–White or LMM with LSM.,"applied_summary_and_revision,_part_1"
+MBS key risk?,Negative convexity.,"applied_summary_and_revision,_part_1"
+Power model feature?,Spikes and seasonality.,"applied_summary_and_revision,_part_1"
+CVA ≈?,Spread × ∫EPE.,"applied_summary_and_revision,_part_2"
+IRB charges?,Unexpected loss at 99.9%.,"applied_summary_and_revision,_part_2"
+FRTB measure?,97.5% ES.,"applied_summary_and_revision,_part_2"
+Insurance SCR?,1-in-200 VaR.,"applied_summary_and_revision,_part_2"
+Execution trade-off?,Impact vs timing risk.,"applied_summary_and_revision,_part_2"
+ML in finance must?,"Purge, embargo, deflate Sharpe.","applied_summary_and_revision,_part_2"
+A 5-year bond pays an annual 5% coupon. Price it at a 4% annual yield.,P = 104.45. Coupon > yield ⇒ premium bond.,Problem_Book_A
+"For the bond above (5y, 5% coupon, 4% yield, price 104.45), compute the durations and DV01.","Macaulay 4.56, modified 4.38, DV01 0.046 per 100.",Problem_Book_A
+Estimate the price change of the same bond for a +100bp yield shift and compare with the exact repricing.,Taylor with convexity: −4.259% vs exact −4.262%.,Problem_Book_A
+Express a 5% annually compounded rate as continuous and semi-annual rates.,ln 1.05 = 4.879% continuous; 4.939% semi-annual.,Problem_Book_A
+A cash flow of 5 next year grows at 3% a year forever; the discount rate is 8%. Also find the duration of a flat perpetuity at 5%.,PV = C/(r − g) = 100. Perpetuity duration (1 + y)/y = 21 years.,Problem_Book_A
+A $1m 30-year mortgage at 4% (monthly compounding). Find the monthly payment.,"Payment $4,774.15 a month.",Problem_Book_A
+How long does money take to double at 6% annual compounding? Compare with the rule of 72.,11.9 years exactly; rule of 72 gives 12.,Problem_Book_A
+Approximate ln 1.1 with three Taylor terms and bound the error.,Three terms: 0.095333 vs 0.095310; error ≤ x⁴/4.,Problem_Book_A
+Evaluate lim (e^{rT} − 1)/r as r → 0 and explain the result.,Limit = T: the annuity factor at zero rates.,Problem_Book_A
+The instantaneous forward curve is f(t) = 2% + 0.2% t. Find the 5-year zero rate and discount factor.,"z(5) = 2.5%, P = 0.8825. Zero = average of forwards.",Problem_Book_A
+Yields are 3% or 5% with equal probability. Compare E[1/(1+Y)] with 1/(1 + E Y).,E[f(Y)] > f(E Y) for convex f: 0.961627 vs 0.961538.,Problem_Book_A
+Default arrives at constant hazard λ = 2% a year. Find the mean and median time to default.,"Mean 1/λ = 50y, median 34.7y, 5y PD 9.5%.",Problem_Book_A
+"Calls struck at 99, 100, 101 cost 5.20, 4.60 and 4.05. Estimate the digital price and the density at 100 (zero rates).",Digital ≈ 0.575; density ≈ 0.05 per unit strike.,Problem_Book_A
+"Δ = 0.5, Γ = 0.02 per unit, vega = 0.4 per vol point. Spot rises 5 and implied vol falls 2 points. Estimate P&L per option.",P&L ≈ 2.50 + 0.25 − 0.80 = 1.95.,Problem_Book_A
+"X ~ N(0, 0.2²) and S = eˣ. Find E S, the median and the mode.","Mean 1.0202, median 1, mode 0.961.",Problem_Book_A
+Evaluate ∫ e^{−2x²} dx over the real line.,∫e^{−ax²} = √(π/a); a = 2 gives 1.2533.,Problem_Book_A
+"X ~ N(0, 1) and Y = eˣ. Find the density of Y and evaluate it at y = 1.",f_Y(y) = φ(ln y)/y; f_Y(1) = 0.399.,Problem_Book_A
+Two assets have vols 10% and 20%. What range can their covariance and the portfolio vol of a 50/50 mix take?,|Cov| ≤ σ₁σ₂; 50/50 vol between 5% and 15%.,Problem_Book_A
+Value 1 paid at the end of each year for 10 years at 5%.,"a(10, 5%) = 7.72.",Problem_Book_A
+"f(x, y) = x²y at (1, 2). Find the gradient and the rate of change along (3, 4)/5.","∇f = (4, 1); directional derivative 3.2.",Problem_Book_A
+"f(x, y) = x³ − 3x + y². Find and classify all stationary points.","Minimum at (1, 0); saddle at (−1, 0).",Problem_Book_A
+Evaluate the integral of e^{−(x² + y²)} over the plane.,"The plane integral is π, so the Gaussian integral is √π.",Problem_Book_A
+V(θ) = max over x of (θx − x²). Find V and dV/dθ two ways.,dV/dθ = ∂L/∂θ at x* = θ/2.,Problem_Book_A
+Compute (1 + i)(2 − i) algebraically and in polar form.,Multiply = scale moduli and add angles.,Problem_Book_A
+Compute (1 + i)⁸ without expanding.,(1 + i)⁸ = 16.,Problem_Book_A
+"Compute the 4-point DFT of (1, 0, 0, 0), (1, 1, 1, 1) and (1, −1, 1, −1).",Spike ↔ flat spectrum; constant ↔ spike at 0; alternating ↔ Nyquist.,Problem_Book_A
+Evaluate the integral of 1/(1 + x²) over the real line by contour integration.,∫ dx/(1 + x²) = π.,Problem_Book_A
+Evaluate ∫₀^{2π} dθ/(2 + cos θ).,∫ dθ/(a + b cos θ) = 2π/√(a² − b²) = 3.628.,Problem_Book_A
+"Use φ(u) = exp(iμu − σ²u²/2) to find the mean and variance, and add two independent normals.",Derivatives at 0 give moments; sums of independents multiply φ.,Problem_Book_A
+"Find the eigen-decomposition of A = [[3, 1], [1, 3]].","λ = 4 along (1, 1), λ = 2 along (1, −1).",Problem_Book_B
+"Compute A³ for A = [[3, 1], [1, 3]].","A³ = [[36, 28], [28, 36]]. Powers are easy in the eigenbasis.",Problem_Book_B
+"Invert M = [[1, 2], [3, 4]].","det −2; inverse [[−2, 1], [1.5, −0.5]].",Problem_Book_B
+"Find the Cholesky factor of Σ = [[4, 2], [2, 3]] and use it to simulate.","L = [[2, 0], [1, 1.414]].",Problem_Book_B
+"Fit y = a + bx to (1, 1), (2, 2), (3, 2).",ŷ = 0.667 + 0.5x; residuals orthogonal to the design.,Problem_Book_B
+"Find the singular values of A = [[3, 0], [4, 5]].",s = 6.71 and 2.24; product |det A| = 15.,Problem_Book_B
+"Project (3, 1) onto the line through (1, 1).","Projection (2, 2), residual (1, −1).",Problem_Book_B
+"Orthonormalise a = (1, 1, 0) and b = (1, 0, 1).","q₁ = (0.71, 0.71, 0), q₂ = (0.41, −0.41, 0.82).",Problem_Book_B
+"Weights (60%, 40%), vols (10%, 20%), correlation 0.5. Find portfolio vol and each asset's contribution.",σ_p = 12.2%; risk split 40/60 despite 60/40 weights.,Problem_Book_B
+Two hedge instruments have correlation 0.99. Find the condition number of their correlation matrix and interpret.,"κ = 199: near-collinear hedges give huge, unstable notionals.",Problem_Book_B
+"Check whether [[1, 0.9, 0.1], [0.9, 1, 0.9], [0.1, 0.9, 1]] can be a correlation matrix.",Negative eigenvalue −0.22 ⇒ not a correlation matrix.,Problem_Book_B
+"Two instruments have payoffs (1, 2) and (2, 4) across two states. What does linear algebra say?",Rank 1; null-space portfolio must cost zero or there is arbitrage.,Problem_Book_B
+"Find the maximum and minimum of xᵀAx with ‖x‖ = 1 for A = [[3, 1], [1, 3]].","Max 4, min 2: the eigenvalues bound the Rayleigh quotient.",Problem_Book_B
+A fraud signal fires for 95% of frauds and 5% of clean trades. Fraud rate is 1%. P(fraud | signal)?,Only 16% of alerts are fraud.,Problem_Book_B
+100 loans each default with 1% probability independently. P(3 or more defaults)?,P(≥ 3) = 7.9% (binomial) ≈ 8.0% (Poisson).,Problem_Book_B
+"Annual default probability is 2%, independent across years. What is the 10-year cumulative PD?",10y PD = 1 − 0.98¹⁰ = 18.3%.,Problem_Book_B
+"A $1m position has daily vol 1%. Find 10-day 99% VaR and the 99% ES (normal, zero mean).",VaR $73.6k; ES $84.3k. ES 97.5% ≈ VaR 99% under normality.,Problem_Book_B
+"50 assets each with 20% vol and pairwise correlation 0.3, equally weighted. Portfolio vol?","σ_p = 11.2%, floor σ√ρ = 11.0%.",Problem_Book_B
+"X, Y bivariate normal with σ_X = 1%, σ_Y = 2%, ρ = 0.6. X falls 2%. Distribution of Y?","E[Y | X = −2%] = −2.4%, sd 1.6%.",Problem_Book_B
+"Daily returns are N(0, 1%²) with probability 75% and N(0, 3%²) with probability 25%. Vol and kurtosis?","Vol 1.73%, kurtosis 7: regime mixing creates fat tails.",Problem_Book_B
+100 independent daily P&Ls each with mean 0 and sd $1m. P(total > $20m)?,P ≈ 2.3%. sd of a sum grows like √n.,Problem_Book_B
+"Unconditional PD 2%, asset correlation 0.2. What default rate occurs in a 1-in-1000 year (as in Basel IRB)?",1-in-1000 default rate 22.6% versus 2% average.,Problem_Book_B
+"Normal vol 100bp a year, 1-year expiry, ATM. Price per unit annuity.",ATM option ≈ 0.4σ√T = 39.9bp.,Problem_Book_B
+Jumps arrive at rate 0.5 a year. P(no jump in 2 years)? P(exactly 2 jumps)?,"P(0) = 36.8%, P(2) = 18.4%; mean wait 2 years.",Problem_Book_B
+36 monthly returns average 0.5% with standard deviation 3%. Is the mean significantly positive?,t = 1; the 95% CI contains zero.,Problem_Book_C
+How many years of data are needed for an annual Sharpe ratio of 0.5 to reach t = 2?,T = (2/SR)²: 16 years for SR 0.5.,Problem_Book_C
+"Cov(r, m) = 0.0003, Var(m) = 0.0004, and the standard error of beta is 0.25. Find beta and test β = 0.","β = 0.75, t = 3, significant; not different from 1.",Problem_Book_C
+5 defaults are observed over 250 firm-years. Estimate the hazard rate and its standard error.,λ̂ = 2% ± 0.89%. Relative error 1/√(defaults).,Problem_Book_C
+A 99% VaR model shows 7 exceptions in 250 days. Is it acceptable?,"7 exceptions: yellow zone, p ≈ 1–2%.",Problem_Book_C
+20 independent signals are each tested at 5%. Chance of at least one false positive? Bonferroni threshold?,64% chance of a false positive; Bonferroni α = 0.25%.,Problem_Book_C
+"Prior on alpha: N(0, 2%²). A backtest estimates 5% with standard error 2%. Posterior?","Posterior N(2.5%, 1.41%²): half-way between prior and data.",Problem_Book_C
+"Prior Beta(1, 49) on a PD (mean 2%). Observe 3 defaults in 50 loans. Posterior mean?","Beta(4, 96): mean 4%.",Problem_Book_C
+A regression with 5 predictors on 50 observations has R² = 0.30. Adjusted R²?,Adjusted R² = 0.22; noise alone gives about 0.10.,Problem_Book_C
+"Calm → stress with probability 0.05, stress → calm with 0.2 per month. Long-run shares and mean durations?","π = (80%, 20%); calm lasts 20 months, stress 5.",Problem_Book_C
+"Win probability 0.55 per bet, start with 5 units, stop at 0 or 10. P(reach 10)?",P(reach 10) = 73%.,Problem_Book_C
+A fair ±1 walk starts at 3 and stops at 0 or 10. Expected number of steps?,E τ = 21 steps; P(hit 10) = 30%.,Problem_Book_C
+Generator rates a = 0.2 (1 → 2) and b = 0.6 (2 → 1). Find P₁₁ over half a year.,P₁₁(0.5) = 0.918.,Problem_Book_C
+Two independent default streams arrive at rates 1 and 2 a year. Probability the first event is from stream 1? Time to first event?,"Rate 3, first event in 4 months on average; 1/3 from stream 1.",Problem_Book_C
+Three assets with unit variance and pairwise correlation 0.8. Eigenvalues and variance shares?,"λ = 2.6, 0.2, 0.2; PC1 explains 87%.",Problem_Book_C
+"Eigenvalues of curve changes: 9, 0.8, 0.15, 0.05. Error from keeping 2 components?",Keep 2: 2% unexplained; keep 3: 0.5%.,Problem_Book_C
+"Cov(r, m) = 0.024 and market vol is 16%. Beta? CAPM return with r_f = 3% and premium 5%?","β = 0.94, required return 7.7%.",Problem_Book_C
+"500 assets, 1,000 daily observations. Noise band for correlation eigenvalues?","Noise band [0.09, 2.91].",Problem_Book_C
+"β = (1, 1.5), market vol 20%, idiosyncratic vols (15%, 25%). Correlation?",ρ = 0.61.,Problem_Book_C
+"Three uncorrelated assets with vols 10%, 20%, 30%. Minimum-variance weights and vol?","w ∝ 1/σ²: (73%, 18%, 8%); σ = 8.6%.",Problem_Book_D
+"Vols 10% and 20%, zero correlation. Find weights with equal risk contributions.","Risk parity w ∝ 1/σ: (2/3, 1/3).",Problem_Book_D
+"Excess return 6% (Kelly case 5%), vol 20%. Mean–variance weight with γ = 4, and the Kelly fraction?",MV weight 37.5%; Kelly 1.25× with 3.1% growth.,Problem_Book_D
+Minimise (x − 3)² from x₀ = 0 with step 0.1.,Error shrinks ×0.8 per step; η = 0.5 is exact; η > 1 diverges.,Problem_Book_D
+Solve x² = 2 by Newton from x₀ = 1.,1 → 1.5 → 1.4167 → 1.41422.,Problem_Book_D
+"A 5y 5% bond trades at 104.45. Starting from y = 5% (price 100), take one Newton step.",One duration-based step: 3.97% vs true 4.00%.,Problem_Book_D
+A default model has intercept −3 and coefficient 0.5 on leverage. Predict PD at leverage 4 and interpret the slope.,PD 26.9%; odds ×1.65 per unit of leverage.,Problem_Book_D
+"Predictions 0.9, 0.2, 0.4 for outcomes 1, 0, 1. Compute log loss.",Log loss 0.415 vs 0.693 for p = 0.5.,Problem_Book_D
+"Find the entropy of (½, ¼, ⅛, ⅛) in bits and give an interpretation.",H = 1.75 bits = average optimal code length.,Problem_Book_D
+Count the weights in one transformer block with model width d = 512 and a 4× feed-forward layer.,≈ 12d² = 3.1M weights per block.,Problem_Book_D
+"Reward 1 every step, discount γ = 0.95. Value and effective horizon?",V = 1/(1 − γ) = 20; horizon about 20 steps.,Problem_Book_D
+"S = 100, σ = 20%, Δt = 0.25, r = 0. Price a call struck at 100 on a one-step CRR tree.","C = 5.00, Δ = 0.525 (Black–Scholes gives 3.99 with continuous steps).",Problem_Book_D
+"σ = 20%, S_max = 200, ΔS = 2. Largest stable explicit time step?",Δt ≤ 0.0025: 400 steps per year.,Problem_Book_D
+Central differences for f′ at two step sizes give D(h) = 2.7228 and D(h/2) = 2.7194 (true e = 2.71828). Extrapolate.,Richardson: (4D(h/2) − D(h))/3 = 2.7183.,Problem_Book_D
+Compute f(x) = x³ and f′(x) at x = 2 with a dual number.,"f = 8, f′ = 12 from one dual-number evaluation.",Problem_Book_D
