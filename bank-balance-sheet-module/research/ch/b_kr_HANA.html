@@ -1,0 +1,954 @@
+<section id="hana-financial-group-deep-dive" class="level1">
+<h1>Hana Financial Group — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Hana Financial Group is a Korean financial holding company whose
+largest earnings engine is Hana Bank, alongside securities, credit-card,
+capital-financing and insurance businesses. Its defining Q3 2026 tension
+is that interest income was growing while higher funding costs,
+especially the shift from low-cost deposits into time deposits, reduced
+the bank’s margin. (Hana Financial Q3 2026 results and capital
+presentation: <a
+href="https://www.hanafn.com:8002/download/10080697/crossDownload.do">results
+presentation</a>; Hana Financial Group Q3 2026 earnings call)</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Hana Financial Group</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$532.7bn</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">1.83%; Hana Bank 1.57%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest income (NII) growth</td>
+<td style="text-align: right;">Not stated; nine-month interest income
+grew 10.4% year on year</td>
+<td>Hana Financial Group Q3 2026 earnings call</td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / return on tangible equity (RoTE)</td>
+<td style="text-align: right;">RoE 10.62%; RoTE not stated</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">38.38%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Common equity tier 1 (CET1)</td>
+<td style="text-align: right;">13.45%; management’s stated goal is
+13%</td>
+<td>(company Q3 2026 disclosures); Hana Financial Group Q3 2026 earnings
+call</td>
+</tr>
+<tr>
+<td>CET1 target range</td>
+<td style="text-align: right;">13% goal; management expected the ratio
+to remain similar to Q3, allowing for foreign-exchange and
+risk-weighted-asset changes</td>
+<td>Hana Financial Group Q3 2026 earnings call</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">Not stated</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Loan-to-deposit ratio (LDR)</td>
+<td style="text-align: right;">88.7%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Non-performing-loan (NPL) ratio</td>
+<td style="text-align: right;">0.93%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">KRW29,648.9bn on 22 December 2026</td>
+<td>(22 December 2026 market quote)</td>
+</tr>
+<tr>
+<td>Price to tangible book value (P/TBV)</td>
+<td style="text-align: right;">0.684x, using 11 December valuation
+data</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Price-to-earnings ratio (P/E)</td>
+<td style="text-align: right;">7.347x on 22 December 2026</td>
+<td>(22 December 2026 market quote)</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">4.35% on 22 December 2026</td>
+<td>(22 December 2026 market quote)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can Hana convert its expected
+Q4 loan repricing into a durable margin recovery without paying so much
+for replacement deposits that the improvement disappears?</strong>
+Management expected Q3 to be the low point, but its own Q3 bridge showed
+a 5.2-basis-point benefit from won-loan pricing offset by a
+7.5-basis-point funding-cost drag. (Hana Financial Group Q3 2026
+earnings call)</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1971</td>
+<td>Korea Investment Finance, the predecessor of Hana Bank, was
+established.</td>
+<td>The group’s banking lineage began in a finance company rather than a
+state-owned commercial bank.</td>
+</tr>
+<tr>
+<td>1991</td>
+<td>Korea Investment Finance became Hana Bank.</td>
+<td>The franchise moved into full commercial banking and the
+deposit-taking model that now anchors the group.</td>
+</tr>
+<tr>
+<td>2002</td>
+<td>Hana Bank merged with Seoul Bank.</td>
+<td>The transaction expanded the bank’s domestic footprint and
+scale.</td>
+</tr>
+<tr>
+<td>2005</td>
+<td>Hana Financial Group was established as a financial holding
+company.</td>
+<td>The holding-company structure enabled the addition and coordination
+of businesses beyond banking.</td>
+</tr>
+<tr>
+<td>2012</td>
+<td>Hana Financial acquired Korea Exchange Bank (KEB).</td>
+<td>KEB added a substantial corporate and foreign-exchange banking
+franchise, while making integration a defining strategic task.</td>
+</tr>
+<tr>
+<td>2015</td>
+<td>Hana Bank and KEB were integrated as KEB Hana Bank.</td>
+<td>The merger combined the principal bank franchises under one
+operating bank.</td>
+</tr>
+</tbody>
+</table>
+<p>Hana’s institutional story is a sequence of widening the franchise
+through combinations: the move from Korea Investment Finance into
+banking, the Seoul Bank merger, and the later addition of KEB. That
+lineage helps explain why today’s group is not just a deposit-and-loan
+bank. Its earnings are affected by corporate banking, foreign exchange,
+securities, cards and insurance as well as by Hana Bank’s lending
+spread. The current five-segment reporting structure—Banking,
+Securities, Credit Card, Capital Financing and Others—makes that
+diversified model visible. (Hana Financial Q3 2026 results and capital
+presentation: <a
+href="https://www.hanafn.com:8002/download/10080697/crossDownload.do">results
+presentation</a>)</p>
+<p>The 2012 KEB acquisition remains relevant to how investors read the
+group’s strategy. Corporate banking and foreign-exchange services can
+deepen client relationships and create fee income, but they also make
+the group’s earnings less reducible to a single bank NIM. In Q3 2026,
+Hana’s management attributed a material part of the quarter-on-quarter
+movement in group interest income to variable insurance accounting at
+Hana Life. That is a reminder that group earnings can change for reasons
+that do not track Hana Bank’s customer loan and deposit pricing. (Hana
+Financial Group Q3 2026 earnings call)</p>
+<p>The holding-company structure also makes capital allocation a
+recurring investor question. Hana reported a 13.45% estimated CET1 ratio
+at September 2026 and announced a KRW250bn share buyback and
+cancellation plus a KRW1,165-per-share quarterly dividend. Management
+said year-to-date buybacks, including the latest announcement, totalled
+KRW950bn, while describing its next value-up plan as a question of
+balancing buybacks and cash dividends. The current investor debate is
+therefore not simply whether Hana can generate capital, but how much it
+should distribute while managing balance-sheet growth, foreign-exchange
+effects and credit quality. (Hana Financial Group Q3 2026 earnings
+call)</p>
+<p>The same history supports two different readings of Hana’s franchise.
+The constructive view is that its acquired businesses and broad customer
+base generate fee and investment income alongside lending. Nine-month
+group fee income increased 29.8% year on year, while the group said fee
+income’s share of core earnings rose to 22.3% from 19.6%. The caution is
+that those earnings streams can be cyclical or accounting-sensitive:
+brokerage fees are linked to trading activity, and Hana Life’s
+variable-accounting effects altered the reported interest-income and
+investment-gain presentation. (Hana Financial Group Q3 2026 earnings
+call)</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>Hana takes deposits and lends to households and companies; the
+difference between interest received and funding costs is the core
+banking engine. At Q3 2026, group loans were KRW357.1tn and deposits
+KRW402.5tn, while the reported LDR was 88.7%. The group also earns from
+securities activity, cards, capital finance, insurance and fees. Its
+five reported operating segments are Banking, Securities, Credit Card,
+Capital Financing and Others. (Hana Financial Q3 2026 results and
+capital presentation: <a
+href="https://www.hanafn.com:8002/download/10080697/crossDownload.do">results
+presentation</a>; company Q3 2026 disclosures)</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 30%" />
+<col style="width: 40%" />
+</colgroup>
+<thead>
+<tr>
+<th>Segment</th>
+<th>What it does</th>
+<th style="text-align: right;">FY2025 reported revenue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Banking</td>
+<td>Deposits, loans and related services</td>
+<td style="text-align: right;">KRW9.76tn</td>
+</tr>
+<tr>
+<td>Securities</td>
+<td>Trading, brokerage, underwriting and investment services</td>
+<td style="text-align: right;">KRW867bn</td>
+</tr>
+<tr>
+<td>Credit Card</td>
+<td>Cards, cash advances and card loans</td>
+<td style="text-align: right;">KRW549bn</td>
+</tr>
+<tr>
+<td>Capital Financing</td>
+<td>Equipment leasing and instalment finance</td>
+<td style="text-align: right;">KRW1.07tn</td>
+</tr>
+<tr>
+<td>Others</td>
+<td>Insurance, asset management, trusts, savings-bank and other
+services</td>
+<td style="text-align: right;">KRW2.14tn</td>
+</tr>
+</tbody>
+</table>
+<p>The segment figures are reported revenues, not a clean measure of
+contribution to group profit: the FY2025 table showed KRW12.35tn total
+after unallocated adjustments. In 2024, net interest income was
+KRW8.76tn and net fees and commission income KRW2.47tn, with investment
+gains, foreign-exchange income and insurance also contributing. (Hana
+Financial Q3 2026 results and capital presentation: <a
+href="https://www.hanafn.com:8002/download/10080697/crossDownload.do">results
+presentation</a>)</p>
+<p>Hana’s disclosed balance-sheet composition is loan-heavy. Corporate
+and commercial loans were 40.1% of assets and consumer and other retail
+loans 24.2%; trading assets were 10.8%, cash and central-bank balances
+6.4%, and other assets 18.4%. Customer deposits represented 60.7% of
+liabilities, debt securities 4.5% and shareholders’ equity 6.8%. The
+remaining 28.1% of liabilities are not itemised in that breakdown, so a
+precise split of wholesale funding sources cannot be made from these
+figures. The household loan line is not mortgage-only. (Hana Financial
+Q3 2026 balance-sheet and shareholder-return figures: <a
+href="https://bongstocks.com/en/s/086790">balance-sheet summary</a>)</p>
+<p>This mix has a specific implication for rate exposure. Hana Bank’s
+margin fell 4 basis points quarter on quarter to 1.57%, and group NIM
+fell 5 basis points to 1.83%. Management attributed the bank decline
+chiefly to a lower share of core low-cost deposits and higher
+time-deposit pricing. It also said around 30% of total won loans were
+linked to the certificate of deposit (CD) rate, with a higher CD-linked
+share among large-corporate loans. That creates a plausible route for
+asset yields to catch up, but only if deposit pricing does not rise just
+as quickly. (Hana Financial Group Q3 2026 earnings call)</p>
+<p>The group also has meaningful non-interest engines, though they
+should not be confused with stable recurring spread income. Nine-month
+fee income rose 29.8% year on year to KRW2,142.8bn, including brokerage
+fees of KRW327.7bn, trust fees of KRW341.6bn, credit-card income of
+KRW306.4bn and M&amp;A and advisory fees of KRW153.5bn. Q3 fee income
+declined 20% quarter on quarter to KRW655.4bn as asset-management fees,
+including brokerage, fell with lower stock-market activity versus Q2.
+That sequence shows both the diversification benefit and the
+market-activity sensitivity. (Hana Financial Group Q3 2026 earnings
+call)</p>
+<p><strong>Hana’s Q3 earnings bridge, using reported
+figures</strong></p>
+<ol type="1">
+<li><strong>Start with reported revenue.</strong> The Q3 earnings-call
+metrics list revenue of KRW3.227tn. Group interest income was
+KRW7,483.2bn for the first nine months, up 10.4% year on year, but that
+is cumulative interest income—not quarterly net interest income. The
+call does not provide a Q3 NII figure that can be reconciled directly to
+the revenue figure. (Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>Subtract operating expenses.</strong> Q3 group general and
+administrative (G&amp;A) expense was KRW1,214.4bn. Nine-month G&amp;A
+was KRW3,703.4bn, up 8.5% year on year; the nine-month cost-to-income
+ratio was 38.4%. (Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>Subtract credit provisions.</strong> Q3 provisioning expense
+was KRW356.2bn, down 17.4% quarter on quarter. Nine-month provisioning
+expense was KRW1,019.2bn, up 10.4% year on year, with management
+attributing the increase mainly to a one-off corporate rehabilitation
+provision recorded in Q2. (Hana Financial Group Q3 2026 earnings
+call)</li>
+<li><strong>Compare with net profit.</strong> Q3 net profit was
+KRW1,221.4bn. Using the reported revenue, G&amp;A, provisions and net
+profit, the arithmetic remainder is KRW435.0bn: KRW3,227.0bn −
+KRW1,214.4bn − KRW356.2bn − KRW1,221.4bn = KRW435.0bn. This remainder
+captures all other charges and income items in that simplified bridge;
+it is not a separately reported line. (Hana Financial Group Q3 2026
+earnings call)</li>
+<li><strong>Connect earnings to shareholder returns.</strong> Nine-month
+net profit was KRW3,624.3bn, up 5.6% year on year, and nine-month RoE
+was 10.62%. The group’s profit growth therefore coexisted with margin
+pressure: interest income growth, fee expansion and other group earnings
+supported returns, while Hana Bank NIM contracted. (company Q3 2026
+disclosures; Hana Financial Group Q3 2026 earnings call)</li>
+</ol>
+<p><strong>Model Korea Bank.</strong> This is an illustrative bank built
+from the South Korean listed-group medians, rounded sensibly.</p>
+<ol type="1">
+<li><strong>Set the median operating ratios.</strong> Use NIM of 1.83%,
+RoE of 11.3%, cost-to-income of 37.99%, CET1 of 13.62% and LDR of
+102.53%. These are the country medians reported for the four listed
+groups. (company Q3 2026 disclosures)</li>
+<li><strong>Show the income-cost relationship.</strong> For every KRW100
+of income, a 37.99% cost-to-income ratio corresponds to KRW37.99 of
+operating costs before provisions, tax and other items, leaving KRW62.01
+before those charges. This is a ratio illustration, not a statement of
+the median bank’s actual currency earnings. (company Q3 2026
+disclosures)</li>
+<li><strong>Relate margin to assets.</strong> A 1.83% NIM means KRW1.83
+of annualised net interest income per KRW100 of average interest-earning
+assets, using the conventional margin interpretation. It is not a claim
+that the group’s reported interest income equals NII. (company Q3 2026
+disclosures)</li>
+<li><strong>Compare Hana with the model.</strong> Hana’s RoE of 10.62%
+is 0.68 percentage points below the 11.3% median; its 38.38%
+cost-to-income ratio is 0.39 points higher, and its 1.83% group NIM is
+at the median. Hana’s lower LDR of 88.7% contrasts with the 102.53%
+median, while its 13.45% CET1 is 0.17 points below the 13.62% median.
+The pattern points to efficiency and returns—not a below-median group
+margin—as the clearest gaps against the domestic middle. (company Q3
+2026 disclosures)</li>
+</ol>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>Q3 showed that higher policy rates had not yet translated into a
+wider bank spread. The Bank of Korea rate rose from 2.50% to 3.25% on 26
+November 2026, but Hana Bank’s Q3 NIM fell 4 basis points quarter on
+quarter to 1.57%; group NIM fell 5 basis points to 1.83%. Management
+said won-loan pricing contributed a positive 5.2 basis points, but
+higher time-deposit pricing was a 7.5-basis-point negative factor. The
+more important operating detail was the mix shift: low-cost
+institutional and retail deposits declined, while household outflows
+were partly replaced by corporate deposits and more expensive time
+deposits. (Hana Financial Group Q3 2026 earnings call; national
+statistics / central bank, December 2026)</p>
+<p>Management’s Q4 view was more constructive, but it was not a promise
+of an immediate large rebound. The bank CFO said Q3 was likely the low
+point and expected improvement from Q4, pointing to CD-linked lending
+and improved lending yields. He also said Hana had pre-funded about
+KRW11.3tn in Q3, six to twelve months ahead of maturities, to reduce
+excess funding pressure. The call identified seasonal year-end funding
+effects and a further NIM drag from statutory or legal expenses excluded
+from loan pricing: the CFO estimated a combined Q3-and-Q4 impact of
+about 1.5 to 2 basis points. (Hana Financial Group Q3 2026 earnings
+call)</p>
+<p>Profit growth was real but its composition matters. Q3 net profit was
+KRW1,221.4bn, up 2.4% quarter on quarter; nine-month profit was
+KRW3,624.3bn, up 5.6% year on year. Nine-month interest income increased
+10.4%, but management explicitly described this as interest income, not
+NII. The group said Hana Bank’s nine-month interest income rose 14.1%,
+supported by asset growth focused on profitability. A
+variable-accounting effect at Hana Life was also the main reason group
+interest income rose 16.2% quarter on quarter in Q3, so that quarter’s
+group growth should not be read as a pure banking-margin signal.
+(company Q3 2026 disclosures; Hana Financial Group Q3 2026 earnings
+call)</p>
+<p>Fee income made the diversification story tangible. Nine-month group
+fee income increased 29.8% year on year, but Q3 fees fell 20% from Q2 to
+KRW655.4bn as activity-linked asset-management and brokerage fees eased.
+The call reported nine-month brokerage fee growth of 142.2%, trust-fee
+growth of 37.1%, and M&amp;A and advisory fee growth of 55.6%. Those
+figures broaden the earnings base, but Q3’s sequential decline shows why
+annual growth rates should not be extrapolated mechanically. (Hana
+Financial Group Q3 2026 earnings call)</p>
+<p>Capital increased, but the drivers were mixed. Estimated CET1 rose 18
+basis points quarter on quarter to 13.45%. Management attributed 40
+basis points of positive capital effect to Q3 net income and 40 basis
+points to foreign-exchange movement, alongside 15 basis points from
+operational-risk regulatory recognition; dividends and buybacks reduced
+capital by 20 basis points, and other comprehensive income reduced it by
+48 basis points. Management described a 13% CET1 goal and expected the
+ratio to remain similar to Q3, subject to foreign-exchange changes and
+efficient RWA growth. (Hana Financial Group Q3 2026 earnings call)</p>
+<p>Credit quality was stable on the NPL ratio but less comfortable on
+delinquencies. The group NPL ratio was 0.93%, unchanged from the prior
+quarter, while delinquency increased 11 basis points to 0.70%.
+Management said a newly delinquent large corporate exposure accounted
+for the increase; excluding it, delinquency was 0.63%, up 4 basis points
+quarter on quarter. NPL coverage was 90.2%, and the group expected
+further NPL sales in Q4 to lift coverage above 100%. The group’s
+year-to-date cost of risk was 30 basis points, and management said it
+could rise modestly while remaining within its prior 35-basis-point
+outlook. (Hana Financial Group Q3 2026 earnings call)</p>
+<p>The sharpest analyst pressure points were the source of the expected
+Q4 NIM rebound, the effect of the large time-deposit maturity schedule,
+capital and shareholder returns, and whether Hana Securities’
+commercial-paper activity could create negative margins. Hana
+Securities’ CFO said the average asset-side margin remained above 100
+basis points and that the firm was not concerned about a negative margin
+at that point. On capital, management said its 2027 distribution mix was
+still under consideration, including investor preferences for more
+buybacks or a different dividend formula. The surprise was not a single
+headline result; it was how much the discussion turned on deposit
+composition and capital drivers rather than the policy-rate move itself.
+(Hana Financial Group Q3 2026 earnings call)</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up or down 100 basis points.</strong> Hana has not
+disclosed a group-wide 100-basis-point rate sensitivity in the cited Q3
+materials. The observed Q3 evidence is more useful than a fabricated
+parallel-shock estimate: funding costs outweighed loan repricing, with a
+7.5-basis-point negative funding effect against a 5.2-basis-point
+positive won-loan pricing effect. A 100-basis-point rise could therefore
+not be translated into a reliable NIM, earnings or capital number from
+those quarterly observations alone. A fall would also have mixed timing:
+deposit costs may reset as term deposits mature, while variable-rate
+loans may reprice down. The sign and size depend on the repricing
+schedule, deposit beta and hedge positions that were not quantified in
+the call. (Hana Financial Group Q3 2026 earnings call)</p>
+<p>The disclosed details point to the transmission channels to monitor.
+About 30% of won loans were CD-linked, and management said
+large-corporate loans had a higher CD-linked share. In funding, Hana
+pre-funded about KRW11.3tn of maturities in Q3, while low-cost balances
+had declined and time-deposit pricing had risen. A 100-basis-point
+scenario should therefore be modelled against loan reset dates and
+deposit maturities—not applied as a single multiplier to the 1.83% group
+NIM. (Hana Financial Group Q3 2026 earnings call)</p>
+<p><strong>Cost of risk rises by 25 basis points.</strong> The group’s
+Q3 loans were KRW357.1tn. Applying a 25-basis-point annual increase to
+that balance gives the following mechanical sensitivity:</p>
+<ol type="1">
+<li>Convert 25 basis points to a decimal: 25bp = 0.0025.</li>
+<li>Multiply by the reported loan balance: KRW357.1tn × 0.0025 =
+KRW0.893tn, or about KRW893bn of additional annual credit cost if the
+entire balance were exposed for a full year.</li>
+<li>Compare with nine-month earnings: KRW893bn is about 18.5% of
+nine-month net profit annualised to KRW4.833tn (KRW3.6243tn × 4/3). This
+is a pre-tax credit-cost illustration; it does not account for tax,
+recoveries, balance growth or portfolio mix. (company Q3 2026
+disclosures)</li>
+</ol>
+<p>A return-on-equity impact requires an equity denominator, and the
+disclosed CET1 percentage alone is not that denominator: CET1 is
+measured against risk-weighted assets, not total equity. Hana’s absolute
+CET1 capital and the RWA amount are not stated in the cited figures, so
+a precise cost-of-risk shock as a percentage of equity cannot be
+calculated without inventing a balance. The key judgment is that
+KRW893bn would be material against the group’s annualised nine-month
+profit base, particularly if margins were still under pressure. (company
+Q3 2026 disclosures)</p>
+<p><strong>Capital headroom and distributions.</strong> Hana’s 13.45%
+estimated CET1 ratio was 45 basis points above management’s stated 13%
+goal. That is a comparison with management’s goal, not regulatory
+headroom: the applicable CET1 requirement and any buffers are not stated
+in the cited Q3 material. Management said the ratio should remain near
+Q3, but also described how foreign exchange, RWA and OCI movements can
+alter it. In Q3, a 3.5% fall in RWA contributed about 46 basis points to
+the reported ratio in the bank fact set; management separately described
+foreign exchange and operational-risk effects as important capital
+drivers. (company Q3 2026 disclosures; Hana Financial Group Q3 2026
+earnings call)</p>
+<p>The announced KRW250bn buyback can be compared with the 22 December
+market capitalisation:</p>
+<ol type="1">
+<li>Market capitalisation: KRW29,648.9bn.</li>
+<li>Buyback proportion: KRW250bn ÷ KRW29,648.9bn = 0.84%.</li>
+<li>Year-to-date buybacks of KRW950bn represent about 3.2% of that same
+market capitalisation: KRW950bn ÷ KRW29,648.9bn = 3.20%.</li>
+</ol>
+<p>These are scale comparisons, not forecasts of completed purchases or
+future distributions. The group said the KRW950bn included the latest
+approved amount and that annual cash dividends were expected to increase
+by more than 10% year on year after the year-end payout. (Hana Financial
+Group Q3 2026 earnings call; 22 December 2026 market quote)</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<p><strong>1. Is Q3 really the margin trough?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Hana Bank has around 30% of won loans
+linked to CD rates, management expects lending yields to improve, and it
+pre-funded KRW11.3tn of maturities. Those details provide a mechanism
+for Q4 repricing to support NIM. (Hana Financial Group Q3 2026 earnings
+call)</li>
+<li><strong>Bear case:</strong> Q3 funding pricing was a 7.5-basis-point
+drag against a 5.2-basis-point loan-pricing benefit. Low-cost deposits
+fell, time deposits became more prominent, and statutory or legal
+expenses were expected to subtract a further 1.5–2 basis points across
+Q3 and Q4. (Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>Evidence:</strong> Hana Bank NIM was 1.57%, down 4 basis
+points; group NIM was 1.83%, down 5 basis points. Management expected Q4
+improvement but did not give a quantified NIM target. (company Q3 2026
+disclosures; Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>What would settle it:</strong> The next quarterly
+disclosures should show bank NIM alongside new-loan yields, deposit
+cost, core-deposit balances and time-deposit repricing. A higher NIM
+without a recovery in low-cost deposits would mean asset repricing did
+most of the work; a rebound driven mainly by lower deposit costs would
+demonstrate that the Q3 mix shift was temporary.</li>
+</ul>
+<p><strong>2. Can deposit mix improve without surrendering the franchise
+economics?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Hana’s LDR was 88.7%, below the domestic
+median of 102.53%, and management described corporate money partly
+replacing household outflows. Its pre-funding of maturities also reduces
+the need to compete for every deposit at the point of maturity. (company
+Q3 2026 disclosures; Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>Bear case:</strong> The replacement was not free. Low-cost
+institutional and retail deposits declined; more corporate funds moved
+into time deposits as benchmark rates rose. The bank’s margin data show
+that liquidity availability and funding economics are different
+questions. (Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>Evidence:</strong> Group deposits were KRW402.5tn against
+KRW357.1tn of loans, and customer deposits represented 60.7% of
+liabilities in the disclosed composition. The LDR suggests no immediate
+reliance on loan growth beyond deposits, but it says nothing by itself
+about the price or concentration of deposits. (company Q3 2026
+disclosures; Hana Financial Q3 2026 balance-sheet and shareholder-return
+figures: <a target="_blank" rel="noopener" href="https://bongstocks.com/en/s/086790">balance-sheet
+summary</a>)</li>
+<li><strong>What would settle it:</strong> Watch the share and cost of
+core deposits, time-deposit maturities, corporate-deposit concentration
+and the gap between deposit pricing and loan repricing. The critical
+number is not total deposits alone; it is whether the bank can hold
+balances without repeating the Q3 substitution into more expensive
+funding.</li>
+</ul>
+<p><strong>3. How much of the earnings growth is recurring banking
+performance?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Nine-month group interest income grew
+10.4% year on year, Hana Bank interest income grew 14.1%, and group fees
+rose 29.8%. Credit-card, trust, brokerage and advisory fees add earnings
+sources beyond bank NIM. (Hana Financial Group Q3 2026 earnings
+call)</li>
+<li><strong>Bear case:</strong> The group’s Q3 interest-income increase
+included a variable insurance accounting effect at Hana Life, and Q3
+fees declined 20% quarter on quarter as asset-management fees tracked
+lower trading activity. A repeat of the nine-month growth rate cannot be
+assumed from those different drivers. (Hana Financial Group Q3 2026
+earnings call)</li>
+<li><strong>Evidence:</strong> Nine-month RoE was 10.62%, below the
+country median of 11.3%; group NIM was at the median, while
+cost-to-income was 38.38% versus the 37.99% median. The gap in returns
+therefore needs attention to costs and earnings mix, not just the
+headline margin. (company Q3 2026 disclosures)</li>
+<li><strong>What would settle it:</strong> Separate recurring bank NII
+from total interest income, insurance-accounting movements, securities
+gains and market-linked fees. The best proof of sustainable improvement
+would be rising RoE with stable core bank NIM and no dependence on
+unusual insurance or trading contributions.</li>
+</ul>
+<p><strong>4. Is capital distribution outrunning capital
+quality?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> CET1 was 13.45%, 45 basis points above
+management’s 13% goal, and net income generated capital in Q3. The group
+says it intends to pursue shareholder returns while growing RoE and the
+scale of earnings available for distribution. (company Q3 2026
+disclosures; Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>Bear case:</strong> The ratio’s movement reflected more than
+earnings: management cited foreign exchange, operational-risk
+recognition, OCI and distributions. Q3 dividend payments and buybacks
+reduced capital by 20 basis points, while the group’s RWA movement also
+lifted the ratio. (Hana Financial Group Q3 2026 earnings call)</li>
+<li><strong>Evidence:</strong> The company announced KRW250bn of
+buybacks and cancellations and KRW1,165 per share of quarterly dividend;
+year-to-date buybacks reached KRW950bn. Management has not set a
+numerical 2027 distribution formula in the call excerpt. (Hana Financial
+Group Q3 2026 earnings call)</li>
+<li><strong>What would settle it:</strong> Follow CET1 with RWA,
+foreign-exchange effects, OCI and earnings-generated capital shown
+separately, then compare that with dividends and repurchases. A stable
+ratio supported by earnings is stronger evidence of distribution
+capacity than a stable ratio supported mainly by falling RWA.</li>
+</ul>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Group</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KB Financial</td>
+<td style="text-align: right;">1.92%</td>
+<td style="text-align: right;">13.89%</td>
+<td style="text-align: right;">13.80%</td>
+<td style="text-align: right;">36.40%</td>
+<td style="text-align: right;">102.96%</td>
+<td style="text-align: right;">0.843x</td>
+<td style="text-align: right;">8.15x</td>
+</tr>
+<tr>
+<td>Shinhan Financial</td>
+<td style="text-align: right;">1.91%</td>
+<td style="text-align: right;">11.90%</td>
+<td style="text-align: right;">13.62%</td>
+<td style="text-align: right;">37.60%</td>
+<td style="text-align: right;">102.10%</td>
+<td style="text-align: right;">0.737x</td>
+<td style="text-align: right;">7.35x</td>
+</tr>
+<tr>
+<td>Hana Financial</td>
+<td style="text-align: right;">1.83%</td>
+<td style="text-align: right;">10.62%</td>
+<td style="text-align: right;">13.45%</td>
+<td style="text-align: right;">38.38%</td>
+<td style="text-align: right;">88.70%</td>
+<td style="text-align: right;">0.684x</td>
+<td style="text-align: right;">7.55x</td>
+</tr>
+<tr>
+<td>Woori Financial</td>
+<td style="text-align: right;">1.434%</td>
+<td style="text-align: right;">9.90%</td>
+<td style="text-align: right;">13.80%</td>
+<td style="text-align: right;">42.30%</td>
+<td style="text-align: right;">118.55%</td>
+<td style="text-align: right;">0.591x</td>
+<td style="text-align: right;">7.51x</td>
+</tr>
+</tbody>
+</table>
+<p>Peer operating ratios are Q3 2026 group measures; valuations are
+based on the stated market-data dates in the comparison. (company Q3
+2026 disclosures)</p>
+<p>Hana’s margin was below KB and Shinhan by 9 and 8 basis points,
+respectively, and well above Woori’s 1.434%. But its 10.62% RoE was
+below all three listed peers, including Woori’s 9.9% only narrowly
+above? No: Hana’s RoE is 0.72 percentage points above Woori, while below
+KB and Shinhan. That puts Hana in the middle on returns, not at the
+bottom. Its 38.38% cost-to-income ratio was worse than KB’s 36.4% and
+Shinhan’s 37.6%, but better than Woori’s 42.3%. (company Q3 2026
+disclosures)</p>
+<p>The funding comparison is distinctive. Hana’s 88.7% LDR was the
+lowest of the four and far below the 102.53% domestic median; Woori’s
+118.55% was the highest. A lower LDR is not proof of superior liquidity
+or funding economics, but in Hana’s case it sits alongside Q3 evidence
+of costly deposit substitution. Its challenge is therefore less about
+whether deposits cover loans on this ratio and more about the price and
+composition of those deposits. (company Q3 2026 disclosures)</p>
+<p>Hana’s P/TBV of 0.684x was close to Shinhan’s 0.737x and below KB’s
+0.843x; its P/E of 7.55x was close to Shinhan and Woori. The valuation
+comparison fits the returns picture: Hana had an at-median NIM, a
+below-median RoE and cost efficiency, and CET1 modestly below the 13.62%
+domestic median. The market discount is not explained by one weak ratio;
+investors are being asked to credit a future margin recovery and better
+returns despite the group’s earnings-composition and capital-allocation
+questions. (company Q3 2026 disclosures)</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>Hana traded at 0.684x P/TBV in the 11 December valuation snapshot,
+against 10.62% RoE. The country median was 0.71x P/TBV and 11.3% RoE.
+The 22 December quote showed a KRW111,000 share price, KRW29,648.9bn
+market capitalisation and P/E of 7.347x. The price was below the 11
+December snapshot’s KRW114,000, but the later quote does not include an
+updated tangible-book-value multiple, so the two valuation dates should
+not be silently combined. (company Q3 2026 disclosures; 22 December 2026
+market quote)</p>
+<p><strong>Step 1: Compare the global regression.</strong> The global
+regression is P/TBV = 0.47 + 0.076 × RoE. Substituting Hana’s 10.62% RoE
+gives 0.47 + (0.076 × 10.62) = 1.277x, or about 1.28x. Hana’s observed
+0.684x is about 0.59x below that fitted value. The regression has R² of
+0.24 and is a broad cross-bank reference, not a company-specific
+fair-value formula. (company Q3 2026 disclosures)</p>
+<p><strong>Step 2: Apply the Gordon relationship.</strong> The
+relationship is P/TBV ≈ (RoTE − g)/(CoE − g), where CoE is cost of
+equity and g is long-run growth. RoTE is not reported for Hana, so this
+calculation uses reported RoE of 10.62% as a proxy and uses the
+requested 2–3% growth assumptions.</p>
+<ul>
+<li>At 2% growth: CoE = 2% + (10.62% − 2%) ÷ 0.684 = about 14.6%.</li>
+<li>At 3% growth: CoE = 3% + (10.62% − 3%) ÷ 0.684 = about 14.1%.</li>
+</ul>
+<p>The country’s implied cost of equity median is 14.6%. Hana’s market
+multiple therefore implies a cost of equity around that median under 2%
+growth, and somewhat lower under 3% growth, using RoE as the return
+proxy. (company Q3 2026 disclosures)</p>
+<p><strong>Step 3: Estimate the return embedded in the
+multiple.</strong> Rearranging the same relationship gives RoE ≈ g +
+P/TBV × (CoE − g). Using the country median implied CoE of 14.6%:</p>
+<ul>
+<li>At 2% growth: 2% + 0.684 × (14.6% − 2%) = about 10.6% RoE.</li>
+<li>At 3% growth: 3% + 0.684 × (14.6% − 3%) = about 11.0% RoE.</li>
+</ul>
+<p>That is close to Hana’s reported 10.62% RoE. The market multiple
+therefore does not require an immediate collapse in returns; it is
+consistent with the market requiring Hana to sustain roughly current
+returns rather than assume a rapid convergence to KB’s 13.89% or
+Shinhan’s 11.9%. (company Q3 2026 disclosures)</p>
+<p>A re-rating would require evidence that Hana Bank’s NIM can recover
+from 1.57% without another costly shift into term deposits, and that
+group RoE can rise above 10.62% through recurring earnings rather than
+accounting effects or market-sensitive fees. A de-rating would be more
+likely if deposit costs continue to outpace loan yields, credit costs
+rise from the reported 30-basis-point year-to-date level, or capital
+distributions are sustained while CET1 becomes increasingly dependent on
+RWA reductions and foreign-exchange movements. (company Q3 2026
+disclosures; Hana Financial Group Q3 2026 earnings call)</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<p>The main 2027–2030 question is whether Hana can turn its broad
+franchise into higher and more predictable returns. The group starts
+with a 1.83% NIM, 10.62% RoE, 38.38% cost-to-income ratio and 13.45%
+CET1. Its Q3 results show useful fee growth and a lower LDR than peers,
+but also deposit-cost pressure, an NPL ratio of 0.93% and a capital
+ratio affected by movements beyond earnings. (company Q3 2026
+disclosures)</p>
+<p><strong>Scenario 1: Margin recovery earns through.</strong> In this
+path, CD-linked loan repricing and improved lending yields lift Hana
+Bank NIM after the Q3 1.57% trough, while low-cost deposits stabilise
+and pre-funding reduces the need to replace maturities at peak prices.
+Group fee income remains supported by cards, trusts, advisory and asset
+management, but does not need another exceptional growth year to support
+earnings. The confirming evidence would be sequential NIM recovery
+alongside a stable or improving core-deposit mix, rather than a higher
+margin achieved only by shrinking assets or changing accounting
+presentation. Management’s Q4 statement that Q3 was likely the low point
+is the initial test, not the conclusion. (Hana Financial Group Q3 2026
+earnings call)</p>
+<p><strong>Scenario 2: Funding pressure persists and credit catches
+up.</strong> In this path, term deposits continue to replace low-cost
+balances, leaving Hana’s NIM constrained even as CD-linked loans
+reprice. Credit costs rise from the nine-month 30-basis-point level, or
+the large-corporate delinquency becomes a broader sign of weaker
+borrowers. The bank’s Q3 NPL ratio was 0.93% and delinquency 0.70%;
+management expected credit cost to rise slightly and planned further NPL
+sales. The confirming evidence would be increasing early arrears and
+provisions while NIM stays below the Q3 group level of 1.83%. (company
+Q3 2026 disclosures; Hana Financial Group Q3 2026 earnings call)</p>
+<p><strong>Scenario 3: Capital return and franchise investment are
+balanced.</strong> Management has already announced KRW950bn of
+year-to-date buybacks and a Q3 dividend of KRW1,165 per share, while
+saying its value-up framework aims to raise RoE and the earnings base
+available for shareholder return. A disciplined version of this scenario
+would keep distributions responsive to earnings-generated capital and
+updated RWA, while investing in client channels and fee businesses that
+reinforce Banking, Securities, Cards and Insurance. The key evidence
+would be CET1 stability supported by earnings and returns that improve
+without further reliance on shrinking RWA. (Hana Financial Group Q3 2026
+earnings call)</p>
+<p>Hana’s strategic options are more specific than a generic call to
+diversify. First, it can use its existing securities, card and advisory
+businesses to deepen fee relationships with bank clients; nine-month
+M&amp;A and advisory fees grew 55.6%, while card income grew 7.3%.
+Second, it can continue capital returns, but make the buyback-dividend
+mix responsive to CET1 and RWA rather than treating the latest ratio as
+a fixed distribution budget. Third, it can improve deposit economics
+through customer and corporate balance management, with the Q3
+substitution into time deposits as the immediate test case. (Hana
+Financial Group Q3 2026 earnings call)</p>
+<p>Technology and new products should be judged by those same measurable
+outcomes. Digital investment is strategically useful only if it improves
+the retention or servicing cost of the deposits that Hana lost or
+repriced in Q3, or adds fee income without raising operating costs
+faster than income. The group’s nine-month cost-to-income ratio improved
+0.4 percentage points year on year to 38.4%, despite higher education
+tax and G&amp;A growth. That leaves a concrete test for technology
+spending: whether it protects that efficiency trend while supporting
+core-deposit retention and fee conversion. (Hana Financial Group Q3 2026
+earnings call)</p>
+<p>M&amp;A is a possible strategic tool, but there is no announced Hana
+transaction in the Q3 material. Its historical combinations show it has
+used acquisitions to change scale and business mix; any future
+transaction would need to be judged against the current below-median
+RoE, CET1 target and management’s stated focus on RoE and RWA. Insurance
+also deserves attention: Hodgey’s November 2026 post argues that Korea’s
+approaching insurer capital-floor changes may expose solvency pressures
+at some insurers, including within the broader Hana group. That is a
+reason to track subsidiary capital disclosures, not evidence that Hana
+Financial Group itself has a stated capital shortfall. (<a
+href="https://hodgey1.substack.com/p/koreas-k-ics-capital-floor-air-deals">Hodgey,
+“Korea’s K-ICS new capital floor is weeks away. Where are the AIR
+deals?”</a>)</p>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th>Why it matters for Hana</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hana Bank NIM</td>
+<td>Q3 was 1.57%, down 4bp; management expects improvement from Q4.</td>
+</tr>
+<tr>
+<td>Group NIM</td>
+<td>Q3 was 1.83%, down 5bp; tests whether bank recovery is offset by
+card or group funding costs.</td>
+</tr>
+<tr>
+<td>Core-deposit mix and deposit cost</td>
+<td>Low-cost balances declined and time deposits replaced part of
+them.</td>
+</tr>
+<tr>
+<td>Won-loan repricing</td>
+<td>About 30% of won loans were CD-linked, offering a route to higher
+yields.</td>
+</tr>
+<tr>
+<td>Cost of risk</td>
+<td>Nine-month ratio was 30bp; management allowed for a modest
+increase.</td>
+</tr>
+<tr>
+<td>Delinquency and NPL coverage</td>
+<td>NPL was 0.93%, delinquency 0.70%, and coverage 90.2% at Q3.</td>
+</tr>
+<tr>
+<td>CET1 and its drivers</td>
+<td>13.45% was supported by earnings but also affected by FX, RWA, OCI
+and distributions.</td>
+</tr>
+<tr>
+<td>Fee income and mix</td>
+<td>Nine-month fees grew 29.8%, while Q3 fees fell 20% quarter on
+quarter.</td>
+</tr>
+</tbody>
+</table>
+<p>(company Q3 2026 disclosures; Hana Financial Group Q3 2026 earnings
+call)</p>
+<p>Read Hana’s next results in sequence. First, check whether Hana Bank
+NIM rises from 1.57% and whether the improvement is visible in the
+funding-cost line as well as loan yields. Second, compare core deposits
+with time deposits: a higher total balance bought through repricing
+would not resolve the Q3 issue. Third, reconcile group interest income
+with NII and identify insurance-accounting effects, because nine-month
+interest-income growth of 10.4% is not NII growth. Fourth, read credit
+costs with delinquency and NPL coverage, not just the 0.93% headline NPL
+ratio. Finally, separate earnings-generated CET1 from FX, OCI and RWA
+movements before judging whether further buybacks are consistent with
+the 13% goal. (Hana Financial Group Q3 2026 earnings call; company Q3
+2026 disclosures)</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>Hana’s central 2026 issue is funding economics: Hana Bank NIM fell
+to 1.57% as higher time-deposit costs outweighed improved loan pricing.
+(Hana Financial Group Q3 2026 earnings call)</li>
+<li>Nine-month interest income grew 10.4% year on year, but that figure
+is not NII growth; Q3 group interest income also included a Hana Life
+variable-accounting effect. (Hana Financial Group Q3 2026 earnings
+call)</li>
+<li>Hana’s 10.62% RoE was below the 11.3% domestic median, while its
+1.83% NIM matched that median and its 38.38% cost-to-income ratio was
+slightly higher. (company Q3 2026 disclosures)</li>
+<li>An 88.7% LDR gives Hana a different funding profile from peers with
+ratios above 100%, but Q3 showed that sufficient deposits do not
+guarantee low funding costs. (company Q3 2026 disclosures; Hana
+Financial Group Q3 2026 earnings call)</li>
+<li>Estimated CET1 was 13.45%, 45bp above management’s 13% goal; the
+ratio was affected by earnings, FX, RWA, OCI and shareholder returns.
+(company Q3 2026 disclosures; Hana Financial Group Q3 2026 earnings
+call)</li>
+<li>Hana’s 0.684x P/TBV is close to the domestic valuation range, but
+the market’s central demand is evidence that current returns can improve
+and persist. (company Q3 2026 disclosures)</li>
+</ul>
+<p><strong>Questions and answers</strong></p>
+<ol type="1">
+<li><strong>Numerical:</strong> How much additional annual credit cost
+results from a 25bp increase applied to KRW357.1tn of loans?
+<strong>Answer:</strong> KRW357.1tn × 0.0025 = KRW0.893tn, or about
+KRW893bn before tax and other effects. (company Q3 2026
+disclosures)</li>
+<li><strong>Numerical:</strong> What share of the 22 December market
+capitalisation is the announced KRW250bn buyback?
+<strong>Answer:</strong> KRW250bn ÷ KRW29,648.9bn = about 0.84%. (Hana
+Financial Group Q3 2026 earnings call; 22 December 2026 market
+quote)</li>
+<li><strong>Why is the 10.4% nine-month interest-income increase not
+proof that NII grew by 10.4%?</strong> <strong>Answer:</strong> Interest
+income is the interest received before funding costs; NII is interest
+income less interest expense. Hana’s reported figure is interest income,
+and the call does not state a matching NII growth rate. (Hana Financial
+Group Q3 2026 earnings call)</li>
+<li><strong>What result would most clearly validate management’s Q4
+margin view?</strong> <strong>Answer:</strong> Hana Bank NIM rising from
+1.57% alongside evidence that deposit costs and core-deposit mix are
+improving, rather than a margin increase that relies only on loan
+repricing while expensive deposits persist. (company Q3 2026
+disclosures; Hana Financial Group Q3 2026 earnings call)</li>
+</ol>
+</section>
+</section>

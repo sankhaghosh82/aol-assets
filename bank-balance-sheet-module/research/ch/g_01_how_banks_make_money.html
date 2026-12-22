@@ -1,0 +1,573 @@
+<section id="chapter-1.-how-a-bank-makes-money-the-model-bank"
+class="level1">
+<h1>Chapter 1. How a bank makes money: the model bank</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>A bank is a business that borrows short and cheaply from the public,
+lends long and at higher rates to households and companies, and holds a
+thin layer of its owners’ money as a shock absorber. Almost everything
+else in this primer — margins, deposit betas, capital, liquidity, stress
+tests, valuation — is a way of asking one of three questions about that
+business: how wide is the gap between what it earns and what it pays,
+how many of its loans will go bad, and how thin can the shock absorber
+safely be.</p>
+<p>Everyday analogy: think of a bank as a landlord of money. Depositors
+“rent” their cash to the bank for a low price (the deposit rate); the
+bank “sublets” that cash to borrowers for a higher price (the loan
+rate). The rent gap pays for the building (costs), insurance against bad
+tenants (provisions) and, finally, a return to the owner (profit). The
+owner’s own money in the building (equity) is small — typically 5–8% of
+the total — so a few bad tenants can wipe the owner out. That leverage
+is why banks are both lucrative and fragile.</p>
+</section>
+<section id="the-balance-sheet-what-a-bank-owns-and-owes"
+class="level2">
+<h2>1.1 The balance sheet: what a bank owns and owes</h2>
+<p>Every term is defined as it appears.</p>
+<ul>
+<li><strong>Assets</strong> are what the bank owns or is owed: loans to
+customers, bonds (called “securities”), cash held at the central bank
+(“reserves”).</li>
+<li><strong>Liabilities</strong> are what the bank owes: customer
+deposits, bonds the bank has issued (“wholesale funding”), money
+borrowed from other banks or the central bank.</li>
+<li><strong>Equity</strong> is assets minus liabilities: the owners’
+stake. Regulators call the highest-quality slice of it <strong>Common
+Equity Tier 1 (CET1)</strong>.</li>
+</ul>
+<section
+id="worked-example-1.1-model-bank-plc-used-throughout-the-primer"
+class="level3">
+<h3>Worked example 1.1 — Model Bank plc (used throughout the
+primer)</h3>
+<p>We build one simple bank and reuse it in every chapter so that the
+numbers connect.</p>
+<table>
+<thead>
+<tr>
+<th>Assets</th>
+<th>£bn</th>
+<th>Liabilities and equity</th>
+<th>£bn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mortgages</td>
+<td>50</td>
+<td>Current accounts (pay ~0%)</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Business loans</td>
+<td>25</td>
+<td>Savings accounts (instant access)</td>
+<td>25</td>
+</tr>
+<tr>
+<td>Consumer loans and cards</td>
+<td>5</td>
+<td>Fixed-term deposits</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Bonds (government)</td>
+<td>12</td>
+<td>Bonds issued by the bank</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Cash at central bank</td>
+<td>8</td>
+<td>Other liabilities</td>
+<td>8</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Equity (shareholders)</td>
+<td>7</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>100</strong></td>
+<td><strong>Total</strong></td>
+<td><strong>100</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. Loans are 50 + 25 + 5 = £80bn. Deposits are 30 + 25 + 15 =
+£70bn. The <strong>loan-to-deposit ratio (LDR)</strong> is 80 ÷ 70 =
+114%. A ratio above 100% means the bank must borrow some money in
+wholesale markets to fund its loans. UK and euro-area retail banks
+usually sit at 85–100%; Australian and Nordic banks run above 100%
+because their households hold savings in pension funds rather than bank
+deposits.</p>
+<p>Step 2. Equity is £7bn against £100bn of assets:
+<strong>leverage</strong> of 100 ÷ 7 = 14.3 times. If assets lost 7% of
+their value, equity would be gone.</p>
+<p>Step 3. Not all assets are equally risky. Regulators assign each
+asset a <strong>risk weight</strong>: a government bond in the home
+currency might carry 0%, a prime mortgage 15–35%, a business loan
+50–100%, a credit card 75–100%. Add up asset × weight and you get
+<strong>risk-weighted assets (RWAs)</strong>. Suppose Model Bank’s RWAs
+are £40bn (a <strong>risk density</strong> of 40%, typical for a
+mortgage-heavy bank). If £5.2bn of the £7bn equity qualifies as CET1,
+the <strong>CET1 ratio</strong> is 5.2 ÷ 40 = 13.0%.</p>
+<p>Recall cue: “Leverage measures size; CET1 measures risk.”</p>
+</section>
+</section>
+<section id="the-income-statement-how-the-money-is-made" class="level2">
+<h2>1.2 The income statement: how the money is made</h2>
+<p>A bank’s profit and loss account has five layers. Learn them in this
+order, because every analyst model is built in this order.</p>
+<ol type="1">
+<li><strong>Net interest income (NII)</strong> = interest earned on
+loans and bonds − interest paid on deposits and borrowings. For most
+retail banks it is 55–85% of revenue. Australian majors earn about 84%
+of revenue from NII (<a
+href="https://www.investordaily.com.au/major-aussie-banks-enter-2027-strong-despite-rising-earnings-pressures/">Morningstar
+DBRS via Investor Daily</a>).</li>
+<li><strong>Fees and commissions</strong> — card fees, payments, wealth
+and asset management, advisory and underwriting fees.</li>
+<li><strong>Trading income</strong> — gains from making markets in
+bonds, currencies, equities and derivatives for clients.</li>
+<li><strong>Operating costs</strong> — staff, technology, buildings.
+Expressed as the <strong>cost-to-income ratio</strong> (costs ÷
+revenue).</li>
+<li><strong>Loan-loss provisions (impairments)</strong> — the money set
+aside for loans expected to go bad. Expressed as <strong>cost of risk
+(CoR)</strong> = provisions ÷ average loans, in basis points (1 basis
+point, “bp”, = 0.01 percentage point).</li>
+</ol>
+<p>Then tax, then profit attributable to shareholders.</p>
+<section id="worked-example-1.2-model-banks-year" class="level3">
+<h3>Worked example 1.2 — Model Bank’s year</h3>
+<p>Assume interest rates: policy rate 4.0%; the bank pays 0% on current
+accounts, 2.6% on instant savings, 4.0% on fixed-term deposits and 4.6%
+on its own bonds; it earns 4.5% on mortgages, 6.5% on business loans,
+12% on cards, 4.0% on bonds and 4.0% on central bank cash.</p>
+<p>Step 1 — interest earned: - Mortgages 50 × 4.5% = 2.25 - Business
+loans 25 × 6.5% = 1.625 - Cards 5 × 12% = 0.60 - Bonds 12 × 4.0% = 0.48
+- Cash 8 × 4.0% = 0.32 - Total = £5.275bn</p>
+<p>Step 2 — interest paid: - Current accounts 30 × 0% = 0 - Instant
+savings 25 × 2.6% = 0.65 - Fixed term 15 × 4.0% = 0.60 - Bank bonds 15 ×
+4.6% = 0.69 - Other 8 × 2.0% = 0.16 - Total = £2.10bn</p>
+<p>Step 3 — NII = 5.275 − 2.10 = £3.175bn.</p>
+<p>Step 4 — <strong>net interest margin (NIM)</strong> = NII ÷
+interest-earning assets = 3.175 ÷ 100 = 3.18%. For reference, Lloyds
+Banking Group reported a NIM of 3.25% in the third quarter of 2026
+(Lloyds Q3 2026 earnings call), while China’s commercial banks averaged
+only 1.41% (<a
+href="https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/">NFRA
+data via Reuters</a>). That gap of roughly 1.8 percentage points is the
+single biggest reason a UK retail bank can earn far higher returns than
+a Chinese state bank.</p>
+<p>Step 5 — add fees £0.9bn and trading £0.1bn: revenue = £4.175bn.</p>
+<p>Step 6 — costs at a 48% cost-to-income ratio = £2.00bn.</p>
+<p>Step 7 — provisions at 25bp of £80bn loans = £0.20bn.</p>
+<p>Step 8 — pre-tax profit = 4.175 − 2.00 − 0.20 = £1.975bn. Tax at 27%
+(UK corporation tax 25% plus part of the bank surcharge) = £0.53bn. Net
+profit = £1.44bn.</p>
+<p>Step 9 — <strong>return on tangible equity (RoTE)</strong> = net
+profit ÷ tangible equity (equity minus goodwill and intangibles). If
+tangible equity is £6.6bn, RoTE = 1.44 ÷ 6.6 = 21.9%. That is close to
+NatWest’s reported 21.6% for the third quarter of 2026 (NatWest Q3 2026
+earnings call), which is no accident: Model Bank is calibrated to look
+like a UK domestic bank in late 2026.</p>
+</section>
+</section>
+<section id="the-three-engines-and-the-three-brakes" class="level2">
+<h2>1.3 The three engines and the three brakes</h2>
+<p>It helps to compress the income statement into a picture of three
+engines and three brakes.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Engines (what drives profit up)</th>
+<th>Brakes (what drives profit down)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Volume — more loans and deposits</td>
+<td>Costs — staff, technology, regulation, cyber defence</td>
+</tr>
+<tr>
+<td>Margin — wider gap between loan rates and deposit costs</td>
+<td>Credit losses — borrowers who cannot pay</td>
+</tr>
+<tr>
+<td>Fees — payments, wealth, advisory</td>
+<td>Capital — the more equity required, the lower the return per pound
+of equity</td>
+</tr>
+</tbody>
+</table>
+<p>An expert analyst’s first question about any bank is: which engine is
+accelerating, which brake is tightening, and how much of that is already
+in the share price?</p>
+</section>
+<section id="the-dupont-tree-how-rote-is-assembled" class="level2">
+<h2>1.4 The DuPont tree: how RoTE is assembled</h2>
+<p>RoTE can be decomposed into pieces that each map to a chapter in this
+primer:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">RoTE</mtext><mo>=</mo><munder><munder><mfrac><mtext mathvariant="normal">Revenue</mtext><mtext mathvariant="normal">Assets</mtext></mfrac><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">margin and fees</mtext></munder><mo>×</mo><munder><munder><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><mtext mathvariant="normal">Costs</mtext><mtext mathvariant="normal">Revenue</mtext></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">efficiency</mtext></munder><mo>−</mo><munder><munder><mfrac><mtext mathvariant="normal">Provisions</mtext><mtext mathvariant="normal">Assets</mtext></mfrac><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">credit</mtext></munder><mi>…</mi><mo>×</mo><munder><munder><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">tax</mtext></munder><mo>×</mo><munder><munder><mfrac><mtext mathvariant="normal">Assets</mtext><mtext mathvariant="normal">Tangible equity</mtext></mfrac><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">leverage</mtext></munder></mrow><annotation encoding="application/x-tex"> \text{RoTE} = \underbrace{\frac{\text{Revenue}}{\text{Assets}}}_{\text{margin and fees}} \times \underbrace{\left(1-\frac{\text{Costs}}{\text{Revenue}}\right)}_{\text{efficiency}} - \underbrace{\frac{\text{Provisions}}{\text{Assets}}}_{\text{credit}} \ldots \times \underbrace{(1-t)}_{\text{tax}} \times \underbrace{\frac{\text{Assets}}{\text{Tangible equity}}}_{\text{leverage}} </annotation></semantics></math></p>
+<p>In words: RoTE = (revenue margin on assets × efficiency − credit
+losses on assets) × after-tax share × leverage.</p>
+<section id="worked-example-1.3-rebuilding-model-banks-rote"
+class="level3">
+<h3>Worked example 1.3 — rebuilding Model Bank’s RoTE</h3>
+<p>Step 1. Revenue ÷ assets = 4.175 ÷ 100 = 4.175%. Step 2. Less costs
+(2.00%) and provisions (0.20%) = 1.975% pre-tax return on assets. Step
+3. After 27% tax = 1.44% <strong>return on assets (RoA)</strong>. Step
+4. Times leverage (100 ÷ 6.6 = 15.2) = 21.9% RoTE.</p>
+<p>Now the sensitivities, which are the core of the bank analyst’s
+craft:</p>
+<ul>
+<li>If NIM falls 10bp (0.10% of assets), pre-tax RoA falls by 0.10%,
+after-tax by 0.073%, and RoTE by 0.073 × 15.2 = <strong>1.1 percentage
+points</strong>.</li>
+<li>If cost of risk rises from 25bp to 50bp of loans (+£0.2bn), RoTE
+falls by 0.2 × 0.73 ÷ 6.6 = <strong>2.2 percentage points</strong>.</li>
+<li>If the regulator demands 1 percentage point more CET1 (13% → 14% of
+£40bn RWAs = £0.4bn more equity), RoTE falls from 1.44 ÷ 6.6 to 1.44 ÷
+7.0 = 20.6%, a <strong>1.3 point</strong> drop, before counting the
+small interest earned on the extra capital.</li>
+</ul>
+<p>Recall cue: “10bp of margin ≈ 1 point of RoTE; a doubling of the cost
+of risk ≈ 2 points; 1 point of CET1 ≈ 1.3 points.”</p>
+</section>
+</section>
+<section id="why-banks-are-special-money-creation-and-fragility"
+class="level2">
+<h2>1.5 Why banks are special: money creation and fragility</h2>
+<p>Two features make banks different from other companies and explain
+why governments regulate them so heavily.</p>
+<ol type="1">
+<li><strong>Banks create money.</strong> When a bank makes a £200,000
+mortgage, it credits the seller’s bank account with £200,000 of new
+deposits. The Bank of England explained this mechanism in a much-cited
+2014 article, “Money creation in the modern economy”. Bank lending, not
+central bank printing, creates most of the money people use. This is why
+credit growth and money growth are watched together (see Chapter
+7).</li>
+<li><strong>Banks are run-prone.</strong> Deposits can leave in minutes;
+loans take years to repay. If depositors fear a bank is insolvent, they
+withdraw, and the bank must sell assets at a loss, which can make the
+fear self-fulfilling. Silicon Valley Bank lost $42bn of deposits in one
+day in March 2023. That is why there is deposit insurance, central bank
+lending of last resort, liquidity rules (Chapter 14) and capital rules
+(Chapter 13).</li>
+</ol>
+</section>
+<section id="different-bank-models" class="level2">
+<h2>1.6 Different bank models</h2>
+<p>Not every bank looks like Model Bank. Throughout this primer we will
+use six archetypes:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Archetype</th>
+<th>Main engine</th>
+<th>Typical RoTE driver</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domestic retail and commercial</td>
+<td>NII from deposits and mortgages</td>
+<td>Deposit franchise and hedge</td>
+<td>Lloyds, NatWest, CaixaBank, CBA, Bank Central Asia</td>
+</tr>
+<tr>
+<td>Universal bank</td>
+<td>NII plus markets and investment banking</td>
+<td>Scale, cross-selling, capital efficiency</td>
+<td>JPMorgan, BNP Paribas, HSBC, MUFG</td>
+</tr>
+<tr>
+<td>Investment bank or broker</td>
+<td>Trading and advisory fees</td>
+<td>Market activity, balance sheet velocity</td>
+<td>Goldman Sachs, Morgan Stanley</td>
+</tr>
+<tr>
+<td>Custody and trust bank</td>
+<td>Fees on assets held, plus NII on client cash</td>
+<td>Assets under custody, deposit balances</td>
+<td>BNY, State Street</td>
+</tr>
+<tr>
+<td>State-owned or policy bank</td>
+<td>NII, policy lending</td>
+<td>Government mandate, low cost of funds</td>
+<td>ICBC, Banco do Brasil, State Bank of India</td>
+</tr>
+<tr>
+<td>Islamic bank</td>
+<td>Profit-share and fee income on Sharia-compliant financing</td>
+<td>Non-interest-bearing current accounts</td>
+<td>Al Rajhi, Dubai Islamic Bank</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section
+id="how-we-got-here-a-short-history-of-the-banking-business-model"
+class="level2">
+<h2>1.7 How we got here: a short history of the banking business
+model</h2>
+<p>The model bank above is the product of roughly 350 years of
+evolution. Each era added one of the features you now see on the balance
+sheet.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Era</th>
+<th>What changed</th>
+<th>What it left in today’s bank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1600s–1700s: goldsmiths and the first public banks</td>
+<td>London goldsmiths found that depositors rarely withdrew their gold
+all at once, so they lent out part of it and issued receipts that
+circulated as money. The Bank of England was founded in 1694 to lend to
+the government.</td>
+<td>Fractional reserve banking, and the bank–sovereign link (Chapter
+24)</td>
+</tr>
+<tr>
+<td>1800s: panics and the lender of last resort</td>
+<td>Repeated runs (London 1866, the Overend Gurney collapse). In
+<em>Lombard Street</em> (1873), Walter Bagehot set out the rule that a
+central bank should lend freely, against good collateral, at a penalty
+rate.</td>
+<td>The discount window and central bank liquidity (Chapter 14)</td>
+</tr>
+<tr>
+<td>1930s: the Great Depression</td>
+<td>About 9,000 US banks failed between 1930 and 1933. Glass–Steagall
+split commercial and investment banking, the FDIC was created (1933) and
+Regulation Q capped deposit rates.</td>
+<td>Deposit insurance (Chapter 16), and the idea that deposit pricing is
+a policy issue</td>
+</tr>
+<tr>
+<td>1970s–80s: inflation and deregulation</td>
+<td>Double-digit rates broke Regulation Q, money-market funds pulled
+deposits away, and the US savings and loan crisis followed (more than
+1,000 thrifts failed, 1986–95). Basel I came in 1988.</td>
+<td>Interest-rate risk management (Chapter 12), and the first global
+capital rules (Chapter 13)</td>
+</tr>
+<tr>
+<td>1990s: Nordic and Japanese crises</td>
+<td>Property busts led to bank nationalisations in Sweden, Finland and
+Norway, and a “lost decade” in Japan with zombie lending.</td>
+<td>The good-bank/bad-bank playbook, and the cost of delay (Chapter
+25)</td>
+</tr>
+<tr>
+<td>1999–2007: originate-to-distribute</td>
+<td>Glass–Steagall was repealed (1999). Securitisation, mortgages funded
+in wholesale markets and leverage of 30–40× at investment banks
+followed.</td>
+<td>Wholesale funding, off-balance-sheet risk and the shadow-banking
+link (Chapter 11)</td>
+</tr>
+<tr>
+<td>2007–09: the Global Financial Crisis</td>
+<td>Lehman failed; trillions were spent on bailouts.</td>
+<td>Basel III, stress tests, resolution regimes, bail-in debt (Chapters
+13–16)</td>
+</tr>
+<tr>
+<td>2010–21: zero and negative rates</td>
+<td>Margins were squeezed, banks shrank costs, fintech arrived and share
+buybacks became the main way to reward shareholders.</td>
+<td>Excess deposits, long bond portfolios and digital channels (Chapters
+4–6, 18)</td>
+</tr>
+<tr>
+<td>2022–23: the fastest rate rise in 40 years</td>
+<td>Margins boomed. Then Silicon Valley Bank, Signature and First
+Republic failed, and UBS absorbed Credit Suisse.</td>
+<td>Focus on deposit stability and unrealised losses (Chapters 7,
+12)</td>
+</tr>
+<tr>
+<td>2024–26: deregulation, private credit and a rate re-hike</td>
+<td>US capital rules were eased, and private credit and synthetic risk
+transfers boomed. An energy shock forced rate hikes again in 2026.</td>
+<td>Today’s debates, covered throughout this primer</td>
+</tr>
+</tbody>
+</table>
+<p>The pattern to remember: <strong>each crisis created a rule, each
+long calm eroded it, and the next crisis came from the place the rules
+did not look.</strong> In 2008 that place was off-balance-sheet
+vehicles; in 2023 it was unrealised bond losses and uninsured deposits.
+Chapter 0 turns this pattern into a working tool.</p>
+</section>
+<section id="what-the-future-holds-for-the-model-bank-20272035"
+class="level2">
+<h2>1.8 What the future holds for the model bank (2027–2035)</h2>
+<p>Five structural forces will reshape the income statement over the
+next decade. Each is treated in depth later; here is the map.</p>
+<ol type="1">
+<li><strong>The deposit franchise gets more contestable.</strong>
+Instant switching, high-yield savings apps, stablecoins and tokenised
+money-market funds lower the cost for a customer to move cash. This
+pushes deposit betas (the share of a rate rise passed on to savers)
+structurally higher (Chapters 4, 7, 20).</li>
+<li><strong>Credit migrates off bank balance sheets, but bank exposure
+stays.</strong> More lending will sit with private credit funds,
+insurers and securitisations, while banks lend to those vehicles
+instead. Banks become wholesale financiers of non-bank lenders (Chapter
+11).</li>
+<li><strong>Costs move from people to technology.</strong> AI could take
+15–30% out of operations and servicing costs over time, but cyber
+defence, cloud and model-risk spending absorb part of the saving
+(Chapters 9, 21).</li>
+<li><strong>Capital rules loosen in the US and stay heavier
+elsewhere.</strong> The December 2026 US final rule cuts requirements
+modestly for large banks and moderately for smaller ones (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">Federal
+Reserve</a>), while Basel 3.1 lands in the UK in January 2027. Over
+time, divergence in capital rules becomes a competitive issue (Chapter
+13).</li>
+<li><strong>Fewer, bigger banks.</strong> Scale economics in technology
+and compliance favour consolidation, as UniCredit taking control of
+Commerzbank in December 2026 shows (Chapter 22).</li>
+</ol>
+<p>A useful way to hold all five at once is three scenarios for a
+typical developed-market retail bank in 2030:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>What happens</th>
+<th>Model-bank RoTE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Utility” (bear)</td>
+<td>Deposit betas rise permanently, private credit and BigTech take the
+best customers, capital stays high</td>
+<td>9–11%</td>
+</tr>
+<tr>
+<td>“Rebalanced” (central)</td>
+<td>Margins normalise near the 2024–26 average, AI cuts the
+cost-to-income ratio by 5–8 points, capital eases modestly</td>
+<td>13–16%</td>
+</tr>
+<tr>
+<td>“Platform” (bull)</td>
+<td>Banks win the tokenised-deposit and payments race, cut costs
+sharply, and consolidate</td>
+<td>17–20%</td>
+</tr>
+</tbody>
+</table>
+<p>These are illustrative ranges built from the sensitivities in Worked
+example 1.3, not forecasts.</p>
+</section>
+<section id="where-we-are-in-december-2026-why-this-chapter-matters-now"
+class="level2">
+<h2>1.9 Where we are in December 2026 — why this chapter matters
+now</h2>
+<p>The global backdrop for banks in late 2026 is unusual: after cutting
+rates in 2024–25, most central banks have been raising them again
+because the US-Israeli war with Iran, which began in February 2026,
+pushed energy prices up. Brent crude touched $110 a barrel in October
+(<a
+href="https://www.theasianbanker.com/updates-and-articles/imf-raises-2026-global-growth-forecast-to-3-1-as-inflation-and-ai-sell-off-test-market-resilience">The
+Asian Banker on the IMF outlook</a>). The Federal Reserve raised its
+target range to 4.00–4.25% on 9 December (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal
+Reserve</a>). The ECB raised its deposit rate to 2.75% on 17 December
+(<a
+href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html">ECB</a>).
+The Bank of Japan reached 1.5%, a 31-year high (<a
+href="https://www.reuters.com/article/idUSKCN3XM30P">Reuters</a>). The
+Reserve Bank of Australia reached 4.85% (<a
+href="https://www.rba.gov.au/media-releases/2026/mr-26-30.html">RBA</a>).</p>
+<p>In the model-bank language of this chapter, higher rates should widen
+the margin engine. Yet bank shares have fallen hard: big US banks are
+more than 20% below their highs after the longest losing streak in at
+least two decades (<a
+href="https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/">Reuters</a>).
+The reason is that investors are pricing the brakes, not the
+engines:</p>
+<ul>
+<li>deposit costs catching up with rates;</li>
+<li>a flatter yield curve;</li>
+<li>slower AI-related dealmaking;</li>
+<li>rising private-credit defaults;</li>
+<li>the cost of a wave of AI-assisted cyberattacks.</li>
+</ul>
+<p>Learning to weigh engines against brakes — and to see which ones the
+market is already pricing — is the skill the rest of this primer
+builds.</p>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>A bank borrows short and cheap, lends long and dear, and runs on
+thin equity.</li>
+<li>Profit = NII + fees + trading − costs − provisions − tax. NII
+usually dominates.</li>
+<li>RoTE = return on assets × leverage. 10bp of margin moves RoTE by
+about 1 point for a typical retail bank.</li>
+<li>Banks create money when they lend and can suffer runs, which is why
+they are regulated.</li>
+<li>In December 2026, rates are rising but bank shares are falling. The
+market is weighing brakes (deposit costs, credit, cyber, slower deals)
+over engines.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>Model Bank grows deposits by £5bn of current accounts and uses the
+cash to buy bonds yielding 4%. What happens to NII, NIM and the
+loan-to-deposit ratio? (Answer: NII +£0.2bn; NIM rises slightly because
+the new asset earns 4% on a 0% liability, to 3.375 ÷ 105 = 3.21%; LDR
+falls to 80 ÷ 75 = 107%.)</li>
+<li>Why does a bank with a 0.5% RoA and 20× leverage earn the same RoTE
+as one with 1.0% RoA and 10× leverage, and which would a regulator
+prefer?</li>
+<li>Which of the three brakes is most visible in US bank share prices in
+December 2026, and why does a flatter curve matter more for a US bank
+than for an Australian one? (Hint: see the Morningstar note that over
+90% of Australian major-bank home loans are variable-rate, in Chapter
+4.)</li>
+</ol>
+</section>
+</section>

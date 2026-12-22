@@ -1,0 +1,989 @@
+<section id="bradesco-deep-dive" class="level1">
+<h1>Bradesco — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Bradesco is a Brazilian domestic universal bank whose banking
+franchise is paired with a substantial insurance, pension and
+capitalization business. In the third quarter of 2026 it combined 14.2%
+year-on-year managerial net interest income growth with a 109.2%
+loans-to-deposits ratio and rising credit costs, making the quality and
+funding cost of incremental growth more important than headline NII
+growth alone. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; <a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a>)</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Bradesco</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$437.0bn</td>
+<td><a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a></td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">8.9%</td>
+<td><a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a></td>
+</tr>
+<tr>
+<td>Managerial NII growth</td>
+<td style="text-align: right;">14.2% year on year</td>
+<td><a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a></td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / RoTE</td>
+<td style="text-align: right;">15.6% / not stated</td>
+<td><a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a></td>
+</tr>
+<tr>
+<td>Cost-to-income</td>
+<td style="text-align: right;">45.4%</td>
+<td><a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a></td>
+</tr>
+<tr>
+<td>Common Equity Tier 1 (CET1) / target range</td>
+<td style="text-align: right;">12.1% / not stated</td>
+<td><a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a></td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">145.4%</td>
+<td><a
+href="https://www.metatrader.com/it/symbols/nyse/bbd/documents/3150081-current-report-q3-fy2026">Q3
+2026 LCR report</a></td>
+</tr>
+<tr>
+<td>Loans-to-deposits ratio (LDR)</td>
+<td style="text-align: right;">109.2%</td>
+<td><a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a></td>
+</tr>
+<tr>
+<td>Non-performing loans (NPL)</td>
+<td style="text-align: right;">No consolidated ratio stated here;
+management cited 0.5 percentage-point growth in over-90-day NPLs</td>
+<td>Bradesco Q3 2026 earnings call</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">US$26.6bn on 22 December 2026</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+<tr>
+<td>Price-to-tangible-book (P/TBV)</td>
+<td style="text-align: right;">0.83x, 13 December 2026 snapshot</td>
+<td>Valuation snapshot, 13 December 2026</td>
+</tr>
+<tr>
+<td>Price-to-earnings (P/E)</td>
+<td style="text-align: right;">5.77x on 22 December 2026</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">8.55% on 22 December 2026</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can Bradesco turn loan growth
+into higher risk-adjusted earnings without paying up for term deposits
+or accepting credit costs that outrun client NII?</strong> The clearest
+quarterly test is whether client NII growth remains positive after
+provisions, while deposits keep pace with loans and the 8.9% NIM
+stabilises. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; Bradesco Q3 2026 earnings call)</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1943</td>
+<td>Amador Aguiar founded Banco Brasileiro de Descontos in Marília, São
+Paulo state.</td>
+<td>The bank began as a private domestic institution built around
+serving customers outside Brazil’s largest financial centres.</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>Bradesco acquired Banco de Crédito Nacional (BCN).</td>
+<td>A major consolidation step expanded its customer and banking
+base.</td>
+</tr>
+<tr>
+<td>2002</td>
+<td>Bradesco acquired Banco Cidade.</td>
+<td>Further domestic consolidation reinforced its broad universal-bank
+footprint.</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>Bradesco completed the acquisition of HSBC Brasil.</td>
+<td>The deal materially enlarged the franchise and is a key antecedent
+to the scale of today’s deposit, lending and distribution network.</td>
+</tr>
+</tbody>
+</table>
+<p>Bradesco’s founding in 1943 by Amador Aguiar is relevant to its
+identity as a private Brazilian institution rather than a
+policy-directed lender. Its evolution through domestic acquisitions,
+especially HSBC Brasil in 2016, created a universal franchise with
+banking and insurance earnings. That breadth matters in 2026 because the
+bank is not relying on one lending product to generate its entire
+return: in Q3, the Insurance Group reported recurring net income of
+R$2.9bn and return on average equity of 22.0%, alongside the banking
+business. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</p>
+<p>The acquisition history also helps explain why today’s strategic
+problem is less about building basic scale and more about getting the
+mix right. Bradesco has a large customer franchise and reported deposits
+of R$764.3bn, up 14.6% year on year at September 2026. Yet gross loans
+were 109.2% of deposits. A larger inherited franchise does not make the
+marginal deposit free: a growing share of time deposits puts retention
+and pricing directly into the NIM debate. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a>; <a
+href="https://www.fitchratings.com/research/banks/fitch-affirms-bradesco-at-bb-outlook-stable-04-12-2026">Fitch
+assessment of funding</a>)</p>
+<p>The investor perception is split between a profitable incumbent and a
+franchise still earning below its apparent franchise potential. Q3 RoE
+of 15.6% matched Brazil’s five-bank median, while Bradesco’s P/TBV was
+about 0.83x against the country median of 1.5x. The gap says the market
+is not simply rewarding the current return: it is discounting the
+durability and quality of that return, including credit costs, funding
+mix and the 45.4% cost-to-income ratio. (Company Q3 2026 disclosures;
+valuation snapshot, 13 December 2026)</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>Bradesco earns interest by lending and investing funding at returns
+above the rates it pays depositors and wholesale creditors. It also
+earns fees from cards, accounts, asset management, brokerage, consortia
+and corporate-finance services, and insurance income from premiums and
+invested balances net of claims and expenses. The bank’s model is
+therefore not a pure spread business: insurance is an important return
+contributor, while customer NII remains the largest single earnings
+engine. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; <a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a>)</p>
+<p>The reported asset mix shows the balance-sheet shape. Net loans were
+31.2% of assets, interbank placements 11.5%, cash and central-bank
+balances 5.8%, and fair-value financial assets 22.5%. Deferred tax
+assets represented 4.1% and other assets 19.2%. On the funding side,
+customer deposits were 30.2% of assets, deposits from banks 17.5%,
+issued debt 14.1%, equity 7.8% and other liabilities 30.4%. This mix
+combines customer lending with a substantial financial-asset book and
+material funding beyond customer deposits. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a>)</p>
+<p>The loan book’s detailed product shares are not stated in the figures
+used here, but management identified payroll loans, vehicle lending,
+wholesale lending and real-estate loans as important to the growth and
+margin discussion. Management cited a R$110bn payroll-loan portfolio
+with room to expand. It also said Bradesco had positioned its vehicle
+lending towards more attractive margins rather than chasing low-return
+new-light-vehicle business, and referred to almost 27% growth in the
+relevant vehicle portfolio. Wholesale loans have the opposite trade-off:
+they can add revenue and volume while lowering the blended NIM when
+spreads are thinner. (Bradesco Q3 2026 earnings call)</p>
+<p>The revenue mix is broad but the available reported split is for Q2
+2026: total revenue was R$37.6bn, including R$20.9bn net interest
+income, R$10.5bn fee and commission income, and R$6.1bn from insurance,
+pension plans and capitalization bonds. Those components represented
+roughly 56%, 28% and 16%, respectively, with rounding. The Q3 revenue
+figure was R$38.0bn, up 8.4% year on year, while Q3 managerial NII was
+R$21.372bn. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; <a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a>)</p>
+<p>Bradesco’s rate position should not be reduced to the fact that
+Brazil’s policy rate eased from 15% in June 2025 to 13.75% by December
+2026. Managerial NII grew in that period, but the reported figures do
+not identify the bank’s repricing gap, deposit beta or structural hedge.
+Management said falling rates were positive for the organisation and
+expected client NII and market NII to grow, while also warning that NII
+net of provisions remained pressured by credit costs. Wholesale growth
+at lower spreads was a stated NIM drag. Brazil’s Selic was 13.75% on 9
+December 2026, core inflation was 4.35% in August and headline inflation
+was 4.82% year on year in November; the 10-year government yield was
+14.11% on 21 December. (Bradesco Q3 2026 earnings call; national
+statistics / central bank, December 2026)</p>
+<p>The customer-funding issue is tangible. Deposits reached R$764.3bn,
+up 14.6% year on year, but loans stood at 109.2% of deposits. A rising
+time-deposit share means that deposit growth alone is not enough to
+establish funding quality: renewal pricing and retention determine
+whether incremental balances support or dilute the spread. Bradesco’s Q3
+LCR of 145.4% indicates a regulatory short-term liquidity buffer, but it
+does not answer the separate question of marginal funding cost. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a>; <a
+href="https://www.fitchratings.com/research/banks/fitch-affirms-bradesco-at-bb-outlook-stable-04-12-2026">Fitch
+assessment of funding</a>; <a
+href="https://www.metatrader.com/it/symbols/nyse/bbd/documents/3150081-current-report-q3-fy2026">Q3
+2026 LCR report</a>)</p>
+<section id="worked-earnings-bridge" class="level3">
+<h3>Worked earnings bridge</h3>
+<ol type="1">
+<li><strong>Start with NII.</strong> Q3 2026 managerial NII was
+R$21.372bn. This was 14.2% higher year on year and 2.4% higher quarter
+on quarter. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</li>
+<li><strong>Add other revenue.</strong> Total Q3 revenue was R$38.0bn.
+Subtracting NII gives R$16.628bn of revenue from other sources: R$38.0bn
+− R$21.372bn = R$16.628bn. The residual includes fees, insurance and
+other revenue; it is not a separately reported line item. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</li>
+<li><strong>Estimate operating costs from the reported ratio.</strong> A
+45.4% cost-to-income ratio applied to R$38.0bn of revenue implies about
+R$17.25bn of operating costs: R$38.0bn × 45.4% = R$17.252bn. Revenue
+less this estimate gives R$20.75bn before credit costs, tax and other
+below-operating items. The calculation uses the rounded published
+revenue and ratio. (Company Q3 2026 disclosures)</li>
+<li><strong>Separate credit costs from the remaining bridge.</strong>
+Expanded impairment charges rose 24.4% in the first nine months of 2026,
+faster than the 13.3% growth in client NII. The Q3 recurring net income
+figure was R$7.109bn. The R$13.64bn difference between the estimated
+pre-credit-cost operating amount and recurring net income includes
+impairment, tax and other below-the-line items; the figures here do not
+permit a clean allocation among them. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</li>
+<li><strong>Connect profit to RoE.</strong> Q3 RoE was 15.6%, or 16.1%
+excluding the R$10bn capital increase. The reported RoE equals Brazil’s
+five-bank median, despite Bradesco’s higher cost-to-income ratio than
+the 38.3% country median. Its insurance earnings and NII growth help
+support the return; rising impairment and funding costs are the
+offsetting tests. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; country valuation medians)</li>
+</ol>
+</section>
+<section id="model-brazil-bank" class="level3">
+<h3>Model Brazil Bank</h3>
+<p>This Model Brazil Bank is illustrative and built from rounded country
+medians.</p>
+<ol type="1">
+<li>Use the country median NIM of 8.9%, RoE of 15.6%, P/TBV of 1.5x and
+LDR of 102.84% as the reference profile. (Country banking and valuation
+medians)</li>
+<li>Compare Bradesco’s NIM of 8.9% with the median 8.9%: the current
+headline spread is not the reason its valuation is lower. Compare its
+RoE of 15.6% with the 15.6% median: the reported return is also at the
+median. (Company Q3 2026 disclosures; country banking and valuation
+medians)</li>
+<li>Compare the balance-sheet and cost structure: Bradesco’s LDR is
+109.2%, above the 102.84% median, and its cost-to-income ratio is 45.4%,
+above the 38.3% median. The bank therefore needs to show that NII growth
+and insurance earnings can absorb more expensive funding and higher
+operating costs without credit costs rising faster than client income.
+(Company Q3 2026 disclosures; country banking medians)</li>
+<li>The country median P/TBV is 1.5x, against Bradesco’s 0.83x valuation
+snapshot. The discount is not explained by a lower reported RoE than the
+country median; investors are discounting the expected persistence and
+risk-adjusted quality of that return. (Valuation snapshot, 13 December
+2026; country valuation medians)</li>
+</ol>
+</section>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>The headline was stronger recurring profit alongside a less
+comfortable quality-of-earnings mix. Q3 2026 managerial NII reached
+R$21.372bn, up 14.2% year on year; total revenue was R$38.0bn, up 8.4%;
+and recurring net income was R$7.109bn, up 14.6%. The 45.4%
+cost-to-income ratio and 15.6% RoE show that the stronger top line was
+reaching shareholders, but expanded impairment charges rose 24.4% in the
+first nine months, faster than client NII growth of 13.3%. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</p>
+<p>Management’s central guidance point was the R$42bn–R$48bn full-year
+net financial margin range. Executives said performance was within
+expectations but near the lower end. That qualification matters: it
+turns an apparently strong NII growth rate into a question of how much
+of the growth converts into risk-adjusted margin after provisions.
+Management expected client NII to be higher in Q4 2026 and said client
+and market NII should grow; it also expected cost of risk over 90 days
+to remain under pressure for a while. (Bradesco Q3 2026 earnings
+call)</p>
+<p>Analysts pressed on whether margin dilution from wholesale growth
+would persist, whether credit costs could offset that dilution, and how
+the bank was exposed to interest-rate changes. Management described
+wholesale business as short-duration, with activity around 60 days, and
+said retail payroll, mortgage and other longer-duration portfolios had
+different economics. Executives argued that a lower headline NIM can be
+acceptable when revenue grows more quickly, using the comparison of a
+9.3% NIM with less revenue versus an 8.9% NIM with more revenue. The
+analyst’s sharper question was not which NIM number looks better, but
+when cost of risk stops eroding the risk-adjusted return. (Bradesco Q3
+2026 earnings call)</p>
+<p>The most consequential credit detail was concentration in the sources
+of worsening arrears. Management said over-90-day NPLs had increased 0.5
+percentage points at Bradesco, concentrated in FGI and FGO portfolios
+and John Deere Bank. It compared that with a 0.8 percentage-point
+increase for the national financial system over January to August, while
+warning that Brazilian borrowers with high committed disposable income
+and smaller businesses do not repair their repayment profiles
+immediately when rates fall. The distinction between a broad portfolio
+deterioration and named concentrations is material: it determines
+whether the next task is portfolio-wide tightening or targeted workout
+and underwriting action. (Bradesco Q3 2026 earnings call)</p>
+<p>Management’s growth response was product-specific rather than a
+promise to restore margin by raising all spreads. It pointed to payroll
+lending, with a R$110bn book and further room to grow, and to a
+deliberate vehicle-lending mix that it said delivered better margins
+than a strategy focused only on new light vehicles. Executives also
+cited carryover portfolios with margins extending into 2027 and stable
+funding credit and primacy among individual customers. The test is
+whether those products scale without recreating the impairment pressure
+visible in FGI, FGO and John Deere exposures. (Bradesco Q3 2026 earnings
+call)</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<section id="rates-up-or-down-100-basis-points" class="level3">
+<h3>Rates: up or down 100 basis points</h3>
+<p>Bradesco has not stated a quantified 100-basis-point earnings or
+economic-value sensitivity in the cited Q3 material. Management was
+asked directly about rate sensitivity and described the exposure as
+dynamic because of hedging, insurance and the accounting treatment of
+securities, but the available call passages do not give a numerical
+answer. The appropriate conclusion is not that Bradesco has a particular
+asset- or liability-sensitive position: its structural hedge, repricing
+profile and deposit betas are not quantified here. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a>; Bradesco Q3 2026 earnings call)</p>
+<p>A 100bp fall could support borrowers and eventually reduce credit
+costs, but Bradesco’s own commentary says the cost-of-risk improvement
+is cyclical and does not arrive immediately. For NII, the timing of
+asset resets against time-deposit repricing is decisive; management said
+lower-spread wholesale mix had pressured the 8.9% NIM. A 100bp rise
+would need the same repricing map before any directional earnings
+estimate is credible. Brazil’s policy rate was 13.75% on 9 December
+2026, with inflation at 4.82% year on year in November and the 10-year
+yield at 14.11% on 21 December. (Bradesco Q3 2026 earnings call;
+national statistics / central bank, December 2026)</p>
+</section>
+<section id="cost-of-risk-an-additional-25bp" class="level3">
+<h3>Cost of risk: an additional 25bp</h3>
+<ol type="1">
+<li><strong>Estimate gross loans from the reported funding
+base.</strong> Deposits were R$764.3bn and gross loans were 109.2% of
+deposits. Estimated gross loans are therefore R$764.3bn × 1.092 =
+R$834.6bn. This is a calculation from rounded reported figures. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a>)</li>
+<li><strong>Apply a 25bp annual cost-of-risk increase.</strong>
+R$834.6bn × 0.25% = approximately R$2.09bn of additional annual pre-tax
+impairment expense.</li>
+<li><strong>Put the amount against reported earnings.</strong> Quarterly
+recurring net income was R$7.109bn, or R$28.44bn when mechanically
+annualised. The R$2.09bn cost would equal about 7.3% of that annualised
+recurring profit before tax effects: R$2.09bn ÷ R$28.44bn = 7.3%. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</li>
+<li><strong>Relate it to equity.</strong> Using the same annualised
+profit and 15.6% RoE implies average accounting equity of about
+R$182.3bn: R$28.44bn ÷ 15.6% = R$182.3bn. The incremental pre-tax
+expense is about 1.1% of that inferred equity: R$2.09bn ÷ R$182.3bn =
+1.15%. This is a pre-tax earnings sensitivity, not a forecast of the
+after-tax RoE change. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</li>
+</ol>
+<p>The calculation shows why the credit dial matters more than a small
+movement in headline NIM: a 25bp annual cost-of-risk increase on the
+estimated loan book consumes a meaningful slice of current earnings. In
+9M 2026 expanded impairment growth already exceeded client NII growth,
+while management said over-90-day cost of risk would stay under pressure
+for a period. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; Bradesco Q3 2026 earnings call)</p>
+</section>
+<section id="capital-and-liquidity" class="level3">
+<h3>Capital and liquidity</h3>
+<p>CET1 was 12.1% and Tier 1 capital was 13.7% in Q3 2026, after a
+R$10bn capital increase. RoE was 15.6%, or 16.1% excluding that capital
+increase. The bank-specific regulatory CET1 requirement, management
+target range and risk-weighted assets needed to convert percentage-point
+headroom into currency are not stated in the figures used here.
+Consequently, a precise surplus above requirement or cash amount
+available for buybacks cannot be calculated from CET1 alone. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a>; <a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</p>
+<p>The relevant capital question is the rate at which Bradesco
+replenishes capital after growth and losses, not simply the reported
+12.1%. The R$10bn increase supports the starting position, while
+impairment rising 24.4% in 9M and a 109.2% LDR show the two routes by
+which rapid balance-sheet expansion can use capital: higher
+risk-weighted lending and weaker earnings retention. The 145.4% LCR is a
+separate short-term liquidity measure and should not be treated as
+capital headroom. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; <a
+href="https://www.metatrader.com/it/symbols/nyse/bbd/documents/3150081-current-report-q3-fy2026">Q3
+2026 LCR report</a>)</p>
+</section>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<section id="is-nii-growth-becoming-durable-risk-adjusted-growth"
+class="level3">
+<h3>1. Is NII growth becoming durable risk-adjusted growth?</h3>
+<p><strong>Bull case:</strong> Managerial NII grew 14.2% year on year
+and 2.4% quarter on quarter. Management expected client NII to be higher
+in Q4 and pointed to payroll lending, vehicle lending and carryover
+portfolios as supports for 2027. (Company Q3 2026 disclosures; Bradesco
+Q3 2026 earnings call)</p>
+<p><strong>Bear case:</strong> Management expected 2026 net financial
+margin near the lower end of its R$42bn–R$48bn range. Expanded
+impairment charges grew 24.4% in 9M, above 13.3% client NII growth,
+while wholesale lending at lower spreads weighed on NIM. (Company Q3
+2026 disclosures; Bradesco Q3 2026 earnings call)</p>
+<p><strong>Evidence:</strong> The combination of 14.2% NII growth and a
+45.4% cost-to-income ratio produced 15.6% RoE, equal to the Brazil
+median. The return is credible; the question is how much survives credit
+costs and funding repricing. (Company Q3 2026 disclosures; country
+banking medians)</p>
+<p><strong>What would settle it:</strong> Quarterly client NII, expanded
+impairment growth and net financial margin against guidance, reported
+together. The key sign is impairment growth falling below client NII
+growth without renewed NIM deterioration.</p>
+</section>
+<section
+id="can-deposits-fund-the-next-leg-of-lending-without-diluting-returns"
+class="level3">
+<h3>2. Can deposits fund the next leg of lending without diluting
+returns?</h3>
+<p><strong>Bull case:</strong> Deposits grew 14.6% year on year to
+R$764.3bn, and management described stable funding credit and customer
+primacy, particularly among individuals. (Q3 2026 balance-sheet
+information; Bradesco Q3 2026 earnings call)</p>
+<p><strong>Bear case:</strong> Loans were 109.2% of deposits, and Fitch
+noted the growing share of time deposits. The 145.4% LCR supports
+short-term liquidity but does not show whether incremental deposit
+growth is cheap or sticky. (<a
+href="https://www.fitchratings.com/research/banks/fitch-affirms-bradesco-at-bb-outlook-stable-04-12-2026">Fitch
+assessment of funding</a>; <a
+href="https://www.metatrader.com/it/symbols/nyse/bbd/documents/3150081-current-report-q3-fy2026">Q3
+2026 LCR report</a>)</p>
+<p><strong>Evidence:</strong> Bradesco’s LDR was above Brazil’s 102.84%
+median, while its LCR was below the 178.9% country median. These are
+different measures: the first describes funding structure, the second
+short-term stressed-outflow coverage. (Company Q3 2026 disclosures;
+country banking medians)</p>
+<p><strong>What would settle it:</strong> Deposit cost, maturity and
+renewal data by account type, alongside loan growth and LDR. A rising
+deposit balance accompanied by faster time-deposit repricing would not
+resolve the margin question.</p>
+</section>
+<section
+id="are-credit-losses-concentrated-enough-to-manage-selectively"
+class="level3">
+<h3>3. Are credit losses concentrated enough to manage selectively?</h3>
+<p><strong>Bull case:</strong> Management said the 0.5 percentage-point
+increase in Bradesco’s over-90-day NPLs was concentrated in FGI and FGO
+portfolios and John Deere Bank, rather than describing it as uniform
+deterioration across the franchise. (Bradesco Q3 2026 earnings call)</p>
+<p><strong>Bear case:</strong> Expanded impairment charges rose 24.4% in
+9M 2026, and management said cost of risk would stay under pressure. It
+also warned that borrowers with high committed disposable income and
+smaller businesses do not improve their repayment profiles immediately
+when rates fall. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; Bradesco Q3 2026 earnings call)</p>
+<p><strong>Evidence:</strong> Management’s reported 0.5 percentage-point
+increase was below the 0.8 percentage-point movement it cited for the
+national financial system from January to August, but Bradesco’s named
+concentrations are not yet a full loss-severity measure. (Bradesco Q3
+2026 earnings call)</p>
+<p><strong>What would settle it:</strong> Arrears formation, cure and
+recovery rates in the FGI, FGO and John Deere exposures, together with
+impairment by portfolio. A falling group-level NPL ratio would be less
+persuasive if provisions remained faster-growing than client NII.</p>
+</section>
+<section
+id="does-bradesco-have-a-credible-route-to-close-its-valuation-discount"
+class="level3">
+<h3>4. Does Bradesco have a credible route to close its valuation
+discount?</h3>
+<p><strong>Bull case:</strong> RoE was 15.6%, in line with Brazil’s
+median, and the Insurance Group reported 22.0% return on average equity.
+Those figures support the argument that the franchise earns more than
+the sub-book valuation alone might suggest. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; country valuation medians)</p>
+<p><strong>Bear case:</strong> P/TBV was about 0.83x against the country
+median of 1.5x; cost-to-income was 45.4% against the 38.3% median; and
+LDR was 109.2% against 102.84%. The market has observable reasons to
+question earnings conversion, funding dependence and the consistency of
+returns. (Valuation snapshot, 13 December 2026; company Q3 2026
+disclosures; country banking medians)</p>
+<p><strong>Evidence:</strong> Bradesco’s NIM of 8.9% was close to the
+8.9% country median and its RoE matched the 15.6% median. Its discount
+therefore points more directly to quality, cost and funding concerns
+than to a lower reported headline spread or return. (Company Q3 2026
+disclosures; country banking and valuation medians)</p>
+<p><strong>What would settle it:</strong> Several quarters in which
+impairment growth moderates, deposits keep pace with loans and
+cost-to-income improves while RoE holds. The cleanest proof would be
+rising risk-adjusted earnings without relying on another capital
+increase.</p>
+</section>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Itaú Unibanco</td>
+<td style="text-align: right;">9.0%</td>
+<td style="text-align: right;">23.6%</td>
+<td style="text-align: right;">12.7%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">90.5%</td>
+<td style="text-align: right;">2.33x</td>
+<td style="text-align: right;">10.37x</td>
+</tr>
+<tr>
+<td>Bradesco</td>
+<td style="text-align: right;">8.9%</td>
+<td style="text-align: right;">15.6%</td>
+<td style="text-align: right;">12.1%</td>
+<td style="text-align: right;">45.4%</td>
+<td style="text-align: right;">109.2%</td>
+<td style="text-align: right;">0.83x</td>
+<td style="text-align: right;">5.77x</td>
+</tr>
+<tr>
+<td>Banco do Brasil</td>
+<td style="text-align: right;">4.5%</td>
+<td style="text-align: right;">2.8%</td>
+<td style="text-align: right;">10.8%</td>
+<td style="text-align: right;">28.5%</td>
+<td style="text-align: right;">130.5%</td>
+<td style="text-align: right;">0.52x</td>
+<td style="text-align: right;">7.93x</td>
+</tr>
+<tr>
+<td>Caixa Econômica Federal</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">8.8%</td>
+<td style="text-align: right;">13.4%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Santander Brasil</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">11.9%</td>
+<td style="text-align: right;">10.9%</td>
+<td style="text-align: right;">38.8%</td>
+<td style="text-align: right;">102.8%</td>
+<td style="text-align: right;">1.50x</td>
+<td style="text-align: right;">9.37x</td>
+</tr>
+<tr>
+<td>BTG Pactual</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">26.4%</td>
+<td style="text-align: right;">11.6%</td>
+<td style="text-align: right;">37.8%</td>
+<td style="text-align: right;">96.2%</td>
+<td style="text-align: right;">1.87x</td>
+<td style="text-align: right;">5.05x</td>
+</tr>
+</tbody>
+</table>
+<p>Peer operating metrics are Q3 2026 disclosures; valuation multiples
+are from the supplied 2026 market snapshots, with Bradesco P/TBV dated
+13 December and P/E dated 22 December. A dash means the metric is not
+stated in the peer comparison. (Domestic peers metrics; quote, 22
+December 2026)</p>
+<p>Bradesco’s 8.9% NIM is nearly identical to Itaú’s 9.0%, but its 15.6%
+RoE is eight percentage points below Itaú’s 23.6%. The distinction is
+not headline margin; it is the conversion of revenue into shareholder
+returns. Bradesco’s 45.4% cost-to-income ratio is materially above the
+38.3% country median, while Itaú’s LDR is 90.5% against Bradesco’s
+109.2%. Those two differences leave Itaú with a more comfortable
+combination of operating efficiency and customer-deposit funding.
+(Company Q3 2026 disclosures; domestic peers metrics)</p>
+<p>Banco do Brasil is the counterexample to treating margin as the whole
+story. Its 4.5% NIM sits beside 2.8% RoE and 6.08% NPLs, while its LDR
+is 130.5%. Bradesco’s NIM and RoE are much higher and its credit-cost
+problem is narrower in the management commentary, but its LDR remains
+elevated relative to the 102.84% country median. (Domestic peers
+metrics; Bradesco Q3 2026 earnings call)</p>
+<p>Santander’s 11.9% RoE and 1.50x P/TBV exceed Bradesco’s valuation
+despite lower reported return, while its cost-to-income ratio is 38.8%
+and LDR 102.8%. BTG has a different revenue model and reported 26.4% RoE
+with 37.8% cost-to-income and 96.2% LDR. Comparing their valuation
+multiples without accounting for revenue mix would be misleading:
+Bradesco combines universal banking with insurance, whereas BTG’s
+investment-banking, wealth and asset-management activities diversify its
+earnings beyond plain lending. (Domestic peers metrics; country chapter
+context)</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>Bradesco’s market data show a sharp discount to book despite a
+reported RoE at the country median. The 13 December valuation snapshot
+put P/TBV at 0.83x, P/B at 0.72x and market capitalisation at US$24.3bn;
+the 22 December quote put market capitalisation at US$26.6bn, P/E at
+5.77x and dividend yield at 8.55%. The date and instrument basis differ
+across those snapshots, so the multiples should not be treated as a
+single-price calculation. (Valuation snapshot, 13 December 2026; quote,
+22 December 2026)</p>
+<section id="global-regression-comparison" class="level3">
+<h3>Global regression comparison</h3>
+<ol type="1">
+<li>The global relationship is P/TBV = 0.47 + 0.076 × RoE, using RoE in
+percentage points.</li>
+<li>At Bradesco’s reported 15.6% RoE, the relationship gives 0.47 +
+(0.076 × 15.6) = 1.66x P/TBV.</li>
+<li>The 13 December observed P/TBV was 0.83x, about half that regression
+value. Conversely, solving for the RoE embedded by the regression gives
+(0.83 − 0.47) ÷ 0.076 = 4.7%.</li>
+</ol>
+<p>That regression is a broad cross-bank reference rather than a
+Bradesco valuation model. Its message is still useful: the market is not
+capitalising today’s 15.6% RoE as a durable return. It is discounting
+the likelihood that credit costs, funding and operating efficiency
+prevent that return from persisting. (Valuation snapshot, 13 December
+2026; country valuation medians)</p>
+</section>
+<section id="gordon-relationship-and-implied-return" class="level3">
+<h3>Gordon relationship and implied return</h3>
+<p>Use P/TBV ≈ (RoTE − g)/(CoE − g), where RoTE is return on tangible
+equity, g is long-term growth and CoE is cost of equity. Bradesco’s
+reported RoE is used as a proxy for RoTE because a separate RoTE is not
+stated; the proxy comparison is therefore an assumption, not a reported
+measure.</p>
+<ol type="1">
+<li>Set P/TBV to 0.83x and use the country median cost of equity of
+11.4%, with growth of 2%: implied RoTE = 0.83 × (11.4% − 2%) + 2% =
+9.8%.</li>
+<li>At growth of 3%: implied RoTE = 0.83 × (11.4% − 3%) + 3% =
+10.0%.</li>
+<li>Alternatively, hold reported RoE at 15.6% and solve for CoE. At 2%
+growth, CoE = 2% + (15.6% − 2%) ÷ 0.83 = 18.4%. At 3% growth, CoE = 3% +
+(15.6% − 3%) ÷ 0.83 = 18.2%.</li>
+</ol>
+<p>The two readings express the same valuation tension using different
+fixed inputs. If Bradesco’s long-run cost of equity is close to Brazil’s
+11.4% median, the market price implies a sustainable tangible return
+around 10%, well below current RoE. If 15.6% RoE persists, the price
+requires a much higher return hurdle, around 18% under this
+relationship. Bradesco’s 45.4% cost-to-income ratio, 109.2% LDR and
+impairment growth above client NII growth are concrete candidates for
+that discount. (Country valuation medians; company Q3 2026
+disclosures)</p>
+<p>A re-rating would require evidence that the present return is
+repeatable: credit costs moving below client NII growth, stable or
+improving NIM despite wholesale mix, deposit growth keeping pace with
+lending, and a lower cost-to-income ratio. A de-rating would follow the
+opposite pattern, particularly if term-deposit costs rise while
+impairment growth remains above client NII or if balance-sheet growth
+consumes capital without lifting RoE. These are observable quarterly
+tests, not a call on the share price.</p>
+</section>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<section
+id="scenario-1-growth-broadens-without-repeating-the-credit-cost-surge"
+class="level3">
+<h3>Scenario 1: Growth broadens without repeating the credit-cost
+surge</h3>
+<p>In this path, management’s forecast of higher client NII in Q4 2026
+carries into 2027, payroll lending grows from its R$110bn base, and the
+selected vehicle portfolio contributes margin. The test is whether
+expanded impairment growth falls below client NII growth after rising
+24.4% in 9M 2026. Better borrower cash generation as rates ease would
+help, but management itself said credit-cost improvement is delayed and
+linked to the economy, so the sequence matters: stabilising arrears
+first, lower provisions later. (Bradesco Q3 2026 earnings call; <a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>)</p>
+</section>
+<section
+id="scenario-2-volume-rises-but-funding-and-wholesale-mix-hold-down-returns"
+class="level3">
+<h3>Scenario 2: Volume rises, but funding and wholesale mix hold down
+returns</h3>
+<p>In this path, loans continue to grow faster than deposits or the
+marginal deposit becomes more expensive as time deposits gain share.
+Wholesale activity adds revenue but keeps NIM below the level management
+would prefer. The 109.2% LDR and 8.9% NIM would then become linked
+indicators: the bank would be growing, but its liability mix and
+lower-spread assets would dilute the return from that growth. A term BRL
+funding issue could diversify tenor, as raised in the bank’s strategic
+options, but its value would depend on its coupon and any hedging
+conversion relative to the assets funded. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a>; Bradesco Q3 2026 earnings call)</p>
+</section>
+<section
+id="scenario-3-credit-losses-remain-concentrated-but-take-longer-to-clear"
+class="level3">
+<h3>Scenario 3: Credit losses remain concentrated but take longer to
+clear</h3>
+<p>In this path, the named FGI, FGO and John Deere exposures continue to
+keep over-90-day NPLs and impairment elevated even as the policy rate
+stays at 13.75% or declines. Management’s point is that lower rates do
+not reset borrower affordability overnight. That would make 2027
+earnings growth more dependent on fee and insurance income, operating
+efficiency and controlled balance-sheet growth than on a swift
+credit-cost reversal. (<a
+href="https://www.bcb.gov.br/content/about/presentationstexts/RPM_2026_3Q_EN.pdf">Banco
+Central do Brasil macro presentation</a>; Bradesco Q3 2026 earnings
+call)</p>
+<p>Bradesco has several strategic levers, but each requires
+balance-sheet evidence before it becomes an earnings answer. First, it
+can alter product mix towards payroll, mortgages and selected vehicle
+lending where management sees better margin and duration; the risk is
+allowing lower-spread wholesale growth or higher-risk consumer growth to
+dilute the improvement. Second, it can diversify funding with term
+issuance, matching any fixed or floating coupon conversion to measured
+asset and liability repricing. Third, it can examine significant risk
+transfer (SRT) on eligible credit exposures in portfolios where losses
+have risen; regulatory recognition, eligible pool size and investor
+appetite determine whether that produces capital relief. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a>; Bradesco Q3 2026 earnings call)</p>
+<p>For rate risk, an overlay such as a receive-fixed, pay-floating swap
+should only follow a measured repricing gap; the published figures here
+do not establish that Bradesco is asset- or liability-sensitive. For
+capital returns, the R$10bn capital increase and 12.1% CET1 are known,
+but a buyback capacity cannot be quantified without the regulatory
+requirement, management target and risk-weighted assets. For technology
+and product development, the useful analyst test is not a generic
+digital strategy claim: it is whether customer primacy lowers deposit
+acquisition and retention costs while supporting fee income and reducing
+reliance on time deposits. The available Q3 figures do not quantify that
+contribution. (Company Q3 2026 disclosures; Bradesco Q3 2026 earnings
+call)</p>
+<p>M&amp;A is a possible franchise tool, given Bradesco’s history of
+acquisitions including HSBC Brasil in 2016, but no current transaction
+plan is stated here. In the 2027–2030 debate, a deal would have to be
+judged against the bank’s existing 45.4% cost-to-income ratio, 109.2%
+LDR and need to normalise credit costs: adding scale without improving
+funding, returns or efficiency would not resolve the valuation discount.
+The strategic priority is to improve the economics of the existing
+franchise before treating acquisition size as an objective.</p>
+</section>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">Q3 2026 reference</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Managerial NII growth</td>
+<td style="text-align: right;">14.2% year on year</td>
+<td>Tests whether client and market income continue to expand.</td>
+</tr>
+<tr>
+<td>Net financial margin guidance</td>
+<td style="text-align: right;">R$42bn–R$48bn; near lower end
+expected</td>
+<td>Shows whether management delivers against its stated range.</td>
+</tr>
+<tr>
+<td>Net interest margin</td>
+<td style="text-align: right;">8.9%</td>
+<td>Tracks product and funding mix, especially wholesale growth.</td>
+</tr>
+<tr>
+<td>Expanded impairment growth</td>
+<td style="text-align: right;">24.4% in 9M</td>
+<td>The main check on whether NII growth reaches shareholders.</td>
+</tr>
+<tr>
+<td>Deposits</td>
+<td style="text-align: right;">R$764.3bn; +14.6% year on year</td>
+<td>Measures customer-funding growth and the pool available to support
+loans.</td>
+</tr>
+<tr>
+<td>Loans-to-deposits ratio</td>
+<td style="text-align: right;">109.2%</td>
+<td>Shows how much lending exceeds customer deposits.</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">45.4%</td>
+<td>Tests whether revenue growth improves operating leverage.</td>
+</tr>
+<tr>
+<td>CET1 / LCR</td>
+<td style="text-align: right;">12.1% / 145.4%</td>
+<td>Separates capital generation from short-term liquidity
+coverage.</td>
+</tr>
+</tbody>
+</table>
+<p>The next results should be read in sequence, not as a single NII
+headline. First check whether the R$42bn–R$48bn net financial margin
+guidance was met and whether client NII growth remained ahead of
+impairment growth. Then check whether deposits grew at least alongside
+loans and whether the 109.2% LDR moved down without a costly shift
+towards time deposits. Finally, test whether the 45.4% cost-to-income
+ratio improved while CET1 remained supported. Those readings distinguish
+profitable growth from balance-sheet expansion that consumes funding and
+capital. (Company Q3 2026 disclosures; Bradesco Q3 2026 earnings
+call)</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>Bradesco’s Q3 2026 managerial NII grew 14.2% year on year, but
+management expected full-year net financial margin near the low end of
+its R$42bn–R$48bn range. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; Bradesco Q3 2026 earnings call)</li>
+<li>The 8.9% NIM is close to the domestic median, while the 45.4%
+cost-to-income ratio is above the 38.3% median. (Company Q3 2026
+disclosures; country banking medians)</li>
+<li>Deposits grew 14.6% year on year to R$764.3bn, but loans were 109.2%
+of deposits and time deposits formed a growing share of customer
+funding. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004992/bbdbook3q26_6k.htm">Q3
+2026 balance-sheet information</a>; <a
+href="https://www.fitchratings.com/research/banks/fitch-affirms-bradesco-at-bb-outlook-stable-04-12-2026">Fitch
+assessment of funding</a>)</li>
+<li>Expanded impairment charges rose 24.4% in 9M, faster than client NII
+growth of 13.3%; the 0.5 percentage-point over-90-day NPL rise was
+concentrated in FGI, FGO and John Deere exposures, according to
+management. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm">Q3
+2026 managerial results</a>; Bradesco Q3 2026 earnings call)</li>
+<li>CET1 was 12.1% after a R$10bn capital increase, while the 145.4% LCR
+is a distinct short-term liquidity measure. (<a
+href="https://www.sec.gov/Archives/edgar/data/1160330/000129281426004996/bbdifrs3q26_6k.htm">Q3
+2026 IFRS statements</a>; <a
+href="https://www.metatrader.com/it/symbols/nyse/bbd/documents/3150081-current-report-q3-fy2026">Q3
+2026 LCR report</a>)</li>
+<li>The 0.83x P/TBV valuation snapshot is far below the 1.5x Brazil
+median despite Bradesco’s 15.6% RoE, signalling doubt about return
+durability rather than simply a weak current return. (Valuation
+snapshot, 13 December 2026; country valuation medians)</li>
+</ul>
+<section id="questions" class="level3">
+<h3>Questions</h3>
+<ol type="1">
+<li><strong>Numerical:</strong> Using deposits of R$764.3bn and an LDR
+of 109.2%, what is estimated gross loans?</li>
+<li><strong>Numerical:</strong> What additional annual pre-tax
+impairment expense results from a 25bp increase in cost of risk on that
+estimated loan book?</li>
+<li>Why is a 145.4% LCR not a complete answer to Bradesco’s 109.2% LDR
+and time-deposit funding issue?</li>
+<li>What evidence would most directly challenge the market’s discount to
+0.83x P/TBV?</li>
+</ol>
+</section>
+<section id="answers" class="level3">
+<h3>Answers</h3>
+<ol type="1">
+<li>R$764.3bn × 1.092 = approximately <strong>R$834.6bn</strong>.</li>
+<li>R$834.6bn × 0.25% = approximately <strong>R$2.09bn</strong> of
+additional annual pre-tax impairment expense.</li>
+<li>LCR measures liquid assets against stressed short-term outflows; LDR
+describes loans relative to customer deposits. The LCR supports
+near-term coverage but does not establish that marginal time deposits
+are inexpensive or stable. (<a
+href="https://www.metatrader.com/it/symbols/nyse/bbd/documents/3150081-current-report-q3-fy2026">Q3
+2026 LCR report</a>; <a
+href="https://www.fitchratings.com/research/banks/fitch-affirms-bradesco-at-bb-outlook-stable-04-12-2026">Fitch
+assessment of funding</a>)</li>
+<li>Several quarters of impairment growth below client NII growth,
+deposit growth keeping pace with loans, and an improving cost-to-income
+ratio while RoE holds would most directly challenge the market’s concern
+about return durability. (Company Q3 2026 disclosures; country valuation
+medians)</li>
+</ol>
+</section>
+</section>
+</section>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank Sector Research Desk · Visual Dashboard</title>
+<link rel="stylesheet" href="desk.css?v=1">
+</head><body id="vis">
+<header class="top"><div class="bar">
+<a class="brand" href="visual.html">Bank Sector Research Desk</a>
+<span class="crumbs"><a href="https://the-art-of-learning.pplx.app/bank-balance-sheet-module/">Bank Balance Sheet Module</a> · <a href="index.html">Full Depth</a> · Visual Dashboard</span>
+<nav class="tabs" id="tabs">
+<button data-t="scatter" class="on">Value vs returns</button><button data-t="heatmap">System heatmap</button><button data-t="explore">Bank explorer</button><button data-t="dialsv">Six dials</button><button data-t="lab">Scenario lab</button><button data-t="signposts">Signposts</button>
+</nav></div></header>
+<main>
+<section id="scatter">
+<div class="card"><h2>What the market pays for returns</h2>
+<p>Price to tangible book against return on equity, one dot per bank. The fitted line is the market's average exchange rate between profitability and valuation. Distance from the line is where the debates sit: growth, credit risk, payout, governance and the sovereign.</p>
+<div class="controls"><label>X <select id="sx"><option value="roe_pct">RoE %</option><option value="cet1_pct">CET1 %</option><option value="nim_pct">NIM %</option><option value="cost_income_pct">Cost/income %</option><option value="nii_growth_pct">NII growth %</option><option value="ldr_pct">LDR %</option></select></label>
+<label>Y <select id="sy"><option value="ptbv">P/TBV (x)</option><option value="pe">P/E (x)</option><option value="dy">Dividend yield %</option></select></label>
+<label><select id="sr"><option value="">All regions</option></select></label></div>
+<div id="sc"></div><div id="sleg" style="margin-top:6px"></div><p class="note" id="sreg2"></p>
+<p class="note">How to read it: with RoE on the x-axis, the slope approximates 1/(CoE − g) in the Gordon relation P/TBV = (RoTE − g)/(CoE − g). A steeper line means investors reward each extra point of return more. Banks in high-rate, high-risk systems sit low because their cost of equity is higher. Outliers above P/E 60 or P/TBV 8 are left out.</p></div>
+</section>
+
+<section id="heatmap" class="hide">
+<div class="card"><h2>Thirty-one systems on one page</h2><p>Green is better for bank investors and red is worse, ranked across the 31 systems. For CoE, cost/income, LDR, NPL and CPI, lower counts as better. Policy rate and 10-year yield are left uncoloured because a high rate can help or hurt depending on the deposit franchise.</p>
+<div class="scroll" style="max-height:none"><table class="t heat" id="heat"></table></div></div>
+</section>
+
+<section id="explore" class="hide">
+<div class="card"><h2>Bank explorer</h2><p>Pick a system and a metric to compare its banks. Click a bar to open the full deep dive.</p>
+<div class="controls"><select id="bc"></select><select id="bk"><option value="roe_pct">RoE %</option><option value="cet1_pct">CET1 %</option><option value="nim_pct">NIM %</option><option value="cost_income_pct">Cost/income %</option><option value="ptbv">P/TBV</option><option value="ldr_pct">LDR %</option></select></div>
+<div id="bars"></div><p class="note" id="bnote"></p></div>
+</section>
+
+<section id="dialsv" class="hide">
+<div class="card"><h2>The six dials, December 2026</h2><p>Six dials drive bank earnings and valuations everywhere: rates and curve, volumes, credit, costs, capital and regulation, and competition and structure. Read each new data point by asking which dial it moves.</p><div id="vdials"></div></div>
+</section>
+
+<section id="lab" class="hide">
+<div class="card"><h2>Scenario lab: from margins to multiples</h2>
+<p>Build a model bank from nine inputs, apply one of the four 2027 scenarios from Chapter 26 and see RoTE and justified P/TBV recalculate, with every step shown.</p>
+<div class="controls"><select id="labpre"></select><span class="note">Loads a country's median NIM, cost/income and implied cost of equity.</span></div>
+<div class="grid2"><div><div id="sliders"></div></div><div><div id="scnb" class="controls"></div><p id="labtxt" class="note"></p><div id="labout"></div><div class="steps" id="labsteps"></div></div></div>
+<h3>Probability-weighted view</h3><div id="labw"></div>
+<p class="note">Scenario shocks are the author's illustrative mapping of Chapter 26: soft landing NIM +5bp and CoR +5bp; stagflation-lite NIM +8bp, CoR +25bp, CoE +0.5pt; recession NIM −25bp, CoR +45bp, CoE +1pt; accident NIM −15bp, CoR +80bp, CoE +2pt. Fees move by −2 to −8bp of assets. Probabilities: 40%, 25%, 25% and 10%.</p></div>
+</section>
+
+<section id="signposts" class="hide">
+<div class="card"><h2>Signposts: what to watch and what it means</h2><div id="signs"></div>
+<p class="note">Map every headline to a dial and a scenario. If a print moves a signpost in the direction shown, shift weight toward that scenario. Then rerun the scenario lab.</p></div>
+</section>
+</main>
+<footer>Research for education. No ratings, price targets or investment advice. Bank metrics come from company disclosures for the latest reported quarter, and macro data from official prints in December 2026.</footer>
+<div class="tip" id="tip"></div>
+<script src="data.js?v=1"></script>
+<script src="desk.js?v=1"></script>
+</body></html>

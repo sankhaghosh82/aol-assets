@@ -1,0 +1,956 @@
+<section id="sumitomo-mitsui-trust-deep-dive" class="level1">
+<h1>Sumitomo Mitsui Trust — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Sumitomo Mitsui Trust (SuMi TRUST) is a Japanese trust-led universal
+bank: it combines lending and deposits with custody, asset
+administration, pensions, asset management and real-estate services. In
+the first half of fiscal 2026, its net interest income returned to
+profit while fee-related earnings remained larger, in absolute terms,
+than net interest income (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">SuMi TRUST</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$1,648.76bn</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/fs/2609/E2609_02.pdf">1HFY2026
+financial statements</a></td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">0.66%</td>
+<td>Company metrics; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/fs/2609/E2609_02.pdf">1HFY2026
+financial statements</a></td>
+</tr>
+<tr>
+<td>Net interest income (NII) growth</td>
+<td style="text-align: right;">¥75.6bn income, versus a ¥27.8bn loss a
+year earlier; percentage growth is not meaningful from a negative
+base</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a></td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / return on tangible equity (RoTE)</td>
+<td style="text-align: right;">Not stated in the available company
+metrics</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a></td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">Not stated in the available company
+metrics</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a></td>
+</tr>
+<tr>
+<td>Common Equity Tier 1 (CET1)</td>
+<td style="text-align: right;">10.78%; fully phased 10.2%; management
+target at least 10%</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/stock/bond/pdf/bond_presentation_1hfy26.pdf">Capital
+and liquidity presentation</a>; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a></td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">154.6%</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/stock/bond/pdf/bond_presentation_1hfy26.pdf">Capital
+and liquidity presentation</a></td>
+</tr>
+<tr>
+<td>Loans-to-deposits ratio (LDR)</td>
+<td style="text-align: right;">67.57% on the consolidated metric;
+managerial figures imply about 67.6%</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/fs/2609/E2609_02.pdf">1HFY2026
+financial statements</a>; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a></td>
+</tr>
+<tr>
+<td>Non-performing loans (NPL)</td>
+<td style="text-align: right;">Not stated in the available company
+metrics</td>
+<td><a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/fs/2609/E2609_02.pdf">1HFY2026
+financial statements</a></td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">¥4,436.6bn; US$27.53bn</td>
+<td>Quote, 22 December 2026; company metrics</td>
+</tr>
+<tr>
+<td>Price-to-tangible-book value (P/TBV) / price-to-book (P/B)</td>
+<td style="text-align: right;">1.34x / 1.23x</td>
+<td>Market valuation, 11 December 2026</td>
+</tr>
+<tr>
+<td>Price-to-earnings (P/E)</td>
+<td style="text-align: right;">11.35x</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">3.08%</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can SuMi TRUST turn higher
+Japanese rates into durable returns without letting time-deposit renewal
+costs and capital demands absorb the gain?</strong> The key tension is
+unusually visible here: net interest income improved by ¥103.4bn year on
+year, from a loss of ¥27.8bn to income of ¥75.6bn, while roughly 80% of
+deposits are time deposits and fully phased CET1 is only 0.2 percentage
+points above management’s 10% target (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>).</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1924</td>
+<td>Mitsui Trust was founded.</td>
+<td>One of the roots of the group’s specialist trust and fiduciary
+identity.</td>
+</tr>
+<tr>
+<td>1925</td>
+<td>The Sumitomo Trust and Banking Company was founded.</td>
+<td>The other principal historical root of today’s group.</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>Chuo Mitsui Trust and Banking was formed through the combination of
+Chuo Trust and Mitsui Trust.</td>
+<td>Consolidated a major trust-bank franchise before the later
+holding-company merger.</td>
+</tr>
+<tr>
+<td>2011</td>
+<td>Sumitomo Trust and Banking and Chuo Mitsui Trust Holdings combined
+under Sumitomo Mitsui Trust Holdings.</td>
+<td>Brought the two trust-bank lineages together at holding-company
+level.</td>
+</tr>
+<tr>
+<td>2012</td>
+<td>The principal banking subsidiaries were integrated as Sumitomo
+Mitsui Trust Bank.</td>
+<td>Created the operating bank that anchors the current group.</td>
+</tr>
+</tbody>
+</table>
+<p>SuMi TRUST did not emerge as a conventional commercial bank that
+later bolted on a small trust division. Its predecessors were trust
+institutions, and the 2011–12 consolidation joined distinct trust-bank
+franchises. That lineage helps explain why the group treats custody,
+pension administration, asset management and real estate as core
+earnings businesses alongside lending, rather than as peripheral product
+lines.</p>
+<p>The 2011 holding-company combination and 2012 banking integration
+created scale, but also a group with several specialist operating
+businesses. Today, SuMi TRUST describes activities spanning wealth
+management, corporate banking, investor services, real estate, asset
+management and global markets. Its non-consolidated trust account held
+¥266.0tn of assets at September 2026; that is client property
+administered in trust, not the group’s own balance sheet (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). The distinction matters: the ¥266.0tn figure
+indicates the breadth of its fiduciary franchise, not assets available
+to absorb credit losses.</p>
+<p>This history shapes the investor question. SuMi TRUST is exposed to
+the Japanese banking cycle through loans, deposits, securities and
+capital, but also has fee streams that do not depend directly on its
+loan book. Fees and related profit reached ¥303.3bn in 1HFY2026,
+compared with NII of ¥75.6bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). That mix makes the group less reducible to a
+simple “rates up, bank profits up” trade than a lender whose returns are
+predominantly driven by loan spreads.</p>
+<p>The same structure makes consolidated interpretation harder. The
+bank’s trust, custody and asset-administration operations include
+services performed for clients, while lending and securities use the
+group’s balance sheet. A large trust-account asset figure must not be
+added to total assets, and the group’s 0.66% NIM does not measure the
+profitability of its fee franchises. The investor’s task is to separate
+the balance-sheet engine from the client-service engine, then assess
+whether the two reinforce one another through the cycle.</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>SuMi TRUST earns interest by taking deposits and other funding and
+investing or lending those funds. It also earns fees for wealth
+management, custody and asset administration, pensions, asset management
+and real estate. In 1HFY2026, NII was ¥75.6bn, fee-related profit was
+¥303.3bn, net business profit before credit costs was ¥258.2bn and net
+profit was ¥250.1bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). These figures show a fee-rich business, but
+they should not be added mechanically: the reported measures have
+different scopes and expense treatments.</p>
+<p>Its segment disclosures reinforce that point. Corporate accounted for
+56.7% of FY2026 net business profit, Investor Services 24.7%, Wealth
+Management 16.2%, Real Estate 13.5%, Asset Management 9.8% and Global
+Markets −5.5% (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). These are reported segment shares, not
+revenue shares. The figures should not be read as a clean revenue mix or
+summed into a bank-wide revenue allocation without the corresponding
+reconciliation.</p>
+<p>The group’s managerial figures put gross loans at about ¥25tn and
+deposits at about ¥37tn at September 2026, excluding negotiable
+deposits. That gives an approximate LDR of 67.6%. About 80% of deposits
+were time deposits, and around 40% of those time deposits had terms of
+at least one year (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). This is a deposit-rich structure, but not a
+structure with free or permanently fixed funding: renewal dates
+determine when a large share of the funding base can reprice.</p>
+<p>On the consolidated balance sheet, cash and central-bank balances
+represented 22.56% of assets, investment securities 20.68% and net loans
+30.5%. Customer deposits were 53.12% of liabilities. The consolidated
+composition indicates that SuMi TRUST is not simply converting each
+deposit into a loan; its liquidity, securities and trust-related
+activities contribute to the balance-sheet profile. The reported loan
+split and deposit-type split on a fully comparable consolidated basis
+are not stated in the available metrics.</p>
+<p>The rate transition is already helping the earnings line. Japan’s
+policy rate rose to 1.25% in September 2026, and the national rate
+subsequently reached 1.5% on 18 December 2026 (national statistics /
+central bank, December 2026). SuMi TRUST reported that effective
+interest-related earnings increased ¥38.5bn year on year to ¥228.9bn in
+1HFY2026. Management estimated that the June and September 2026 rate
+increases would add about ¥35bn to FY2026 profit before credit costs
+year on year, and estimated about ¥6bn more profit before credit costs
+for each 10-basis-point policy-rate increase (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-3.pdf">November
+2026 earnings and rate-sensitivity presentation</a>). That 10bp estimate
+is not a disclosed 100bp sensitivity.</p>
+<p>Deposit repricing is the offset. Around 80% of deposits are time
+deposits, so the cost increase comes through as balances renew rather
+than necessarily on the date of a policy-rate move. The group’s
+rate-positioning materials also describe asset swaps—contracts that
+exchange fixed and floating interest payments—on part of its Japanese
+government bond portfolio. SuMi TRUST does not publish a group-wide
+structural hedge size in the figures available here (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-3.pdf">November
+2026 earnings and rate-sensitivity presentation</a>). It is therefore
+possible to identify the rate mechanisms but not to reconstruct a full
+repricing-gap model from public figures cited here.</p>
+<section
+id="earnings-bridge-what-the-reported-figures-do-and-do-not-reconcile"
+class="level3">
+<h3>Earnings bridge: what the reported figures do and do not
+reconcile</h3>
+<ol type="1">
+<li><strong>Start with NII.</strong> SuMi TRUST moved from a ¥27.8bn NII
+loss in 1HFY2025 to ¥75.6bn of NII in 1HFY2026, an improvement of
+¥103.4bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li><strong>Add the fee engine as a separate reported measure.</strong>
+Fee-related profit was ¥303.3bn, up ¥49.2bn year on year. NII plus that
+fee figure is ¥378.9bn arithmetically, but it is not a reported revenue
+subtotal and should not be treated as one (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li><strong>Account for operating costs.</strong> General and
+administrative expenses rose ¥40.5bn to ¥336.9bn. Those expenses cannot
+simply be subtracted from the ¥378.9bn arithmetic sum to recreate
+reported net business profit, because the published items are not a
+complete, common-basis income-statement bridge (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li><strong>Use the bank’s reported pre-credit-cost result.</strong> Net
+business profit before credit costs was ¥258.2bn, up ¥76.3bn year on
+year. This is the clearest published measure of operating performance
+before credit costs in the period (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li><strong>Move to bottom-line profit.</strong> Net profit was
+¥250.1bn. The difference between net business profit before credit costs
+and net profit is not a credit-cost figure: taxes, credit costs and
+other items would need to be reconciled using a full bridge, rather than
+inferred from the two totals (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li><strong>Do not manufacture RoE.</strong> A comparable 1HFY2026 RoE,
+average equity denominator and cost-to-income ratio are not stated in
+the available metrics. SuMi TRUST’s RoE therefore cannot be rebuilt
+honestly from these period figures. The country median RoE is 12.9%, but
+that is a peer-group reference, not SuMi TRUST’s result.</li>
+</ol>
+<p>The driver of SuMi TRUST’s earnings improvement is thus identifiable
+even though a full accounting bridge is not: NII recovered, fee-related
+profit rose, and pre-credit-cost profit increased. The constraint is
+that general and administrative expenses also grew materially.
+Management raised the FY2026 profit forecast by ¥20bn from its initial
+plan and forecast adjusted net income of ¥286bn, excluding after-tax
+gains on strategic share sales (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-4.pdf">FY2026
+forecast revision</a>).</p>
+<p><strong>Model Japan Bank.</strong> This is an illustrative bank built
+from rounded country medians, not an actual institution. Japan’s median
+NIM is 0.66%, CET1 is 11.5%, cost-to-income is 53.92%, LDR is 58.12%,
+RoE is 12.9% and P/TBV is 1.58x. Those figures create a useful reference
+point: SuMi TRUST’s NIM matches the median and its LDR is higher, while
+its fully phased CET1 of 10.2% is below the country median CET1
+([country banking metrics]; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>). Its actual RoE and cost-to-income ratio are not available
+here, so no numerical RoE gap should be asserted.</p>
+</section>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>The latest detailed results in this profile cover the first half of
+fiscal 2026, to September 2026, rather than a separate third-quarter
+results call. The relevant November 2026 materials report NII of
+¥75.6bn, net business profit before credit costs of ¥258.2bn and net
+profit of ¥250.1bn. NII was ¥103.4bn better than the prior-year loss;
+pre-credit-cost profit increased ¥76.3bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</p>
+<p>Management’s central message was that higher Japanese rates support
+profit, but the timing of deposit repricing matters. It estimated that
+the June and September 2026 rate rises would add about ¥35bn to FY2026
+profit before credit costs year on year. It also estimated about ¥6bn of
+additional pre-credit-cost profit for each 10bp increase in the policy
+rate, while noting that time-deposit renewal delays the full
+pass-through to funding costs (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-3.pdf">November
+2026 earnings and rate-sensitivity presentation</a>).</p>
+<p>The earnings composition was a second message. Fee-related profit
+reached ¥303.3bn, up ¥49.2bn, while general and administrative expenses
+rose ¥40.5bn to ¥336.9bn. That juxtaposition matters more than an
+isolated headline growth rate: the bank is generating more fee income,
+but the cost base is also rising (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</p>
+<p>The forecast moved higher, with the FY2026 forecast increased ¥20bn
+from the initial plan. Adjusted net income was forecast at ¥286bn after
+excluding after-tax gains on strategic share sales (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-4.pdf">FY2026
+forecast revision</a>). The exclusion is analytically useful: it
+distinguishes the recurring earnings target from gains related to
+selling strategic holdings.</p>
+<p>On capital and liquidity, CET1 was 10.78% at September, down 0.23
+percentage points from March, while the fully phased ratio was 10.2%.
+The stated management target is at least 10%. LCR was 154.6%, down 7.6
+percentage points since March (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/stock/bond/pdf/bond_presentation_1hfy26.pdf">Capital
+and liquidity presentation</a>; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>). The bank also announced a ¥50bn buyback of 45 million
+shares, or 1.63% of shares (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>).</p>
+<p>The unresolved analytical question from these disclosures is not
+whether rates have helped; the improvement in NII makes that clear. It
+is whether the next leg of loan and securities repricing can exceed the
+rising cost of time deposits while the group continues to invest and
+return capital. The most useful quarterly evidence will be actual
+deposit costs and balances, not a single headline sensitivity
+estimate.</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up 100bp.</strong> Management’s published sensitivity
+is about ¥6bn of additional profit before credit costs for each 10bp
+increase in the policy rate. This is not a 100bp estimate, and
+multiplying it by ten would assume a linear response that the bank has
+not disclosed. The direction is favourable in the current rate
+environment, but time-deposit renewal, the asset-repricing schedule and
+any change in market conditions affect the realised outcome (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-3.pdf">November
+2026 earnings and rate-sensitivity presentation</a>).</p>
+<p><strong>Rates down 100bp.</strong> No group-wide 100bp downward
+sensitivity is stated. Lower policy rates would reduce returns on assets
+that reset downwards, while also easing the cost of deposits as time
+deposits mature or renew. The published figures do not give enough
+information to calculate the two effects separately. The bank also
+reports asset swaps on part of its Japanese government bond portfolio,
+but not a group-wide structural hedge size (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-3.pdf">November
+2026 earnings and rate-sensitivity presentation</a>).</p>
+<p><strong>Cost of risk rises 25bp: worked calculation.</strong></p>
+<ol type="1">
+<li><strong>Use the bank’s approximate loan book.</strong> Managerial
+reporting shows gross loans of about ¥25tn at September 2026 (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li><strong>Apply the shock.</strong> 25bp is 0.25%, or 0.0025. ¥25tn ×
+0.0025 = <strong>¥62.5bn</strong> of additional annual credit cost if
+the shock applies to that loan balance.</li>
+<li><strong>Compare with current-period profit.</strong> ¥62.5bn is
+about 24% of 1HFY2026 pre-credit-cost profit of ¥258.2bn, using 62.5 ÷
+258.2. This compares an annualised shock calculation with a six-month
+reported profit figure; it is a scale comparison, not a like-for-like
+forecast (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li><strong>Translate to equity.</strong> The amount of common equity,
+risk-weighted assets and average equity needed to calculate an equity or
+RoE impact is not stated here. The ¥62.5bn loan-book calculation is
+possible; a precise percentage-point impact on CET1 or RoE is not.</li>
+</ol>
+<p><strong>Capital and buyback.</strong> CET1 was 10.78%, 0.78
+percentage points above the stated 10% target on the reported measure;
+fully phased CET1 was 10.2%, only 0.2 percentage points above it. The
+group’s stated target is to maintain CET1 at 10% or above (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>). These are target cushions, not headroom over the regulatory
+minimum: the applicable minimum and any institution-specific buffer are
+not stated in the available figures. The announced ¥50bn buyback equals
+about 1.13% of the ¥4,436.6bn market capitalisation on 22 December 2026,
+calculated as 50 ÷ 4,436.6. The company separately described the buyback
+as 45 million shares, or 1.63% of shares (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>; quote, 22 December 2026).</p>
+<p>The key capital sensitivity is therefore not a speculative regulatory
+shortfall. It is the trade-off between a modest fully phased margin
+above the stated target, the ¥50bn buyback and the group’s growth
+investment. The September CET1 ratio had already fallen 0.23 percentage
+points from March, and LCR had fallen 7.6 points over the same period
+(<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/stock/bond/pdf/bond_presentation_1hfy26.pdf">Capital
+and liquidity presentation</a>).</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<section id="does-nii-growth-survive-time-deposit-repricing"
+class="level3">
+<h3>1. Does NII growth survive time-deposit repricing?</h3>
+<p><strong>Bull case:</strong> NII moved from a ¥27.8bn loss to ¥75.6bn
+of income in 1HFY2026. Management also estimated about ¥35bn of
+additional FY2026 profit before credit costs from the June and September
+rate rises (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-3.pdf">November
+2026 earnings and rate-sensitivity presentation</a>).</p>
+<p><strong>Bear case:</strong> Around 80% of deposits are time deposits,
+and about 40% of those have terms of at least one year. Those balances
+delay repricing; they do not prevent it (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</p>
+<p><strong>Evidence:</strong> The bank’s reported NII improvement is
+substantial, but the available figures do not publish a full group-wide
+deposit beta or a complete maturity ladder. The policy rate reached 1.5%
+on 18 December 2026, increasing the importance of renewal pricing
+(national statistics / central bank, December 2026).</p>
+<p><strong>What would settle it:</strong> Quarterly deposit costs by
+type, deposit balances and loan yields. The decisive comparison is the
+rate paid on the renewing time-deposit base against the rate earned on
+loans and other assets as they reset.</p>
+</section>
+<section id="can-fee-growth-offset-rising-expenses" class="level3">
+<h3>2. Can fee growth offset rising expenses?</h3>
+<p><strong>Bull case:</strong> Fee-related profit rose ¥49.2bn year on
+year to ¥303.3bn in 1HFY2026, giving SuMi TRUST an earnings stream
+beyond lending (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</p>
+<p><strong>Bear case:</strong> General and administrative expenses rose
+¥40.5bn to ¥336.9bn. The ¥9bn difference between the fee increase and
+expense increase is not a profit bridge, but it shows why fee growth
+alone cannot be treated as equivalent to earnings growth (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</p>
+<p><strong>Evidence:</strong> Pre-credit-cost profit rose ¥76.3bn to
+¥258.2bn, showing that the overall operating result improved despite the
+cost increase. The FY2026 adjusted net income forecast was ¥286bn,
+excluding after-tax strategic-share-sale gains (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-4.pdf">FY2026
+forecast revision</a>).</p>
+<p><strong>What would settle it:</strong> Segment-level fee growth,
+expense growth and reconciliation from business profit to adjusted net
+income. The next results should show whether the fee increase is
+recurring and whether expense growth moderates relative to it.</p>
+</section>
+<section id="is-the-capital-return-compatible-with-the-10-target"
+class="level3">
+<h3>3. Is the capital return compatible with the 10% target?</h3>
+<p><strong>Bull case:</strong> Reported CET1 of 10.78% remained above
+the 10% target, and the group announced a ¥50bn buyback, equal to about
+1.13% of market capitalisation at the 22 December quote (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>).</p>
+<p><strong>Bear case:</strong> Fully phased CET1 was 10.2%, only 0.2
+percentage points above the target. Reported CET1 had fallen 0.23 points
+since March, and growth investment competes with distributions for
+capital (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/stock/bond/pdf/bond_presentation_1hfy26.pdf">Capital
+and liquidity presentation</a>).</p>
+<p><strong>Evidence:</strong> The announced buyback is 45 million
+shares, or 1.63% of shares, while the group says it intends to maintain
+CET1 at or above 10% (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>). The fully phased ratio is the tighter measure for assessing
+the distribution against the stated target.</p>
+<p><strong>What would settle it:</strong> The fully phased CET1 trend
+after earnings, dividends, buybacks and growth investment. The key
+number is not merely the reported ratio, but the fully phased distance
+above 10% after capital actions.</p>
+</section>
+<section
+id="does-the-trust-franchise-protect-earnings-when-lending-margins-normalise"
+class="level3">
+<h3>4. Does the trust franchise protect earnings when lending margins
+normalise?</h3>
+<p><strong>Bull case:</strong> Fee-related profit of ¥303.3bn exceeded
+NII of ¥75.6bn in 1HFY2026, while the non-consolidated trust account
+held ¥266.0tn of assets (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). The group has identifiable businesses in
+investor services, pensions, asset management and real estate as well as
+banking.</p>
+<p><strong>Bear case:</strong> The ¥266.0tn trust-account figure is not
+the bank’s balance sheet or its revenue. Fee activity still has costs:
+general and administrative expenses rose ¥40.5bn year on year to
+¥336.9bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</p>
+<p><strong>Evidence:</strong> Fee-related profit rose ¥49.2bn, but the
+available disclosures here do not provide a complete segment-level
+revenue-and-cost bridge. That limits the ability to identify which fee
+businesses are growing profitably rather than simply expanding
+activity.</p>
+<p><strong>What would settle it:</strong> Recurring fee income and costs
+by segment, including investor services, asset management and real
+estate. The test is whether those businesses generate sustained profit
+through a less favourable loan-spread cycle.</p>
+</section>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MUFG</td>
+<td style="text-align: right;">1.07%</td>
+<td style="text-align: right;">14.5%</td>
+<td style="text-align: right;">12.65%</td>
+<td style="text-align: right;">53.15%</td>
+<td style="text-align: right;">53.8%</td>
+<td style="text-align: right;">1.655x</td>
+<td style="text-align: right;">12.54x</td>
+</tr>
+<tr>
+<td>SMFG</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">12.7%</td>
+<td style="text-align: right;">11.99%</td>
+<td style="text-align: right;">54.7%</td>
+<td style="text-align: right;">62.44%</td>
+<td style="text-align: right;">1.51x</td>
+<td style="text-align: right;">13.46x</td>
+</tr>
+<tr>
+<td>Mizuho</td>
+<td style="text-align: right;">0.49%</td>
+<td style="text-align: right;">13.1%</td>
+<td style="text-align: right;">11.0%</td>
+<td style="text-align: right;">49.5%</td>
+<td style="text-align: right;">50.0%</td>
+<td style="text-align: right;">1.718x</td>
+<td style="text-align: right;">12.34x</td>
+</tr>
+<tr>
+<td>Resona</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">11.4%</td>
+<td style="text-align: right;">10.18%</td>
+<td style="text-align: right;">54.7%</td>
+<td style="text-align: right;">73.0%</td>
+<td style="text-align: right;">1.459x</td>
+<td style="text-align: right;">14.83x</td>
+</tr>
+<tr>
+<td>Norinchukin</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">Not applicable</td>
+<td style="text-align: right;">16.83%</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">32.94%</td>
+<td style="text-align: right;">Not applicable</td>
+<td style="text-align: right;">Not applicable</td>
+</tr>
+<tr>
+<td>SuMi TRUST</td>
+<td style="text-align: right;">0.66%</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">10.78%</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">67.57%</td>
+<td style="text-align: right;">1.342x</td>
+<td style="text-align: right;">11.36x</td>
+</tr>
+</tbody>
+</table>
+<p>Peer operating metrics are from the domestic peer metrics; SuMi TRUST
+valuation and market metrics are as at 11–22 December 2026. Norinchukin
+is a cooperative bank, not a listed equity comparable. Where the peer
+figures do not report a measure, the table leaves it unstated rather
+than filling it with an estimate.</p>
+<p>SuMi TRUST’s NIM of 0.66% is above Mizuho’s 0.49% and below MUFG’s
+1.07%. NIM does not capture SuMi TRUST’s fee mix: in 1HFY2026,
+fee-related profit was ¥303.3bn against NII of ¥75.6bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). That mix helps explain why a simple NIM
+league table is incomplete for this group.</p>
+<p>Its LDR of 67.57% is above the megabanks’ reported 50.0%–62.44%
+range, below Resona’s 73.0%, and well above Norinchukin’s 32.94%. SuMi
+TRUST is therefore less deposit-rich relative to loans than MUFG or
+Mizuho on this measure, but its approximately ¥37tn of deposits against
+¥25tn of loans still implies meaningful funding headroom (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). Its 80% time-deposit share makes funding
+price a more important comparison than the LDR alone.</p>
+<p>CET1 of 10.78% is below the four listed domestic peers in the table
+and below the country median of 11.5%. The fully phased ratio of 10.2%
+is only 0.2 points above management’s stated 10% target (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>). This capital position is a meaningful counterweight to the
+fee diversity: earnings breadth does not remove the need to preserve
+capital while funding growth and distributions.</p>
+<p>At 1.342x P/TBV, SuMi TRUST trades below MUFG, SMFG, Mizuho and
+Resona in the peer table, and below the Japanese valuation median of
+1.58x. P/E of 11.36x is also below the listed peer multiples shown,
+except that P/E comparisons do not control for differences in growth,
+capital, business mix or earnings quality. SuMi TRUST’s RoE is not
+stated in the available metrics, so the discount cannot be attributed
+quantitatively to a measured RoE gap.</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>SuMi TRUST’s P/TBV was 1.342x on 11 December 2026. The global
+price-to-tangible-book regression is P/TBV = 0.47 + 0.076 × RoE, with
+RoE expressed in percentage points. The company’s comparable RoE is not
+stated here, but the regression can be inverted to calculate the RoE
+that would correspond to its observed multiple.</p>
+<ol type="1">
+<li><strong>Invert the global regression.</strong> (1.342 − 0.47) ÷
+0.076 = <strong>11.47% regression-implied RoE</strong>.</li>
+<li><strong>Compare with Japan’s valuation median.</strong> The Japanese
+median RoE is 12.9%, 1.43 percentage points above that
+regression-implied figure. The Japanese median P/TBV is 1.58x, 0.24x
+above SuMi TRUST’s 1.34x.</li>
+<li><strong>Read the model carefully.</strong> The global regression has
+R² of 0.24 and is a broad cross-bank relationship, not a forecast of the
+price at which SuMi TRUST should trade. The result says its multiple
+corresponds to roughly 11.5% RoE under that line; it does not establish
+that the bank currently earns 11.5%.</li>
+</ol>
+<p>The Gordon relationship is P/TBV ≈ (RoTE − g)/(CoE − g), where CoE is
+cost of equity and g is long-term growth. A company-specific implied CoE
+cannot be solved without a company-specific RoTE. As a sensitivity,
+using Japan’s 9.3% implied CoE median and growth assumptions of 2% and
+3% gives:</p>
+<ol type="1">
+<li><strong>At 2% growth:</strong> implied RoTE = 1.342 × (9.3% − 2%) +
+2% = <strong>11.8%</strong>.</li>
+<li><strong>At 3% growth:</strong> implied RoTE = 1.342 × (9.3% − 3%) +
+3% = <strong>11.4%</strong>.</li>
+</ol>
+<p>These are the sustainable RoTE levels consistent with SuMi TRUST’s
+observed P/TBV if the country median CoE applies; they are not reported
+SuMi TRUST returns. The missing bank RoE/RoTE is therefore a
+valuation-relevant information gap, not a licence to substitute the
+Japanese median for the company.</p>
+<p>The market appears to price a business with meaningful franchise
+value but less confidence in returns than the 1.58x country median
+suggests. SuMi TRUST’s multiple is above book, while its reported
+capital position is below the listed peer group and its fully phased
+CET1 has only 0.2 points of headroom to management’s target. The lower
+multiple is also consistent with investors demanding evidence that fee
+growth can persist and that NII gains survive deposit repricing.</p>
+<p>A re-rating would require observable evidence of durable fee growth,
+a favourable spread between lending yields and renewal costs, and
+capital generation that preserves the fully phased 10% target while
+supporting growth and buybacks. A de-rating would be more likely if
+deposit costs catch up faster than asset yields, expenses continue to
+rise faster than recurring income, or capital headroom contracts. The
+next key valuation number is a disclosed, comparable RoE or RoTE
+alongside the fully phased CET1 ratio.</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<section
+id="scenario-1-the-rate-transition-becomes-a-durable-earnings-reset"
+class="level3">
+<h3>Scenario 1: the rate transition becomes a durable earnings
+reset</h3>
+<p>Japan’s policy rate was 1.5% on 18 December 2026, while SuMi TRUST’s
+management cited a market terminal-rate view of around 1.75%–2% in the
+September-period materials (national statistics / central bank, December
+2026; <a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-3.pdf">November
+2026 earnings and rate-sensitivity presentation</a>). In this scenario,
+loan and investment yields continue to reset, but the bank manages
+time-deposit renewals without conceding the entire rate benefit. The
+test is not the policy rate itself; it is the difference between the
+pace of asset repricing and the cost of its time-deposit-heavy
+funding.</p>
+<p>Fee businesses could make that earnings reset more durable. SuMi
+TRUST’s fee-related profit rose to ¥303.3bn in 1HFY2026, with a ¥49.2bn
+year-on-year increase (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). A stronger outcome would combine that
+recurring fee contribution with continued NII improvement and expense
+discipline. The numbers to prove it are deposit costs, segment fee
+growth and general and administrative expenses—not just the ¥6bn
+estimated pre-credit-cost benefit per 10bp.</p>
+</section>
+<section id="scenario-2-deposit-costs-catch-up-and-squeeze-the-benefit"
+class="level3">
+<h3>Scenario 2: deposit costs catch up and squeeze the benefit</h3>
+<p>The downside is that time-deposit renewals lift funding costs before
+lending and securities income adjust enough to offset them. The 80%
+time-deposit share and the long terms on part of that base make the
+repricing schedule central to the next two years (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>). If the annualised NII improvement fades while
+general and administrative expenses remain elevated, the group’s fee
+businesses would need to carry more of the earnings burden.</p>
+<p>A rate reversal could also test the asset-liability mix. The bank
+reports asset swaps on part of its Japanese government bond portfolio,
+but does not publish a group-wide structural hedge size. Without the
+full sensitivity, investors cannot translate a 100bp down move into a
+precise earnings number. The practical signposts would be the reported
+rate-sensitivity methodology, the volume of deposit renewals and the
+trend in NII.</p>
+</section>
+<section
+id="scenario-3-earnings-grow-but-capital-limits-the-pace-of-distributions-and-investment"
+class="level3">
+<h3>Scenario 3: earnings grow, but capital limits the pace of
+distributions and investment</h3>
+<p>SuMi TRUST has a declared minimum CET1 target of 10%, with fully
+phased CET1 at 10.2% in September 2026. It has also announced a ¥50bn
+buyback and described growth investment as a competing use of capital
+(<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>). If capital generation strengthens, the group can fund
+investment and distributions while retaining target headroom. If the
+fully phased ratio weakens, management would have less room to pursue
+both at once.</p>
+<p>Strategic options should be evaluated against the group’s existing
+strengths rather than as generic expansion. Growth in investor services,
+asset administration, pensions, asset management and real estate would
+deepen businesses already present in the group. Technology investment
+could support client servicing and operational efficiency, but the
+available disclosures do not quantify a specific technology programme or
+return. M&amp;A is another possible route, but no particular transaction
+or capital allocation is stated here; any acquisition would need to be
+judged against the 10% fully phased CET1 target and the buyback
+commitment.</p>
+<p>The principal risks through 2030 are a faster deposit-cost catch-up,
+expense growth that absorbs fee gains, weaker credit quality if higher
+rates meet softer activity, and a capital buffer that constrains
+investment or shareholder distributions. Japan’s quarterly GDP
+contracted 0.2% in September 2026, although annual growth was 1.1%; that
+combination makes loan performance worth monitoring without establishing
+a forecast of deterioration (national statistics / central bank,
+December 2026). SuMi TRUST’s low LDR is a funding-volume cushion, not
+protection against funding-price competition.</p>
+</section>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">September 2026 / latest reference</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NII</td>
+<td style="text-align: right;">¥75.6bn in 1HFY2026, versus a ¥27.8bn
+loss a year earlier</td>
+<td>Shows whether rate gains continue after the initial recovery.</td>
+</tr>
+<tr>
+<td>Deposit mix and cost</td>
+<td style="text-align: right;">About 80% time deposits; around 40% of
+those have terms of at least one year</td>
+<td>Reveals the funding repricing schedule and price paid to retain
+balances.</td>
+</tr>
+<tr>
+<td>Loans and deposits</td>
+<td style="text-align: right;">About ¥25tn loans and ¥37tn deposits</td>
+<td>Gives the approximate 67.6% LDR and funding context.</td>
+</tr>
+<tr>
+<td>Fee-related profit</td>
+<td style="text-align: right;">¥303.3bn; up ¥49.2bn year on year</td>
+<td>Tests whether non-interest earnings remain a durable offset to
+deposit costs.</td>
+</tr>
+<tr>
+<td>General and administrative expenses</td>
+<td style="text-align: right;">¥336.9bn; up ¥40.5bn year on year</td>
+<td>Shows whether expense growth is absorbing income gains.</td>
+</tr>
+<tr>
+<td>Fully phased CET1</td>
+<td style="text-align: right;">10.2%; target at least 10%</td>
+<td>Only 0.2 percentage points above the stated target.</td>
+</tr>
+<tr>
+<td>LCR</td>
+<td style="text-align: right;">154.6%, down 7.6 points since March</td>
+<td>Tracks short-term liquidity headroom and its direction.</td>
+</tr>
+<tr>
+<td>Credit cost / loan quality</td>
+<td style="text-align: right;">A 25bp cost-of-risk shock on ¥25tn loans
+equals ¥62.5bn annualised</td>
+<td>Makes a credit-cost increase measurable against current profit
+capacity.</td>
+</tr>
+</tbody>
+</table>
+<p>The next results should be read in sequence. First, compare deposit
+costs and loan yields to determine whether the bank is retaining the
+rate benefit. Second, check whether fee-related profit continues to rise
+faster than expenses. Third, read the fully phased CET1 ratio against
+the 10% target after the buyback and growth spending. Finally, separate
+trust-account assets from the group’s own balance sheet and compare any
+credit-cost increase with the ¥25tn approximate loan base.</p>
+<p>The most important single quarterly disclosure would be a clear
+bridge from asset yields and funding costs to NII, including the
+contribution from deposit renewal. The most important capital disclosure
+would be the fully phased CET1 ratio after distributions. Those two
+figures answer the central question: whether higher rates are creating
+recurring earnings that can be retained as capital, rather than a
+temporary improvement consumed by deposit pricing and shareholder
+returns.</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>SuMi TRUST is a trust-led universal bank, not merely a domestic
+lender: custody, asset administration, pensions, asset management and
+real estate sit alongside lending.</li>
+<li>NII recovered from a ¥27.8bn loss to ¥75.6bn in 1HFY2026, while
+fee-related profit was ¥303.3bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li>About 80% of deposits are time deposits, so deposit renewal timing
+is the central risk to the current rate benefit (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+<li>Fully phased CET1 of 10.2% is only 0.2 percentage points above the
+10% target, while the announced buyback is ¥50bn (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261118-1.pdf">capital-management
+target</a>).</li>
+<li>The 154.6% LCR remains substantial, but had fallen 7.6 percentage
+points since March (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/stock/bond/pdf/bond_presentation_1hfy26.pdf">Capital
+and liquidity presentation</a>).</li>
+<li>SuMi TRUST trades at 1.34x P/TBV, below Japan’s 1.58x median; the
+bank’s own RoE is not stated in the available metrics, so the valuation
+gap cannot be tied to a measured company-specific return.</li>
+</ul>
+<p><strong>Questions</strong></p>
+<ol type="1">
+<li><strong>Numerical:</strong> By how much did NII improve year on
+year, moving from a ¥27.8bn loss to ¥75.6bn income?</li>
+<li><strong>Numerical:</strong> What is the annualised cost-of-risk
+impact of a 25bp increase on a ¥25tn loan book?</li>
+<li>Why is SuMi TRUST’s 80% time-deposit share more important to its
+rate outlook than its LDR alone?</li>
+<li>Why should the ¥266.0tn trust-account figure not be treated as
+balance-sheet assets available to absorb losses?</li>
+</ol>
+<p><strong>Answers</strong></p>
+<ol type="1">
+<li>¥75.6bn − (−¥27.8bn) = <strong>¥103.4bn improvement</strong>.</li>
+<li>¥25tn × 0.25% = <strong>¥62.5bn annualised</strong>.</li>
+<li>LDR indicates the relationship between loans and deposits, but the
+time-deposit share reveals when a large part of funding can reprice.
+Renewal costs can rise even while the bank has deposits in excess of
+loans.</li>
+<li>It is assets held in the non-consolidated trust account for clients,
+not the group’s own balance-sheet assets. The two measures represent
+different economic and legal positions (<a
+href="https://www.smtg.jp/english/-/media/tg/english/investors/presentation/E261112.pdf">1HFY2026
+results presentation</a>).</li>
+</ol>
+</section>
+</section>

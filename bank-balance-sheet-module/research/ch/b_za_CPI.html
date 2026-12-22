@@ -1,0 +1,988 @@
+<section id="capitec-deep-dive" class="level1">
+<h1>Capitec — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Capitec is a South African retail and business bank whose earnings
+combine lending with a substantial and growing contribution from
+payments, fintech and insurance. In the six months to 31 August 2026,
+net interest income grew 7%, non-interest income grew 21%, and the cost
+of credit rose faster than net interest income (<a
+href="https://www.capitecbank.co.za/globalassets/pages/investor-relations/financial-results/2027/interim-results/cpihy27.pdf">Capitec
+H1 FY2027 interim results</a>; Capitec Q3 2026 earnings call).</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Capitec</th>
+<th>Source and reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$15.08bn</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">Not stated</td>
+<td>No comparable Capitec NIM is reported in the supplied bank metrics;
+do not infer one from NII growth.</td>
+</tr>
+<tr>
+<td>Net interest income growth</td>
+<td style="text-align: right;">7%</td>
+<td>H1 FY2027 year on year (company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / return on tangible equity (RoTE)</td>
+<td style="text-align: right;">31% / not stated</td>
+<td>Six months ended 31 August 2026; RoTE is not reported (company Q3
+2026 disclosures).</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">36%</td>
+<td>Down from 40% (company Q3 2026 disclosures).</td>
+</tr>
+<tr>
+<td>Common equity tier 1 (CET1)</td>
+<td style="text-align: right;">33.5%; no target range stated</td>
+<td>31 August 2026; reported observations ranged from 32.3% to 37.2%
+over the listed dates, a 4.9 percentage-point span. This is a historical
+range, not a stated target (Capitec Pillar 3 disclosure, August 2026:
+https://www.capitecbank.co.za/globalassets/pages/investor-relations/investor-relations/banks-act-public-disclosure/capitec-limited-pillar-3-disclosure-report—august-2026.pdf).</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">2,670%</td>
+<td>Quarter ended 31 August 2026; exceptionally high relative to peers
+(company Q3 2026 disclosures).</td>
+</tr>
+<tr>
+<td>Loan-to-deposit ratio (LDR)</td>
+<td style="text-align: right;">54.85%</td>
+<td>At 28 February 2026 (company Q3 2026 disclosures).</td>
+</tr>
+<tr>
+<td>Non-performing loans (NPLs)</td>
+<td style="text-align: right;">Not stated</td>
+<td>The bank metrics give an annualised credit loss ratio, not a
+comparable NPL ratio.</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">R528.4bn</td>
+<td>Quote dated 22 December 2026.</td>
+</tr>
+<tr>
+<td>Price to tangible book (P/TBV)</td>
+<td style="text-align: right;">8.60x</td>
+<td>Valuation snapshot dated 11 December 2026; not recalculated from the
+22 December quote.</td>
+</tr>
+<tr>
+<td>Price/earnings (P/E)</td>
+<td style="text-align: right;">28.79x</td>
+<td>Quote dated 22 December 2026.</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">1.85%</td>
+<td>Quote dated 22 December 2026.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters:</strong> Can Capitec keep
+converting high-volume lending and diversified fee growth into durable
+returns without the 8.4% annualised credit loss ratio becoming a
+persistent tax on the franchise?</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2001</td>
+<td>Capitec began operating as a South African bank.</td>
+<td>Its later expansion built from a focused retail proposition rather
+than from a legacy universal-bank structure.</td>
+</tr>
+<tr>
+<td>2000s</td>
+<td>The bank expanded its branch network and low-cost
+transaction-banking offer.</td>
+<td>Branch access, service and customer acquisition remain part of the
+platform supporting its personal-banking and lending businesses.</td>
+</tr>
+<tr>
+<td>2010</td>
+<td>Capitec listed on the Johannesburg Stock Exchange.</td>
+<td>Public-market scrutiny and a growth-company valuation became central
+features of its investor story.</td>
+</tr>
+<tr>
+<td>2010s</td>
+<td>The group broadened from transaction banking and unsecured lending
+into insurance and additional service income.</td>
+<td>Its current earnings mix is not simply a lending spread: insurance
+and fee-generating services contribute materially.</td>
+</tr>
+<tr>
+<td>2020s</td>
+<td>Capitec developed Business Banking, fintech services and Capitec
+Connect, and expanded foreign consumer lending through AvaFin.</td>
+<td>Newer activities add non-interest income and diversify the
+franchise, while also creating execution and credit risks beyond the
+original personal-bank model.</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>H1 FY2027 results showed non-interest income up 21%, NII up 7%, and
+credit impairments up 21%.</td>
+<td>The live question is whether diversification and operating leverage
+can outrun the faster growth in credit costs.</td>
+</tr>
+</tbody>
+</table>
+<p>Capitec’s history is one of widening the product set around a
+mass-market retail relationship. It began as a bank in 2001 and listed
+in 2010; its present proposition combines accounts, payments, savings
+and loans with insurance, value-added services, connectivity and
+business banking. That path matters because the 2026 earnings mix is
+materially broader than a conventional retail lender’s interest spread:
+non-interest income reached R16.1bn in H1 FY2027, against NII of
+R12.728bn (Capitec H1 FY2027 interim results; Capitec Q3 2026 earnings
+call).</p>
+<p>The expansion has not replaced credit as a central risk. Personal
+Banking and Business Banking still originate lending, while AvaFin is a
+foreign consumer-lending operation. H1 impairments rose 21% to R5.749bn
+and the annualised credit loss ratio increased to 8.4% from 7.9%.
+Management said the increase reflected early forward-looking macro
+provisions, loan growth and upfront provisioning, a shift in Business
+Banking towards scored unsecured lending, and newer repay-as-you-earn
+lending to small traders (Capitec Q3 2026 earnings call). The history of
+expansion therefore creates a two-sided investor judgement: new products
+can diversify income, but each new lending channel must demonstrate its
+loss economics.</p>
+<p>The group’s culture, as expressed in the 2026 call, is notably
+growth-oriented but not committed to a single aggressive volume plan.
+Management said it had refined its approach and was growing the loan
+book more slowly than its original business plan, while still expecting
+sustained growth across products (Capitec Q3 2026 earnings call). That
+distinction matters: the stated strategy is not to abandon lending, but
+to moderate the pace while preserving growth. Whether that restraint is
+enough will be tested by arrears and impairment outcomes, not by
+disbursement growth alone.</p>
+<p>Investors have rewarded Capitec’s reported profitability and growth
+with a large premium to book. Its 31% RoE compares with the South
+African bank median of 17.3%, while its 8.60x P/TBV is far above the
+country median of 1.31x (company Q3 2026 disclosures; 22 December 2026
+market data). The premium expresses confidence in the franchise and its
+return profile; it also makes the durability of those returns unusually
+important. A high-growth history supports the valuation only while
+earnings quality, credit performance and capital generation keep
+pace.</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>Capitec earns interest on loans, pays interest on deposits and other
+funding, and earns fees and other income from payments, fintech,
+insurance and related services. In H1 FY2027, NII was R12.728bn, up 7%,
+and non-interest income was R16.1bn, up 21%; management said
+non-interest income represented 70% of income from operations after
+credit and payments were taken into account (Capitec H1 FY2027 interim
+results; Capitec Q3 2026 earnings call). The 70% figure uses
+management’s stated income measure and should not be confused with a
+simple share of NII plus non-interest income: on that simple addition,
+non-interest income is about 56% of the two items combined.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Business or balance-sheet feature</th>
+<th>Evidence</th>
+<th>Analytical significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personal Banking</td>
+<td>37% of H1 FY2027 earnings mix on the call; FY2026 segment table
+assigns 41% of headline earnings.</td>
+<td>The core customer and lending franchise remains important, although
+the two shares refer to different reporting periods and measures.</td>
+</tr>
+<tr>
+<td>Fintech</td>
+<td>29% of the H1 FY2027 earnings mix on the call; FY2026 segment table
+assigns 26% of headline earnings.</td>
+<td>Value-added services and Capitec Connect provide fee and service
+income alongside banking.</td>
+</tr>
+<tr>
+<td>Insurance</td>
+<td>27% of the H1 FY2027 earnings mix on the call; FY2026 segment table
+assigns 27% of headline earnings.</td>
+<td>Funeral, life and credit-life cover add a distinct earnings stream;
+Capitec Cover grew 32% in H1 FY2027.</td>
+</tr>
+<tr>
+<td>Business Banking</td>
+<td>6% of the H1 FY2027 earnings mix on the call; FY2026 segment table
+assigns 5% of headline earnings.</td>
+<td>Business accounts, payments, merchant services and lending add a
+newer customer and credit pool.</td>
+</tr>
+<tr>
+<td>AvaFin</td>
+<td>Contributed R90m to H1 earnings, down from R120m.</td>
+<td>Management said it was lengthening terms, lowering rates and
+pursuing better-quality clients; its credit loss ratio fell by more than
+a third.</td>
+</tr>
+<tr>
+<td>Investment securities</td>
+<td>32.0% of assets at 28 February 2026.</td>
+<td>A material asset allocation sits alongside loans and cash; it is not
+evidence that all securities have the same liquidity or rate risk.</td>
+</tr>
+<tr>
+<td>Cash and cash equivalents</td>
+<td>18.9% of assets at 28 February 2026.</td>
+<td>Supports liquidity, alongside the exceptionally high reported
+LCR.</td>
+</tr>
+<tr>
+<td>Mortgages</td>
+<td>17.0% of assets at 28 February 2026.</td>
+<td>A meaningful but not dominant disclosed loan category.</td>
+</tr>
+<tr>
+<td>Corporate and commercial loans</td>
+<td>22.4% of assets at 28 February 2026.</td>
+<td>Business lending is material; the disclosed category does not
+provide a complete split of all personal lending.</td>
+</tr>
+<tr>
+<td>Deposits</td>
+<td>R198bn, up 7%, in H1 FY2027; household deposits were 62.0% of assets
+and corporate deposits 10.1% at 28 February 2026.</td>
+<td>Retail deposits are a major funding base. The dates and measures
+differ, so the asset shares are not a direct reconciliation to the H1
+deposit balance.</td>
+</tr>
+</tbody>
+</table>
+<p>The February 2026 balance-sheet mix shows investment securities at
+32.0% of assets, cash at 18.9%, mortgages at 17.0%, and corporate and
+commercial loans at 22.4% (<a
+href="https://www.capitecbank.co.za/globalassets/pages/investor-relations/financial-results/2026/annual-report/integrated_annual_report_2026.pdf">Capitec
+FY2026 integrated annual report</a>). The disclosed categories do not
+provide a complete personal-loan breakdown or a complete funding table,
+so they cannot be used to calculate total loans by product or wholesale
+funding dependence. Household deposits were 62.0% of assets and
+corporate deposits 10.1% on the same February snapshot. In H1 FY2027
+deposits were R198bn, up 7%, while interest expense remained flat at
+R4.7bn (Capitec H1 FY2027 interim results; Capitec Q3 2026 earnings
+call).</p>
+<p>Rate exposure is not quantified in the available disclosures.
+Management said the repo rate had been higher on average in the first
+half of the prior year than in H1 FY2027, helping explain why interest
+expense was flat, and that yields remained fairly stable before
+adjustment for repo movements (Capitec Q3 2026 earnings call). The call
+also identified product mix as a specific margin mechanism: Personal
+Banking disbursements rose 20%, with most growth from credit cards,
+which carry a lower rate and a lower National Credit Act cap. Growth in
+higher-income customers also reduced average pricing because Capitec
+prices for risk. Those explanations are more informative than treating a
+7% NII increase as a clean measure of pricing power.</p>
+<p>No structural hedge, replicating portfolio, or quantified
+100-basis-point rate sensitivity is stated. The bank’s rate position
+should therefore be read through observed outcomes and mix: NII rose 7%,
+interest expense was flat at R4.7bn, and management attributed some of
+the relative interest-income weakness to lower-yield credit-card mix and
+the lower average repo rate in the comparison period (Capitec Q3 2026
+earnings call). South Africa’s policy rate was 7.25% on 19 November 2026
+and inflation was 5.4% in November (national statistics / central bank,
+December 2026). Those macro figures establish the environment; they do
+not supply a Capitec-specific sensitivity.</p>
+<p><strong>Worked earnings bridge</strong></p>
+<ol type="1">
+<li><strong>Start with NII.</strong> H1 FY2027 NII was R12.728bn, up 7%
+year on year (Capitec H1 FY2027 interim results).</li>
+<li><strong>Add non-interest income.</strong> R12.728bn + R16.1bn =
+R28.828bn of simple NII plus non-interest income (Capitec H1 FY2027
+interim results). This is an arithmetic subtotal, not a substitute for
+the bank’s reported operating-income line.</li>
+<li><strong>Subtract operating expenses.</strong> R28.828bn − R10.5bn =
+R18.328bn before impairments and other items. Operating expenses grew
+5%, while the cost-to-income ratio improved to 36% from 40% (company Q3
+2026 disclosures).</li>
+<li><strong>Subtract credit impairments.</strong> R18.328bn − R5.749bn =
+R12.579bn before tax and any other items not represented in this
+simplified subtotal (Capitec H1 FY2027 interim results).</li>
+<li><strong>Compare with reported net profit.</strong> Net profit was
+R9.528bn, up 19%. The difference between R12.579bn and R9.528bn is
+R3.051bn; the intermediate tax and other accounting lines are not
+detailed in the figures used here, so the simplified bridge is not a
+full income statement reconciliation (company Q3 2026 disclosures).</li>
+<li><strong>Read the return.</strong> Reported RoE was 31%, compared
+with the South African median of 17.3% (company Q3 2026 disclosures;
+country valuation medians). A 36% cost-to-income ratio and faster growth
+in non-interest income support the high return; 21% impairment growth is
+the counterweight.</li>
+</ol>
+<p>A useful cross-check is the relationship between expenses and the
+cost-to-income ratio. R10.5bn of expenses divided by 36% implies an
+income denominator of roughly R29.2bn. That is close to the R28.8bn
+simple NII-plus-non-interest subtotal; rounding, definitions and the
+precise denominator explain why the figures should not be forced into an
+exact reconciliation (company Q3 2026 disclosures).</p>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>The H1 FY2027 call was unusually direct about the gap between loan
+growth and interest-income growth. An analyst asked why gross loans were
+up 13% while interest income grew only 5%. Management pointed to 20%
+growth in Personal Banking disbursements, mainly credit cards; credit
+cards earn lower rates and are subject to a lower National Credit Act
+cap. Management also cited a higher share of higher-income clients, who
+receive lower risk-based pricing, and a lower average repo rate in the
+first half than in the prior-year comparison (Capitec Q3 2026 earnings
+call).</p>
+<p>That answer makes the quality of growth more important than the
+headline disbursement number. Disbursements are new lending activity,
+not growth in the outstanding loan book. The call said loan-book growth
+was being run below the original business plan, which management
+described as aggressive, but also expected sustained growth across
+products (Capitec Q3 2026 earnings call). The key issue is whether
+lower-yield credit-card growth and better-quality customer mix preserve
+returns after losses, rather than whether sales volumes rise.</p>
+<p>Management defended the rise in the annualised credit loss ratio from
+7.9% to 8.4% with four specific drivers. It said provisions had been
+raised early for a tougher macroeconomic outlook 12 to 18 months ahead;
+higher loan sales create upfront provisions on a larger book; Business
+Banking had shifted towards more scored unsecured lending; and
+repay-as-you-earn lending to small traders was a new activity being
+provisioned prudently while Capitec learned the product (Capitec Q3 2026
+earnings call). These are plausible explanations, but each has a
+different test: later macro losses, seasoning of new vintages, loss
+performance by business-lending score band, and repayment behaviour for
+the new product.</p>
+<p>The call’s positive surprise was the breadth of income growth. NII
+grew 7% to R12.7bn, non-interest income rose 21% to R16.1bn, and Capitec
+Cover grew 32%; operating expenses increased only 5% to R10.5bn (Capitec
+Q3 2026 earnings call). Management said platforms built in technology
+and data were beginning to produce revenue growth faster than related
+platform expenses. That is a credible operating-leverage thesis, but it
+does not eliminate credit risk: impairments rose 21%, three times the
+rate of NII growth.</p>
+<p>Analysts also probed whether margin stability could persist.
+Management said yields remained fairly stable and would adjust as repo
+rates moved, while explaining that the prior-year first-half repo rate
+had been higher than the current-year comparison (Capitec Q3 2026
+earnings call). The answer did not quantify repricing lags or deposit
+betas. Deposits grew 7% to R198bn, while interest expense stayed at
+R4.7bn; that combination is reassuring for the period but does not
+establish how term and transactional deposits will reprice if policy
+rates rise further (Capitec H1 FY2027 interim results).</p>
+<p>AvaFin offered a separate example of a deliberate near-term earnings
+trade-off. H1 earnings fell to R90m from R120m as the business
+lengthened loan terms, lowered rates and sought better-quality
+customers; management said AvaFin’s credit loss ratio had fallen by more
+than a third (Capitec Q3 2026 earnings call). The strategy is
+economically sound only if lower loss costs and longer customer
+relationships compensate for lower current interest income. The next
+reported loss ratio and contribution to group earnings will show whether
+the transition is working.</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up and down 100 basis points.</strong> Capitec has not
+disclosed a quantified NII sensitivity to a 100-basis-point move, and no
+structural hedge or rate-sensitivity schedule is stated. A numerical
+gain or loss cannot therefore be calculated from the reported figures.
+Directionally, rising rates may lift yields on repricing assets, but can
+also raise deposit costs; the observed 2026 evidence is that lower repo
+rates in the comparison period affected interest income and that
+interest expense remained flat at R4.7bn in H1 FY2027 (Capitec Q3 2026
+earnings call). The 20% growth in Personal Banking disbursements,
+weighted towards lower-yield credit cards, further means that asset
+volume alone does not determine rate sensitivity.</p>
+<p><strong>Cost of risk up 25 basis points.</strong> The bank’s absolute
+average loan book and average equity for the relevant period are not
+stated in the figures available here, so an exact Capitec currency
+impact and RoE impact cannot be calculated. The calculation is
+nevertheless straightforward once the two inputs are disclosed:
+incremental annual impairment charge = average loan book × 0.25%;
+pre-tax RoE impact = incremental charge ÷ average equity. For scale, a
+clearly labelled worked illustration using a R100bn loan book gives
+R100bn × 0.25% = R250m of additional annual pre-tax impairment charge.
+That is not a Capitec balance-sheet estimate. Capitec’s reported 8.4%
+annualised credit loss ratio is already high relative to the general
+low-loss profile of a prime mortgage book, but its product mix and
+growth explain why it must be compared with its own vintage and arrears
+data rather than a universal-bank cost-of-risk measure (Capitec H1
+FY2027 interim results; Capitec Q3 2026 earnings call).</p>
+<p><strong>Capital and buyback capacity.</strong> CET1 was 33.5% at 31
+August 2026; the listed observations ranged from 32.3% to 37.2%, a 4.9
+percentage-point historical span (<a
+href="https://www.capitecbank.co.za/globalassets/pages/investor-relations/investor-relations/banks-act-public-disclosure/capitec-limited-pillar-3-disclosure-report---august-2026.pdf">Capitec
+Pillar 3 disclosure, August 2026</a>). A regulatory minimum, management
+target and distributable surplus are not stated alongside those figures,
+so regulatory headroom and buyback capacity cannot be derived. A high
+reported CET1 ratio does not by itself establish the amount available
+for repurchase: the calculation needs the applicable requirement,
+buffers, planned risk-weighted-asset growth and the group’s distribution
+policy. The 21.3% leverage ratio is also reported, but it does not
+replace those missing capital thresholds (company Q3 2026
+disclosures).</p>
+<p><strong>Model South African Bank.</strong> This model is illustrative
+and built from rounded South African median metrics.</p>
+<ol type="1">
+<li>Take median RoE of 17.3%, median P/TBV of 1.31x, and implied cost of
+equity of 13.9% (country valuation medians).</li>
+<li>Compare Capitec’s 31% RoE with 17.3%: the reported return premium is
+13.7 percentage points.</li>
+<li>Compare Capitec’s 8.60x P/TBV with 1.31x: its book multiple is about
+6.6 times the median multiple (22 December 2026 market data; country
+valuation medians).</li>
+<li>The model shows why Capitec’s valuation is not explained by a modest
+efficiency advantage alone. It assumes that the 31% return can persist
+and that credit costs, customer acquisition and capital needs do not
+consume the return premium.</li>
+</ol>
+<p>For Capitec, capital’s practical interaction with credit is more
+important than the historical CET1 range in isolation. If the loan book
+continues to expand while losses rise, the group must generate capital
+through retained earnings or constrain growth; if new products generate
+fee income without comparable risk-weighted-asset growth, they can
+support returns more efficiently. The 55% risk-weighted-asset density
+and 31% RoE are consistent with a high-return model, but neither
+supplies the regulatory threshold needed to calculate excess capital
+(company Q3 2026 disclosures).</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<p><strong>1. Is loan growth creating future returns or diluting the
+margin?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Loan disbursements grew 21%, while
+management expects sustained loan-book growth across products.
+Non-interest income grew 21%, giving the group earnings sources beyond
+lending spreads (Capitec Q3 2026 earnings call).</li>
+<li><strong>Bear case:</strong> Gross loans rose 13% while interest
+income grew 5%, according to the analyst question on the call.
+Management attributed the gap to lower-yield credit-card mix,
+higher-income clients receiving lower risk-based rates, and the lower
+average repo rate in the period (Capitec Q3 2026 earnings call).</li>
+<li><strong>Evidence:</strong> Personal Banking disbursements grew 20%,
+mainly from credit cards, and management said overall loan-book growth
+was slower than its initial business plan (Capitec Q3 2026 earnings
+call).</li>
+<li><strong>What would settle it:</strong> Reported outstanding
+loan-book growth, average yields by product, and NII growth relative to
+average interest-earning assets. Disbursement growth by itself cannot
+settle the issue.</li>
+</ul>
+<p><strong>2. Is the increase in credit losses deliberate seasoning or
+deterioration?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Management identified forward-looking
+provisions, new-loan upfront provisioning and product mix as reasons for
+the rise, and said provisioning was prudent in newer Business Banking
+and repay-as-you-earn activities (Capitec Q3 2026 earnings call).</li>
+<li><strong>Bear case:</strong> Impairments rose 21% to R5.749bn and the
+annualised credit loss ratio rose to 8.4% from 7.9%, faster than NII’s
+7% growth (Capitec H1 FY2027 interim results).</li>
+<li><strong>Evidence:</strong> South African unemployment was 33.7% in
+Q3 2026; that is a difficult backdrop for unsecured borrowers and small
+traders (national statistics / central bank, December 2026). Capitec’s
+management said macro effects were more visible in sales than book
+quality at the time of the call, but its own forward provisioning
+anticipated a tougher period (Capitec Q3 2026 earnings call).</li>
+<li><strong>What would settle it:</strong> Early arrears, roll rates
+into later delinquency, write-offs and loss rates by loan vintage and
+product. The ratio to watch is the credit loss ratio alongside growth in
+the outstanding book, not in isolation.</li>
+</ul>
+<p><strong>3. Can fee and insurance growth offset the cost of
+credit?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Non-interest income grew 21% to R16.1bn,
+insurance grew 32%, and operating expenses rose only 5% to R10.5bn
+(Capitec Q3 2026 earnings call). The cost-to-income ratio improved to
+36% from 40% (company Q3 2026 disclosures).</li>
+<li><strong>Bear case:</strong> Credit impairments rose 21%, nearly
+matching the 21% growth in non-interest income. Management’s 70%
+non-interest-income share uses an after-credit-and-payments measure; it
+should not be read as proof that fees alone offset lending losses
+(Capitec Q3 2026 earnings call).</li>
+<li><strong>Evidence:</strong> FY2026 headline earnings contributions
+were 41% Personal Banking, 27% Insurance, 26% Fintech and 5% Business
+Banking; H1 FY2027 call shares were 37%, 27%, 29% and 6%, respectively,
+with AvaFin separately contributing R90m (Capitec FY2026 integrated
+annual report; Capitec Q3 2026 earnings call). Different periods and
+measures make the direction of change more meaningful than direct
+percentage-point comparisons.</li>
+<li><strong>What would settle it:</strong> Recurring fee income growth,
+insurance claims and underwriting results, and segment earnings after
+allocated costs and credit losses. The next test is whether the 36%
+cost-to-income ratio holds while the credit loss ratio stabilises.</li>
+</ul>
+<p><strong>4. Is deposit strength translating into cheap
+funding?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Deposits grew 7% to R198bn, interest
+expense remained flat at R4.7bn, and the LDR was 54.85% at 28 February
+2026 (Capitec H1 FY2027 interim results; company Q3 2026 disclosures).
+The LDR is well below the domestic peer values shown for Standard Bank
+at 71%, FirstRand at 81.7%, Absa at 80.83%, Nedbank at 80% and Investec
+at 80.78% (company Q3 2026 disclosures).</li>
+<li><strong>Bear case:</strong> The LDR date differs from the H1 deposit
+figure, and aggregate deposits reveal neither repricing by account type
+nor the price of marginal funding. Flat interest expense in a single
+half-year does not establish immunity from deposit competition.</li>
+<li><strong>Evidence:</strong> South Africa’s deposit interest rate was
+7.08% at 30 September 2026, while the policy rate was 7.25% on 19
+November 2026 (national statistics / central bank, December 2026).
+Neither number is Capitec’s own deposit beta.</li>
+<li><strong>What would settle it:</strong> Deposit growth and mix by
+product, average funding cost, and interest expense relative to average
+deposits. A low LDR is balance-sheet capacity, not proof of cheap
+funding.</li>
+</ul>
+<p><strong>5. Does the valuation assume too much
+persistence?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Capitec reported 31% RoE and 36%
+cost-to-income, against country medians of 17.3% and 51.3%, respectively
+(company Q3 2026 disclosures; country valuation medians). Its 8.60x
+P/TBV recognises an unusually high return profile.</li>
+<li><strong>Bear case:</strong> The country median P/TBV is 1.31x and
+the country median implied cost of equity is 13.9%, while Capitec’s
+annualised credit loss ratio is 8.4% (country valuation medians; company
+Q3 2026 disclosures). A premium of this size leaves little room for a
+sustained fall in returns.</li>
+<li><strong>Evidence:</strong> Net profit rose 19%, but impairments rose
+21%; AvaFin earnings also fell to R90m from R120m while it shifted
+towards longer terms and better-quality customers (Capitec Q3 2026
+earnings call).</li>
+<li><strong>What would settle it:</strong> Multi-period RoE, credit
+losses by vintage, and capital generation after distributions. If
+returns remain near 31% while losses normalise, the premium has
+operating evidence behind it; if returns fall as credit costs rise, the
+multiple is exposed.</li>
+</ul>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 8%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">NII growth</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard Bank Group</td>
+<td style="text-align: right;">4.72%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">19.6%</td>
+<td style="text-align: right;">13.6%</td>
+<td style="text-align: right;">49.3%</td>
+<td style="text-align: right;">71.0%</td>
+<td style="text-align: right;">1.59x</td>
+<td style="text-align: right;">8.96x</td>
+</tr>
+<tr>
+<td>FirstRand</td>
+<td style="text-align: right;">5.29%</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">21.5%</td>
+<td style="text-align: right;">13.9%</td>
+<td style="text-align: right;">48.0%</td>
+<td style="text-align: right;">81.7%</td>
+<td style="text-align: right;">2.24x</td>
+<td style="text-align: right;">13.37x</td>
+</tr>
+<tr>
+<td>Absa Group</td>
+<td style="text-align: right;">4.46%</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">12.8%</td>
+<td style="text-align: right;">53.4%</td>
+<td style="text-align: right;">80.83%</td>
+<td style="text-align: right;">1.03x</td>
+<td style="text-align: right;">7.72x</td>
+</tr>
+<tr>
+<td>Nedbank</td>
+<td style="text-align: right;">3.75%</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">12.4%</td>
+<td style="text-align: right;">56.2%</td>
+<td style="text-align: right;">80.0%</td>
+<td style="text-align: right;">1.26x</td>
+<td style="text-align: right;">13.68x</td>
+</tr>
+<tr>
+<td>Capitec</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">31.0%</td>
+<td style="text-align: right;">33.5%</td>
+<td style="text-align: right;">36.0%</td>
+<td style="text-align: right;">54.85%</td>
+<td style="text-align: right;">8.60x</td>
+<td style="text-align: right;">28.79x</td>
+</tr>
+<tr>
+<td>Investec</td>
+<td style="text-align: right;">2.49%</td>
+<td style="text-align: right;">6.7%</td>
+<td style="text-align: right;">13.5%</td>
+<td style="text-align: right;">13.8%</td>
+<td style="text-align: right;">53.3%</td>
+<td style="text-align: right;">80.78%</td>
+<td style="text-align: right;">0.86x</td>
+<td style="text-align: right;">7.12x</td>
+</tr>
+</tbody>
+</table>
+<p>Peer operating metrics are from company Q3 2026 disclosures;
+Capitec’s P/TBV is the 11 December 2026 valuation snapshot, while P/E
+figures are from the 22 December 2026 quote. Capitec’s CET1 ratio is
+dated 31 August 2026. Missing Capitec NIM and Nedbank RoE values are
+left blank rather than inferred.</p>
+<p>The first distinction is franchise mix. Capitec’s reported income
+includes insurance, fintech and payments, while the larger universal
+banks have different corporate, investment and regional businesses. That
+makes its 36% cost-to-income ratio and 31% RoE exceptional, but it also
+means that a direct NIM comparison would be incomplete even if Capitec
+reported one. The peer banks’ NIMs range from 2.49% at Investec to 5.29%
+at FirstRand; Capitec’s 7% NII growth sits between FirstRand’s 8% and
+the other reported peers, but its return and valuation multiples are far
+higher (company Q3 2026 disclosures).</p>
+<p>The second distinction is funding. Capitec’s 54.85% LDR is far below
+the domestic peer range of 71.0% to 81.7%. That gives it substantial
+deposit funding relative to loans, while its 2,670% LCR is a reported
+liquidity ratio far above the peer values between 125.2% and 145.2% in
+the table (company Q3 2026 disclosures). The LCR is not comparable to
+cash as a share of assets: it measures eligible liquid assets relative
+to modelled stressed net outflows. Capitec’s unusually high ratio is
+best read as a very large reported liquidity buffer, not as evidence
+that all assets are immediately deployable at no cost.</p>
+<p>The third distinction is capital reporting. Capitec’s 33.5% CET1
+ratio is substantially above peer figures of 12.4% to 13.9%, but its
+regulatory requirement and management target are not stated here. It
+would be wrong to convert the difference from peer ratios directly into
+buyback capacity. Capital composition, risk-weighted assets, buffers and
+growth plans matter; the 55% risk-weighted-asset density also means the
+balance sheet is not directly comparable with peers on total assets
+alone (company Q3 2026 disclosures).</p>
+<p>Finally, the market treats Capitec as a high-return growth franchise
+rather than as a conventional bank. Its 8.60x P/TBV and 28.79x P/E
+contrast with peer P/TBV ratios from 0.86x to 2.24x and P/Es from 7.12x
+to 13.68x (22 December 2026 market data; company Q3 2026 disclosures).
+That gap is supported by reported returns, efficiency and diversified
+income, but it concentrates valuation risk in the persistence of those
+advantages.</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>Capitec traded at 8.60x P/TBV in the 11 December 2026 valuation
+snapshot, compared with the South African median of 1.31x. Its 31% RoE
+was also well above the country median of 17.3% (22 December 2026 market
+data; country valuation medians). The issue is not whether Capitec
+deserves a premium; the reported return and efficiency justify one. The
+issue is how much future return persistence is already embedded in a
+multiple more than six times the country median.</p>
+<p><strong>Global regression comparison</strong></p>
+<ol type="1">
+<li>The global price-to-tangible-book regression is P/TBV = 0.47 + 0.076
+× RoE.</li>
+<li>Insert Capitec’s reported 31% RoE: 0.47 + (0.076 × 31) = 2.83x.</li>
+<li>Capitec’s observed 8.60x P/TBV is about 3.0 times that regression
+output (22 December 2026 market data).</li>
+<li>The regression has an R² of 0.24 and 115 observations in the global
+framework; a large residual for Capitec is evidence that the cross-bank
+fit does not capture its unusually high franchise premium, not a precise
+valuation verdict.</li>
+<li>Inverting the regression gives (8.60 − 0.47) ÷ 0.076 = about 107%
+RoE. That is the RoE mathematically implied by the regression alone, not
+a credible operating forecast. It demonstrates that Capitec lies far
+outside the relationship’s ordinary range.</li>
+</ol>
+<p><strong>Gordon growth comparison</strong></p>
+<p>The Gordon relationship is P/TBV = (RoTE − g) ÷ (CoE − g), where CoE
+is cost of equity and g is long-run growth. Capitec’s reported measure
+is 31% RoE, not RoTE, so the following arithmetic uses 31% RoE as a
+proxy and is not an exact tangible-equity calculation.</p>
+<ol type="1">
+<li>Rearranging gives CoE = g + (RoE − g) ÷ P/TBV.</li>
+<li>At 2% growth: CoE = 2% + (31% − 2%) ÷ 8.60 = about 5.4%.</li>
+<li>At 3% growth: CoE = 3% + (31% − 3%) ÷ 8.60 = about 6.3%.</li>
+<li>Alternatively, using the country median 13.9% cost of equity, the
+same P/TBV implies RoE of about 104% at 2% growth: 8.60 × (13.9% − 2%) +
+2% = 104.3%. At 3% growth it implies about 96.7%: 8.60 × (13.9% − 3%) +
+3% = 96.7%.</li>
+</ol>
+<p>These outputs show the limits of applying a steady-state book-value
+formula to a company with an exceptional reported return and a very high
+market multiple. The market price implies either a much lower required
+return than the country median, substantially higher sustainable returns
+than the current 31%, or a combination of growth and franchise
+durability that the simple formula cannot separate. The 22 December
+quote had a P/E of 28.79x and dividend yield of 1.85%, which also
+signals that investors are paying primarily for continued earnings
+generation rather than current cash distributions (22 December 2026
+market data).</p>
+<p>A re-rating would require evidence that the 31% RoE is durable while
+impairment growth moderates, the 36% cost-to-income ratio remains
+controlled, and non-interest income continues to grow without requiring
+equivalent credit risk. A de-rating would be more likely if the 8.4%
+credit loss ratio persists or rises, if lower-yield credit-card growth
+depresses income per unit of lending, or if costs and deposit pricing
+absorb the gains from fintech and insurance. The number to watch is not
+loan disbursement growth alone; it is RoE after credit losses, alongside
+the annualised credit loss ratio.</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<p><strong>Scenario 1: diversified growth absorbs credit costs.</strong>
+Capitec continues to grow non-interest income, insurance and Business
+Banking while keeping operating expense growth below revenue growth. H1
+FY2027 provides the starting evidence: non-interest income grew 21%,
+expenses 5%, and the cost-to-income ratio improved to 36% (Capitec Q3
+2026 earnings call; company Q3 2026 disclosures). In this scenario,
+credit losses settle as new vintages season and early provisioning
+proves conservative. The upside is an earnings mix less dependent on
+interest spreads; the proof is a falling or stable credit loss ratio
+alongside positive outstanding loan-book growth.</p>
+<p><strong>Scenario 2: loan growth persists, but returns
+compress.</strong> Credit-card mix and a higher share of better-quality
+clients continue to lower average yield, while unemployment and weaker
+growth sustain impairment pressure. South African GDP grew 1.1% year on
+year in Q3 2026, while unemployment was 33.7% (national statistics /
+central bank, December 2026). Capitec’s 8.4% annualised credit loss
+ratio and the 21% impairment increase give this scenario a specific
+starting point, rather than a generic macro warning. The consequence
+would be weaker earnings conversion from disbursements and a lower
+return on the capital supporting the loan book.</p>
+<p><strong>Scenario 3: new platforms scale, but newer lending needs more
+capital and control.</strong> Fintech, insurance, Business Banking and
+AvaFin broaden the revenue base, but each activity has a different
+operating and risk profile. Management said technology and data
+platforms built in prior years were now generating revenue faster than
+their related expenses, while AvaFin was accepting lower current
+earnings in pursuit of better-quality customers (Capitec Q3 2026
+earnings call). This scenario works if fee income recurs and the quality
+of new lending holds; it fails if platform costs rise again or new
+unsecured lending adds losses faster than it adds income.</p>
+<p>Strategically, Capitec has several routes to growth, but the evidence
+points first to execution rather than a large transaction.
+<strong>Technology and products:</strong> continued investment in
+systems, data, Capitec Connect, payments and value-added services could
+extend the fee engine, while management’s stated platform operating
+leverage offers a measurable test: revenue growth relative to expense
+growth. <strong>Insurance:</strong> Capitec Cover’s 32% growth supports
+a bigger non-interest contribution, but the key evidence will be
+underwriting results and recurring earnings, not premium growth alone
+(Capitec Q3 2026 earnings call). <strong>Business Banking:</strong> the
+segment can expand accounts, merchant services and lending, but the
+shift towards scored unsecured lending makes vintage loss data
+essential. <strong>AvaFin:</strong> longer terms and lower rates have
+reduced current H1 earnings to R90m from R120m; a lower credit loss
+ratio is the stated compensating benefit (Capitec Q3 2026 earnings
+call).</p>
+<p>Capital return is harder to assess than the headline 33.5% CET1 ratio
+suggests. Capitec’s ratio is high relative to peer disclosures, but the
+capital requirement, target and distributable excess are not stated. A
+buyback capacity figure would therefore be invented. The same discipline
+applies to acquisitions: the group has expanded by building additional
+activities, but no transaction plan or target is stated. The
+decision-relevant question is whether management can produce attractive
+returns from existing platforms before adding further complexity.</p>
+<p>The central risks through 2030 are credit losses, margin mix, and
+valuation sensitivity. The group’s own call says the loan book is
+growing more slowly than its original plan; it also says credit loss
+provisioning was raised in anticipation of a tougher period 12 to 18
+months ahead (Capitec Q3 2026 earnings call). South African inflation
+was 5.4% in November 2026 and the policy rate was 7.25% in November,
+while Q3 GDP growth was 1.1% year on year (national statistics / central
+bank, December 2026). For Capitec, the decisive evidence will be whether
+fee and insurance growth continue to outrun expense growth while credit
+losses stop accelerating.</p>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">Latest stated level</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NII growth</td>
+<td style="text-align: right;">7%</td>
+<td>Shows whether lending and funding economics are still adding
+income.</td>
+</tr>
+<tr>
+<td>Non-interest income growth</td>
+<td style="text-align: right;">21%</td>
+<td>Tests whether fintech, payments and insurance diversification
+continues.</td>
+</tr>
+<tr>
+<td>Annualised credit loss ratio</td>
+<td style="text-align: right;">8.4%, up from 7.9%</td>
+<td>The clearest consolidated indicator of the current credit-cost
+pressure.</td>
+</tr>
+<tr>
+<td>Credit impairments</td>
+<td style="text-align: right;">R5.749bn, up 21%</td>
+<td>Shows the currency cost of losses and provisioning.</td>
+</tr>
+<tr>
+<td>Outstanding loan-book growth</td>
+<td style="text-align: right;">Not stated in the call excerpt</td>
+<td>Needed to distinguish disbursement momentum from balance-sheet
+growth.</td>
+</tr>
+<tr>
+<td>Deposit growth and interest expense</td>
+<td style="text-align: right;">Deposits +7% to R198bn; expense R4.7bn,
+flat</td>
+<td>Tests whether deposit growth is supporting lending without higher
+reported funding cost.</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">36%, down from 40%</td>
+<td>Measures whether platform scale and revenue mix keep operating
+leverage positive.</td>
+</tr>
+<tr>
+<td>CET1 ratio</td>
+<td style="text-align: right;">33.5% at 31 August 2026</td>
+<td>Tracks capital generation, but must be read with the requirement and
+risk-weighted-asset growth.</td>
+</tr>
+</tbody>
+</table>
+<p>The next results should be read in sequence. First compare NII growth
+with the change in the outstanding loan book and interest income; if
+volume rises but income lags again, test product mix and average yields.
+Second, read the 8.4% credit loss ratio alongside arrears, write-offs
+and impairment by product; management’s provisioning explanation is
+credible only if subsequent loss outcomes support it. Third, compare
+non-interest income growth with operating expenses and the 36%
+cost-to-income ratio. Finally, check deposits, interest expense and CET1
+together: a 54.85% LDR and 2,670% LCR indicate substantial reported
+balance-sheet liquidity, but do not reveal the price of the next deposit
+or the capital available for future lending (company Q3 2026
+disclosures).</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>Capitec is a retail and business bank with material income from
+payments, fintech and insurance as well as lending; H1 FY2027
+non-interest income of R16.1bn exceeded NII of R12.728bn (Capitec H1
+FY2027 interim results).</li>
+<li>NII grew 7%, but gross loans rose 13% while interest income grew 5%
+in the comparison raised on the call; management cited lower-yield
+credit-card mix, higher-income customers and repo-rate effects (Capitec
+Q3 2026 earnings call).</li>
+<li>Impairments rose 21% to R5.749bn and the annualised credit loss
+ratio increased to 8.4% from 7.9% (Capitec H1 FY2027 interim
+results).</li>
+<li>Operating expenses rose 5%, the cost-to-income ratio improved to
+36%, and net profit grew 19% to R9.528bn (company Q3 2026
+disclosures).</li>
+<li>Deposits were R198bn, up 7%; the LDR was 54.85% at February 2026 and
+the LCR was 2,670% at August 2026 (company Q3 2026 disclosures).</li>
+<li>Capitec’s 31% RoE and 8.60x P/TBV stand far above South African
+medians of 17.3% and 1.31x; the valuation rests on sustained returns,
+not merely current growth (company Q3 2026 disclosures; country
+valuation medians; 22 December 2026 market data).</li>
+</ul>
+<p><strong>Question 1 — numerical:</strong> By how much did the
+annualised credit loss ratio rise?</p>
+<p><strong>Answer:</strong> It increased by 0.5 percentage points, from
+7.9% to 8.4% (Capitec H1 FY2027 interim results).</p>
+<p><strong>Question 2 — numerical:</strong> What is the simple H1 FY2027
+sum of NII and non-interest income?</p>
+<p><strong>Answer:</strong> R12.728bn + R16.1bn = R28.828bn (Capitec H1
+FY2027 interim results).</p>
+<p><strong>Question 3:</strong> Why does 21% growth in loan
+disbursements not prove that the outstanding loan book also grew
+21%?</p>
+<p><strong>Answer:</strong> Disbursements measure new lending activity
+during a period; repayments, write-offs and other balance movements
+affect the outstanding book. Management’s call described disbursements,
+while the excerpt did not state the resulting loan-book growth rate
+(Capitec Q3 2026 earnings call).</p>
+<p><strong>Question 4:</strong> What evidence would most directly test
+management’s explanation for higher credit losses?</p>
+<p><strong>Answer:</strong> Arrears and roll rates, write-offs, and loss
+outcomes by product and vintage. Those measures would show whether early
+provisioning and upfront losses on new lending are followed by better
+realised performance, or whether borrower quality is deteriorating more
+broadly.</p>
+</section>
+</section>

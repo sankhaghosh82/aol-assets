@@ -1,0 +1,963 @@
+<section id="hdfc-bank-deep-dive" class="level1">
+<h1>HDFC Bank — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>HDFC Bank is India’s largest private-sector bank by market
+capitalisation in this comparison, combining a nationwide retail deposit
+franchise with corporate lending, treasury and other banking businesses.
+At September 2026, its standout tension was unusually clear: net
+interest income (NII) was growing, but its margin was falling, while
+loans were close to the size of deposits.</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">HDFC Bank</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$559.56bn</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">3.16%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>NII growth, year on year</td>
+<td style="text-align: right;">9.7%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / return on tangible equity (RoTE)</td>
+<td style="text-align: right;">13.5% / not reported</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">39.1%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Common equity tier 1 (CET1)</td>
+<td style="text-align: right;">17.1%; no management target range
+disclosed</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">113% average</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Loan-to-deposit ratio (LDR)</td>
+<td style="text-align: right;">99.76%, consolidated</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Non-performing loans (NPLs)</td>
+<td style="text-align: right;">1.11%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">US$144.7bn on 22 December 2026</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+<tr>
+<td>Price to book (P/B)</td>
+<td style="text-align: right;">2.20x; price to tangible book value
+(P/TBV) not reported</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Price-to-earnings ratio (P/E)</td>
+<td style="text-align: right;">16.66x</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">1.79%</td>
+<td>Quote, 22 December 2026</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can HDFC Bank turn loan growth
+into durable returns without buying deposits so aggressively that
+funding costs consume the benefit of higher loan yields?</strong></p>
+<p>The 3.16% NIM was down from 3.26% in Q1 FY27, even as NII rose 9.7%
+year on year. Deposits increased 18.8% at period end, but average CASA
+deposits grew 10.7% against average total deposit growth of 16.8%; the
+consolidated LDR was 99.76% and average LCR was 113% (company Q3 2026
+disclosures). Those figures make deposit composition and marginal
+funding cost more important than headline deposit growth. HDFC’s CET1
+ratio of 17.1% is a substantial reported capital cushion, but capital
+does not itself solve the economics of funding near-full loan
+utilisation (company Q3 2026 disclosures).</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1977</td>
+<td>Housing Development Finance Corporation (HDFC) was founded by
+Hasmukhbhai Parekh.</td>
+<td>The mortgage lender that later combined with the bank gave the group
+a large housing-finance heritage and a very large legacy funding
+transition.</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>HDFC Bank was established, with Aditya Puri appointed as its
+founding managing director.</td>
+<td>The bank began as a private-sector entrant during India’s banking
+liberalisation, rather than as a state-owned incumbent.</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>HDFC Bank commenced operations.</td>
+<td>Its deposit-led bank franchise was built alongside the established
+HDFC housing-finance business.</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>HDFC Bank acquired Times Bank.</td>
+<td>An early merger expanded the bank’s scale and demonstrated an
+acquisition-led route to growth.</td>
+</tr>
+<tr>
+<td>2008</td>
+<td>HDFC Bank acquired Centurion Bank of Punjab.</td>
+<td>The transaction added customers and distribution, reinforcing the
+bank’s ability to integrate and grow through consolidation.</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>Sashidhar Jagdishan succeeded Aditya Puri as managing director and
+chief executive.</td>
+<td>The leadership transition came after a long period of franchise
+building and before the transformational HDFC Ltd merger.</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>HDFC Ltd merged into HDFC Bank, effective 1 July.</td>
+<td>The bank absorbed a large housing-finance operation and the
+associated funding and balance-sheet transition.</td>
+</tr>
+</tbody>
+</table>
+<p>The bank’s origins matter because HDFC Bank was built as a
+private-sector institution with a commercial return mandate, not as a
+legacy public-sector lender. Aditya Puri led the bank from its early
+years until 2020; Sashidhar Jagdishan then took over before the HDFC Ltd
+merger. That succession placed a new chief executive at the helm of a
+bank facing its largest structural integration, rather than simply
+inheriting a stable, unchanged balance sheet.</p>
+<p>The 2023 merger changed the funding equation as much as the asset
+mix. In the Q3 2026 call, management said that over the preceding three
+years the bank had needed to substitute about ₹2.6 lakh crore of
+maturities associated with the erstwhile HDFC Ltd, using time deposits.
+Management connected this legacy funding task to the bank’s increased
+reliance on term deposits and its effort to keep core retail deposits
+patronised (HDFC Bank Q3 2026 earnings call). The merger therefore
+remains relevant to today’s NIM debate: the bank’s funding mix is not
+just the outcome of this quarter’s loan growth; it also reflects the
+refinancing of an inherited housing-finance liability base.</p>
+<p>The transaction also gives HDFC Bank a mortgage heritage that is
+larger than a simple label of “retail bank” suggests. The September 2026
+balance-sheet presentation reports mortgages at 15.17% of assets and
+corporate and commercial loans at 16.27%, while 32.75% of assets sits in
+other or unclassified loans (company Q3 2026 disclosures). The mortgage
+share is meaningful, but the unclassified loan category limits how
+confidently an outside reader can judge product-level risk or repricing
+from the aggregate disclosure.</p>
+<p>Investors have historically treated HDFC Bank as a premium
+private-bank franchise. At 22 December 2026, its market capitalisation
+was US$144.7bn and its P/B was about 2.20x, while reported RoE was 13.5%
+(company Q3 2026 disclosures; quote, 22 December 2026). That premium now
+has to be defended through evidence of returns, not just franchise
+history. The integration-era deposit substitution, the 99.76% LDR and an
+LCR of 113% make this a more specific debate than whether the bank is
+“high quality”: the question is what it costs to sustain that quality
+while funding further growth.</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>The core engine is the spread between interest earned on loans and
+investments and interest paid on deposits and other funding. In Q2 FY27,
+standalone NII was ₹346.2bn, non-interest income was ₹138.3bn, and net
+revenue was ₹484.5bn. NII increased 9.7% year on year, while
+non-interest income fell 3.6% (company Q3 2026 disclosures). Fees,
+commissions and treasury income diversify the revenue base, but they did
+not prevent the sequential fall in NIM from 3.26% to 3.16% of total
+assets.</p>
+<p>The business is India-centred and spans consumer, small-business,
+corporate and institutional customers. Its FY2026 segment disclosures
+assign 41.8% to Retail Banking, 24.1% to Wholesale Banking, 14.9% to
+Insurance Business, 11.4% to Treasury and 7.8% to Other Banking
+Operations (HDFC Bank <a
+href="https://nsearchives.nseindia.com/annual_reports/AR_29735_HDFCBANK_2025_2026_A_12667766_11072026001055.pdf">FY2026
+annual report</a>). These segment shares show the breadth of the group,
+but they should not be mistaken for a pure interest-income split:
+insurance is reported as a segment, while the bank’s main lending
+economics sit across retail and wholesale operations.</p>
+<p>For FY2026, NII was about 67% of net revenue: ₹128,686 crore out of
+₹191,218.6 crore. Other income, including fees, commissions and trading
+income, made up the remainder (HDFC Bank <a
+href="https://nsearchives.nseindia.com/annual_reports/AR_29735_HDFCBANK_2025_2026_A_12667766_11072026001055.pdf">FY2026
+annual report</a>). Cards, payments, trade finance, cash management and
+foreign-exchange services add fee opportunities around customer
+relationships. The Q2 FY27 decline in non-interest income shows why the
+mix matters: strong NII growth alone did not translate into equally
+strong total revenue growth.</p>
+<p>At 30 September 2026, consolidated assets were US$559.56bn and loans
+were US$359.19bn. The balance-sheet mix showed investment securities at
+26.27% of assets, mortgages at 15.17%, corporate and commercial loans at
+16.27%, and other or unclassified loans at 32.75%. Cash represented
+3.39% of assets and interbank placements 1.72% (company Q3 2026
+disclosures). These percentages describe different accounting
+categories, not a fully granular credit-risk breakdown. The sizeable
+unclassified loan share is the main obstacle to a detailed external
+analysis of product-level repricing and credit quality.</p>
+<p>Deposits were ₹3,327,448.93 crore at period end; borrowings were
+₹489,017.54 crore. Customer deposits were 63.62% of consolidated
+liabilities, while equity was 12.24%; other liabilities were 23.36%,
+including policyholder-related balances within the consolidated group
+(company Q3 2026 disclosures). Management said reported deposit growth
+of 18.8% included a four-percentage-point contribution from the special
+foreign currency non-resident deposit window. It also said that nearly
+₹1.3tn of the ₹1.57tn deposit increase was in time deposits (HDFC Bank
+Q3 2026 earnings call). The distinction matters: deposit growth is not
+synonymous with a cheaper funding base.</p>
+<p>Management described CASA growth at about 10.8% overall and retail
+CASA growth of about 11.2% year on year. It also reported adding about
+1.7 million liability relationships in Q2, 25% more than Q1 and 33% more
+than the fourth quarter of the preceding year (HDFC Bank Q3 2026
+earnings call). These are positive franchise indicators, but the average
+CASA growth measure in the quarter’s reported metrics was 10.7%, below
+average total deposit growth of 16.8% (company Q3 2026 disclosures). New
+relationships can improve the deposit engine over time; the near-term
+test is whether those relationships generate balances at a lower
+marginal cost than time deposits.</p>
+<p>The rate position is only partly observable from published figures.
+HDFC Bank has not published an interest-rate sensitivity figure for a
+100-basis-point shock or a disclosed structural hedge position in the
+material used here. Management said approximately 70% of the total book
+was floating-rate and that the 25bp October rate change would be largely
+reflected by December, though not for a full quarter. Management also
+said a full-quarter funding impact from FCNR deposits would offset some
+of the benefit (HDFC Bank Q3 2026 earnings call). A floating-rate share
+indicates a route for asset yields to reset; it does not, by itself,
+reveal the timing and size of liability repricing.</p>
+<p>The relevant margin mechanics are unusually concrete. Management said
+cost of funds was about 4.4% in both the previous and current quarter,
+despite expecting some repricing benefit from the back book. The mix of
+FCNR deposits and time-deposit growth offset that benefit. It also said
+retail loan products typically run up to four years, with 20–30% of the
+book running off each year, creating a channel for newer-volume
+economics to replace older back-book pricing over subsequent quarters
+(HDFC Bank Q3 2026 earnings call). That is management’s explanation of
+the path, not a disclosed sensitivity model.</p>
+<section id="worked-earnings-bridge" class="level3">
+<h3>Worked earnings bridge</h3>
+<p>The following bridge rebuilds Q2 FY27 reported earnings in rupees.
+HDFC’s reported figures are used; rounded amounts are shown where
+appropriate (company Q3 2026 disclosures).</p>
+<ol type="1">
+<li><strong>Start with NII:</strong> ₹346.2bn of interest income after
+interest expense.</li>
+<li><strong>Add other income:</strong> ₹346.2bn + ₹138.3bn = ₹484.5bn
+net revenue.</li>
+<li><strong>Subtract operating expenses:</strong> ₹484.5bn − ₹189.7bn =
+₹294.8bn pre-provision operating profit.</li>
+<li><strong>Subtract provisions:</strong> ₹294.8bn − ₹35.7bn = ₹259.1bn
+profit before tax, on this simplified bridge.</li>
+<li><strong>Compare with reported net profit:</strong> reported net
+profit was ₹195.1bn. The difference between the simplified pre-tax
+figure and net profit reflects tax and other below-the-line items; the
+figures should not be treated as a full statutory income statement
+reconciliation.</li>
+<li><strong>Check the reported return:</strong> RoE was 13.5%, while the
+cost-to-income ratio was 39.1%. RoTE was not reported, so RoE is the
+available return measure.</li>
+</ol>
+<p>The bridge highlights two different levers. The 39.1% cost-to-income
+ratio is below the country peer-set median of 44.46%, supporting
+operating efficiency; however, HDFC’s 13.5% RoE was below the 14.4%
+country median. Its 3.16% NIM equalled the country median, while its
+17.1% CET1 exceeded the 16.01% median (company Q3 2026 disclosures).
+Higher capital can improve resilience but, all else equal, more equity
+supporting the same earnings base can reduce measured RoE. The strongest
+explanation for why efficiency has not produced a higher RoE is not
+proven by a single ratio; the near-full LDR and deposit mix indicate
+that funding and balance-sheet deployment are likely to be central
+constraints.</p>
+</section>
+<section id="model-india-bank" class="level3">
+<h3>Model India Bank</h3>
+<p>This Model India Bank is illustrative and built from the country
+peer-set medians.</p>
+<p>The median profile is 3.16% NIM, 14.4% RoE, 44.46% cost-to-income,
+16.01% CET1, 90.2% LDR and 1.25% NPLs (company Q3 2026 disclosures).
+Against that benchmark, HDFC has the same NIM, a 0.9 percentage-point
+lower RoE, a 5.36-point lower cost-to-income ratio, a 1.09-point higher
+CET1 ratio, an LDR 9.56 points higher, and NPLs 0.14 points lower. This
+is a useful diagnostic rather than a full peer census: the country
+chapter’s comparison set is three banks, and the valuation medians are
+based on two observations.</p>
+<p>The contrast says HDFC is not underperforming because its reported
+margin is below the peer median or because its cost base is less
+efficient. Its RoE shortfall sits alongside materially tighter deposit
+utilisation. The immediate analytical priority is therefore to test
+whether a 3.16% NIM and 39.1% cost-to-income ratio can coexist with a
+lower LDR over time, or whether the bank must accept more expensive
+funding to keep assets growing.</p>
+</section>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>Q2 FY27 ended on 30 September 2026. Net profit was ₹195.1bn, up 4.7%
+year on year; net revenue was ₹484.5bn, up 5.6%; operating expenses
+increased 5.5% to ₹189.7bn; and provisions rose 2.1% to ₹35.7bn (company
+Q3 2026 disclosures). Profit growth was positive but modest relative to
+NII growth of 9.7%, because non-interest income declined and expenses
+continued to rise.</p>
+<p>The sequential margin move was the central result: total-asset NIM
+fell to 3.16% from 3.26% in Q1 FY27. Management characterised margins as
+being at or near a bottom and said the trajectory should turn upward
+from the next quarter onwards. It pointed to the October rate change as
+a positive for the floating-rate book, while the full-quarter cost of
+FCNR funding would be an offset (HDFC Bank Q3 2026 earnings call). The
+management view is testable: the next reported NIM should show whether
+the asset repricing benefit outweighs the time-deposit and FCNR mix.</p>
+<p>Management’s explanation of funding costs was more revealing than the
+headline deposit growth. Cost of funds remained around 4.4% quarter on
+quarter. It attributed the lack of an expected decline to the deposit
+mix: almost ₹1.3tn of the ₹1.57tn increase was in time deposits,
+alongside FCNR balances (HDFC Bank Q3 2026 earnings call). This is why
+the 18.8% period-end deposit growth rate should not be read as an
+unqualified win. The marginal rupee of funding may be more expensive
+even as the balance sheet attracts deposits at scale.</p>
+<p>Management also argued that retail and micro, small and medium-sized
+enterprise (MSME) volumes could improve the back-book effect over the
+following two quarters. It said that 20–30% of retail book balances
+typically run off annually because many products have terms up to four
+years, allowing newer pricing to replace older loans (HDFC Bank Q3 2026
+earnings call). That makes portfolio mix and fresh lending yields
+relevant to the margin outlook, although the available excerpts do not
+quantify the expected contribution to NIM.</p>
+<p>On deposits, management described improving customer acquisition: 1.7
+million liability relationships were added in Q2, and retail CASA growth
+was 11.2% year on year, compared with 9% a year earlier (HDFC Bank Q3
+2026 earnings call). It also said the retail CASA ratio was in the “late
+40s” and had been broadly stable over a long period, while explaining
+that the total balance sheet’s funding mix was affected by the inherited
+HDFC Ltd maturity substitution (HDFC Bank Q3 2026 earnings call). The
+distinction between retail CASA ratio and overall average CASA growth
+matters: a healthy retail cohort does not automatically make the
+consolidated funding base cheap when the balance sheet is much larger
+and time deposits are doing much of the incremental work.</p>
+<p>The analysts’ line of questioning, as represented in the excerpts,
+centred on whether the margin trough was genuine, what would offset FCNR
+funding, and how the bank could defend CASA as household savings
+behaviour changes. Management’s answer was a combination of
+floating-rate asset repricing, back-book replacement and continued
+deposit relationship growth. It also acknowledged that low-cost current
+and savings balances are becoming harder to accrete across the system
+and foreshadowed possible structural balance-sheet adjustments to
+protect core retail deposits (HDFC Bank Q3 2026 earnings call).</p>
+<p>The surprise was not simply that NIM fell; the Q2 result already
+showed that. The more consequential signal was management’s account that
+time deposits and FCNR mix had kept funding costs flat at about 4.4%,
+despite the bank’s efforts to mobilise deposits and the possibility of
+back-book repricing. A claimed margin bottom is credible only if the
+next quarters demonstrate that the floating-rate asset benefit and
+retail loan mix can outrun the cost of funding the incremental balance
+sheet.</p>
+<p>The policy rate reached 6.00% on 4 December 2026, after the September
+quarter. November inflation was 6.17% year on year, and the 10-year
+government bond yield was 7.29% on 22 December 2026 (national statistics
+/ central bank, December 2026). Those later macro readings form the
+setting for future repricing, not an explanation for Q2’s margin
+decline. The question is whether deposit competition absorbs the benefit
+of the higher repo rate before it reaches reported earnings.</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<section id="rates-up-or-down-100bp" class="level3">
+<h3>Rates up or down 100bp</h3>
+<p>HDFC Bank has not disclosed a numerical net interest income
+sensitivity for a 100-basis-point rate move in the material used here.
+It would be false precision to assign a rupee or percentage impact. The
+disclosed information does support a directional framework: around 70%
+of the book is floating-rate, and management expected the October 25bp
+change to be positive for loan yields. Conversely, a full-quarter FCNR
+funding impact was expected to offset some of that benefit (HDFC Bank Q3
+2026 earnings call).</p>
+<p>For a 100bp rise, the first-order upside is faster repricing on
+floating-rate assets. The counterweight is deposit repricing, especially
+if incremental growth is concentrated in time deposits. For a 100bp
+fall, the direction reverses: floating-rate asset yields can reset down,
+while the reduction in deposit costs may lag. HDFC’s Q2 experience—NIM
+down 10bp sequentially while NII grew—shows that volumes and margin can
+move in opposite directions, but does not identify a shock sensitivity
+(company Q3 2026 disclosures). The number to request from management is
+a quantified NII sensitivity split by asset and liability repricing,
+including the treatment of FCNR funding and existing hedges.</p>
+</section>
+<section id="cost-of-risk-25bp" class="level3">
+<h3>Cost of risk: +25bp</h3>
+<p>The cost-of-risk scenario can be calculated on reported loans, but
+not translated into an exact after-tax RoE change without a reported
+loan-book equity allocation and tax bridge. The steps are:</p>
+<ol type="1">
+<li><strong>Loan base:</strong> US$359.19bn of loans at 30 September
+2026 (company Q3 2026 disclosures).</li>
+<li><strong>Incremental annual loss charge:</strong> US$359.19bn × 0.25%
+= approximately US$0.90bn, assuming the additional 25bp applies to the
+whole loan book for a year.</li>
+<li><strong>Equity reference:</strong> using the 22 December market
+capitalisation of US$144.7bn and a P/B of approximately 2.20x implies
+book equity of about US$65.8bn: US$144.7bn ÷ 2.20 = US$65.8bn (quote, 22
+December 2026; company Q3 2026 disclosures).</li>
+<li><strong>Indicative pre-tax return drag:</strong> US$0.90bn ÷
+US$65.8bn = approximately 1.36% of that implied book-equity base.</li>
+</ol>
+<p>This is a scenario arithmetic, not an observed loss forecast. It
+assumes the full loan book receives the same additional charge and uses
+market-derived implied book equity. It demonstrates why even a
+quarter-point rise in cost of risk is material relative to a 13.5% RoE,
+while avoiding a false claim about the precise after-tax RoE impact.</p>
+</section>
+<section id="capital-and-distributions" class="level3">
+<h3>Capital and distributions</h3>
+<p>CET1 was 17.1%, against a stated regulatory capital requirement of
+11.9%, a difference of 5.2 percentage points on those reported measures
+(company Q3 2026 disclosures). The available disclosure does not provide
+a management CET1 target range, so the 5.2-point difference should not
+be interpreted as wholly distributable excess. HDFC’s leverage ratio was
+10.79%, further indicating substantial reported capitalisation, but
+capital ratios alone do not establish capacity for a buyback.</p>
+<p>A buyback capacity in currency cannot be computed responsibly from
+the reported figures here. It would require the relevant distributable
+reserves, risk-weighted asset path, regulatory buffers and the board’s
+target capital range. The numerical headroom against the stated
+requirement is informative for resilience; it is not a buyback budget.
+With LDR at 99.76% and average LCR at 113%, retaining capital and
+liquidity flexibility may have greater strategic value than returning
+all apparent excess capital (company Q3 2026 disclosures).</p>
+</section>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<section id="has-nim-reached-a-durable-trough" class="level3">
+<h3>1. Has NIM reached a durable trough?</h3>
+<p><strong>Bull case:</strong> Management said NIM was at or near the
+bottom and expected an upward trajectory from the next quarter. It cited
+the 70% floating-rate share and said the October 25bp rate change would
+be largely reflected by December. Retail back-book repricing, as 20–30%
+of balances run off annually, may also improve the yield mix (HDFC Bank
+Q3 2026 earnings call).</p>
+<p><strong>Bear case:</strong> Q2 NIM fell to 3.16% from 3.26%, while
+cost of funds held around 4.4%. Management said time deposits and FCNR
+funding offset the benefit from back-book repricing. Average CASA growth
+of 10.7% lagged average total deposit growth of 16.8% (company Q3 2026
+disclosures; HDFC Bank Q3 2026 earnings call).</p>
+<p><strong>Evidence:</strong> The next quarterly NIM, average cost of
+deposits and average CASA growth will show whether asset repricing is
+translating into spread recovery. NII growth alone is insufficient
+because Q2 NII rose 9.7% year on year while NIM declined
+sequentially.</p>
+<p><strong>What would settle it:</strong> A reported margin recovery
+accompanied by stable or falling cost of funds, rather than an increase
+in expensive term balances, would validate management’s trajectory. A
+further NIM decline despite the October rate pass-through would weaken
+the bottoming thesis.</p>
+</section>
+<section id="can-deposit-growth-become-cheaper" class="level3">
+<h3>2. Can deposit growth become cheaper?</h3>
+<p><strong>Bull case:</strong> Period-end deposits grew 18.8%; retail
+CASA growth was 11.2%; and HDFC added 1.7 million liability
+relationships in Q2 (company Q3 2026 disclosures; HDFC Bank Q3 2026
+earnings call). Management said the retail CASA ratio was in the late
+40s and stable, and reported faster customer acquisition than in recent
+quarters.</p>
+<p><strong>Bear case:</strong> Average CASA growth was 10.7% against
+average deposit growth of 16.8%, the LDR was 99.76%, and almost ₹1.3tn
+of the ₹1.57tn deposit increase was in time deposits. Cost of funds
+remained around 4.4% (company Q3 2026 disclosures; HDFC Bank Q3 2026
+earnings call). The growth arrived, but not chiefly in the cheapest
+form.</p>
+<p><strong>Evidence:</strong> Compare new liability relationships with
+average CASA growth, term-deposit growth and the marginal deposit rate.
+The count of relationships is a leading franchise indicator; average
+balances and cost of funds are the earnings evidence.</p>
+<p><strong>What would settle it:</strong> A narrowing gap between
+average CASA growth and total deposit growth, alongside an LDR moving
+away from 100% and no increase in funding cost, would demonstrate that
+acquisition is improving funding economics rather than just scale.</p>
+</section>
+<section
+id="is-the-margin-outlook-being-obscured-by-the-hdfc-ltd-funding-transition"
+class="level3">
+<h3>3. Is the margin outlook being obscured by the HDFC Ltd funding
+transition?</h3>
+<p><strong>Bull case:</strong> Management described the substitution of
+about ₹2.6 lakh crore of legacy HDFC Ltd maturities as a multi-year
+task, implying that the current time-deposit-heavy mix partly reflects a
+transition rather than a permanent endpoint. It also said the
+liabilities franchise was strengthening and that new relationships could
+deepen over time (HDFC Bank Q3 2026 earnings call).</p>
+<p><strong>Bear case:</strong> The funding transition has already
+affected the cost base: the bank reported a 4.4% cost of funds and
+management attributed the lack of quarter-on-quarter improvement to
+time-deposit and FCNR mix. The LDR at 99.76% leaves little apparent room
+to fund loan growth without sustaining strong deposit mobilisation
+(company Q3 2026 disclosures; HDFC Bank Q3 2026 earnings call).</p>
+<p><strong>Evidence:</strong> The key comparison is the evolution of
+time deposits, CASA balances and funding costs after the legacy maturity
+substitution. The merger’s strategic benefits cannot be assessed
+separately from its ongoing liability replacement.</p>
+<p><strong>What would settle it:</strong> A declining contribution from
+transition-related term funding, with average CASA growth catching up to
+total deposits, would show that the cost is normalising. Persistent
+funding-cost pressure despite improved customer acquisition would
+indicate a more structural deposit challenge.</p>
+</section>
+<section id="is-liquidity-headroom-becoming-a-growth-constraint"
+class="level3">
+<h3>4. Is liquidity headroom becoming a growth constraint?</h3>
+<p><strong>Bull case:</strong> Deposits grew 18.8% year on year, CET1
+was 17.1%, and the bank continued adding liability relationships at pace
+(company Q3 2026 disclosures; HDFC Bank Q3 2026 earnings call). The bank
+therefore has a large customer franchise and reported capital strength
+with which to manage balance-sheet growth.</p>
+<p><strong>Bear case:</strong> The consolidated LDR was 99.76%, average
+LCR was 113%, and NSFR was 118% (company Q3 2026 disclosures). The LCR
+is above the stated 100% regulatory minimum for Indian banks but below
+the 120% guide threshold used in the bank profile (Reserve Bank of
+India, <a
+href="https://www.rbi.org.in/SCRIPTs/PublicationsView.aspx?id=24094">banking-system
+history and regulation</a>; company Q3 2026 disclosures). This is not a
+solvency alarm; it is a constraint on the price and composition of
+further growth.</p>
+<p><strong>Evidence:</strong> Read LDR, average LCR, net stable funding
+ratio (NSFR), deposit mix and loan growth together. An improving LCR
+achieved only by holding more low-yield liquid assets could also affect
+earnings, so the balance-sheet trade-off needs to be visible.</p>
+<p><strong>What would settle it:</strong> The debate eases if deposit
+mobilisation lowers LDR and increases LCR without margin deterioration.
+It intensifies if loan growth continues near current utilisation and
+liquidity ratios weaken or require more expensive funding.</p>
+</section>
+<section
+id="can-operating-efficiency-deliver-the-premium-return-investors-expect"
+class="level3">
+<h3>5. Can operating efficiency deliver the premium return investors
+expect?</h3>
+<p><strong>Bull case:</strong> HDFC’s 39.1% cost-to-income ratio was
+well below the 44.46% country median, while NPLs were 1.11% against a
+1.25% median. The bank also reported CET1 of 17.1%, above the 16.01%
+median (company Q3 2026 disclosures). Those figures support operating
+resilience and room to invest in technology and distribution.</p>
+<p><strong>Bear case:</strong> RoE was 13.5%, below the 14.4% country
+median, despite that cost advantage. P/B was approximately 2.20x,
+against the country valuation median P/TBV of 1.88x; those measures are
+not directly comparable because HDFC’s P/TBV is not reported (company Q3
+2026 disclosures; quote, 22 December 2026).</p>
+<p><strong>Evidence:</strong> Track RoE, NIM, fee income, operating
+expenses and funding costs. Q2 non-interest income fell 3.6%, while
+expenses rose 5.5%; sustained growth in fees and scale efficiencies
+would help convert HDFC’s efficient cost base into stronger returns
+(company Q3 2026 disclosures).</p>
+<p><strong>What would settle it:</strong> RoE moving above the 14.4%
+peer-set median while the cost-to-income ratio remains below 44.46%
+would demonstrate that the franchise is monetising its efficiency. If
+returns stay below median as valuation remains premium, the market is
+paying for a recovery that has yet to appear in reported returns.</p>
+</section>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">HDFC Bank</th>
+<th style="text-align: right;">State Bank of India (SBI)</th>
+<th style="text-align: right;">ICICI Bank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NIM</td>
+<td style="text-align: right;">3.16%</td>
+<td style="text-align: right;">2.94%</td>
+<td style="text-align: right;">4.18%</td>
+</tr>
+<tr>
+<td>RoE</td>
+<td style="text-align: right;">13.5%</td>
+<td style="text-align: right;">15.38%</td>
+<td style="text-align: right;">Not reported here</td>
+</tr>
+<tr>
+<td>CET1</td>
+<td style="text-align: right;">17.1%</td>
+<td style="text-align: right;">13.34%</td>
+<td style="text-align: right;">16.01%</td>
+</tr>
+<tr>
+<td>Cost-to-income</td>
+<td style="text-align: right;">39.1%</td>
+<td style="text-align: right;">49.82%</td>
+<td style="text-align: right;">Not reported here</td>
+</tr>
+<tr>
+<td>LDR</td>
+<td style="text-align: right;">99.76%</td>
+<td style="text-align: right;">82.96%</td>
+<td style="text-align: right;">90.2%</td>
+</tr>
+<tr>
+<td>P/TBV or P/B</td>
+<td style="text-align: right;">2.20x P/B</td>
+<td style="text-align: right;">1.568x P/B</td>
+<td style="text-align: right;">3.176x P/TBV; 3.08x P/B</td>
+</tr>
+<tr>
+<td>P/E</td>
+<td style="text-align: right;">16.66x</td>
+<td style="text-align: right;">11.65x</td>
+<td style="text-align: right;">20.56x</td>
+</tr>
+</tbody>
+</table>
+<p>Source: domestic peer metrics in company Q3 2026 disclosures; HDFC
+quote as at 22 December 2026. HDFC’s P/B is shown because P/TBV is not
+reported; the distinction matters when comparing multiples.</p>
+<p>HDFC sits between SBI and ICICI on NIM, but it has the lowest LDR
+headroom by a wide margin in this three-bank comparison. Its 99.76% LDR
+compares with 82.96% at SBI and 90.2% at ICICI. SBI has lower NIM and a
+higher cost-to-income ratio, but its lower LDR and 140.47% LCR give it
+more reported funding and liquidity room. ICICI has the highest NIM at
+4.18%, NII growth of 17.7% and an LDR of 90.2%, though it has its own
+term-deposit mix and margin moderation issues (company Q3 2026
+disclosures).</p>
+<p>HDFC’s cost-to-income ratio of 39.1% is the strongest of the two
+peers with a reported comparable figure, while its RoE of 13.5% trails
+SBI’s 15.38%. HDFC also has the highest CET1 of the three at 17.1%,
+versus ICICI’s 16.01% and SBI’s 13.34% (company Q3 2026 disclosures).
+That combination points to a bank that is efficient and well
+capitalised, but not currently converting those strengths into the
+strongest shareholder return among the peers with reported RoE.</p>
+<p>Valuation reflects a premium franchise rather than the highest
+current return. HDFC traded at 16.66x earnings and about 2.20x book; SBI
+traded at 11.65x and 1.568x book, while ICICI traded at 20.56x and 3.08x
+book (quote, 22 December 2026; domestic peer metrics). HDFC’s position
+is not “cheap” or “expensive” in isolation: the crucial comparison is
+whether its future RoE can rise enough to justify a premium when current
+RoE is below the domestic median and its deposit utilisation is
+highest.</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>HDFC’s market capitalisation was US$144.7bn on 22 December 2026, with
+a P/E of 16.66x and a P/B of about 2.20x. The bank’s P/TBV is not
+reported, so any comparison with a P/TBV regression or Gordon
+relationship must use P/B as an explicitly labelled proxy (quote, 22
+December 2026; company Q3 2026 disclosures).</p>
+<section id="global-regression-comparison" class="level3">
+<h3>Global regression comparison</h3>
+<ol type="1">
+<li>The global regression is P/TBV = 0.47 + 0.076 × RoE.</li>
+<li>Substituting HDFC’s reported 13.5% RoE gives 0.47 + (0.076 × 13.5) =
+1.50x, rounded.</li>
+<li>HDFC’s reported P/B of about 2.20x is around 0.70x above that
+regression output.</li>
+</ol>
+<p>The comparison is directional, not a like-for-like valuation result:
+the regression predicts P/TBV, while HDFC’s available multiple is P/B.
+The premium is nevertheless a useful prompt. With current RoE below the
+14.4% country median, the market case must rely on stronger future
+earnings, franchise durability or a recovery in returns rather than Q2’s
+reported return alone. The regression’s reported fit is modest, with R²
+of 0.24 and a sample of 115 banks (Global Topics primer, Chapter 3).</p>
+</section>
+<section id="gordon-relationship-and-implied-return-assumptions"
+class="level3">
+<h3>Gordon relationship and implied return assumptions</h3>
+<p>The Gordon-style relationship is P/TBV ≈ (RoTE − g)/(CoE − g), where
+CoE is cost of equity and g is long-run growth. HDFC reports RoE, not
+RoTE, and P/B, not P/TBV. The following calculations therefore use RoE
+and P/B as proxies, and show what the arithmetic implies rather than a
+precise intrinsic valuation.</p>
+<ol type="1">
+<li><strong>Use the market multiple:</strong> P/B ≈ 2.20x; reported RoE
+= 13.5%.</li>
+<li><strong>Assume long-run growth of 2%:</strong> implied CoE ≈ 2% +
+(13.5% − 2%) ÷ 2.20 = 7.2%.</li>
+<li><strong>Assume long-run growth of 3%:</strong> implied CoE ≈ 3% +
+(13.5% − 3%) ÷ 2.20 = 7.8%.</li>
+<li><strong>Use the country median CoE of 9.1% instead:</strong> at 2%
+growth, the implied return is approximately 2.20 × (9.1% − 2%) + 2% =
+17.6%; at 3% growth it is approximately 2.20 × (9.1% − 3%) + 3% =
+16.4%.</li>
+</ol>
+<p>These calculations show the tension in the multiple. Using the bank’s
+present 13.5% RoE implies a lower cost of equity than the country median
+under the assumed growth range. Using the country median cost of equity
+instead implies a return requirement materially above current RoE. Since
+HDFC’s P/TBV and RoTE are unavailable, investors should treat the output
+as a diagnostic of what a premium book multiple asks of future returns,
+not as a precise market-implied forecast.</p>
+<p>A rerating would be supported by evidence that NIM has bottomed, cost
+of funds is falling or stable, CASA growth is catching up with total
+deposits, and RoE moves above the 14.4% country median. A de-rating case
+would be stronger if NIM keeps falling, deposit pricing rises to sustain
+18.8% period-end deposit growth, or liquidity headroom narrows while RoE
+remains below the median. The key valuation watchpoint is not simply NII
+growth: it is whether return on equity improves without weakening
+deposit quality or liquidity.</p>
+</section>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<section id="scenario-1-repricing-improves-returns" class="level3">
+<h3>Scenario 1: Repricing improves returns</h3>
+<p>In the constructive case, the October rate change flows through the
+approximately 70% floating-rate book, retail back-book repricing
+replaces older loan yields, and the deposit franchise converts new
+liability relationships into faster CASA growth. Management expected the
+floating-rate benefit to be partly reflected by December and saw the
+margin trajectory turning upward from the next quarter (HDFC Bank Q3
+2026 earnings call). The proof points are sequential NIM, cost of funds
+and the gap between average CASA and total deposit growth. If NIM rises
+while LDR falls from 99.76%, the bank would be improving both earnings
+quality and funding resilience.</p>
+</section>
+<section
+id="scenario-2-growth-continues-but-term-funding-caps-margin-recovery"
+class="level3">
+<h3>Scenario 2: Growth continues, but term funding caps margin
+recovery</h3>
+<p>In the less favourable case, loan growth remains strong but a large
+share of incremental funding continues to come from time deposits and
+FCNR balances. Q2 already showed the mechanism: cost of funds stayed
+around 4.4% despite management expecting some back-book benefit, while
+time-deposit mix offset it (HDFC Bank Q3 2026 earnings call). In that
+scenario, the bank can report rising NII because the balance sheet
+expands, while NIM and RoE remain constrained. The 99.76% LDR makes this
+more consequential than for SBI or ICICI: there is less reported room to
+expand loans without further deposit mobilisation.</p>
+</section>
+<section
+id="scenario-3-liquidity-and-repricing-take-priority-over-volume"
+class="level3">
+<h3>Scenario 3: Liquidity and repricing take priority over volume</h3>
+<p>A third path is deliberate balance-sheet discipline. HDFC could
+moderate loan growth relative to deposits, build liquidity headroom and
+accept slower NII growth to protect funding stability and the cost of
+deposits. The relevant evidence would be LDR, average LCR and NSFR
+alongside NIM. At 113%, average LCR was above the 100% regulatory
+minimum but below the 120% guide threshold used in the bank profile
+(company Q3 2026 disclosures; Reserve Bank of India, <a
+href="https://www.rbi.org.in/SCRIPTs/PublicationsView.aspx?id=24094">banking-system
+history and regulation</a>). A controlled transition could support
+franchise value if it reduces the need to pay up for term funding; it
+would be less attractive if it simply stranded earning capacity without
+easing funding pressure.</p>
+<p>The strategic options are mostly internal. First, the bank can deepen
+liability relationships and improve primary-account balances rather than
+relying on time deposits; management’s 1.7 million new liability
+relationships in Q2 gives a measurable starting point (HDFC Bank Q3 2026
+earnings call). Second, it can adjust loan mix towards retail and MSME
+assets where yields and repricing schedules support margins, while
+monitoring credit quality and operating costs. Third, it can use
+technology investments to improve distribution and service productivity;
+management described a technology platform re-architected from core
+systems to an artificial-intelligence layer, though no quantified cost
+saving was disclosed (HDFC Bank Q3 2026 earnings call).</p>
+<p>M&amp;A is not the obvious near-term answer. The HDFC Ltd merger
+remains a major integration and funding transition, and management’s
+comments focused on substituting inherited maturities and adapting the
+balance sheet, not on another announced transaction. No new deal is
+assumed here. Capital return is also not a mechanical choice: CET1 of
+17.1% is strong, but the bank has no disclosed target range in the
+figures used here, while its LDR and liquidity ratios make funding
+flexibility valuable. A buyback amount cannot be inferred from CET1
+alone.</p>
+<p>New products and distribution can help if they deepen customer
+balances and fee relationships. The challenge is to distinguish
+profitable customer acquisition from costly deposit acquisition. At
+16.8% average total deposit growth and 10.7% average CASA growth, the
+deposit-growth mix is the test of whether technology and branch
+maturation are improving funding economics (company Q3 2026
+disclosures). India’s policy rate was 6.00% on 4 December 2026 and
+inflation was 6.17% in November; the rate environment therefore raises
+the importance of deposit repricing and loan reset timing (national
+statistics / central bank, December 2026).</p>
+<p>The risks through 2030 are concentrated rather than generic: a
+continuing time-deposit premium could prevent margin recovery; high
+utilisation could force a choice between slower lending and more
+expensive funding; and rapid growth could weaken credit quality after
+the currently low 1.11% NPL ratio. The most useful scenario
+discriminator is whether HDFC can lift CASA growth, NIM and RoE at the
+same time while bringing LDR down. If only NII rises, the central
+funding issue remains unresolved.</p>
+</section>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">Q2 FY27 reference</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total-asset NIM</td>
+<td style="text-align: right;">3.16%, down from 3.26% in Q1</td>
+<td>Tests whether management’s margin-bottom view is being
+delivered.</td>
+</tr>
+<tr>
+<td>Cost of funds</td>
+<td style="text-align: right;">About 4.4% quarter on quarter</td>
+<td>Shows whether time deposits and FCNR funding continue to offset
+asset repricing.</td>
+</tr>
+<tr>
+<td>Average CASA growth</td>
+<td style="text-align: right;">10.7%</td>
+<td>Measures whether the funding mix is improving, not merely
+expanding.</td>
+</tr>
+<tr>
+<td>Average total deposit growth</td>
+<td style="text-align: right;">16.8%</td>
+<td>Compare with CASA growth to assess the price of balance-sheet
+funding.</td>
+</tr>
+<tr>
+<td>Consolidated LDR</td>
+<td style="text-align: right;">99.76%</td>
+<td>Tracks how much deposit funding is already deployed into loans.</td>
+</tr>
+<tr>
+<td>Average LCR</td>
+<td style="text-align: right;">113%</td>
+<td>Measures short-term liquidity headroom against the bank’s 120% guide
+threshold.</td>
+</tr>
+<tr>
+<td>CET1</td>
+<td style="text-align: right;">17.1%</td>
+<td>Monitors loss-absorbing capital and capacity to support growth.</td>
+</tr>
+<tr>
+<td>NPL ratio</td>
+<td style="text-align: right;">1.11%</td>
+<td>Checks whether asset quality remains benign as lending and rates
+rise.</td>
+</tr>
+</tbody>
+</table>
+<p>Source for Q2 FY27 reference figures: company Q3 2026 disclosures.
+HDFC Bank’s average LCR was 113%, compared with the profile’s 120% guide
+threshold; the 100% Indian regulatory minimum is described by the
+Reserve Bank of India (<a
+href="https://www.rbi.org.in/SCRIPTs/PublicationsView.aspx?id=24094">banking-system
+history and regulation</a>).</p>
+<p>Read the next results in sequence. First, check whether NIM turns
+upward; a single increase in NII is not enough if the margin continues
+to contract. Second, compare cost of funds with CASA and total deposit
+growth: a lower funding cost alongside faster CASA growth would validate
+the liabilities strategy. Third, check whether LDR and LCR move in the
+right direction together. A lower LDR with a stronger LCR would create
+room for profitable growth; a stable or higher LDR with a falling LCR
+would make funding the binding constraint. Finally, compare RoE with the
+14.4% country median and NPLs with the 1.25% median (company Q3 2026
+disclosures). That combination will show whether HDFC is translating
+franchise scale into superior returns without sacrificing asset
+quality.</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>HDFC Bank reported Q2 FY27 NII growth of 9.7%, but total-asset NIM
+fell to 3.16% from 3.26% in Q1 (company Q3 2026 disclosures).</li>
+<li>Deposits grew 18.8% at period end, yet average CASA growth of 10.7%
+trailed average total deposit growth of 16.8% (company Q3 2026
+disclosures).</li>
+<li>The 99.76% consolidated LDR makes funding capacity a more immediate
+issue than at SBI, whose LDR was 82.96%, or ICICI, at 90.2% (company Q3
+2026 disclosures).</li>
+<li>Management’s margin case rests on floating-rate assets, back-book
+repricing and stronger retail and MSME volumes; time deposits and FCNR
+funding are the offset (HDFC Bank Q3 2026 earnings call).</li>
+<li>CET1 of 17.1% and a 39.1% cost-to-income ratio are strong relative
+measures, but RoE of 13.5% remains below the 14.4% country median
+(company Q3 2026 disclosures).</li>
+<li>The decisive test is whether NIM and RoE recover while CASA growth
+improves and LDR eases, rather than NII rising solely through
+balance-sheet expansion.</li>
+</ul>
+<section id="questions-and-answers" class="level3">
+<h3>Questions and answers</h3>
+<ol type="1">
+<li><p><strong>Numerical:</strong> How far did NIM fall from Q1 FY27 to
+Q2 FY27?<br />
+<strong>Answer:</strong> 10 basis points, from 3.26% to 3.16% (company
+Q3 2026 disclosures).</p></li>
+<li><p><strong>Numerical:</strong> If an additional 25bp annual cost of
+risk applied to all US$359.19bn of loans, what would the approximate
+extra charge be?<br />
+<strong>Answer:</strong> US$359.19bn × 0.25% = about US$0.90bn before
+tax (company Q3 2026 disclosures).</p></li>
+<li><p><strong>What evidence would confirm management’s claim that
+margins have reached a bottom?</strong><br />
+<strong>Answer:</strong> A sequential NIM recovery accompanied by stable
+or lower cost of funds, with CASA growth improving relative to total
+deposits. NII growth alone would not confirm it.</p></li>
+<li><p><strong>Why is 18.8% period-end deposit growth not enough to
+settle the funding debate?</strong><br />
+<strong>Answer:</strong> Average CASA grew 10.7% against average total
+deposits up 16.8%; management also said nearly ₹1.3tn of the ₹1.57tn
+deposit increase was in time deposits. The funding cost and LDR, not
+just the deposit total, determine whether growth is economical (company
+Q3 2026 disclosures; HDFC Bank Q3 2026 earnings call).</p></li>
+</ol>
+</section>
+</section>
+</section>

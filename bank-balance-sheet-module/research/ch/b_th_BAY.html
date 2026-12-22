@@ -1,0 +1,934 @@
+<section id="krungsri-bank-of-ayudhya-deep-dive" class="level1">
+<h1>Krungsri Bank of Ayudhya — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Krungsri is a Thai universal commercial bank whose high-margin
+lending, including auto hire purchase, produced the highest net interest
+margin (NIM) among the six listed Thai banks in this comparison. Its
+central tension is that this unusually wide margin has not yet
+translated into a leading return on equity: deposit funding is
+stretched, credit costs are the peer group’s highest reported, and
+year-to-date loan growth is modest (company Q3 2026 disclosures).</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Krungsri</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$77.3bn</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>NIM</td>
+<td style="text-align: right;">4.66% in Q3; 4.58% for 9M</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Net interest income (NII) growth</td>
+<td style="text-align: right;">+9.6% year on year for 9M</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / RoTE</td>
+<td style="text-align: right;">8.14% RoE; RoTE not stated</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">45.7% in Q3</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Common Equity Tier 1 (CET1)</td>
+<td style="text-align: right;">16.23%; no numeric management target
+stated</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">Not shown</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Loan-to-deposit ratio (LDR)</td>
+<td style="text-align: right;">113%; 110% including debentures</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Non-performing loans (NPLs)</td>
+<td style="text-align: right;">3.19%</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">THB286.1bn on 22 December 2026</td>
+<td>22 December 2026 market quote</td>
+</tr>
+<tr>
+<td>Price/tangible book value (P/TBV)</td>
+<td style="text-align: right;">0.713x in the 11 December valuation
+snapshot</td>
+<td>Company Q3 2026 disclosures; valuation snapshot dated 11 December
+2026</td>
+</tr>
+<tr>
+<td>Price/earnings (P/E)</td>
+<td style="text-align: right;">8.741x on 22 December 2026</td>
+<td>22 December 2026 market quote</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">3.85% on 22 December 2026</td>
+<td>22 December 2026 market quote</td>
+</tr>
+<tr>
+<td>Full-year 2026 NIM target</td>
+<td style="text-align: right;">4.0–4.3%; 9M actual was 4.58%</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Full-year 2026 credit-cost target</td>
+<td style="text-align: right;">200–230 basis points; 9M actual was
+231bp</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can Krungsri keep earning a
+premium NIM while lowering credit costs and stabilising deposits, or is
+the spread partly compensation for the very funding and credit risks
+that hold down its return?</strong> The answer is more important than
+the headline NIM: Krungsri’s 4.66% Q3 margin was the group’s highest,
+but its 8.14% RoE was below the six-bank median of 8.8%, and its 231bp
+credit cost was the highest disclosed in the peer set (company Q3 2026
+disclosures).</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<p>Krungsri was established in 1945 as Bank of Ayudhya. Its modern
+position reflects a long shift from a domestic Thai commercial bank
+towards a larger, consumer-finance-led financial group with a major
+Japanese shareholder. The historical point relevant to today is not
+simply its age: it is that the bank’s current economics combine a Thai
+deposit franchise with lending and finance businesses built through
+expansion and acquisition.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1945</td>
+<td>Bank of Ayudhya was established in Thailand.</td>
+<td>Its domestic franchise is the base for a bank now serving retail,
+commercial and institutional customers.</td>
+</tr>
+<tr>
+<td>2009</td>
+<td>Krungsri acquired GE Money Thailand’s consumer-finance
+business.</td>
+<td>The transaction reinforced the consumer-finance and retail-lending
+capabilities that help explain the bank’s product breadth and lending
+mix.</td>
+</tr>
+<tr>
+<td>2013</td>
+<td>Mitsubishi UFJ Financial Group (MUFG) acquired a controlling stake
+in Krungsri.</td>
+<td>MUFG ownership connects a Thai retail and commercial lender to a
+major Japanese banking group; Krungsri describes itself as MUFG’s
+strategic subsidiary.</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>Krungsri announced agreements to acquire automotive-finance
+portfolios from CIMB Thai Auto and WorldLease.</td>
+<td>Auto finance remains strategically active, but the announced
+portfolio size, risk weights and expected returns are not stated in the
+information available here.</td>
+</tr>
+</tbody>
+</table>
+<p>The 2009 consumer-finance acquisition is pertinent to the present-day
+margin profile. Krungsri’s stated business spans mortgages, cards,
+personal lending and auto hire purchase, while Q3 2026 NII benefited
+from higher contributions from auto hire-purchase lending. That does not
+establish that the acquired business alone caused today’s margin
+premium; it does show why a simple comparison with a corporate-heavy
+lender such as Bangkok Bank is inadequate (company Q3 2026
+disclosures).</p>
+<p>MUFG’s 2013 controlling investment changed the ownership context
+without removing the bank’s Thai operating focus. Thailand remains its
+home market, while the group also has ASEAN operations and Japanese
+corporate relationships. Its reported scale—US$77.3bn of assets—is below
+Bangkok Bank’s US$139.22bn and Kasikornbank’s US$135.92bn, but its 4.66%
+NIM is materially higher than either. That is a different franchise
+configuration, not just a smaller version of the largest domestic banks
+(company Q3 2026 disclosures).</p>
+<p>The acquisitions and group structure also make it important to
+separate bank-level performance from the wider group’s
+financial-services activities. Krungsri’s model includes consumer
+finance, leasing and asset management businesses, while its stated
+income mix for 2025 was about 68% NII and 32% non-interest income. That
+non-interest component includes fees, investment gains and other items;
+a more detailed fee-versus-trading split is not stated. The current
+investor question is therefore how well the group converts its varied
+lending and service activities into consistent returns, not whether it
+has a single-product identity (Krungsri corporate profile,
+https://www.krungsri.com/getmedia/374149f8-2c69-43a1-9da6-bb96c93b7b43/corporate-profile).</p>
+<p>The historical record supports a view of Krungsri as an acquisitive,
+strategically connected domestic institution, but it does not justify
+assuming that future acquisitions automatically add value. The 2026
+auto-finance portfolio agreements are a live test: portfolio size,
+purchase economics, credit performance and capital consumption will
+determine whether they add profitable growth or intensify the existing
+credit-cost and funding debate. Those disclosures matter more than the
+deal label (company Q3 2026 disclosures).</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>Krungsri takes deposits and other funding, lends to households and
+businesses, and earns the difference between interest received and
+interest paid. Its 9M 2026 NII was THB86,660m, up 9.6% year on year; its
+9M NIM was 4.58%, versus 4.28% a year earlier. NIM is NII divided by
+average interest-earning assets, so the bank’s unusually high number
+describes the spread earned across its earning assets, not the profit
+margin on all revenue (company Q3 2026 disclosures).</p>
+<p>The bank’s customer proposition covers retail, commercial and other
+activities. Retail includes personal banking, mortgages, cards, personal
+and auto finance, deposits, wealth management and bancassurance.
+Commercial serves corporate, small and medium-sized enterprise (SME),
+and financial-institution customers through lending, payments, cash
+management, trade finance and treasury services. “Others” includes
+activities not attributed to those two segments, including
+asset-management and securities-related services. Segment revenue shares
+are not stated (Krungsri audited financial statements,
+https://www.krungsri.com/getmedia/077bb4d5-7ec2-4127-ac0d-8ee8357b1b12/ir-financial-statement-dec2025-audited-en).</p>
+<p>The balance sheet is lending-led, but public categories leave a large
+loan bucket unexplained. Reported composition shows other or
+unclassified loans at 62.7% of assets, mortgages at 7.9%, and investment
+securities at 6.7%. Cash was 0.8%, trading assets 2.5% and other assets
+19.4%. The “other or unclassified loans” share is too large to treat as
+a transparent product breakdown; it should not be casually relabelled as
+auto finance or any other single product. Customer deposits were 65.0%
+of liabilities, debt securities 4.0%, equity 17.2% and other liabilities
+12.8% (Krungsri financial summary,
+https://www.krungsri.com/en/investor-relations/financial-information/financial-summary).</p>
+<p>Deposits are a central constraint. At 30 September 2026, loans were
+THB1,935,878m and deposits THB1,705,948m; loans exceeded deposits by
+THB229,930m. The reported LDR was 113%, against 110% when debentures
+were included. Deposits had fallen 1.7% year to date, while loans were
+up 0.4%. A 60.3% CASA or non-interest-bearing deposit share helps
+contain funding expense, but it does not cancel the need to retain and
+price deposits when the loan book is larger than deposits (company Q3
+2026 disclosures).</p>
+<p>The funding picture is not simply “high LDR equals a liquidity
+event”. Krungsri’s ratio including debentures improved from 112% at
+end-June to 110% at September, and its reported LDR declined from 115%
+to 113% over that quarter. However, the bank’s published LCR and net
+stable funding ratio (NSFR) are not shown in the material used here.
+That makes deposit stability, debenture funding and maturity management
+the important observable questions; the ratio alone does not establish a
+liquidity shortfall (company Q3 2026 disclosures).</p>
+<p>On rates, the latest evidence is that funding repricing has so far
+helped offset weaker loan yields. Thailand’s policy rate fell from 1.25%
+to 1.00% in 2026. Krungsri said loan yields were lower in Q3, while
+deposit repricing and funding-mix changes reduced funding costs; Q3 NIM
+was 4.66%, barely above 4.65% in Q2. NII rose 1.1% quarter on quarter,
+with higher contributions from auto hire purchase and interbank and
+money-market transactions. The bank does not disclose a structural hedge
+book, deposit repricing betas or a complete asset-liability repricing
+map, so the quarter’s margin resilience is evidence of an outcome, not a
+fully disclosed explanation of its duration (Q3 2026 management
+discussion and analysis,
+https://www.krungsri.com/getmedia/b9421e43-68e7-4911-9afa-12a6f1ede6ce/mda-3q2026-unreviewed-en).</p>
+<p>Fees and other income diversify earnings, but the broad 2025 split is
+the limit of the available quantified breakdown: NII was about 68% of
+reported operating income, and non-interest income about 32%. Fee and
+service income, investment gains and other items are inside that 32%.
+Without a finer split, it would be misleading to claim that fees are
+already a stable counterweight to lending spreads. The practical test is
+whether non-interest income grows without relying on investment gains or
+riskier balance-sheet expansion (Krungsri corporate profile,
+https://www.krungsri.com/getmedia/374149f8-2c69-43a1-9da6-bb96c93b7b43/corporate-profile).</p>
+<p><strong>Worked earnings bridge: 9M 2026.</strong> The bank’s reported
+figures allow a partial bridge from NII to profit and RoE, but not a
+full reconstruction of revenue, operating costs and provisions because
+their absolute 9M amounts are not stated in the figures used here.</p>
+<ol type="1">
+<li><strong>Start with NII:</strong> THB86,660m for the first nine
+months of 2026, up 9.6% year on year. Q3 alone contributed THB29,074m,
+up 1.1% quarter on quarter (company Q3 2026 disclosures).</li>
+<li><strong>Add non-interest income:</strong> the 2025 full-year mix was
+about 32% of reported operating income, but a 9M 2026 absolute number is
+not stated here. It cannot be added to 9M NII without inventing a
+revenue figure.</li>
+<li><strong>Subtract operating costs:</strong> Q3 cost-to-income was
+45.7%. This ratio means operating costs were 45.7% of the relevant Q3
+income denominator; it cannot be applied to 9M NII alone to produce
+costs, because NII is not total operating income (company Q3 2026
+disclosures).</li>
+<li><strong>Subtract provisions:</strong> 9M cost of risk was 231 basis
+points, marginally above the 200–230bp full-year target range. The
+absolute 9M provision charge is not stated here, so no exact bridge
+amount is claimed (company Q3 2026 disclosures).</li>
+<li><strong>Arrive at net profit:</strong> 9M net profit was THB25,572m,
+up 3.9% year on year. This is the reported endpoint after operating
+income, costs, provisions, tax and other items (company Q3 2026
+disclosures).</li>
+<li><strong>Compare returns:</strong> RoE was 8.14%, below the six-bank
+domestic median of 8.8%, despite the highest peer NIM. The gap says the
+spread is not translating one-for-one into shareholder returns; credit
+costs, funding constraints, operating costs and capital employed all sit
+between NIM and RoE (company Q3 2026 disclosures).</li>
+</ol>
+<p>The key contrast is with the domestic median, not a generic bank
+template. The six-bank median NIM was 2.98%, RoE 8.8%, cost-to-income
+44.1%, CET1 16.95%, LDR 91.65% and NPL ratio 3.19%. Krungsri’s NIM is
+1.68 percentage points above that median, while RoE is 0.66 points below
+it and the cost-to-income ratio is 1.6 points higher. Its LDR is 21.35
+points above the median. That combination makes deposit cost and credit
+discipline the missing conversion mechanisms between headline margin and
+shareholder return (company Q3 2026 disclosures).</p>
+<p><strong>Model Thailand Bank.</strong> This is an illustrative
+construct using rounded six-bank medians; the balance sheet is
+normalised only where needed to show the arithmetic.</p>
+<ol type="1">
+<li>Set the reference NIM at 2.98%, RoE at 8.8%, cost-to-income at
+44.1%, CET1 at 16.95%, LDR at 91.65% and NPL ratio at 3.19%, the
+reported domestic medians (company Q3 2026 disclosures).</li>
+<li>Compare Krungsri’s NIM with the model: 4.66% − 2.98% = 1.68
+percentage points, or 168bp higher.</li>
+<li>Compare RoE: 8.14% − 8.8% = −0.66 percentage points. A wider spread
+has not produced a higher return than the median bank.</li>
+<li>Compare funding pressure: 113% − 91.65% = 21.35 percentage points
+higher LDR. Deposits therefore deserve more attention in Krungsri’s case
+than in the median-bank illustration.</li>
+<li>Compare credit cost: Krungsri’s 231bp is higher than the 200–230bp
+target and the highest reported peer figure in this set. This is the
+most direct reason not to capitalise its 168bp NIM premium as though it
+were all durable surplus (company Q3 2026 disclosures).</li>
+</ol>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>Q3 showed resilience in margin but not a decisive return to loan
+growth. Krungsri reported NIM of 4.66%, compared with 4.65% in Q2, while
+lower loan yields were offset by reduced funding costs from deposit
+repricing and changes in funding mix. Q3 NII was THB29,074m, up 1.1%
+quarter on quarter. This is a useful result in a 1.00% policy-rate
+environment, but the sequential gain was small and included stronger
+auto hire-purchase and interbank and money-market contributions (company
+Q3 2026 disclosures; national statistics / central bank, December
+2026).</p>
+<p>Balance-sheet movement was mixed. Loans were flat quarter on quarter
+and up 0.4% year to date. Deposits rose 1.2% in Q3 but remained down
+1.7% year to date. The reported LDR eased from 115% at end-June to 113%
+at end-September; including debentures, it declined from 112% to 110%.
+The improvement is real, but it is not yet a reversal of the
+year-to-date deposit contraction (company Q3 2026 disclosures).</p>
+<p>Profit grew more slowly than NII. Nine-month net profit increased
+3.9% to THB25,572m, against 9.6% growth in NII. That spread in growth
+rates is a reminder that higher NII does not automatically flow through
+to shareholders. The bank’s credit cost of 231bp was just above its
+200–230bp full-year target, and Q3 cost-to-income was 45.7%; both help
+explain why the NII growth headline should not be read as a clean
+earnings acceleration (company Q3 2026 disclosures).</p>
+<p>The relevant disclosures are the Q3 management discussion and
+analysis and financial-performance presentation, rather than a call
+transcript: the materials available here contain no analyst
+question-and-answer transcript. The issues an analyst would press are
+therefore best stated as questions, not attributed as actual call
+questions: how much of the NII improvement came from deposit repricing;
+what deposit mix and maturity profile sit behind a 113% LDR; whether
+credit cost can return inside target; and how large and
+capital-intensive the announced automotive-finance portfolio purchases
+will be (Q3 2026 management discussion and analysis,
+https://www.krungsri.com/getmedia/b9421e43-68e7-4911-9afa-12a6f1ede6ce/mda-3q2026-unreviewed-en;
+Q3 2026 financial performance,
+https://www.krungsri.com/getmedia/76768c0f-12d3-41fc-9caf-9ed20d3f790f/3Q2026-Financial-Performance_Delivered).</p>
+<p>What surprised was not that Krungsri had a high margin; it was that
+the margin remained almost unchanged sequentially despite lower loan
+yields. The evidence points to lower funding costs and mix as the
+offset. What did not surprise was the weak volume impulse: a 0.4%
+year-to-date loan increase is insufficient to make growth the main
+explanation for 9M NII rising 9.6%. The next test is whether deposit
+repricing can keep working after the easiest funding-cost reductions
+have passed (company Q3 2026 disclosures).</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up and down 100bp.</strong> The peer metrics series
+records Krungsri’s +100bp NII sensitivity as −1%. This indicates a
+negative direction for a parallel rate increase in that series,
+consistent with some liability or asset repricing asymmetry. The bank’s
+narrative disclosures state that it does not publish a quantified
+rate-sensitivity estimate, structural hedge or swap position; the
+series’ −1% should therefore be treated as a comparative sensitivity
+metric, not as a fully explained management simulation. No symmetrical
+−100bp estimate is stated. The observed Q3 result—steady NIM as funding
+costs fell faster than loan yields—supports the conclusion that recent
+falling rates were manageable, not a numerical forecast for the next
+100bp move (company Q3 2026 disclosures).</p>
+<p>The result matters because a bank with 113% LDR cannot assume that
+deposit costs will always fall at the same speed as asset yields. If
+loan yields reprice down while wholesale funding or deposit rates prove
+sticky, margin falls; if deposit costs reset down first, margin can
+hold. The Q3 evidence favours the second mechanism for that period. It
+does not disclose how much of the 4.66% NIM depends on repricing that
+can recur (company Q3 2026 disclosures).</p>
+<p><strong>Cost-of-risk shock: +25bp.</strong> The mechanical annual
+provision sensitivity can be computed on the reported gross loan book.
+It cannot be translated into a precise RoE or CET1 impact without the
+relevant average loan denominator, tax treatment and absolute equity or
+risk-weighted assets.</p>
+<ol type="1">
+<li>Gross loans at 30 September 2026: THB1,935,878m (company Q3 2026
+disclosures).</li>
+<li>A 25bp rise is 0.25% = 0.0025.</li>
+<li>Incremental annual provision expense: THB1,935,878m × 0.0025 =
+THB4,839.7m, or approximately THB4.84bn before tax.</li>
+<li>The comparison is material against 9M net profit of THB25,572m, but
+the periods differ: THB4.84bn is an annualised mechanical shock on the
+quarter-end loan stock, while THB25.57bn is nine-month net profit. It is
+not a forecast of the actual profit reduction.</li>
+<li>A percentage-point RoE effect cannot be responsibly calculated from
+the stated figures because absolute average equity is not provided. CET1
+of 16.23% is a ratio to risk-weighted assets, not a currency measure of
+shareholder equity (company Q3 2026 disclosures).</li>
+</ol>
+<p><strong>Capital and distributions.</strong> Bank-only CET1 was 16.23%
+and total capital 20.46% at 30 September 2026. Krungsri said these
+exceeded regulatory requirements, including buffers and the additional
+domestic systemically important bank requirement. The specific
+regulatory CET1 threshold, risk-weighted assets, management target and
+excess capital in baht are not stated here. A precise headroom
+calculation is therefore unavailable. The same missing inputs prevent a
+defensible buyback-capacity figure in currency or as a share of the
+THB286.1bn market capitalisation. The 16.23% ratio supports resilience;
+it does not by itself establish distributable surplus (company Q3 2026
+disclosures; 22 December 2026 market quote).</p>
+<p>The investor distinction is between solvency and earnings power. CET1
+at 16.23% is a meaningful reported buffer, but it cannot neutralise a
+persistent 231bp credit cost or solve the funding constraint. If credit
+costs stay above the bank’s target, earnings retained to support capital
+may rise just as shareholders seek a higher payout. That makes credit
+cost and deposit growth more informative near-term signposts than an
+isolated capital ratio (company Q3 2026 disclosures).</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<section
+id="is-the-high-nim-a-durable-franchise-advantage-or-a-risk-premium"
+class="level3">
+<h3>1. Is the high NIM a durable franchise advantage or a risk
+premium?</h3>
+<p><strong>Bull case:</strong> Krungsri’s Q3 NIM of 4.66% was the
+highest among the six Thai peers, and its 9M NIM of 4.58% exceeded its
+4.0–4.3% full-year target. Lower funding costs and funding-mix changes
+held Q3 NIM broadly flat even as loan yields declined (company Q3 2026
+disclosures).</p>
+<p><strong>Bear case:</strong> The same bank had 231bp credit cost, a
+113% LDR and 8.14% RoE, below the domestic 8.8% median. The margin
+premium is not free: high-yield lending can entail higher expected
+losses, while a loan book larger than deposits can make marginal funding
+more expensive (company Q3 2026 disclosures).</p>
+<p><strong>Evidence:</strong> The gap between Krungsri and the peer
+median is 168bp of NIM but negative 66bp of RoE. This is the core
+analytical fact. It says that incremental spread has so far been
+absorbed somewhere between funding, operating cost, credit loss and
+capital intensity; the next disclosure should help identify which
+component is changing.</p>
+<p><strong>What would settle it:</strong> A sustained period with credit
+cost inside 200–230bp, deposits stabilising and NIM holding near current
+levels would support the durable-franchise argument. A margin that holds
+only while credit cost remains above target would strengthen the
+risk-premium interpretation.</p>
+</section>
+<section id="can-deposit-funding-support-renewed-loan-growth"
+class="level3">
+<h3>2. Can deposit funding support renewed loan growth?</h3>
+<p><strong>Bull case:</strong> Deposits rose 1.2% quarter on quarter,
+and the LDR improved from 115% to 113%. The ratio including debentures
+fell from 112% to 110%, suggesting the quarter-end funding mix improved
+(company Q3 2026 disclosures).</p>
+<p><strong>Bear case:</strong> Deposits were still down 1.7% year to
+date, while loans rose 0.4%. The 113% LDR is the highest in the domestic
+peer set, compared with BBL at 83.55%, KBANK at 87.42% and ttb at 92.59%
+(company Q3 2026 disclosures).</p>
+<p><strong>Evidence:</strong> Krungsri’s CASA or non-interest-bearing
+share was 60.3%, around the 60.8% BBL figure but well below KBANK’s
+82.71%. That mix can help control deposit cost, but the quantity of
+deposits remains the more immediate constraint. The 110% ratio including
+debentures gives a fuller, though still incomplete, view of funding than
+the headline LDR.</p>
+<p><strong>What would settle it:</strong> Track deposit balances, CASA
+share, deposit cost, debenture issuance and loan growth together. One
+quarter of deposit growth is not enough; the key evidence is sustained
+deposits without a sharp increase in funding cost.</p>
+</section>
+<section
+id="can-credit-cost-return-to-target-without-sacrificing-lending"
+class="level3">
+<h3>3. Can credit cost return to target without sacrificing
+lending?</h3>
+<p><strong>Bull case:</strong> CET1 of 16.23% provides a substantial
+core-equity buffer, and the NPL ratio of 3.19% is close to the six-bank
+median of 3.19%, rather than an obvious outlier on the stock measure
+(company Q3 2026 disclosures).</p>
+<p><strong>Bear case:</strong> Cost of risk of 231bp was just above the
+200–230bp target and higher than KBank’s 161bp, SCB X’s 151bp, ttb’s
+136bp, BBL’s reported peer metric where available, and KTB’s 83bp. A
+similar NPL ratio does not mean similar new defaults, recoveries or
+provisioning (company Q3 2026 disclosures).</p>
+<p><strong>Evidence:</strong> The cost-of-risk range across the reported
+peer set runs from KTB’s 83bp to Krungsri’s 231bp, while NPL ratios
+cluster between 2.88% and 3.21%. That divergence makes loss flow and
+portfolio mix more useful than the NPL stock alone. Krungsri’s 9M net
+profit rose 3.9%, slower than NII growth of 9.6%, which is consistent
+with credit and other charges limiting conversion.</p>
+<p><strong>What would settle it:</strong> Quarterly cost of risk back
+inside target, alongside improving arrears or restructured-loan
+performance and stable NPLs, would be more persuasive than a small
+movement in the NPL ratio alone.</p>
+</section>
+<section
+id="will-the-auto-finance-acquisitions-improve-the-franchise-or-add-balance-sheet-risk"
+class="level3">
+<h3>4. Will the auto-finance acquisitions improve the franchise or add
+balance-sheet risk?</h3>
+<p><strong>Bull case:</strong> Auto hire-purchase lending contributed to
+higher Q3 NII, and the announced agreements with CIMB Thai Auto and
+WorldLease could add to a business line already contributing to income
+(company Q3 2026 disclosures).</p>
+<p><strong>Bear case:</strong> No portfolio size, acquisition price,
+loss history, risk weights, expected return or completion timetable is
+stated. With LDR at 113% and cost of risk at 231bp, simply adding loans
+could worsen the two clearest current constraints.</p>
+<p><strong>Evidence:</strong> The case for the transaction rests on a
+credible route to risk-adjusted returns, not the fact that the assets
+are auto loans. If portfolios bring attractive yields but consume
+deposits and capital or carry losses above plan, NII growth could
+coexist with weaker RoE.</p>
+<p><strong>What would settle it:</strong> Disclose the acquired
+balances, underwriting profile, expected yields, funding plan, capital
+use and post-acquisition arrears. The analyst should compare realised
+credit cost with the 200–230bp group target and test whether deposit
+growth covers the incremental lending.</p>
+</section>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bangkok Bank (BBL)</td>
+<td style="text-align: right;">2.50%</td>
+<td style="text-align: right;">6.91%</td>
+<td style="text-align: right;">17.1%</td>
+<td style="text-align: right;">50.4%</td>
+<td style="text-align: right;">83.55%</td>
+<td style="text-align: right;">0.602x</td>
+<td style="text-align: right;">9.05x</td>
+</tr>
+<tr>
+<td>Kasikornbank (KBANK)</td>
+<td style="text-align: right;">2.89%</td>
+<td style="text-align: right;">8.78%</td>
+<td style="text-align: right;">16.59%</td>
+<td style="text-align: right;">41.75%</td>
+<td style="text-align: right;">87.42%</td>
+<td style="text-align: right;">1.067x</td>
+<td style="text-align: right;">11.47x</td>
+</tr>
+<tr>
+<td>SCB X (SCB)</td>
+<td style="text-align: right;">3.07%</td>
+<td style="text-align: right;">8.80%</td>
+<td style="text-align: right;">17.3%</td>
+<td style="text-align: right;">42.5%</td>
+<td style="text-align: right;">90.7%</td>
+<td style="text-align: right;">1.124x</td>
+<td style="text-align: right;">12.27x</td>
+</tr>
+<tr>
+<td>Krungthai Bank (KTB)</td>
+<td style="text-align: right;">2.44%</td>
+<td style="text-align: right;">10.76%</td>
+<td style="text-align: right;">18.66%</td>
+<td style="text-align: right;">38.4%</td>
+<td style="text-align: right;">99.62%</td>
+<td style="text-align: right;">1.367x</td>
+<td style="text-align: right;">12.42x</td>
+</tr>
+<tr>
+<td>Krungsri (BAY)</td>
+<td style="text-align: right;">4.66%</td>
+<td style="text-align: right;">8.14%</td>
+<td style="text-align: right;">16.23%</td>
+<td style="text-align: right;">45.7%</td>
+<td style="text-align: right;">113.0%</td>
+<td style="text-align: right;">0.713x</td>
+<td style="text-align: right;">8.56x*</td>
+</tr>
+<tr>
+<td>ttb</td>
+<td style="text-align: right;">3.09%</td>
+<td style="text-align: right;">9.10%</td>
+<td style="text-align: right;">16.8%</td>
+<td style="text-align: right;">46.0%</td>
+<td style="text-align: right;">92.59%</td>
+<td style="text-align: right;">1.10x</td>
+<td style="text-align: right;">10.97x</td>
+</tr>
+</tbody>
+</table>
+<p>*Krungsri’s peer-table P/E is the 11 December valuation snapshot; the
+22 December market quote gives 8.741x. Peer metrics are company Q3 2026
+disclosures and the stated valuation snapshots.</p>
+<p>Krungsri is the outlier on both margin and funding. Its NIM is 1.57
+percentage points above the next-highest peer, ttb at 3.09%, and 2.22
+points above KTB at 2.44%. Yet it has the lowest CET1 in the group at
+16.23%, though still above 16%, the highest LDR at 113%, and the highest
+reported cost of risk at 231bp. It is a high-spread,
+high-funding-intensity, high-credit-cost bank within this domestic set,
+rather than a straightforward high-margin compounder (company Q3 2026
+disclosures).</p>
+<p>Its operating efficiency is mid-to-lower tier: 45.7% cost-to-income
+compares with KTB’s 38.4%, KBANK’s 41.75% and SCB X’s 42.5%. Krungsri’s
+8.14% RoE is below the country median 8.8%, whereas KTB reaches 10.76%
+with a 2.44% NIM. The comparison makes clear that margin is only one
+part of bank profitability; cost discipline, loan-loss charges, funding
+and capital intensity determine what reaches equity holders.</p>
+<p>Valuation captures the tension. Krungsri’s 0.713x P/TBV is below the
+other listed peers in the table, which range from 0.602x at BBL to
+1.367x at KTB; the lowest multiple is BBL, so Krungsri is not the
+absolute cheapest on this particular metric. Against the 1.08x country
+median, however, Krungsri is discounted. The market is not paying for
+the highest NIM as though it guaranteed the highest return; its 8.14%
+RoE, 231bp credit cost and 113% LDR are relevant counterweights (22
+December 2026 market quote; company Q3 2026 disclosures).</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>Krungsri’s 22 December price was THB38.9, market capitalisation
+THB286.1bn and P/E 8.741x, with reported earnings per share of THB4.26
+and dividend yield 3.85%. The latest stated P/TBV is 0.713x in the 11
+December valuation snapshot; its price-to-book (P/B) in that snapshot
+was 0.656x. The valuation comparison below uses P/TBV because tangible
+book is the more relevant equity base for a bank, and keeps the
+valuation date visible (22 December 2026 market quote; valuation
+snapshot dated 11 December 2026).</p>
+<p><strong>Step 1: Compare the market multiple with the global RoE
+regression.</strong> The global relationship is P/TBV ≈ 0.47 + 0.076 ×
+RoE, with RoE entered in percentage points. At Krungsri’s 8.14% RoE:
+0.47 + (0.076 × 8.14) = 1.0886x, or about 1.09x. The observed 0.713x is
+about 0.38x below that regression value. The regression has R² of 0.24
+and a sample of 115, so it is a broad cross-bank reference rather than a
+fair-value answer. Krungsri’s 0.713x also sits below the country median
+P/TBV of 1.08x (valuation snapshot; country valuation medians).</p>
+<p><strong>Step 2: Calculate a Gordon-style implied cost of
+equity.</strong> The relation is P/TBV ≈ (RoTE − g)/(CoE − g), where CoE
+is cost of equity and g is long-run growth. RoTE is not disclosed for
+Krungsri, so this arithmetic uses reported RoE of 8.14% as a proxy; that
+is an explicit modelling choice, not a reported RoTE.</p>
+<ol type="1">
+<li>Rearrangement: CoE = g + (RoE − g) / P/TBV.</li>
+<li>At 2% growth: CoE = 2% + (8.14% − 2%) / 0.713 = approximately
+10.61%.</li>
+<li>At 3% growth: CoE = 3% + (8.14% − 3%) / 0.713 = approximately
+10.21%.</li>
+</ol>
+<p>These implied costs of equity exceed the country’s stated 8.3%
+implied CoE median. That gap is consistent with the market applying a
+higher required return to Krungsri than to the country median, given its
+lower-than-median RoE, elevated LDR and above-target credit cost. The
+bank-level valuation snapshot also reports an implied CoE of 12.40%; its
+methodology and date differ from the simple Gordon calculation above, so
+the figures should not be conflated (valuation snapshot dated 11
+December 2026; country valuation medians).</p>
+<p><strong>Step 3: Estimate the RoE consistent with the market multiple
+under the country median CoE.</strong> Rearrange the same formula as RoE
+≈ P/TBV × (CoE − g) + g, again treating RoE as a proxy for RoTE.</p>
+<ol type="1">
+<li>Use the country median CoE of 8.3% and 2% growth: 0.713 × (8.3% −
+2%) + 2% = about 6.5%.</li>
+<li>At 3% growth: 0.713 × (8.3% − 3%) + 3% = about 6.8%.</li>
+<li>Against current RoE of 8.14%, that simplified market-implied return
+is roughly 1.4–1.6 percentage points lower.</li>
+</ol>
+<p>This is not evidence that the market has a precise 6.5–6.8% forecast.
+It shows what the current multiple implies under one stated CoE and
+growth range. If investors instead require the 10.2–10.6% CoE implied by
+the first calculation, the same price can coexist with current reported
+RoE; the valuation question then becomes whether that higher risk
+premium is justified by credit and funding outcomes.</p>
+<p>The clearest re-rating evidence would be credit cost returning within
+the 200–230bp target, deposit balances stabilising, and loan growth
+resuming without an increase in funding cost that erodes the 4.66% NIM.
+A durable RoE above the 8.8% domestic median would also challenge the
+current discount. De-rating pressure would come from cost of risk
+staying above target, deposits continuing to fall, or acquisitions
+adding lending without a clear return on capital. The share’s 52-week
+range of THB24.1–47.5 gives trading context, but does not explain the
+valuation (22 December 2026 market quote; company Q3 2026
+disclosures).</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<p>From 2027 to 2030, the strategic issue is whether Krungsri can
+convert a broad consumer and commercial franchise into growth without
+asking an already stretched deposit base or a high-credit-cost portfolio
+to do too much. Thailand’s policy rate was 1.00% in November 2026,
+inflation 3.13%, and Q3 year-on-year GDP growth 2.9%; these figures
+describe the operating backdrop, not a forecast of the next rate move or
+of bank earnings (national statistics / central bank, December
+2026).</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Krungsri-specific path</th>
+<th>What would confirm it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Margin conversion</td>
+<td>Funding-cost relief continues to offset lower loan yields; auto and
+other lending grow selectively; credit cost returns inside target.</td>
+<td>Deposits stabilise, credit cost is at or below 230bp, NIM remains
+strong and RoE moves above the 8.8% domestic median.</td>
+</tr>
+<tr>
+<td>Funding-bound growth</td>
+<td>The bank preserves spreads but deposit growth remains weaker than
+loan demand; wholesale funding or deposit pricing absorbs earnings.</td>
+<td>LDR stays near or above 113%, deposits remain down year to date, and
+loan growth remains modest or comes with higher funding cost.</td>
+</tr>
+<tr>
+<td>Credit-led disappointment</td>
+<td>Acquired or existing lending expands while borrower losses remain
+elevated, consuming the margin premium.</td>
+<td>Cost of risk stays above 230bp, NPLs rise from 3.19%, or net-profit
+growth continues to lag NII growth.</td>
+</tr>
+</tbody>
+</table>
+<p>The first strategic option is disciplined growth in auto finance. Q3
+NII received higher contributions from auto hire purchase, and the
+announced CIMB Thai Auto and WorldLease portfolio acquisitions could
+increase scale. The right test is risk-adjusted return after funding,
+expected losses and capital consumption. Krungsri should disclose
+portfolio size, purchase terms, seasoning, loss history and risk weights
+before investors can tell whether the acquisitions improve the franchise
+(company Q3 2026 disclosures).</p>
+<p>The second option is funding diversification through term debentures.
+Debt securities were 4.0% of liabilities in the reported balance-sheet
+mix, while the LDR was 113%. A maturity ladder matched to loan cash
+flows could diversify funding, but the decision should be judged against
+the all-in cost and liquidity impact, not merely a lower headline LDR.
+Krungsri’s 110% loan-to-deposit-plus-debentures ratio already offers a
+useful tracking measure; published LCR and NSFR figures would improve
+the assessment (company Q3 2026 disclosures).</p>
+<p>The third option is more granular interest-rate management. The bank
+could map loan and deposit repricing and test targeted hedges against
+identified exposures. A receive-fixed/pay-floating swap overlay can
+protect floating-rate asset income when rates fall, but it can also
+reduce benefit if rates rise. Krungsri has not published the repricing
+map or hedge book needed to size such a position. The strategic priority
+is first to disclose the exposure, then to assess whether hedging
+improves earnings stability without adding unexamined basis or duration
+risk (company Q3 2026 disclosures).</p>
+<p>Capital actions are less clear. CET1 of 16.23% and total capital of
+20.46% exceed stated regulatory requirements, but the numeric
+requirement, risk-weighted assets and capital target are not stated.
+That prevents calculation of excess capital available for a buyback or
+distribution. The most defensible capital strategy is therefore to
+demonstrate return on incremental lending and disclose headroom before
+promising a particular capital return. Significant risk transfer on
+eligible auto-finance assets is another potential tool, but any capital
+benefit depends on actual eligible balances, regulatory recognition and
+risk weights, none of which are stated for the announced portfolios
+(company Q3 2026 disclosures).</p>
+<p>Technology and products should be assessed against Krungsri’s
+identified economics. Digital acquisition or servicing investment is
+valuable if it improves deposit retention, lowers the 45.7% Q3
+cost-to-income ratio, or reduces losses in retail lending. A new product
+is not strategically attractive merely because it adds volume: with LDR
+at 113% and cost of risk at 231bp, incremental balances need to bring
+durable funding and acceptable loss-adjusted returns. No specific
+technology programme or quantified savings target is stated here, so the
+proper question is what measurable deposit, cost or credit outcome
+management attaches to investment (company Q3 2026 disclosures).</p>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">Latest reference</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NIM</td>
+<td style="text-align: right;">4.66% Q3; 4.58% 9M</td>
+<td>Tests whether funding repricing continues to offset lower loan
+yields.</td>
+</tr>
+<tr>
+<td>NII growth</td>
+<td style="text-align: right;">+9.6% 9M year on year</td>
+<td>Shows whether the current margin and volume mix is translating into
+income.</td>
+</tr>
+<tr>
+<td>Deposits</td>
+<td style="text-align: right;">−1.7% year to date</td>
+<td>Direct read-through to the key funding constraint.</td>
+</tr>
+<tr>
+<td>LDR</td>
+<td style="text-align: right;">113%; 110% including debentures</td>
+<td>Tracks reliance on funding beyond customer deposits.</td>
+</tr>
+<tr>
+<td>Cost of risk</td>
+<td style="text-align: right;">231bp 9M</td>
+<td>Tests delivery against the 200–230bp target.</td>
+</tr>
+<tr>
+<td>NPL ratio</td>
+<td style="text-align: right;">3.19%</td>
+<td>Tracks the stock of impaired loans alongside new credit costs.</td>
+</tr>
+<tr>
+<td>CET1</td>
+<td style="text-align: right;">16.23%</td>
+<td>Measures core capital, but must be read with risk-weighted assets
+and requirements.</td>
+</tr>
+<tr>
+<td>RoE</td>
+<td style="text-align: right;">8.14%</td>
+<td>Tests whether high NIM converts to shareholder returns above the
+8.8% domestic median.</td>
+</tr>
+</tbody>
+</table>
+<p>All latest bank figures are company Q3 2026 disclosures. Read the
+next results in sequence rather than treating one headline as decisive.
+First check whether deposits grow faster than loans and whether the 113%
+LDR falls without a material funding-cost penalty. Then check whether
+NIM holds as loan yields and funding costs reset. Third, compare credit
+cost with the 200–230bp target and look for the movement in NPLs
+alongside any disclosed arrears, restructuring and write-offs. Finally,
+test whether NII growth is reaching net profit and RoE: the 9M 2026 gap
+between 9.6% NII growth and 3.9% net-profit growth is the conversion
+question to resolve (company Q3 2026 disclosures).</p>
+<p>For the announced auto-finance portfolio purchases, the checklist is
+specific: acquired balances, purchase price, asset quality, funding
+plan, expected yield, capital use and realised credit cost. For
+interest-rate exposure, request sensitivity for both a 100bp rise and
+fall, plus the key repricing assumptions. For liquidity, request LCR,
+NSFR, deposit composition and maturity data. These are not cosmetic
+disclosures: each addresses an identified uncertainty in a bank with
+113% LDR and a NIM whose recent stability came from funding-cost
+reductions (company Q3 2026 disclosures).</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>Krungsri’s 4.66% Q3 NIM is the highest among the six Thai peers, but
+its 8.14% RoE is below the 8.8% domestic median.</li>
+<li>The 113% LDR and 1.7% year-to-date deposit decline make funding the
+clearest balance-sheet constraint; including debentures, the ratio was
+110%.</li>
+<li>Nine-month NII rose 9.6% to THB86,660m, while net profit grew 3.9%
+to THB25,572m.</li>
+<li>Cost of risk was 231bp, just above the 200–230bp target, and the
+highest reported peer figure in the comparison.</li>
+<li>CET1 was 16.23%, but regulatory headroom and buyback capacity cannot
+be quantified from the stated ratio alone.</li>
+<li>The market’s 0.713x P/TBV is below the 1.08x country median; deposit
+stabilisation and credit-cost improvement are the clearest evidence that
+could challenge that discount.</li>
+</ul>
+<p><strong>Questions and answers</strong></p>
+<ol type="1">
+<li><strong>Numerical:</strong> How far is Krungsri’s Q3 NIM above the
+six-bank median of 2.98%? <strong>Answer:</strong> 4.66% − 2.98% = 1.68
+percentage points, or 168bp.</li>
+<li><strong>Numerical:</strong> What is the mechanical annual cost of a
+25bp increase in cost of risk on THB1,935,878m of gross loans?
+<strong>Answer:</strong> THB1,935,878m × 0.0025 = approximately
+THB4,839.7m, or THB4.84bn before tax.</li>
+<li><strong>Conceptual:</strong> Why does the highest NIM not make
+Krungsri the highest-return bank? <strong>Answer:</strong> Its 231bp
+credit cost, 113% LDR and 45.7% cost-to-income ratio intervene between
+NII and equity returns; RoE is 8.14%, below the 8.8% domestic
+median.</li>
+<li><strong>Conceptual:</strong> Which next-quarter combination would
+most directly ease the central concern? <strong>Answer:</strong>
+Deposits stabilising, credit cost returning within 200–230bp, and NIM
+holding while loan growth improves would show that Krungsri can convert
+its margin advantage into stronger returns without intensifying funding
+or credit risk (company Q3 2026 disclosures).</li>
+</ol>
+</section>
+</section>

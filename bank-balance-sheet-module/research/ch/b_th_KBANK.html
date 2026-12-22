@@ -1,0 +1,966 @@
+<section id="kasikornbank-deep-dive" class="level1">
+<h1>Kasikornbank — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Kasikornbank (KBank) is a large Thai universal bank, funded
+principally by customer deposits and combining corporate, retail,
+treasury, capital-markets, foreign-exchange and insurance-related
+businesses. At September 2026 it had US$135.92bn of assets, an 87.42%
+loans-to-deposits ratio and a 16.59% common equity Tier 1 ratio; the
+immediate earnings issue is that rate cuts and lending-rate reductions
+have pushed net interest income lower even as liquidity remains ample.
+(Company Q3 2026 disclosures; <a
+href="https://www.kasikornbank.com/th/IR/PresentationJournal/webcast/KBank_Investor_Presentation_3Q26.pdf">Q3
+2026 investor presentation</a>)</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Latest figure</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$135.92bn</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">2.89%</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Net interest income (NII) growth</td>
+<td style="text-align: right;">−7.5% year on year in Q3 2026</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / return on tangible equity (RoTE)</td>
+<td style="text-align: right;">8.78% / not reported</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">41.75%</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Common Equity Tier 1 (CET1)</td>
+<td style="text-align: right;">16.59%; no management target range
+stated</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">171% average in Q2 2026</td>
+<td><a
+href="https://www.kasikornbank.com/en/IR/FinanInfoReports/financialReports/Pillar3_EN_Jun_2026.pdf">Q2
+2026 Pillar 3 liquidity disclosure</a></td>
+</tr>
+<tr>
+<td>Loans-to-deposits ratio (LDR)</td>
+<td style="text-align: right;">87.42% at 30 September 2026</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Non-performing loan (NPL) ratio</td>
+<td style="text-align: right;">3.18%</td>
+<td>Company Q3 2026 disclosures</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">US$17.3bn; THB587.6bn at the 22 December
+quote</td>
+<td>Company Q3 2026 disclosures; 22 December 2026 quote</td>
+</tr>
+<tr>
+<td>Price to tangible book value (P/TBV) / price to book (P/B)</td>
+<td style="text-align: right;">1.07x / 1.01x</td>
+<td>22 December 2026 valuation metrics</td>
+</tr>
+<tr>
+<td>Price-to-earnings ratio (P/E)</td>
+<td style="text-align: right;">11.47x</td>
+<td>22 December 2026 quote</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">5.64%</td>
+<td>22 December 2026 quote</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters:</strong> Can KBank defend an
+RoE of roughly 9% while Thai rates are low, without accepting weaker
+credit quality or paying away the funding advantage implicit in its
+82.71% CASA or non-interest-bearing deposit share? (Company Q3 2026
+disclosures; 22 December 2026 valuation metrics)</p>
+<p>The answer is not simply “watch the Bank of Thailand”. KBank’s Q3 NII
+fell 7.5% year on year but increased 0.54% quarter on quarter; that
+split says the near-term debate is whether sequential stabilisation
+persists, not whether the year-on-year earnings pressure has already
+disappeared. Its 2.89% NIM remains within the bank’s 2.75–2.95% FY2026
+target, but the 3.18% NPL ratio and 161 basis-point cost of risk make
+credit quality a direct constraint on any attempt to restore returns
+through faster lending. (Company Q3 2026 disclosures)</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1945</td>
+<td>Kasikornbank was founded in Thailand as Thai Farmers Bank.</td>
+<td>Its historical identity was rooted in financing the Thai
+agricultural economy, a reminder that the franchise developed around
+domestic borrowers rather than a foreign wholesale-banking model.</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>The Asian financial crisis put severe pressure on Thai banks and
+borrowers.</td>
+<td>The crisis remains part of the sector’s institutional memory: asset
+quality, capital and conservative underwriting are not abstract topics
+in a market that experienced a systemic banking shock.</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>The bank adopted the Kasikornbank name.</td>
+<td>The change reflected a broader commercial identity than its original
+agricultural focus.</td>
+</tr>
+<tr>
+<td>2004 onward</td>
+<td>Thailand’s Financial Sector Master Plan promoted consolidation and a
+“One Presence” approach.</td>
+<td>The resulting market is concentrated in a small group of large
+universal banks, including KBank; scale, domestic deposit franchises and
+broad product coverage define the competitive set.</td>
+</tr>
+<tr>
+<td>2010s–2020s</td>
+<td>KBank expanded digital services and broadened its business mix
+beyond traditional lending.</td>
+<td>Today’s franchise combines a large deposit-funded bank with
+payments, wealth, capital-markets, foreign-exchange and group insurance
+activities.</td>
+</tr>
+</tbody>
+</table>
+<p>The relevant historical thread is the shift from a lender associated
+with agricultural finance to a broad domestic universal bank. That
+evolution is visible in the present mix: corporate and retail businesses
+together represented 73.5% of FY2025 segment revenue before group
+adjustments, while treasury, investment, capital markets and world
+business accounted for 13.3%, and Muang Thai Group Holding for 8.1%. The
+old name remains a historical reference, but the earnings engine is now
+a diversified Thai financial-services franchise. (Company business-model
+disclosure; <a
+href="https://www.kasikornbank.com/en/IR/FinanInfoReports/financialReports/2Q26_audited-en.pdf">Q2
+2026 audited statements</a>)</p>
+<p>The 1997 crisis matters less as a direct forecast of today’s losses
+than as context for how the Thai system developed: recapitalisation and
+consolidation left a handful of large banks at the centre of commercial
+lending. KBank now competes with Bangkok Bank, SCB X, Krungthai,
+Krungsri and ttb, rather than with a fragmented field of small listed
+deposit-takers. That concentration supports broad distribution and
+established customer relationships, but it does not insulate earnings
+from a common macro shock. Four of the six covered banks reported
+negative Q3 year-on-year NII growth, including KBank at −7.5%. (Company
+Q3 2026 disclosures)</p>
+<p>KBank’s present identity is a domestic universal bank with a large
+retail and small-business footprint, not a pure corporate lender or a
+specialist consumer-finance company. Corporate Business generated 38.4%
+of FY2025 segment revenue before adjustments and Retail Business 35.1%;
+this balance gives the bank multiple customer channels, while also
+exposing it to both company credit and household repayment conditions.
+The high 82.71% CASA or non-interest-bearing deposit measure is one of
+its clearest franchise distinctions: it is materially above Bangkok
+Bank’s 60.8%, Krungsri’s 60.3% and ttb’s 43.0% in the peer series.
+(Company Q3 2026 disclosures; FY2025 segment disclosure)</p>
+<p>That broad franchise shapes investor perception in two opposing ways.
+On one side, a 41.75% cost-to-income ratio is the lowest among the six
+covered banks, narrowly below Krungthai’s 38.4% only in the sense that
+KBank is second-lowest; it is also below the 44.1% country median. On
+the other, the 8.78% RoE is close to the 8.8% domestic median rather
+than a clear high-return outlier. Investors therefore have reason to
+value KBank as an efficient, deposit-rich incumbent, but not to assume
+that breadth and scale automatically translate into a premium return.
+(Company Q3 2026 disclosures; country valuation medians)</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>KBank gathers deposits, lends to households and businesses, holds
+securities and interbank assets, and earns the spread between interest
+received and interest paid. Its FY2025 net interest income made up about
+70% of net operating income; non-interest income contributed 30%, with
+net fee income alone representing 18%. That mix makes the earnings case
+primarily a rate-and-balance-sheet story, but fees and insurance can
+soften a weak quarter in lending spreads. (Company business-model
+disclosure; <a
+href="https://www.kasikornbank.com/en/IR/FinanInfoReports/financialReports/2Q26_audited-en.pdf">Q2
+2026 audited statements</a>)</p>
+<p>The segment structure is more informative than a simple label such as
+“retail bank”. Corporate Business accounted for 38.4% of FY2025 segment
+revenue before group adjustments; Retail Business contributed 35.1%;
+Treasury and Investment, Capital Markets Business and World Business
+contributed 13.3%; Muang Thai Group Holding Business added 8.1%; and
+Others accounted for 5.2%. The segments are revenue categories, not a
+split of the loan book. KBank does not provide in the figures here a
+loan breakdown by borrower or product, so it would be wrong to infer
+that 35.1% of its lending is retail or that corporate credit risk
+matches corporate segment revenue. (FY2025 segment disclosure)</p>
+<p>The balance sheet shows three salient points. First, net loans
+represented 52.7% of assets and investment securities 28.4%; interbank
+and money-market items were 9.7%, while cash was 1.0%. Second, customer
+deposits represented 63.6% of liabilities, with shareholders’ equity at
+14.7%. Third, the securities share is sizeable, but cannot be directly
+compared with peers’ government-claims ratios because the categories are
+not the same. The securities portfolio is therefore a meaningful
+balance-sheet channel, but its duration, accounting classification and
+rate sensitivity are not stated in the current figures. (Company
+balance-sheet mix disclosure)</p>
+<p>The funding profile is a strength, not a reason to stop asking
+questions. Gross loans were Bt2,586,891 million and deposits Bt2,936,069
+million at 30 September 2026, giving an 87.42% LDR. The CASA or
+non-interest-bearing deposit share was 82.71%, the highest reported
+among the named domestic peers. This combination gives KBank more
+numerical deposit headroom than Krungsri, whose LDR was 113%, and a
+better reported deposit mix than BBL’s 60.8%. But the reported CASA
+measure is not a full deposit-pricing analysis: the figures do not show
+customer categories, pricing betas, maturity ladders or the speed at
+which deposit costs follow market rates. (Company Q3 2026
+disclosures)</p>
+<p>KBank’s rate position is consequently clear in outcomes but
+incomplete in mechanics. The bank attributed lower nine-month NII to
+rate trends and reductions in lending rates to assist customers; Q3 NII
+was down 7.5% year on year and nine-month NII fell 8.87%. The Bank of
+Thailand policy rate was 1.00% in November 2026, after being 1.25%
+before cuts during 2026. That is consistent with the reported earnings
+pressure. However, the available figures do not disclose the bank’s
+asset-versus-liability sensitivity, repricing lags, structural hedge or
+swap portfolio, or NII impact from a 100-basis-point shock. A claim that
+KBank is structurally asset-sensitive or liability-sensitive would go
+beyond the evidence. (Company Q3 2026 disclosures; national statistics /
+central bank, December 2026)</p>
+<p>The fee engine matters most when lending spreads are compressed, but
+the current figures do not identify which fee lines are growing or
+shrinking in Q3. The 2025 18% net-fee share of operating income provides
+the scale: fees are material, yet too small to replace NII as the
+principal earnings driver. Insurance and brokerage activities sit in
+Muang Thai Group Holding, while treasury, capital-markets and
+foreign-exchange services provide additional non-interest sources.
+(Company business-model disclosure)</p>
+<p><strong>Worked earnings bridge — Q3 2026, reported amounts in Bt
+million.</strong> This bridge separates what can be rebuilt from
+disclosed figures from the stages for which the reported summary does
+not give a component amount. The point is to avoid manufacturing a
+revenue or provision number from a ratio whose accounting denominator is
+not stated.</p>
+<ol type="1">
+<li><strong>Start with NII:</strong> Q3 NII was Bt31,602 million, down
+7.5% year on year and up 0.54% quarter on quarter. This is the core
+spread income before fees, trading, insurance and operating costs.
+(Company Q3 2026 disclosures)</li>
+<li><strong>Add non-interest income:</strong> FY2025 non-interest income
+was 30% of net operating income, with net fees at 18%; those are annual
+mix figures, not Q3 2026 amounts. A Q3 revenue total cannot be
+reconstructed by applying the FY2025 percentage to Q3 NII without
+assuming the mix was unchanged. (Company business-model disclosure)</li>
+<li><strong>Deduct operating costs:</strong> Q3 cost-to-income was
+41.75%. The disclosed ratio establishes that operating costs absorbed
+41.75% of the relevant income denominator, but the Q3 income denominator
+and absolute costs are not stated alongside the ratio. Multiplying Q3
+NII alone by 41.75% would incorrectly treat NII as total operating
+income. (Company Q3 2026 disclosures)</li>
+<li><strong>Deduct credit provisions and other items:</strong> Q3 cost
+of risk was 161 basis points and the NPL ratio was 3.18%. The absolute
+Q3 provision charge, tax and non-controlling-interest amounts are not
+stated in the summary, so they cannot be inserted as though 161 basis
+points were the quarter’s provision expense. (Company Q3 2026
+disclosures)</li>
+<li><strong>Arrive at reported profit:</strong> Q3 net profit was
+Bt12,720 million, down 3.98% quarter on quarter. It is the endpoint of
+the reported bridge; the intermediate absolute amounts should be read
+from the full financial statements rather than reverse-engineered from
+ratios. (Company Q3 2026 disclosures; <a
+href="https://www.kasikornbank.com/en/IR/FinanInfoReports/financialReports/3Q26_KBank_unreviewed-E.pdf">Q3
+2026 unreviewed financial results</a>)</li>
+<li><strong>Translate profit into returns:</strong> reported RoE was
+8.78%. The 2026 country median was 8.8%, so KBank’s return was
+essentially in line with the domestic benchmark, despite a 2.89% NIM and
+a 41.75% cost-to-income ratio. The comparison says its operating
+efficiency and funding mix are not yet delivering a distinct return
+premium. (Company Q3 2026 disclosures; country valuation medians)</li>
+</ol>
+<p>For leverage context, the global rule of thumb says 10 basis points
+of NIM can mean about one point of RoTE for a typical bank with assets
+around 15 times tangible equity. KBank’s reported CET1 ratio is 16.59%,
+but CET1 is a risk-weighted regulatory ratio, not a measure of tangible
+equity divided by total assets; without a comparable tangible-equity
+leverage ratio, the rule cannot be mechanically adjusted for KBank. It
+still illustrates why a small margin move matters when NII contributes
+about 70% of operating income, but the actual KBank sensitivity must
+come from its balance-sheet repricing disclosures. (Company Q3 2026
+disclosures; company business-model disclosure; see the Global Topics
+primer, Chapter 4)</p>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>The main Q3 2026 message is stabilisation in sequence, continued
+weakness year on year. NII increased 0.54% from Q2 but fell 7.5% from Q3
+2025; nine-month NII was down 8.87%. NIM was stable quarter on quarter
+at 2.89%, lower year on year, and within the bank’s FY2026 target range
+of 2.75–2.95%. Those details argue against describing the quarter as a
+margin recovery: one quarter’s sequential improvement has not reversed
+the annual decline. (Company Q3 2026 disclosures; <a
+href="https://www.kasikornbank.com/th/IR/PresentationJournal/webcast/KBank_Investor_Presentation_3Q26.pdf">Q3
+2026 investor presentation</a>)</p>
+<p>Management’s explanation was specific: interest-rate trends and
+lending-rate reductions to assist customers weighed on nine-month NII.
+That matters because it links the decline to both market repricing and a
+deliberate customer-support choice. The latter may help preserve
+borrower relationships and credit quality, but it also means that loan
+yields can fall faster than a simple policy-rate narrative would
+suggest. Thai policy was at 1.00% in November 2026, while November
+inflation was 3.13% year on year; the bank’s own reported attribution,
+rather than an assumed rate forecast, is the best evidence of what drove
+this quarter. (Company Q3 2026 disclosures; national statistics /
+central bank, December 2026)</p>
+<p>Profit and balance-sheet growth gave a mixed signal. Net profit was
+Bt12,720 million, down 3.98% quarter on quarter; RoE was 8.78%. Loans
+grew 0.3% quarter on quarter, a modest positive, while the NPL ratio was
+3.18% and credit cost 161 basis points. The resulting profile is not one
+of a bank with no growth, but one where loan growth is too slight to
+offset a broad NII decline and where any growth strategy has to be
+judged against credit quality. (Company Q3 2026 disclosures)</p>
+<p>The disclosures establish the questions analysts should press, even
+though no call transcript or analyst Q&amp;A is included here. First,
+what proportion of loan balances reprices immediately with policy or
+market rates, and what is the disclosed NII sensitivity to a
+100-basis-point move? Second, how much of the 82.71% CASA share is
+genuinely low-cost through a rate cycle, and what are deposit pricing
+betas and repricing lags? Third, can the bank keep NIM within 2.75–2.95%
+while shifting lending towards higher-quality borrowers? Fourth, what is
+driving a 3.18% NPL ratio and 161-basis-point credit cost, and what are
+the implications for provisions and loan growth? These are the issues to
+resolve in the next results, not claims about questions actually asked
+on a call. (Company Q3 2026 disclosures)</p>
+<p>The quarter’s surprise is the contrast between a strong funding
+profile and an unexceptional return outcome. KBank’s 87.42% LDR, 171%
+average Q2 LCR and 82.71% CASA share indicate funding and liquidity
+capacity; its 8.78% RoE is almost exactly the 8.8% domestic median. The
+consensus risk is to focus on whether the policy rate falls further. The
+more useful test is whether KBank can hold deposit costs down and lift
+loan volumes without exchanging current margin pressure for higher
+future credit costs. (Company Q3 2026 disclosures; country valuation
+medians)</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up and down 100 basis points.</strong> KBank has not
+disclosed a numerical NII sensitivity to a 100-basis-point move in the
+figures available. Its reported outcomes point to pressure from falling
+rates: lending-rate reductions and rate trends contributed to lower
+nine-month NII, while Q3 NII remained 7.5% lower year on year. The
+mechanism is that floating-rate assets and liabilities reset at
+different speeds; the bank’s 82.71% CASA share may help funding costs,
+but it does not establish how quickly deposits reprice or how much the
+loan book resets. A 100-basis-point fall therefore cannot be translated
+into a reliable baht earnings number, and the same is true of a
+100-basis-point rise. (Company Q3 2026 disclosures)</p>
+<p>In a <strong>rates-down</strong> case, the first observable risk is
+further compression in loan yields as lending rates reset or are
+reduced, against a potentially slower decline in deposit expense. Q3
+NII’s 0.54% sequential increase is evidence of short-term stabilisation,
+not proof that the repricing mismatch has closed. In a
+<strong>rates-up</strong> case, asset yields might rise, but the benefit
+would depend on the share of floating-rate loans and deposit betas; the
+high CASA share is favourable in principle, but the bank’s actual
+pricing response is not stated. The key disclosure to demand is a
+sensitivity table with direction, time horizon and assumptions,
+alongside asset and liability repricing buckets. (Company Q3 2026
+disclosures; see the Global Topics primer, Chapters 4–6)</p>
+<p><strong>Cost of risk up 25 basis points: worked calculation.</strong>
+This is an annualised mechanical illustration using the September gross
+loan balance as the exposure base; it does not assume a forecast loss
+rate.</p>
+<ol type="1">
+<li><strong>Loan base:</strong> gross loans at 30 September 2026 were
+Bt2,586,891 million. (Company Q3 2026 disclosures)</li>
+<li><strong>Incremental annual charge:</strong> 25 basis points is
+0.25%, or 0.0025. Bt2,586,891m × 0.0025 = <strong>Bt6,467m</strong>,
+approximately Bt6.47bn annualised, before tax and any balance-sheet
+changes.</li>
+<li><strong>Quarter-equivalent illustration:</strong> Bt6,467m ÷ 4 =
+<strong>Bt1,617m</strong> for one quarter if the higher annualised cost
+were incurred evenly. This is a calculation, not a reported quarterly
+provision.</li>
+<li><strong>Return impact:</strong> equity in baht and average
+risk-weighted assets are not stated in the figures used here, so the
+Bt6.47bn cannot be converted into a precise percentage-point RoE or CET1
+impact. The global rule of thumb is that +25 basis points of cost of
+risk can reduce RoTE by about two points for a typical bank, but it
+should not be applied mechanically to KBank without its average equity,
+tax and loan-base conventions. (Company Q3 2026 disclosures; see the
+Global Topics primer, Chapter 10)</li>
+</ol>
+<p><strong>Capital and buybacks.</strong> KBank’s financial conglomerate
+reported CET1 of 16.59%, Tier 1 of 16.98% and total capital adequacy of
+19.77% at 30 September 2026. CET1 declined from 18.65% at September 2025
+to 16.59% at September 2026, a two-year? No: over that twelve-month
+interval it fell 2.06 percentage points, matching the stated range
+measure. The path was 18.00% at December 2025, 17.60% at March 2026 and
+16.59% at September 2026. That is a substantial buffer level, but the
+direction merits monitoring. (Company Q3 2026 disclosures; <a
+href="https://market.sec.or.th/public/idisc/Download?FILEID=dat/news/202611/0016NWS161120261709201570E.pdf">capital
+ratios and nine-month NII disclosure</a>)</p>
+<p>The regulatory minimum, management’s operating target, risk-weighted
+assets, distributable reserves and capital deductions needed to
+calculate excess capital are not stated here. Therefore CET1 headroom
+over the binding requirement cannot be calculated, and neither can a
+defensible buyback capacity in baht or as a percentage of the THB587.6bn
+market capitalisation. The 16.59% headline is not itself a buyback
+budget: the capital ratio’s numerator and denominator, regulatory
+buffers and the board’s desired operating cushion all matter. The next
+capital disclosure should include the applicable requirement, RWA and
+management buffer before investors infer capital-return capacity.
+(Company Q3 2026 disclosures; 22 December 2026 quote; see the Global
+Topics primer, Chapter 13)</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<section
+id="is-q3-the-trough-in-nii-or-only-a-better-quarter-on-quarter-comparison"
+class="level3">
+<h3>1. Is Q3 the trough in NII, or only a better quarter-on-quarter
+comparison?</h3>
+<p><strong>Bull case:</strong> Q3 NII rose 0.54% from Q2, while NIM was
+stable sequentially at 2.89%. Both sit within a FY2026 NIM target range
+of 2.75–2.95%, showing that management had not allowed the margin to
+fall below its stated range by Q3. (Company Q3 2026 disclosures)</p>
+<p><strong>Bear case:</strong> Q3 NII was still down 7.5% year on year
+and nine-month NII fell 8.87%. Management attributed the nine-month
+decline to rate trends and lending-rate reductions. A positive
+sequential comparison can coexist with a materially weaker annual
+earnings base. (Company Q3 2026 disclosures)</p>
+<p><strong>Evidence:</strong> The strongest evidence is the split
+between +0.54% quarter on quarter and −7.5% year on year. The former
+supports stabilisation; the latter says the recovery has not arrived.
+(Company Q3 2026 disclosures)</p>
+<p><strong>What would settle it:</strong> Two or more quarters of NII
+growth with NIM held inside the 2.75–2.95% target range, supported by
+disclosed loan yields and deposit costs rather than unexplained mix
+effects. The number to watch first is quarterly NII, then the
+deposit-cost and loan-yield bridge behind it.</p>
+</section>
+<section id="is-the-casa-advantage-a-durable-earnings-asset"
+class="level3">
+<h3>2. Is the CASA advantage a durable earnings asset?</h3>
+<p><strong>Bull case:</strong> KBank’s 82.71% CASA or
+non-interest-bearing share is above BBL’s 60.8%, KTB’s 79.0%, Krungsri’s
+60.3% and ttb’s 43.0%. At an LDR of 87.42%, the bank also has deposits
+in excess of loans, unlike Krungsri at 113%. (Company Q3 2026
+disclosures)</p>
+<p><strong>Bear case:</strong> A deposit-mix percentage is not a
+deposit-beta disclosure. It does not show whether balances stay put when
+rates change, whether large corporate accounts are concentrated, or how
+much customer money must be repriced to retain it. KBank’s NII still
+fell 7.5% year on year, so the high CASA share has not prevented
+earnings pressure. (Company Q3 2026 disclosures)</p>
+<p><strong>Evidence:</strong> The relative funding position is visibly
+strong, while the income outcome remains weak. That suggests the CASA
+advantage is valuable but cannot on its own offset lending-rate
+reductions and asset repricing. (Company Q3 2026 disclosures)</p>
+<p><strong>What would settle it:</strong> Quarterly disclosure of
+deposits by current, savings and fixed categories; deposit costs;
+pricing betas; and repricing lags. The key signpost is whether deposit
+cost falls quickly enough to defend NIM without deposit outflows or a
+shift into costlier term balances.</p>
+</section>
+<section
+id="can-kbank-improve-loan-quality-without-sacrificing-growth-or-margin"
+class="level3">
+<h3>3. Can KBank improve loan quality without sacrificing growth or
+margin?</h3>
+<p><strong>Bull case:</strong> Loans grew 0.3% quarter on quarter, the
+NIM remained within the FY2026 target, and CET1 was 16.59%. A bank can
+continue selective lending while maintaining a substantial capital
+ratio. (Company Q3 2026 disclosures)</p>
+<p><strong>Bear case:</strong> The NPL ratio was 3.18% and cost of risk
+161 basis points. These are not catastrophic in the peer context, but
+they make indiscriminate volume growth a poor answer to falling NII. The
+3.18% NPL ratio was above KTB’s 2.93% and ttb’s 2.88%, and close to the
+six-bank range’s upper end of 3.21%. (Company Q3 2026 disclosures)</p>
+<p><strong>Evidence:</strong> The combination of modest quarterly loan
+growth and material credit costs suggests the relevant target is
+risk-adjusted growth, not gross loan growth alone. KBank’s
+161-basis-point credit cost was below Krungsri’s 231 basis points but
+above KTB’s 83 basis points. (Company Q3 2026 disclosures)</p>
+<p><strong>What would settle it:</strong> New NPL inflows, early
+arrears, restructured-loan performance, provisioning coverage,
+write-offs and loan growth by borrower type. KBank does not provide a
+borrower/product loan split in the figures used here, so that
+granularity is essential to deciding whether improving credit quality is
+broad-based.</p>
+</section>
+<section id="does-strong-liquidity-translate-into-strategic-flexibility"
+class="level3">
+<h3>4. Does strong liquidity translate into strategic flexibility?</h3>
+<p><strong>Bull case:</strong> LDR was 87.42%, average Q2 LCR was 171%
+against a 100% minimum, and cash was 1.0% of assets. These measures
+indicate that short-term liquidity is not the immediate constraint on
+the reported balance sheet. (Company Q3 2026 disclosures; <a
+href="https://www.kasikornbank.com/en/IR/FinanInfoReports/financialReports/Pillar3_EN_Jun_2026.pdf">Q2
+2026 Pillar 3 liquidity disclosure</a>)</p>
+<p><strong>Bear case:</strong> The net stable funding ratio and deposit
+maturity profile are not stated here. LCR is a short-term stress measure
+and does not settle the longer-term cost or stability of funding. A high
+liquidity ratio can coexist with weak marginal loan economics if new
+assets do not earn enough to cover their funding and credit costs.
+(Company Q3 2026 disclosures)</p>
+<p><strong>Evidence:</strong> KBank’s LDR and LCR compare favourably
+with banks that have tighter loan-to-deposit positions, but the figures
+do not establish that it should grow loans simply because it can fund
+them. (Company Q3 2026 disclosures)</p>
+<p><strong>What would settle it:</strong> Deposit growth and mix,
+contractual funding maturities, net stable funding ratio, marginal
+deposit cost and the yield on new lending. The best proof of flexibility
+would be profitable, higher-quality loan growth alongside stable NIM,
+not liquidity headroom in isolation.</p>
+</section>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BBL</td>
+<td style="text-align: right;">2.50%</td>
+<td style="text-align: right;">6.91%</td>
+<td style="text-align: right;">17.10%</td>
+<td style="text-align: right;">50.4%</td>
+<td style="text-align: right;">83.55%</td>
+<td style="text-align: right;">0.60x</td>
+<td style="text-align: right;">9.05x</td>
+</tr>
+<tr>
+<td>KBANK</td>
+<td style="text-align: right;">2.89%</td>
+<td style="text-align: right;">8.78%</td>
+<td style="text-align: right;">16.59%</td>
+<td style="text-align: right;">41.75%</td>
+<td style="text-align: right;">87.42%</td>
+<td style="text-align: right;">1.07x</td>
+<td style="text-align: right;">11.47x</td>
+</tr>
+<tr>
+<td>SCB X</td>
+<td style="text-align: right;">3.07%</td>
+<td style="text-align: right;">8.80%</td>
+<td style="text-align: right;">17.30%</td>
+<td style="text-align: right;">42.5%</td>
+<td style="text-align: right;">90.70%</td>
+<td style="text-align: right;">1.12x</td>
+<td style="text-align: right;">12.27x</td>
+</tr>
+<tr>
+<td>KTB</td>
+<td style="text-align: right;">2.44%</td>
+<td style="text-align: right;">10.76%</td>
+<td style="text-align: right;">18.66%</td>
+<td style="text-align: right;">38.4%</td>
+<td style="text-align: right;">99.62%</td>
+<td style="text-align: right;">1.37x</td>
+<td style="text-align: right;">12.42x</td>
+</tr>
+<tr>
+<td>BAY</td>
+<td style="text-align: right;">4.66%</td>
+<td style="text-align: right;">8.14%</td>
+<td style="text-align: right;">16.23%</td>
+<td style="text-align: right;">45.7%</td>
+<td style="text-align: right;">113.00%</td>
+<td style="text-align: right;">0.71x</td>
+<td style="text-align: right;">8.56x</td>
+</tr>
+<tr>
+<td>ttb</td>
+<td style="text-align: right;">3.09%</td>
+<td style="text-align: right;">9.10%</td>
+<td style="text-align: right;">16.80%</td>
+<td style="text-align: right;">46.0%</td>
+<td style="text-align: right;">92.59%</td>
+<td style="text-align: right;">1.10x</td>
+<td style="text-align: right;">10.97x</td>
+</tr>
+</tbody>
+</table>
+<p>Bank operating metrics are Q3 2026; valuation metrics use the 22
+December 2026 market series. (Company Q3 2026 disclosures; 22 December
+2026 valuation metrics)</p>
+<p>KBank is not the NIM leader: Krungsri’s 4.66% is far higher, and SCB
+X and ttb are also above 3%. Its advantage is the combination of a 2.89%
+margin with one of the lowest cost-to-income ratios and the highest
+reported CASA share. The outcome is a RoE of 8.78%, below KTB’s 10.76%
+and ttb’s 9.10%, but almost exactly the six-bank median of 8.8%. This is
+the central comparative point: KBank’s funding and cost advantages
+currently deliver a middle-of-the-group return, not a standout one.
+(Company Q3 2026 disclosures; country valuation medians)</p>
+<p>Capital is solid but not peer-leading. KBank’s CET1 ratio of 16.59%
+is above BAY’s 16.23%, but below BBL’s 17.10%, SCB X’s 17.30% and KTB’s
+18.66%. It is broadly comparable with ttb’s 16.80%. Those ratios should
+not be read as directly distributable capital; banks’ risk-weighted
+assets, regulatory requirements and management buffers are also
+relevant. KBank’s LDR of 87.42% is lower than SCB X, KTB, BAY and ttb,
+but higher than BBL’s 83.55%. (Company Q3 2026 disclosures)</p>
+<p>Valuation differentiates the group sharply. KBank at 1.07x P/TBV sits
+close to SCB X at 1.12x and ttb at 1.10x; it is below KTB at 1.37x and
+above BBL at 0.60x and BAY at 0.71x. Its 11.47x P/E is also above BBL
+and BAY, but below SCB X and KTB. The market therefore gives KBank a
+near-peer tangible-book multiple despite its middle-of-group RoE. The
+rationale is likely to require a combination of brand, deposit mix,
+efficiency and confidence in stabilising NII; any one of those factors
+alone is not enough to explain the observed return. (22 December 2026
+valuation metrics; company Q3 2026 disclosures)</p>
+<p>The peer contrast that deserves attention is Krungsri: its NIM is
+4.66%, but RoE is 8.14%, below KBank’s 8.78%, alongside a 113% LDR and
+231-basis-point cost of risk. A high spread does not guarantee a high
+return if funding and credit costs consume it. KBank’s lower spread and
+lower cost of risk may be a more balanced model, but the return has not
+yet separated from the domestic median. (Company Q3 2026
+disclosures)</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>KBank’s 22 December 2026 valuation was 1.067x tangible book, 11.47x
+earnings and a 5.64% dividend yield. Reported RoE was 8.78%, with an
+implied cost of equity in the country valuation series of 8.70%; the
+country median implied cost of equity was 8.3%. These values place the
+shares near tangible book, not at a deep discount, despite NII falling
+year on year. (22 December 2026 valuation metrics; country valuation
+medians)</p>
+<p><strong>Step 1: Compare with the global RoE regression.</strong> The
+global cross-sectional relationship is P/TBV ≈ 0.47 + 0.076 × RoE, with
+RoE entered in percentage points.</p>
+<ul>
+<li>KBank RoE: 8.78%.</li>
+<li>Regression value: 0.47 + (0.076 × 8.78) = 0.47 + 0.667 =
+<strong>1.14x</strong>.</li>
+<li>Market P/TBV: <strong>1.07x</strong>.</li>
+<li>Difference: about <strong>0.07x below</strong> the regression
+estimate.</li>
+</ul>
+<p>This is a modest discount to the regression, not evidence that the
+bank is obviously mispriced. The relationship has an R-squared of 0.24
+and a sample of 115 banks, so most valuation variation is not explained
+by RoE alone. KBank’s earnings direction, credit costs, capital and Thai
+market risk all sit outside that simple calculation. (22 December 2026
+valuation metrics; see the Global Topics primer, Chapter 3)</p>
+<p><strong>Step 2: Use the Gordon-style tangible-book
+relationship.</strong> The relationship is P/TBV ≈ (RoTE − g)/(CoE − g),
+where g is long-run growth and CoE is cost of equity. KBank’s RoTE is
+not reported, so the following uses its 8.78% RoE as a proxy; that is an
+approximation to the formula’s numerator, not a separate reported
+metric.</p>
+<ul>
+<li>At 2% growth: implied CoE = 2% + (8.78% − 2%)/1.067 = 2% + 6.35% =
+<strong>8.35%</strong>.</li>
+<li>At 3% growth: implied CoE = 3% + (8.78% − 3%)/1.067 = 3% + 5.42% =
+<strong>8.42%</strong>.</li>
+</ul>
+<p>The resulting 8.35–8.42% is below the bank’s quoted implied CoE of
+8.70% and close to the country median of 8.3%. Differences arise from
+the use of RoE rather than RoTE, the chosen growth assumptions and
+valuation timestamps. (22 December 2026 valuation metrics; country
+valuation medians; see the Global Topics primer, Chapter 3)</p>
+<p><strong>Step 3: Ask what RoE the market multiple implies.</strong>
+Rearranging the same relationship gives implied return = P/TBV × (CoE −
+g) + g.</p>
+<ul>
+<li>Using the country median CoE of 8.3% and 2% growth: 1.067 × (8.3% −
+2%) + 2% = <strong>8.72%</strong>.</li>
+<li>Using 3% growth: 1.067 × (8.3% − 3%) + 3% =
+<strong>8.65%</strong>.</li>
+</ul>
+<p>On these assumptions the market embeds an approximately 8.7%
+sustainable return, close to the reported 8.78% RoE. The valuation is
+therefore not demanding an immediate step-change in profitability, but
+it leaves limited room for returns to deteriorate if the market
+continues to require the same cost of equity. (22 December 2026
+valuation metrics; country valuation medians)</p>
+<p>A re-rating would require evidence that quarterly NII stabilisation
+can persist, the bank can hold NIM within the 2.75–2.95% target, and
+credit costs can fall without stalling risk-adjusted loan growth. A
+de-rating would be easier to justify if NII resumed a sharper decline,
+the 3.18% NPL ratio rose alongside the 161-basis-point cost of risk, or
+CET1 continued to fall without a clear explanation for capital
+consumption. The most useful near-term evidence is the next NII/NIM
+pair, followed by new NPL inflows and deposit pricing. (Company Q3 2026
+disclosures)</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<p>For 2027–2030, KBank’s strategic problem is to replace declining
+rate-driven income with high-quality volume and non-interest earnings,
+without weakening the deposit franchise that makes its current economics
+attractive. Thailand’s policy rate was 1.00% in November 2026, GDP grew
+2.9% year on year in Q3 and 0.3% quarter on quarter, while inflation was
+3.13% in November. Those figures show low short rates alongside positive
+but moderate reported growth; they do not establish a future rate path.
+(National statistics / central bank, December 2026)</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>KBank-specific path</th>
+<th>What would confirm it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Margin stabilisation</td>
+<td>NII stops falling as deposit costs catch down and lending repricing
+becomes less adverse; NIM stays within 2.75–2.95%.</td>
+<td>Several quarters of NII growth, stable deposit mix and NIM within
+target.</td>
+</tr>
+<tr>
+<td>Credit-led restraint</td>
+<td>KBank protects underwriting, but weak borrower demand and the 3.18%
+NPL ratio limit loan growth; RoE stays near the 8.8% domestic
+median.</td>
+<td>Low loan growth, persistent 161bp-or-higher credit cost and no
+material improvement in NPL inflows.</td>
+</tr>
+<tr>
+<td>Higher-quality expansion</td>
+<td>The bank grows loans selectively, expands fee and digital activity
+and improves returns without relying on looser credit.</td>
+<td>Loan growth above the Q3 0.3% sequential pace, stable or improving
+credit indicators, and sustained fee contribution.</td>
+</tr>
+</tbody>
+</table>
+<p>KBank has strategic options that fit the disclosed franchise. It can
+prioritise lending where the bank can price risk and retain borrowers,
+while using its corporate and retail channels to deepen payments, wealth
+and fee relationships. It can also assess risk transfer on an eligible
+performing loan pool: the proposed objective would be measurable
+risk-weighted-asset relief and CET1 uplift, but the portfolio, eligible
+amount and retained first-loss exposure have not been identified. No
+transaction size can be responsibly estimated from the current figures.
+(Company business-model disclosure; company Q3 2026 disclosures)</p>
+<p>A measured THB term-funding tranche is another option only if
+contractual funding gaps justify it. The LDR of 87.42% does not itself
+call for wholesale issuance; deposits exceed loans, and Q2 average LCR
+was 171%. The case would instead be to extend tenor against a
+demonstrated maturity need, after comparing the price with deposit
+funding and checking the pro forma liquidity and net stable funding
+position. The net stable funding ratio and deposit maturity profile are
+not stated here, so issuance should be tied to those measures rather
+than a predetermined amount. (Company Q3 2026 disclosures; <a
+href="https://www.kasikornbank.com/en/IR/FinanInfoReports/financialReports/Pillar3_EN_Jun_2026.pdf">Q2
+2026 Pillar 3 liquidity disclosure</a>)</p>
+<p>Technology and new products are strategically relevant because KBank
+already combines deposits and lending with payments, cards, wealth,
+investment and foreign exchange. The decision test is not a broad claim
+about digital transformation; it is whether spending lowers the 41.75%
+cost-to-income ratio, increases fee income beyond the FY2025 18% net-fee
+share, or improves customer retention at a cost that supports the 8.78%
+RoE. (Company business-model disclosure; company Q3 2026
+disclosures)</p>
+<p>M&amp;A and capital return should be considered against the capital
+trajectory, not the headline CET1 alone. CET1 declined from 18.65% in
+September 2025 to 16.59% in September 2026. Without the applicable
+requirement, RWA, management target and distributable-capital bridge,
+neither a buyback envelope nor a sensible acquisition budget can be
+derived. A transaction that produces fee or distribution growth would
+need to show that it improves sustainable returns rather than merely
+increasing reported scale. (Company Q3 2026 disclosures)</p>
+<p>The principal risk is a prolonged return squeeze: lending rates reset
+down, customer-support reductions continue, and credit costs remain
+elevated enough to offset any operating-efficiency advantage. The second
+risk is that management pursues volume to replace NII and thereby
+worsens the NPL profile. The third is that the high CASA share is
+treated as permanently cheap without evidence on retention and deposit
+pricing. KBank’s future result is therefore best judged by the
+combination of NII, loan growth and credit cost, rather than by any one
+growth target. (Company Q3 2026 disclosures)</p>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">Latest</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quarterly NII growth</td>
+<td style="text-align: right;">−7.5% year on year; +0.54% quarter on
+quarter</td>
+<td>Shows whether Q3’s sequential stabilisation persists.</td>
+</tr>
+<tr>
+<td>NIM</td>
+<td style="text-align: right;">2.89%; FY2026 target 2.75–2.95%</td>
+<td>Tests whether repricing is contained within management’s stated
+range.</td>
+</tr>
+<tr>
+<td>CASA or non-interest-bearing deposit share</td>
+<td style="text-align: right;">82.71%</td>
+<td>The clearest disclosed funding-mix advantage; watch for retention
+and pricing evidence.</td>
+</tr>
+<tr>
+<td>LDR</td>
+<td style="text-align: right;">87.42%</td>
+<td>Measures loan funding against customer deposits and gives context
+for growth capacity.</td>
+</tr>
+<tr>
+<td>LCR</td>
+<td style="text-align: right;">171% average in Q2 2026</td>
+<td>Indicates short-term liquidity cover; it is not a substitute for
+funding-maturity disclosure.</td>
+</tr>
+<tr>
+<td>NPL ratio</td>
+<td style="text-align: right;">3.18%</td>
+<td>Tracks recognised impaired loans and the quality of loan
+growth.</td>
+</tr>
+<tr>
+<td>Cost of risk</td>
+<td style="text-align: right;">161bp</td>
+<td>Captures the earnings cost of credit deterioration and
+provisioning.</td>
+</tr>
+<tr>
+<td>CET1 ratio</td>
+<td style="text-align: right;">16.59%</td>
+<td>Measures regulatory capital resilience; read alongside RWA and
+requirements.</td>
+</tr>
+</tbody>
+</table>
+<p>Latest figures are company Q3 2026 disclosures, except the Q2 average
+LCR from the <a
+href="https://www.kasikornbank.com/en/IR/FinanInfoReports/financialReports/Pillar3_EN_Jun_2026.pdf">Pillar
+3 liquidity disclosure</a>. (Company Q3 2026 disclosures)</p>
+<p>Read the next results in sequence. Start with NII and NIM: a
+quarter-on-quarter increase is more meaningful if year-on-year NII also
+improves and NIM remains inside 2.75–2.95%. Then examine loan growth
+against the 3.18% NPL ratio and 161-basis-point cost of risk; growth
+that comes with rising early arrears or provisions is not a recovery.
+Next, inspect CASA mix and deposit expense, because the 82.71% share is
+valuable only if it remains stable at a competitive cost. Finally, read
+CET1 alongside capital requirements and RWA movements, rather than
+treating 16.59% as a stand-alone distribution signal. (Company Q3 2026
+disclosures)</p>
+<p>The one number to watch most closely is NII, but it must be paired
+with cost of risk. NII reveals whether the rate and funding engine is
+recovering; credit cost reveals whether that recovery is being purchased
+by accepting poorer lending. If NII turns positive while cost of risk
+falls from 161 basis points and NPLs do not rise, KBank’s case for a
+return above the 8.8% domestic median strengthens. If NII improves only
+as loan risk increases, the apparent recovery is not a durable
+improvement in franchise economics. (Company Q3 2026 disclosures;
+country valuation medians)</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>KBank is a large Thai universal bank with US$135.92bn of assets, a
+2.89% NIM and an 87.42% LDR. (Company Q3 2026 disclosures)</li>
+<li>The central earnings pressure is visible in Q3 NII: −7.5% year on
+year despite a 0.54% sequential increase. (Company Q3 2026
+disclosures)</li>
+<li>Its 82.71% CASA or non-interest-bearing deposit share is the
+strongest comparative funding feature, but deposit betas and repricing
+lags are not stated. (Company Q3 2026 disclosures)</li>
+<li>Liquidity and capital are substantial in reported terms: average Q2
+LCR was 171% and September CET1 was 16.59%. (Company Q3 2026
+disclosures; Q2 2026 Pillar 3 disclosure)</li>
+<li>Credit quality remains central: NPLs were 3.18% and cost of risk was
+161 basis points. (Company Q3 2026 disclosures)</li>
+<li>At 1.07x P/TBV, the market implies a sustainable return near 8.7%
+under the stated Gordon-style assumptions, close to current reported RoE
+of 8.78%. (22 December 2026 valuation metrics; country valuation
+medians)</li>
+</ul>
+<p><strong>Questions</strong></p>
+<ol type="1">
+<li><strong>Numerical:</strong> What is the annualised pre-tax earnings
+effect of a 25-basis-point increase in cost of risk on September 2026
+gross loans?</li>
+<li><strong>Numerical:</strong> What P/TBV does the global regression
+imply using KBank’s 8.78% RoE, and how does that compare with the 1.07x
+market multiple?</li>
+<li>Why is the 82.71% CASA share not enough to calculate KBank’s
+100-basis-point NII sensitivity?</li>
+<li>Which two quarterly figures should be read together to distinguish a
+durable NII recovery from riskier loan growth?</li>
+</ol>
+<p><strong>Answers</strong></p>
+<ol type="1">
+<li>Bt2,586,891m × 0.25% = approximately <strong>Bt6,467m, or Bt6.47bn
+annualised</strong>, before tax and balance-sheet changes.</li>
+<li>0.47 + (0.076 × 8.78) = approximately <strong>1.14x</strong>, around
+<strong>0.07x above</strong> the market’s 1.07x P/TBV.</li>
+<li>CASA mix does not disclose deposit pricing betas, repricing lags,
+loan reset timing or the bank’s structural hedge; those determine how
+asset and liability cash flows respond to a rate shock.</li>
+<li>Read <strong>NII growth and cost of risk</strong> together, then
+check the NPL ratio: improving NII with stable or falling credit costs
+is stronger evidence than volume-led earnings supported by weaker
+underwriting.</li>
+</ol>
+</section>
+</section>

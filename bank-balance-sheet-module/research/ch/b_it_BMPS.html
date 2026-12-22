@@ -1,0 +1,823 @@
+<section id="monte-dei-paschi-di-siena-deep-dive" class="level1">
+<h1>Monte dei Paschi di Siena — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Monte dei Paschi di Siena (MPS) is a predominantly Italian universal
+bank whose earnings combine lending and deposit-taking with consumer
+finance, wealth management, corporate banking and investment income. At
+September 2026 it had growing earnings, a 16.4% Common Equity Tier 1
+(CET1) ratio and strong liquidity, but deposits were down year to date
+and its return on equity (RoE) remained well below domestic peers
+(company Q3 2026 disclosures).</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">MPS</th>
+<th>Source or qualification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$263.83bn</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">Not stated on a comparable basis</td>
+<td>No comparable MPS NIM is reported in the cited metrics</td>
+</tr>
+<tr>
+<td>Net interest income (NII) growth</td>
+<td style="text-align: right;">3.0% year on year, nine months</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>RoE / return on tangible equity (RoTE)</td>
+<td style="text-align: right;">8.1% / not stated</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">43% for nine months</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>CET1 / target range</td>
+<td style="text-align: right;">16.4% at September; about 15.5% year-end
+guidance</td>
+<td>The 2.4 percentage-point range field is not identified as a
+management target range (company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">149.2%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Loan-to-deposit ratio (LDR)</td>
+<td style="text-align: right;">91.1%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Non-performing-loan (NPL) ratio</td>
+<td style="text-align: right;">2.4% gross</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">US$33.3bn, 22 December</td>
+<td>(BMPS.MI quote, 22 December 2026)</td>
+</tr>
+<tr>
+<td>Price to book (P/B)</td>
+<td style="text-align: right;">1.21x, latest valuation observation dated
+11 December</td>
+<td>Tangible book value multiple is not reported (valuation data, 11
+December 2026)</td>
+</tr>
+<tr>
+<td>Price/earnings (P/E)</td>
+<td style="text-align: right;">7.88x, 22 December</td>
+<td>(BMPS.MI quote, 22 December 2026)</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">7.85%, 22 December</td>
+<td>(BMPS.MI quote, 22 December 2026)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can MPS convert its loan
+growth and improved commercial spreads into durable earnings without
+paying up for deposits or spending too much of its capital buffer on
+distributions?</strong> The clearest quarterly test is the joint
+movement in customer deposits and deposit costs: loans grew 5.6% year to
+date while deposits fell 2.0%, and management acknowledged rising
+competition and a roughly 7-basis-point quarterly increase in deposit
+costs (company Q3 2026 disclosures; Monte dei Paschi di Siena Q3 2026
+earnings call).</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1472</td>
+<td>Siena’s magistrates established Monte di Pietà, the institution from
+which MPS traces its origins.</td>
+<td>Its identity is unusually closely tied to Siena and a long-standing
+domestic banking franchise.</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>The bank was restructured as a joint-stock company, with a banking
+foundation as shareholder.</td>
+<td>The change began the modern corporate structure and separated the
+operating bank from its historic foundation.</td>
+</tr>
+<tr>
+<td>2008</td>
+<td>MPS acquired Banca Antonveneta.</td>
+<td>The acquisition became a defining expansion decision before the
+bank’s later crisis and restructuring.</td>
+</tr>
+<tr>
+<td>2013</td>
+<td>The Alexandria and Santorini transactions became central to a major
+accounting and governance scandal.</td>
+<td>Investors came to scrutinise risk control, disclosure and management
+accountability as well as ordinary credit risk.</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>Italy intervened with a precautionary recapitalisation and became a
+major shareholder.</td>
+<td>Public support stabilised the bank but made capital strategy and
+political scrutiny part of its investment history.</td>
+</tr>
+<tr>
+<td>2022–24</td>
+<td>The state progressively reduced its holding through market
+disposals.</td>
+<td>MPS returned further towards private ownership, while the history of
+state support continued to shape perceptions.</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>The Q3 results included costs mainly related to Mediobanca
+integration and extraordinary transactions.</td>
+<td>Integration execution and the distinction between recurring and
+transaction-related earnings now matter to quarterly analysis (company
+Q3 2026 disclosures).</td>
+</tr>
+</tbody>
+</table>
+<p>The 2008 Antonveneta purchase and the subsequent crisis left MPS with
+a legacy different from that of a bank whose story is mainly about scale
+or geographic expansion. The 2013 scandal made governance and the
+quality of reported earnings central investor questions. That history is
+relevant even when current credit indicators look controlled: investors
+need to assess the credibility and repeatability of earnings, not only
+the latest quarter’s growth.</p>
+<p>The 2017 state intervention addressed a capital crisis, but it also
+made capital a public and political issue. MPS’s September 2026 CET1
+ratio was 16.4%, while management guided to about 15.5% at year-end
+assuming a €0.86 dividend (company Q3 2026 disclosures). The key point
+is not that the bank remains in the same condition as in 2017; it does
+not. It is that distributions, capital use and strategic decisions are
+read against a history in which capital preservation became an
+exceptional matter of public policy.</p>
+<p>The bank’s present franchise is broader than a simple Siena retail
+lender. It serves households and firms through retail and commercial
+banking, consumer finance, wealth management, private banking, corporate
+and investment banking, and strategic investments. Its direct savings
+and loan balances show a sizeable domestic deposit-and-lending business,
+while its indirect financial assets and fee income connect it to
+clients’ investment activity (company Q3 2026 disclosures; <a
+href="https://www.gruppomps.it/static/upload/_con/consolidated-half-yearly-report-2026.pdf">MPS
+group description and segment overview</a>).</p>
+<p>The investor perception that follows is two-sided. MPS reported a
+16.4% CET1 ratio, 149.2% LCR and a 2.4% gross NPL ratio at September
+2026, but its 8.1% RoE was the lowest among the four listed domestic
+peers in this comparison (company Q3 2026 disclosures). The capital
+cushion is visible; the harder question is whether the bank can earn a
+peer-like return on it while absorbing deposit competition and
+integration costs.</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>MPS earns interest on loans and investments, pays interest on
+deposits and other funding, and retains the difference as NII. Fees from
+wealth management, advisory, payments and other services diversify that
+income. In the first nine months of 2026, NII was €3,205.5m and net fees
+and commissions were €1,881.7m; total revenue was €6,022.9m, up 5.6%
+year on year (company Q3 2026 disclosures).</p>
+<p>Its disclosed business mix covers several revenue engines. Retail and
+Commercial Banking serves households, small businesses, SMEs and
+corporate clients. Consumer Finance operates principally through
+Compass. Asset Gathering and Wealth Management includes Widiba and
+Mediobanca Premier; Private Banking serves wealthy clients and families;
+Corporate and Investment Banking serves larger companies; and Principal
+Investing includes the strategic stake in Assicurazioni Generali. The
+segment shares in the group overview are approximate shares of the
+business presentation, not a fully reconciled breakdown of the
+nine-month revenue total (<a
+href="https://www.gruppomps.it/static/upload/_con/consolidated-half-yearly-report-2026.pdf">MPS
+group description and segment overview</a>). In 2025, NII represented
+about 54% of revenue and net fees about 36%, leaving the balance to
+other income (<a
+href="https://www.gruppomps.it/static/upload/_con/consolidated-half-yearly-report-2026.pdf">MPS
+group description and segment overview</a>).</p>
+<p>The balance sheet is not simply customer loans funded by customer
+deposits. At September, customer loans were reported as €150,782m in the
+balance-sheet data, up 5.6% year to date, while deposits were €119,730m,
+down 2.0%; the reported LDR was 91.1% (company Q3 2026 disclosures). The
+earnings-call transcript separately describes customer loans of €133bn,
+up 6.8% year on year, and commercial direct savings of €106bn. Those
+figures do not reconcile directly to the other reported balance-sheet
+figures, so the definitions or perimeters should not be assumed
+identical (Monte dei Paschi di Siena Q3 2026 earnings call). The common
+signal is the same: commercial lending was expanding, while management
+was defending retail deposit relationships in a competitive market.</p>
+<p>MPS held securities equal to 19.8% of assets and reverse repos equal
+to 5.4% in the bank metrics. It also reported €45,824m of securities
+issued and €11,565m of central-bank deposits at September (company Q3
+2026 disclosures). The group’s securities and treasury holdings are
+material to the balance sheet, but the stated aggregate securities share
+does not by itself reveal sovereign exposure, duration, accounting
+classification or hedge effectiveness.</p>
+<p>Rates feed through both assets and liabilities. In the transcript,
+management said the modelled group NII sensitivity was around €25m in
+year one, €100m in year two and €150m in year three for a parallel curve
+shift. It also emphasised dynamic hedging: in 2026 the bank brought
+forward some asset-side hedging and delayed some liability-side hedging
+(Monte dei Paschi di Siena Q3 2026 earnings call). The excerpt does not
+specify the shock size or give a separate signed result for a
+100-basis-point rise versus fall, so these numbers establish the
+disclosed time profile but not an exact directional forecast.</p>
+<p>Deposit policy is an active commercial choice. Management said it
+normally does not price above the market, but wants to defend retail
+deposits because they can later be converted into asset-management
+products; corporate deposits are managed more tactically through a
+combination of volume and price (Monte dei Paschi di Siena Q3 2026
+earnings call). This is why the deposit balance alone is insufficient: a
+retained euro may support future fees, but a higher rate paid to retain
+it can compress the current spread.</p>
+<section id="worked-example-rebuild-the-nine-month-earnings-bridge"
+class="level3">
+<h3>Worked example: rebuild the nine-month earnings bridge</h3>
+<p>Step 1: Start with NII of €3,205.5m and fees of €1,881.7m. Together
+they equal €5,087.2m (€3,205.5m + €1,881.7m) (company Q3 2026
+disclosures).</p>
+<p>Step 2: Compare that subtotal with total revenue of €6,022.9m. Other
+income and revenue items therefore contributed €935.7m (€6,022.9m −
+€5,087.2m) (company Q3 2026 disclosures).</p>
+<p>Step 3: Subtract operating expenses of €2,562m. The resulting
+pre-provision operating profit is €3,460.9m, which rounds to the
+reported €3,461m (€6,022.9m − €2,562m) (company Q3 2026 disclosures).
+The cost-to-income ratio is about 42.5%, rounded to the reported 43%
+(€2,562m ÷ €6,022.9m).</p>
+<p>Step 4: Compare pre-provision operating profit with net profit of
+€1,657m. The €1,804m difference is a combined residual for credit
+impairment, tax and other items between those measures; it is not a
+standalone provision figure (€3,461m − €1,657m) (company Q3 2026
+disclosures).</p>
+<p>Step 5: The reported RoE is 8.1%. As a rough arithmetic check only,
+annualising nine-month net profit gives €2,209m (€1,657m × 4 ÷ 3).
+Dividing that by 8.1% implies an equity denominator of about €27.3bn
+(€2,209m ÷ 0.081). This approximation is not a reported average-equity
+figure and should not be confused with the CET1 capital denominator.</p>
+<p>Step 6: Compare the return with Italy’s listed-bank median RoE of
+18.2%. MPS is 10.1 percentage points below that median, despite having
+the highest CET1 ratio among the four peers at 16.4% (country valuation
+medians; company Q3 2026 disclosures). The gap says more about earnings
+productivity than the amount of regulatory capital: a large buffer does
+not itself produce a high return.</p>
+</section>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>Q3 showed stronger core income and operating discipline. NII exceeded
+€1.1bn, up 8.4% year on year and 4.4% quarter on quarter; fees were
+€593m, up 3.5% year on year. Management attributed the NII increase to
+higher lending volumes and improved commercial spreads, while noting
+that the quarter-on-quarter fee comparison reflected normal
+third-quarter seasonality and an unusually strong prior-quarter
+corporate investment banking contribution (Monte dei Paschi di Siena Q3
+2026 earnings call).</p>
+<p>The nine-month record provides the broader context: NII was
+€3,205.5m, up 3.0%; fees were €1,881.7m, up 3.5%; revenue grew 5.6%; and
+operating costs were broadly stable at €2,562m. Nine-month pre-provision
+operating profit increased 10.2% to €3,461m. Management raised 2026
+pre-tax profit guidance to above €3.7bn (company Q3 2026 disclosures).
+Q3 net profit was €543m, up 14.6% year on year, and included €89m of
+one-off costs, mainly connected with Mediobanca integration and
+extraordinary transactions (company Q3 2026 disclosures).</p>
+<p>Management’s outlook was constructive but conditional. It expected a
+positive NII trend in Q4 and an increase in 2027, supported by
+commercial loan-volume growth and improving spread-management
+capability. It described expected market loan growth in 2027 as below
+2%, while identifying mortgages and consumer lending as faster-growing
+areas; it expected mortgages to grow just below 3% and consumer lending
+by around 4.5% (Monte dei Paschi di Siena Q3 2026 earnings call). The
+distinction matters: MPS can grow faster than the market in selected
+products without the whole loan book expanding at the same pace.</p>
+<p>Analysts pressed on rate sensitivity, deposit pricing and the balance
+between asset and liability hedging. Management supplied the €25m, €100m
+and €150m modelled sensitivity by year and described the dynamic hedge
+choices made during 2026, but the excerpt does not state the parallel
+shock size or a signed up/down result (Monte dei Paschi di Siena Q3 2026
+earnings call). It also said year-end deposit competition was
+intensifying and that deposit costs had risen by about 7 basis points
+quarter on quarter (company Q3 2026 disclosures; Monte dei Paschi di
+Siena Q3 2026 earnings call).</p>
+<p>The most consequential surprise is not the reported earnings beat or
+a single quarter’s NII growth; it is the divergence between volume
+growth and funding. Loans rose 5.6% year to date while deposits fell
+2.0%, yet management described commercial direct savings as resilient
+and liquidity remained strong (company Q3 2026 disclosures). The number
+to watch is whether deposit outflows stop without a further material
+increase in deposit cost. If MPS has to defend balances more
+aggressively, the NII growth story will have to rely increasingly on
+loan volumes and commercial spreads.</p>
+<p>Asset quality was controlled at the reported date: gross NPEs were
+2.4%, net NPEs 1.2%, and cost of risk was 36 basis points in Q3 and 38
+basis points year to date (Monte dei Paschi di Siena Q3 2026 earnings
+call). Those are current conditions, not a guarantee against a weaker
+Italian economy. Italy’s GDP grew 0.1% quarter on quarter in Q3 2026 and
+unemployment was 6.5% in October (national statistics / central bank,
+December 2026).</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up or down 100 basis points.</strong> The call
+disclosed modelled NII sensitivity of about €25m in year one, €100m in
+year two and €150m in year three for a parallel curve shift, alongside
+dynamic hedging (Monte dei Paschi di Siena Q3 2026 earnings call).
+Because the excerpt does not identify the shock size or sign, it does
+not support a precise claim that a 100bp rise adds or subtracts those
+amounts. The bank’s recent reported experience is positive NII growth,
+but this reflects loan volumes and commercial spreads as well as rates;
+management also cited a roughly 7bp quarterly increase in deposit costs
+(company Q3 2026 disclosures; Monte dei Paschi di Siena Q3 2026 earnings
+call). For an explicit ±100bp estimate, investors need the underlying
+sensitivity convention, exposure profile and hedge position.</p>
+<p><strong>Cost of risk rises by 25 basis points.</strong> The following
+calculation uses the reported €150,782m customer-loan balance as an
+approximate exposure base. It is a mechanical annualised sensitivity,
+not a forecast of the bank’s impairment charge.</p>
+<p>Step 1: Convert 25 basis points to 0.25%, or 0.0025.</p>
+<p>Step 2: Multiply by loans: €150,782m × 0.0025 = about €377m of
+additional annual credit cost before tax, assuming the whole reported
+loan balance is the relevant average exposure (company Q3 2026
+disclosures).</p>
+<p>Step 3: Use the approximate €27.3bn equity denominator derived in the
+earnings bridge. €377m ÷ €27,300m = 1.38 percentage points of pre-tax
+return on equity. This is not an after-tax RoE change: no tax assumption
+is introduced.</p>
+<p>Step 4: Compare with the global rule of thumb of roughly two RoTE
+points for a 25bp cost-of-risk increase. The MPS arithmetic is lower
+because it uses its reported customer loans and an approximate equity
+base, whereas the global rule assumes a typical bank with different
+asset-to-equity leverage. The calculation still shows that a credit-cost
+normalisation would be material relative to MPS’s 8.1% reported RoE.</p>
+<p><strong>Capital and distributions.</strong> CET1 was 16.4% at
+September, versus 16.3% at June and 16.2% at December 2025; total
+capital was 18.8%. Management guided to around 15.5% CET1 at year-end,
+assuming a €0.86 dividend, and cited risk-weighted asset growth and
+other offsets (company Q3 2026 disclosures). The implied decline from
+September guidance is 0.9 percentage points. The regulatory requirement
+and management’s target range are not stated in the cited figures, so
+CET1 headroom above requirement cannot be calculated from them. Nor can
+buyback capacity be responsibly expressed in euros or as a percentage of
+market capitalisation without the binding requirement, post-dividend
+capital bridge and distribution constraints.</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<section id="can-mps-grow-nii-without-buying-deposits" class="level3">
+<h3>1. Can MPS grow NII without buying deposits?</h3>
+<p><strong>Bull case:</strong> Nine-month NII grew 3.0%, Q3 NII rose
+8.4% year on year, and management expects growth in Q4 and 2027 from
+loan volumes and spread management (company Q3 2026 disclosures; Monte
+dei Paschi di Siena Q3 2026 earnings call).</p>
+<p><strong>Bear case:</strong> Deposits fell 2.0% year to date while
+loans rose 5.6%, and management acknowledged stronger competition and a
+roughly 7bp quarterly rise in deposit costs (company Q3 2026
+disclosures; Monte dei Paschi di Siena Q3 2026 earnings call).</p>
+<p><strong>Evidence:</strong> The bank is prioritising retail deposit
+retention partly because those relationships can be converted into
+asset-management products; corporate balances are managed tactically
+through price and volume (Monte dei Paschi di Siena Q3 2026 earnings
+call).</p>
+<p><strong>What would settle it:</strong> A quarterly series showing
+deposit balances and rates by customer type alongside loan growth, NII
+and fee conversion. The decisive result would be deposit stabilisation
+without a renewed deterioration in deposit cost.</p>
+</section>
+<section
+id="is-the-high-cet1-ratio-productive-capital-or-a-low-return-cushion"
+class="level3">
+<h3>2. Is the high CET1 ratio productive capital or a low-return
+cushion?</h3>
+<p><strong>Bull case:</strong> September CET1 of 16.4% was the highest
+among the four domestic peers, and management expected year-end CET1 of
+about 15.5% after assuming a €0.86 dividend (company Q3 2026
+disclosures).</p>
+<p><strong>Bear case:</strong> MPS’s 8.1% RoE was 10.1 percentage points
+below the 18.2% domestic median; its 43% cost-to-income ratio was also
+above the 39.85% peer median (company Q3 2026 disclosures; country
+valuation medians).</p>
+<p><strong>Evidence:</strong> The capital ratio is strong, but reported
+pre-provision operating profit growth of 10.2% has not yet translated
+into a peer-level return. Q3 included €89m of one-off costs, while
+operating costs were broadly stable over nine months (company Q3 2026
+disclosures).</p>
+<p><strong>What would settle it:</strong> A sustained rise in RoE
+accompanied by stable capital after dividends, loan growth and
+integration costs. The relevant measure is return on the capital
+retained after the distribution, not the September ratio in
+isolation.</p>
+</section>
+<section id="can-the-franchise-make-fees-a-larger-stabiliser"
+class="level3">
+<h3>3. Can the franchise make fees a larger stabiliser?</h3>
+<p><strong>Bull case:</strong> Fees were €1,881.7m for nine months, up
+3.5%, and management reported almost €18bn of wealth-management gross
+inflows, more than €5bn of new retail mortgages and consumer-finance
+originations above €8bn year to date (company Q3 2026 disclosures; Monte
+dei Paschi di Siena Q3 2026 earnings call).</p>
+<p><strong>Bear case:</strong> Fees still represented about 36% of 2025
+revenue against about 54% for NII, and Q3 fees reflected normal seasonal
+softness in wealth and advisory activity compared with a particularly
+strong Q2 corporate investment banking contribution (<a
+href="https://www.gruppomps.it/static/upload/_con/consolidated-half-yearly-report-2026.pdf">MPS
+group description and segment overview</a>; Monte dei Paschi di Siena Q3
+2026 earnings call).</p>
+<p><strong>Evidence:</strong> Total financial assets reached €300bn, up
+4% year on year, and indirect funding reached €194bn, up 6.7% year on
+year (Monte dei Paschi di Siena Q3 2026 earnings call).</p>
+<p><strong>What would settle it:</strong> Fee growth through a full
+year, separated into recurring wealth-management and advisory flows
+versus transaction-sensitive corporate banking income. The strategic
+test is whether client assets generate durable fees without requiring
+balance-sheet expansion.</p>
+</section>
+<section id="how-much-does-integration-obscure-underlying-earnings"
+class="level3">
+<h3>4. How much does integration obscure underlying earnings?</h3>
+<p><strong>Bull case:</strong> Q3 profit rose 14.6% year on year to
+€543m, and the €89m of one-off costs was identified mainly with
+Mediobanca integration and extraordinary transactions (company Q3 2026
+disclosures).</p>
+<p><strong>Bear case:</strong> A disclosed one-off charge does not
+establish that all integration costs are temporary. The group’s 2026
+earnings and 2027 guidance need to absorb execution demands while the
+bank is also managing deposit costs and capital consumption.</p>
+<p><strong>Evidence:</strong> Nine-month operating expenses were broadly
+flat, while Q3 operating costs were €857m, 1.3% higher year on year and
+3.4% lower quarter on quarter (company Q3 2026 disclosures; Monte dei
+Paschi di Siena Q3 2026 earnings call).</p>
+<p><strong>What would settle it:</strong> A reconciliation of recurring
+operating costs, integration spend, realised cost savings and revenue
+synergies over subsequent quarters. The €89m Q3 figure is a starting
+point, not a complete integration budget.</p>
+</section>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intesa Sanpaolo</td>
+<td style="text-align: right;">Not stated comparably</td>
+<td style="text-align: right;">21.3%</td>
+<td style="text-align: right;">13.1%</td>
+<td style="text-align: right;">36.7%</td>
+<td style="text-align: right;">70.6%</td>
+<td style="text-align: right;">1.652x</td>
+<td style="text-align: right;">9.88x</td>
+</tr>
+<tr>
+<td>UniCredit</td>
+<td style="text-align: right;">Not stated comparably</td>
+<td style="text-align: right;">24.3%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">33.8%</td>
+<td style="text-align: right;">87.9%</td>
+<td style="text-align: right;">1.633x</td>
+<td style="text-align: right;">10.36x</td>
+</tr>
+<tr>
+<td>Banco BPM</td>
+<td style="text-align: right;">Not stated comparably</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">13.79%</td>
+<td style="text-align: right;">46.0%</td>
+<td style="text-align: right;">96.0%</td>
+<td style="text-align: right;">1.60x</td>
+<td style="text-align: right;">8.60x</td>
+</tr>
+<tr>
+<td>MPS</td>
+<td style="text-align: right;">Not stated comparably</td>
+<td style="text-align: right;">8.1%</td>
+<td style="text-align: right;">16.4%</td>
+<td style="text-align: right;">43.0%</td>
+<td style="text-align: right;">91.1%</td>
+<td style="text-align: right;">Not reported</td>
+<td style="text-align: right;">7.68x*</td>
+</tr>
+</tbody>
+</table>
+<p>*Peer metrics are company Q3 2026 disclosures and the domestic peer
+data in the Italy comparison. MPS’s P/E in this table is the peer
+snapshot; the 22 December quote gives 7.88x. No comparable NIM series or
+MPS P/TBV is stated. MPS’s P/B was 1.21x in the valuation observation
+dated 11 December (valuation data, 11 December 2026).</p>
+<p>Three contrasts explain most of the table. First, MPS combines the
+highest CET1 ratio with the lowest RoE. Its capital is a strength for
+loss absorption, but the return gap means the market has less reason to
+value each unit of book capital as highly as it does at UniCredit or
+Intesa. Second, MPS’s 43% cost-to-income ratio is better than Banco
+BPM’s 46%, but materially worse than UniCredit’s 33.8% and Intesa’s
+36.7%. Third, its 91.1% LDR sits between Banco BPM’s 96% and UniCredit’s
+87.9%, but is far above Intesa’s 70.6%; MPS therefore has less deposit
+surplus than Intesa, while its recent deposit decline makes retention
+more salient (company Q3 2026 disclosures).</p>
+<p>MPS’s NII growth of 3.0% is above Intesa’s 2.3% and UniCredit’s 2.1%,
+but below Banco BPM’s 4.6% in the peer snapshot. That does not make MPS
+the strongest earnings franchise: RoE and costs indicate that growth has
+not translated into comparable returns. MPS’s cost of risk was 38bp,
+against 19bp at Intesa, 24bp at UniCredit and 29bp at Banco BPM; the
+2.4% MPS NPL ratio is also a reminder that credit quality should be
+assessed alongside income growth (company Q3 2026 disclosures).</p>
+<p>The comparison is not perfectly like for like. The groups differ in
+geography, business mix, reporting perimeter and metric definitions.
+UniCredit has a broader European footprint, while MPS is primarily an
+Italian franchise; the return and cost ratios nevertheless show why
+MPS’s capital strength alone does not close its valuation gap. The
+country median RoE is 18.2%, and the median P/TBV is 1.62x, but MPS’s
+own tangible-book multiple is unavailable (country valuation
+medians).</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>MPS’s ordinary P/B was reported at about 1.21x in the valuation
+observation dated 11 December; its tangible-book multiple was not
+reported. The quote on 22 December showed a share price of €10.956,
+market capitalisation of US$33.3bn and P/E of 7.88x (valuation data, 11
+December 2026; BMPS.MI quote, 22 December 2026). Because the Global
+Topics valuation formula is based on tangible book and RoTE, the
+calculations below use P/B and RoE as explicit proxies, not as a claim
+that the two measures are identical.</p>
+<section id="numbered-valuation-steps" class="level3">
+<h3>Numbered valuation steps</h3>
+<p>Step 1: Apply the global regression, P/TBV ≈ 0.47 + 0.076 × RoE. With
+MPS RoE of 8.1%, the regression gives 0.47 + (0.076 × 8.1) = 1.0856x, or
+about 1.09x. The observed P/B of 1.21x is about 0.12x above that
+regression estimate. The regression has R² of 0.24 and is a broad
+cross-bank relationship, not a MPS-specific fair-value model (global
+valuation framework; company Q3 2026 disclosures; valuation data, 11
+December 2026).</p>
+<p>Step 2: Use the Gordon relation, P/B ≈ (RoE − g)/(CoE − g),
+rearranged as CoE ≈ (RoE − g)/(P/B) + g. At a 2% growth assumption, the
+implied cost of equity is (8.1% − 2.0%) ÷ 1.21 + 2.0% = about 7.0%. At
+3% growth, it is (8.1% − 3.0%) ÷ 1.21 + 3.0% = about 7.2%. These are
+mechanical ordinary-book proxies; the missing P/TBV and RoTE make them
+less suitable than a true tangible-book calculation.</p>
+<p>Step 3: Ask what RoE the market multiple implies under the same
+Gordon relation. Using the country median implied cost of equity of
+12.4%, at 2% growth the implied RoE is 2.0% + 1.21 × (12.4% − 2.0%) =
+about 14.6%. At 3% growth it is 3.0% + 1.21 × (12.4% − 3.0%) = about
+14.4% (country valuation medians; valuation data, 11 December 2026).
+This is well above the reported 8.1% RoE. The result illustrates that
+the multiple, growth and cost-of-equity assumptions cannot all be
+treated as independently established facts.</p>
+<p>Step 4: Compare with the domestic market. The country median P/TBV is
+1.62x and median RoE is 18.2%, while MPS trades at 1.21x ordinary book
+and has 8.1% RoE (country valuation medians; company Q3 2026
+disclosures; valuation data, 11 December 2026). The discount is
+consistent with the weaker return profile, not simply a market failure
+to recognise the high CET1 ratio.</p>
+<p>The re-rating case is an improvement in the quality and productivity
+of earnings: sustained NII growth after deposit costs, recurring fee
+gains, cost control and stable credit quality that raise RoE without
+weakening capital. The de-rating case is deposit competition that erodes
+the NII trajectory, worsening credit costs, integration spending that
+persists, or capital falling further than the year-end guidance. Italy’s
+10-year government yield was 4.28% on 22 December, 0.50 percentage
+points above the euro-area yield of 3.78% on 21 December; that sovereign
+spread is a relevant backdrop for Italian bank valuation and funding
+perceptions (national statistics / central bank, December 2026).</p>
+</section>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<section
+id="scenario-1-commercial-growth-earns-its-way-through-deposit-competition"
+class="level3">
+<h3>Scenario 1: Commercial growth earns its way through deposit
+competition</h3>
+<p>In the constructive case, MPS grows loans in mortgages and consumer
+finance, improves spreads and continues the fee growth seen in the first
+nine months of 2026. Management expects positive NII momentum in Q4 and
+higher NII in 2027, with loan volumes and spread management as the
+stated supports (Monte dei Paschi di Siena Q3 2026 earnings call). The
+key condition is deposit discipline: the bank must defend valuable
+retail relationships without letting deposit pricing consume the
+incremental asset yield. Stronger fee conversion from the €300bn
+financial-asset base would reduce reliance on NII (Monte dei Paschi di
+Siena Q3 2026 earnings call).</p>
+</section>
+<section id="scenario-2-deposits-become-the-price-of-loan-growth"
+class="level3">
+<h3>Scenario 2: Deposits become the price of loan growth</h3>
+<p>In the adverse case, loan demand remains stronger than deposit
+gathering and the bank has to pay more to retain retail balances. The
+initial indicators are already visible in loans up 5.6% and deposits
+down 2.0% year to date, alongside the roughly 7bp quarterly increase in
+deposit costs (company Q3 2026 disclosures; Monte dei Paschi di Siena Q3
+2026 earnings call). Higher funding cost would test whether the 2026 NII
+growth can continue. If Italian growth remains modest—Q3 GDP rose 0.1%
+quarter on quarter—credit quality could also deteriorate after the
+current 38bp year-to-date cost of risk (national statistics / central
+bank, December 2026; company Q3 2026 disclosures).</p>
+</section>
+<section
+id="scenario-3-capital-is-used-to-strengthen-the-franchise-but-returns-take-time"
+class="level3">
+<h3>Scenario 3: Capital is used to strengthen the franchise, but returns
+take time</h3>
+<p>MPS can choose between distributions, organic growth and
+balance-sheet actions. Management’s year-end CET1 guidance of about
+15.5% already assumes a €0.86 dividend and identifies risk-weighted
+asset growth among the factors affecting capital (company Q3 2026
+disclosures). A focused significant risk transfer or a term funding
+issue could be assessed as strategic options, but neither should be
+treated as an announced transaction or a quantified capital benefit. Any
+such action would need to be judged against pricing, supervisory
+recognition, collateral and the bank’s own post-distribution capital
+position.</p>
+<p>The strategic choice is not simply whether to pursue more scale. MPS
+needs to demonstrate that integration activity and any future portfolio
+actions raise recurring returns, while preserving the deposit franchise.
+Technology investment is relevant where it improves distribution, client
+retention or operating efficiency; no specific technology budget or
+savings target is stated in the current figures. The most useful future
+evidence will be the cost-to-income ratio, recurring fee growth, deposit
+retention and CET1 after distributions—not an unquantified claim of
+synergy.</p>
+</section>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">September / latest baseline</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Customer deposits</td>
+<td style="text-align: right;">€119,730m; down 2.0% year to date</td>
+<td>Shows whether retail retention can stabilise funding (company Q3
+2026 disclosures).</td>
+</tr>
+<tr>
+<td>Deposit cost</td>
+<td style="text-align: right;">About 7bp increase quarter on quarter,
+per management</td>
+<td>Tests how much NII growth is being paid away (Monte dei Paschi di
+Siena Q3 2026 earnings call).</td>
+</tr>
+<tr>
+<td>NII growth</td>
+<td style="text-align: right;">3.0% nine months; Q3 up 8.4% year on
+year</td>
+<td>Measures whether asset volumes and spreads outrun funding repricing
+(company Q3 2026 disclosures).</td>
+</tr>
+<tr>
+<td>Customer loans</td>
+<td style="text-align: right;">€150,782m; up 5.6% year to date</td>
+<td>Tracks growth and the risk-weighted-asset implications (company Q3
+2026 disclosures).</td>
+</tr>
+<tr>
+<td>Fees</td>
+<td style="text-align: right;">€1,881.7m; up 3.5% nine months</td>
+<td>Tests diversification and capital-light growth (company Q3 2026
+disclosures).</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">43% nine months</td>
+<td>Shows whether growth converts into operating leverage (company Q3
+2026 disclosures).</td>
+</tr>
+<tr>
+<td>Cost of risk / gross NPL</td>
+<td style="text-align: right;">38bp year to date / 2.4%</td>
+<td>Early and stock measures of credit quality (company Q3 2026
+disclosures; Monte dei Paschi di Siena Q3 2026 earnings call).</td>
+</tr>
+<tr>
+<td>CET1</td>
+<td style="text-align: right;">16.4% September; about 15.5% year-end
+guidance</td>
+<td>Reconciles earnings, growth, distributions and capital use (company
+Q3 2026 disclosures).</td>
+</tr>
+</tbody>
+</table>
+<p>Read the next results in this order. First, check deposits and their
+cost together; a stable balance bought through sharply higher pricing is
+not a clean funding improvement. Second, compare NII growth with loan
+growth and fee growth: management attributes NII progress to both
+volumes and commercial spreads, so the mix is more informative than the
+headline alone (Monte dei Paschi di Siena Q3 2026 earnings call). Third,
+look for recurring fees and a cost-to-income improvement that persists
+after Q3’s seasonal effects and integration costs. Fourth, compare cost
+of risk and new problem-loan indicators with the 38bp year-to-date level
+and 2.4% gross NPL ratio. Finally, reconcile CET1 from 16.4% towards the
+approximately 15.5% year-end guide, including dividends and
+risk-weighted-asset growth (company Q3 2026 disclosures).</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>MPS has a broad Italian franchise, but its return profile remains
+weaker than the domestic peer set: 8.1% RoE versus an 18.2% median
+(company Q3 2026 disclosures; country valuation medians).</li>
+<li>Nine-month NII grew 3.0% and fees 3.5%; Q3 NII was up 8.4% year on
+year (company Q3 2026 disclosures).</li>
+<li>Loans rose 5.6% year to date while deposits fell 2.0%, making
+funding price and retention the central operating test (company Q3 2026
+disclosures).</li>
+<li>Liquidity was strong at 149.2% LCR and 119.6% NSFR, but those ratios
+do not remove the cost of competing for deposits (company Q3 2026
+disclosures).</li>
+<li>CET1 was 16.4% at September, with about 15.5% year-end guidance
+assuming a €0.86 dividend; the regulatory headroom cannot be calculated
+from the stated figures (company Q3 2026 disclosures).</li>
+<li>The 1.21x P/B and 7.88x quoted P/E sit alongside the lowest peer
+RoE; a sustainable re-rating requires higher earnings productivity, not
+capital strength alone (valuation data, 11 December 2026; BMPS.MI quote,
+22 December 2026).</li>
+</ul>
+<p><strong>Question 1 (numerical):</strong> What was the combined
+nine-month contribution from NII and fees?</p>
+<p><strong>Answer:</strong> €3,205.5m + €1,881.7m = €5,087.2m (company
+Q3 2026 disclosures).</p>
+<p><strong>Question 2 (numerical):</strong> What additional annual
+credit cost does a 25bp increase imply on €150,782m of loans?</p>
+<p><strong>Answer:</strong> €150,782m × 0.0025 = about €377m before tax.
+Against the approximate €27.3bn equity denominator used in the worked
+example, that is about 1.38 percentage points of pre-tax RoE.</p>
+<p><strong>Question 3:</strong> Why is a 16.4% CET1 ratio not, by
+itself, evidence that MPS is earning an adequate return?</p>
+<p><strong>Answer:</strong> CET1 measures loss-absorbing regulatory
+capital, while RoE measures profit relative to equity. MPS had the
+highest CET1 among the four peers but the lowest RoE, at 8.1%, so the
+capital buffer and its earnings productivity tell different stories
+(company Q3 2026 disclosures).</p>
+<p><strong>Question 4:</strong> Which single operating relationship
+should be checked first in the next results?</p>
+<p><strong>Answer:</strong> Customer deposits against deposit cost. MPS
+entered the period with deposits down 2.0% year to date, loans up 5.6%
+and deposit costs up about 7bp quarter on quarter; together those
+figures show whether growth is being funded without giving away the
+margin (company Q3 2026 disclosures; Monte dei Paschi di Siena Q3 2026
+earnings call).</p>
+</section>
+</section>

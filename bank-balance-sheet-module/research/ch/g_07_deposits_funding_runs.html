@@ -1,0 +1,407 @@
+<section id="chapter-7.-deposits-funding-and-bank-runs" class="level1">
+<h1>Chapter 7. Deposits, funding and bank runs</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>A bank’s deposit base is its most valuable and most dangerous asset.
+It is valuable because cheap, sticky deposits are the raw material of
+the margin (Chapter 4): a bank with £30bn of current accounts paying 0%
+when rates are 4% earns £1.2bn a year from them alone. It is dangerous
+because deposits are payable on demand. If depositors lose confidence,
+they can leave faster than any asset can be sold.</p>
+<p>The expert’s question is never “how many deposits does the bank
+have?” It is “who are the depositors, how insured are they, how
+concentrated, how digitally mobile, and what would make them leave?”</p>
+<p>Analogy: a deposit base is like a crowd in a theatre. On a normal
+night it is stable and the theatre profits from ticket sales. But if
+someone shouts “fire”, the crowd’s behaviour depends on how many exits
+there are, how close people sit to them, whether they know each other
+(and run together), and whether they trust the fire marshal (deposit
+insurance and the central bank).</p>
+</section>
+<section id="the-anatomy-of-a-deposit-base" class="level2">
+<h2>7.1 The anatomy of a deposit base</h2>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Insured?</th>
+<th>Typical stickiness</th>
+<th>Rate sensitivity</th>
+<th>Run risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retail current accounts (salary accounts)</td>
+<td>Mostly</td>
+<td>Very high (switching costs, direct debits)</td>
+<td>Very low</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Retail savings</td>
+<td>Mostly</td>
+<td>Medium</td>
+<td>Medium to high</td>
+<td>Low to medium</td>
+</tr>
+<tr>
+<td>Retail term deposits</td>
+<td>Mostly</td>
+<td>High until maturity</td>
+<td>High at rollover</td>
+<td>Low (locked in)</td>
+</tr>
+<tr>
+<td>Small-business operating accounts</td>
+<td>Partly</td>
+<td>High</td>
+<td>Low</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Corporate operating accounts (payments, payroll)</td>
+<td>Mostly not</td>
+<td>High (operational need)</td>
+<td>Medium</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Corporate non-operating and treasury cash</td>
+<td>Not</td>
+<td>Low</td>
+<td>Very high</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Financial institution and fund deposits</td>
+<td>Not</td>
+<td>Very low</td>
+<td>Very high</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>Brokered deposits and deposits from platforms</td>
+<td>Partly</td>
+<td>Low</td>
+<td>Very high</td>
+<td>High</td>
+</tr>
+</tbody>
+</table>
+<p>Regulatory liquidity rules (Chapter 14) assign each category an
+assumed 30-day run-off rate. Under the Basel LCR, insured retail
+“stable” deposits are assumed to run off at 3–5%, while non-operational
+wholesale deposits from financial institutions run off at 100%.</p>
+</section>
+<section id="measuring-deposit-quality-six-tests" class="level2">
+<h2>7.2 Measuring deposit quality: six tests</h2>
+<ol type="1">
+<li><strong>Insured share.</strong> SVB was over 90% uninsured; a
+typical large retail bank is 50–70% insured.</li>
+<li><strong>Concentration.</strong> The share held by the top 10 or 100
+depositors, or by one industry (technology at SVB, crypto at Signature
+and Silvergate).</li>
+<li><strong>Operational share.</strong> Deposits needed for day-to-day
+payments are stickier.</li>
+<li><strong>Non-interest-bearing (NIB) share.</strong> For US banks NIB
+was about 30% of deposits in 2021 and fell to about 20–25% by 2024 as
+customers moved cash to interest-bearing accounts. Lloyds reports about
+20% NIB in its £181bn commercial deposit book (Lloyds Q3 2026 earnings
+call).</li>
+<li><strong>Primary-bank relationships.</strong> Customers who use the
+bank for salary and payments rarely leave. Growth in net new checking
+accounts — JPMorgan’s 650,000 in the third quarter of 2026, or Bank of
+America’s more than 200,000 net new consumer checking accounts (<a
+href="https://www.sec.gov/Archives/edgar/data/70858/000007085826000481/bac09302026ex992.htm">Bank
+of America Q3 2026 presentation</a>) — is a leading indicator of
+franchise strength.</li>
+<li><strong>Digital mobility.</strong> How easily can customers move
+money? Instant payments and banking apps make every deposit potentially
+faster.</li>
+</ol>
+</section>
+<section id="how-runs-happen-from-1866-to-2023" class="level2">
+<h2>7.3 How runs happen: from 1866 to 2023</h2>
+<section id="worked-example-7.1-run-dynamics-in-numbers" class="level3">
+<h3>Worked example 7.1 — run dynamics in numbers</h3>
+<p>Model Bank has £70bn of deposits and £20bn of high-quality liquid
+assets (central bank cash £8bn plus government bonds £12bn).</p>
+<p>Step 1. Day 1: a rumour spreads. £7bn (10%) leaves. The bank pays
+from central bank cash, which falls to £1bn. Step 2. Day 2: another £7bn
+leaves. The bank must sell or repo bonds. Repo at the central bank
+raises £11bn against the £12bn of bonds (after haircuts). Step 3. Day 3:
+£10bn leaves. The bank has used all its liquid assets and must pledge
+loans at the central bank’s discount window. Mortgages carry heavy
+haircuts (say 30%), so £50bn of mortgages raises £35bn — if the bank has
+pre-positioned the collateral. Step 4. The critical variable is
+<strong>operational readiness</strong>. SVB was not ready to borrow at
+the discount window when the run came (<a
+href="https://www.reuters.com/business/finance/us-bank-regulators-shelve-long-awaited-liquidity-rules-sources-say-2026-12-21/">Reuters</a>).
+A bank that has pre-positioned loan collateral can survive a run that
+would kill an unprepared one.</p>
+</section>
+<section id="history-of-runs-each-one-faster-than-the-last"
+class="level3">
+<h3>History of runs: each one faster than the last</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Run</th>
+<th>Speed</th>
+<th>Trigger</th>
+<th>What stopped it (or didn’t)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overend Gurney, London, 1866</td>
+<td>Days</td>
+<td>Bad loans, insolvency</td>
+<td>Bank of England refused to lend; it failed. Bagehot’s rule
+followed.</td>
+</tr>
+<tr>
+<td>US banking panics, 1930–33</td>
+<td>Weeks, in waves</td>
+<td>Farm and stock-market losses; no deposit insurance</td>
+<td>Bank holiday (March 1933), then the FDIC</td>
+</tr>
+<tr>
+<td>Continental Illinois, 1984</td>
+<td>About 10 days, wholesale</td>
+<td>Energy-loan losses; foreign wholesale depositors fled
+electronically</td>
+<td>FDIC guaranteed all depositors — the origin of “too big to
+fail”</td>
+</tr>
+<tr>
+<td>Northern Rock, 2007</td>
+<td>Wholesale markets closed in August; retail queues in September</td>
+<td>Reliance on wholesale funding for a 20%+ annual growth model</td>
+<td>Bank of England support, a government guarantee, then
+nationalisation (2008)</td>
+</tr>
+<tr>
+<td>Washington Mutual, 2008</td>
+<td>$16.7bn in 10 days</td>
+<td>Mortgage losses</td>
+<td>Seized and sold to JPMorgan</td>
+</tr>
+<tr>
+<td>Credit Suisse, 2022–23</td>
+<td>About CHF110bn over Q4 2022 alone</td>
+<td>Years of scandals, social-media rumours</td>
+<td>Forced takeover by UBS (March 2023); AT1 bonds written off</td>
+</tr>
+<tr>
+<td>Silicon Valley Bank, 2023</td>
+<td>$42bn in one day, $100bn queued the next morning</td>
+<td>Bond losses plus a concentrated, uninsured tech depositor base,
+coordinated via group chats</td>
+<td>FDIC closure; a systemic risk exception covered all depositors</td>
+</tr>
+<tr>
+<td>First Republic, 2023</td>
+<td>About $100bn in Q1 2023</td>
+<td>Wealthy uninsured depositors and long fixed-rate mortgages</td>
+<td>Seized and sold to JPMorgan (May 2023)</td>
+</tr>
+</tbody>
+</table>
+<p>The pattern: <strong>technology has compressed run time from weeks to
+hours</strong>, but the underlying causes are unchanged:</p>
+<ul>
+<li>doubts about solvency;</li>
+<li>concentrated, uninsured depositors;</li>
+<li>liquid assets that are not as liquid as they look.</li>
+</ul>
+</section>
+</section>
+<section id="wholesale-funding-and-the-funding-stack" class="level2">
+<h2>7.4 Wholesale funding and the funding stack</h2>
+<p>Banks fund the rest of their balance sheets with:</p>
+<ol type="1">
+<li><strong>Covered bonds</strong>: secured on a ring-fenced pool of
+mortgages, with dual recourse. They are dominant in Denmark, Germany,
+Sweden and Spain. Danish mortgage banks fund almost entirely this
+way.</li>
+<li><strong>Senior preferred and non-preferred debt</strong>: unsecured.
+Senior non-preferred (Europe) and holding-company senior debt (US) count
+towards bail-in requirements (MREL and TLAC, Chapter 16).</li>
+<li><strong>Tier 2 and AT1 capital instruments</strong>: subordinated,
+loss-absorbing (Chapter 13).</li>
+<li><strong>Securitisation</strong>: auto, card and mortgage
+asset-backed securities (US and Australia).</li>
+<li><strong>Central bank funding</strong>: ECB TLTROs (2014–24, peaking
+at €2.2tn), the UK Term Funding Scheme, US Federal Home Loan Bank
+advances (used heavily in 2023).</li>
+<li><strong>Repo</strong>: short-term borrowing secured on bonds.</li>
+</ol>
+<section id="worked-example-7.2-the-cost-of-the-funding-stack"
+class="level3">
+<h3>Worked example 7.2 — the cost of the funding stack</h3>
+<p>Model Bank’s £15bn of issued bonds splits into £6bn covered bonds
+(reference + 0.3%), £6bn senior (reference + 0.8%) and £3bn subordinated
+(reference + 2.0%).</p>
+<p>Weighted spread = (6 × 0.3 + 6 × 0.8 + 3 × 2.0) ÷ 15 = (1.8 + 4.8 +
+6.0) ÷ 15 = <strong>0.84%</strong>.</p>
+<p>Funding cost above the reference rate = £15bn × 0.84% = £126m a year.
+If the bank’s credit spread widens by 50bp across the stack — as
+European bank spreads did in 2011–12 — the annual cost rises by £75m, or
+2.4% of NII, and every new loan becomes more expensive to fund.</p>
+</section>
+</section>
+<section id="the-2026-deposit-picture-by-system" class="level2">
+<h2>7.5 The 2026 deposit picture by system</h2>
+<ol type="1">
+<li><strong>United States.</strong>
+<ul>
+<li>Commercial bank deposits grew at about a 6% annual rate in the third
+quarter of 2026 (<a
+href="https://www.federalreserve.gov/releases/h8/current/default.htm">Federal
+Reserve H.8</a>).</li>
+<li>Money-market funds, the main competitor for savings, reached $8.07tn
+in mid-December (<a
+href="https://www.iciglobal.org/research/stats/mmf">Investment Company
+Institute</a>), against roughly $4.7tn in early 2022.</li>
+<li>The 2026 hikes revive the question of renewed migration. JPMorgan
+expects “a little bit of additional pressure” (JPMorgan Q3 2026 earnings
+call).</li>
+</ul></li>
+<li><strong>United Kingdom.</strong>
+<ul>
+<li>Deposit competition is intense. HSBC notes term-deposit rates “often
+above policy rates” (HSBC Q3 2026 earnings call).</li>
+<li>Lloyds says deposit growth is “a touch slower” than expected, with
+money flowing to fixed-term products and non-UK firms (Lloyds Q3 2026
+earnings call).</li>
+<li>NatWest’s loan growth (6.4% year to date) outpaces deposit growth,
+with a loan-to-deposit ratio of 90% (NatWest Q3 2026 earnings
+call).</li>
+</ul></li>
+<li><strong>Hong Kong.</strong> Rapid deposit growth — HSBC Hong Kong
+added $21bn in the quarter — but mix shift to time deposits (HSBC Q3
+2026 earnings call).</li>
+<li><strong>Japan.</strong> Deposit rates are rising slowly from near
+zero (<a
+href="https://www.razonysaber.com/en/2026/economic/japan-banks-deposit-rates-06-february-2027/">Razón
+y Saber</a>). The key question is whether households move from deposits
+into investment products, as the government’s NISA programme
+encourages.</li>
+<li><strong>China.</strong> Huge deposit base (household deposits above
+CNY160tn). Regulators guide deposit rates down to protect margins.</li>
+<li><strong>Gulf.</strong> Deposits are tied to oil revenues and
+government spending. Saudi banks have run loan-to-deposit ratios above
+100% because of Vision 2030 mortgage and project lending, so they rely
+more on wholesale and government deposits.</li>
+</ol>
+</section>
+<section id="the-live-debates" class="level2">
+<h2>7.6 The live debates</h2>
+<ol type="1">
+<li><strong>Are digital runs a permanent new risk?</strong> The bull
+view is that SVB was a uniquely concentrated bank. The bear view is that
+social media and instant payments mean every bank’s uninsured deposits
+are “hot money” now. Regulators largely side with the bears: post-2023
+proposals assumed faster run-off for uninsured deposits, but the US
+liquidity overhaul was shelved in December 2026 (<a
+href="https://www.reuters.com/business/finance/us-bank-regulators-shelve-long-awaited-liquidity-rules-sources-say-2026-12-21/">Reuters</a>).</li>
+<li><strong>Should deposit insurance be expanded?</strong> The US covers
+$250,000 per depositor per bank. After SVB, proposals included unlimited
+cover for business payment accounts. Higher insurance reduces run risk
+but increases moral hazard, and fees for banks.</li>
+<li><strong>Will stablecoins drain deposits?</strong> If payment
+stablecoins under the US GENIUS Act grow large, they hold reserves
+mainly in Treasury bills and bank deposits — but not as retail deposits
+on bank balance sheets (Chapter 20). Banks’ answer is tokenised deposits
+(<a
+href="https://www.reuters.com/press-releases/claireline-2026-stablecoin-report-2027-outlook-2026-12-17/">Reuters
+on Claireline</a>).</li>
+<li><strong>Cyber-triggered runs.</strong> Analysts warn that
+cyberattacks could prompt deposit flight (“the banking system is built
+on trust”) (<a
+href="https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/">Reuters</a>).
+A successful attack that freezes a bank’s app for days is a new run
+trigger.</li>
+</ol>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>7.7 What the future holds</h2>
+<ol type="1">
+<li><strong>Fewer “free” deposits.</strong> Non-interest-bearing
+balances will keep shrinking as a share of deposits, because customers
+are rate-aware and sweep technology is ubiquitous.</li>
+<li><strong>Deposit franchise value becomes more concentrated.</strong>
+The largest banks (JPMorgan, Bank of America) win checking-account share
+through brand, technology and perceived safety (“too big to fail” as a
+marketing asset). Mid-sized banks pay more.</li>
+<li><strong>Pre-positioned collateral becomes standard.</strong> Even
+with the US liquidity overhaul shelved, expect supervisors and boards to
+require ready access to the discount window.</li>
+<li><strong>Tokenised deposits</strong> may make deposits programmable
+and usable for instant settlement, potentially increasing their value to
+corporate clients — a bank counter-move to stablecoins.</li>
+</ol>
+</section>
+<section id="how-to-make-sense-of-deposit-news" class="level2">
+<h2>7.8 How to make sense of deposit news</h2>
+<ol type="1">
+<li><strong>Growth, mix, rate paid</strong>: read all three together.
+Growth with rising rate paid and a shift to term is weaker than it
+looks.</li>
+<li><strong>Who is leaving?</strong> Corporate non-operating outflows
+are normal; retail current-account outflows are a franchise signal.</li>
+<li><strong>Compare with money-market fund flows and Treasury bill
+yields</strong>: are customers leaving the system or switching
+banks?</li>
+<li><strong>Check the loan-to-deposit ratio trend</strong>: rising LDRs
+mean more wholesale funding and margin pressure (Worked example
+6.2).</li>
+<li><strong>For run risk</strong>: uninsured share × concentration ×
+digital mobility, offset by liquid assets and pre-positioned
+collateral.</li>
+</ol>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>Deposits are a bank’s most valuable and most dangerous asset.</li>
+<li>Quality depends on insurance, concentration, operational use,
+interest-bearing share, primary relationships and digital mobility.</li>
+<li>Runs have accelerated from weeks to hours, but their causes are
+unchanged: solvency doubts, concentrated uninsured depositors, and
+illiquid “liquid” assets.</li>
+<li>Operational readiness at the central bank’s window can decide
+survival.</li>
+<li>In 2026, deposit competition (UK, Hong Kong, US money funds at $8tn)
+is the main margin risk; stablecoins and cyber-triggered runs are the
+new debates.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>Why did Continental Illinois in 1984 and SVB in 2023 fail despite
+having very different businesses?</li>
+<li>Model Bank’s wholesale spreads widen by 100bp. What is the annual
+NII cost on its £15bn of bonds, once fully repriced?</li>
+<li>Rank the run risk of: (a) a bank with 70% insured retail deposits;
+(b) a bank with 40% insured deposits and its top 100 depositors holding
+25%; (c) a Danish mortgage bank funded by covered bonds. Explain.</li>
+</ol>
+</section>
+</section>

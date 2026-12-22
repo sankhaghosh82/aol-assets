@@ -1,0 +1,468 @@
+<section
+id="chapter-10.-credit-quality-cycles-provisioning-and-where-losses-come-from"
+class="level1">
+<h1>Chapter 10. Credit quality: cycles, provisioning and where losses
+come from</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>Banks make their money slowly — a few basis points of margin every
+day — and lose it quickly when borrowers cannot repay. Credit losses are
+the brake that turns a good bank into a bad investment, and they come in
+cycles:</p>
+<ol type="1">
+<li>Long periods of low losses breed looser lending standards.</li>
+<li>Looser standards produce a bad vintage of loans.</li>
+<li>A shock (recession, rate spike, property bust) exposes the
+vintage.</li>
+<li>Losses spike for two to three years.</li>
+</ol>
+<p>The expert’s skill is not to predict the shock but to know where the
+bad vintage is, how big the losses could be, and how much is already
+provisioned.</p>
+<p>Analogy: lending is like insuring houses against fire. Most years few
+houses burn, and the premiums (margins) look like pure profit. Then a
+drought (recession) arrives and many burn at once. A good insurer prices
+for the drought years in advance; a bad one counts the premiums as
+profit until the fire comes.</p>
+</section>
+<section id="the-vocabulary-of-credit-quality" class="level2">
+<h2>10.1 The vocabulary of credit quality</h2>
+<ul>
+<li><strong>Delinquency</strong>: a borrower is behind on payments — 30,
+60 or 90+ days past due.</li>
+<li><strong>Non-performing loan (NPL)</strong>: generally 90+ days past
+due, or unlikely to pay.</li>
+<li><strong>Net charge-off (NCO)</strong>: the loan amount written off,
+less recoveries. The US metric of realised losses.</li>
+<li><strong>Loan-loss allowance (reserve)</strong>: the stock of
+provisions held against expected losses.</li>
+<li><strong>Provision (impairment charge)</strong>: the flow added to
+the allowance in a period; it hits the income statement.</li>
+<li><strong>Cost of risk (CoR)</strong>: provision ÷ average loans.</li>
+<li><strong>IFRS 9 stages</strong>:
+<ul>
+<li>Stage 1: performing; 12 months of expected loss provided.</li>
+<li>Stage 2: significant increase in credit risk; lifetime expected
+loss.</li>
+<li>Stage 3: credit-impaired, similar to NPL.</li>
+</ul></li>
+<li><strong>CECL</strong> (US): lifetime expected loss on all loans from
+day one.</li>
+<li><strong>Loss given default (LGD)</strong>: the share of exposure
+lost if a borrower defaults. About 10–25% for mortgages with good
+collateral, 40–60% for unsecured corporate loans, 70–90% for credit
+cards.</li>
+<li><strong>Probability of default (PD)</strong>: the likelihood a
+borrower defaults over a period.</li>
+<li><strong>Expected loss</strong> = PD × LGD × exposure at default
+(EAD).</li>
+</ul>
+<section id="worked-example-10.1-expected-loss-for-model-bank"
+class="level3">
+<h3>Worked example 10.1 — expected loss for Model Bank</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>Book</th>
+<th>Exposure (£bn)</th>
+<th>PD (1-year)</th>
+<th>LGD</th>
+<th>Expected loss (£m)</th>
+<th>As bp of book</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mortgages</td>
+<td>50</td>
+<td>0.30%</td>
+<td>15%</td>
+<td>22.5</td>
+<td>4.5bp</td>
+</tr>
+<tr>
+<td>Business loans</td>
+<td>25</td>
+<td>1.5%</td>
+<td>45%</td>
+<td>168.8</td>
+<td>67bp</td>
+</tr>
+<tr>
+<td>Cards</td>
+<td>5</td>
+<td>5.0%</td>
+<td>80%</td>
+<td>200.0</td>
+<td>400bp</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>80</strong></td>
+<td></td>
+<td></td>
+<td><strong>391</strong></td>
+<td><strong>49bp</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. Cards are 6% of loans but about half of expected loss: high
+margins pay for high losses. Step 2. Model Bank’s “normal” cost of risk
+is about 49bp, higher than the 25bp in Chapter 1, which reflects a
+benign year. That gap is the key point: <strong>many banks reported cost
+of risk below “through-the-cycle” levels in 2021–2025.</strong>
+Normalisation is a headwind even without a recession. Step 3. In a
+recession, PDs might triple and LGDs rise by a third. Expected loss
+rises to roughly 391 × 3 × 1.33 ≈ £1.56bn, or about 195bp — enough to
+wipe out about 80% of Model Bank’s annual pre-tax profit.</p>
+</section>
+</section>
+<section id="provisioning-why-the-accounting-matters" class="level2">
+<h2>10.2 Provisioning: why the accounting matters</h2>
+<ol type="1">
+<li><strong>Incurred loss (pre-2018/2020)</strong>: banks provided only
+once a loss event had occurred. They were too late in 2008.</li>
+<li><strong>Expected loss (IFRS 9 from 2018, CECL from 2020)</strong>:
+banks provide for expected losses using forward-looking economic
+scenarios, weighted by probability.</li>
+</ol>
+<p>Consequences:</p>
+<ul>
+<li><strong>Front-loading.</strong> Provisions spike when forecasts
+worsen, before defaults rise. In the first half of 2020, US banks built
+reserves of about $60bn+, then released most in 2021.</li>
+<li><strong>Procyclicality.</strong> Provisions rise when the outlook
+darkens, cutting capital just when lending is most needed. Regulators
+allowed transitional add-backs to capital.</li>
+<li><strong>Discretion.</strong> Management overlays and scenario
+weights can smooth or flatter earnings.</li>
+<li><strong>CECL vs IFRS 9.</strong> CECL books lifetime loss on all
+loans immediately, so a bank growing its card book quickly takes larger
+upfront provisions. IFRS 9 books lifetime loss only on Stage 2 and Stage
+3 loans.</li>
+</ul>
+<section id="worked-example-10.2-the-scenario-weighting-lever"
+class="level3">
+<h3>Worked example 10.2 — the scenario-weighting lever</h3>
+<p>Step 1. Model Bank’s allowance under four scenarios: upside £0.6bn,
+base £0.9bn, downside £1.5bn, severe £2.4bn. Step 2. With weights of
+10/50/30/10: 0.06 + 0.45 + 0.45 + 0.24 = £1.20bn. Step 3. Shift 10
+points of weight from downside to base (10/60/20/10): 0.06 + 0.54 + 0.30
++ 0.24 = £1.14bn, a £60m release, which adds 3% to pre-tax profit
+without any change in borrowers. Step 4. Lesson: always check scenario
+weights and overlays in the results pack.</p>
+</section>
+</section>
+<section id="history-the-great-credit-cycles" class="level2">
+<h2>10.3 History: the great credit cycles</h2>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Cycle</th>
+<th>Bad vintage</th>
+<th>Shock</th>
+<th>Peak losses (approx.)</th>
+<th>Lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Latin American debt crisis, 1982</td>
+<td>1970s petrodollar loans to Latin American sovereigns</td>
+<td>Volcker rate hikes, strong dollar</td>
+<td>Major US banks’ exposure exceeded their capital</td>
+<td>Sovereign lending is not riskless; the Brady bonds restructuring
+followed (1989)</td>
+</tr>
+<tr>
+<td>US savings and loans and Texas, 1986–1991</td>
+<td>Commercial real estate and energy</td>
+<td>Oil price collapse (1986), rate mismatch</td>
+<td>More than 1,000 thrift failures; taxpayer cost about $124bn</td>
+<td>Asset–liability mismatch plus real estate is deadly</td>
+</tr>
+<tr>
+<td>Nordic banking crisis, 1990–1993</td>
+<td>Deregulated property and corporate lending</td>
+<td>Rate rises (the ERM defence) and a property bust</td>
+<td>Losses of about 4–8% of GDP</td>
+<td>Fast recognition and a bad bank (Securum in Sweden) work</td>
+</tr>
+<tr>
+<td>Japan, 1990–2003</td>
+<td>Property and stock-backed lending in the bubble</td>
+<td>Asset-price collapse</td>
+<td>NPLs of about ¥100tn written off over a decade</td>
+<td>Delay and forbearance create zombies</td>
+</tr>
+<tr>
+<td>Asian crisis, 1997–98</td>
+<td>Dollar-funded lending in Thailand, Korea and Indonesia</td>
+<td>Currency collapse</td>
+<td>NPLs of 30–50% of loans in some systems</td>
+<td>Currency mismatch kills banks</td>
+</tr>
+<tr>
+<td>Global Financial Crisis, 2007–2010</td>
+<td>Subprime mortgages, leveraged loans, CDOs</td>
+<td>US housing bust, Lehman</td>
+<td>US bank net charge-offs peaked near 3% of loans (2009–10); Irish and
+Spanish banks lost 10–20% of loans</td>
+<td>Securitisation does not remove risk; the system is
+interconnected</td>
+</tr>
+<tr>
+<td>Euro area periphery, 2011–2016</td>
+<td>Spanish property developers, Italian SMEs, Greek sovereigns</td>
+<td>Sovereign crisis, recession</td>
+<td>Italian NPLs peaked near €360bn gross (about 17% of loans) in
+2015</td>
+<td>The bank–sovereign loop, and slow clean-ups</td>
+</tr>
+<tr>
+<td>COVID-19, 2020</td>
+<td>No bad vintage</td>
+<td>Lockdown</td>
+<td>Expected losses spiked; actual losses minimal thanks to government
+support</td>
+<td>Fiscal support can short-circuit the cycle</td>
+</tr>
+<tr>
+<td>2023–2026 “rolling” cycle</td>
+<td>Office CRE, consumer cards and auto, private-credit-financed
+companies, software</td>
+<td>Higher rates, AI disruption</td>
+<td>Pockets, not systemic (see below)</td>
+<td>Losses are dispersed outside banks</td>
+</tr>
+</tbody>
+</table>
+<p>The recurring pattern: <strong>the worst losses come from the asset
+class that grew fastest in the preceding boom, usually with leverage and
+usually linked to real estate.</strong></p>
+</section>
+<section id="where-are-the-credit-risks-in-december-2026"
+class="level2">
+<h2>10.4 Where are the credit risks in December 2026?</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Pocket</th>
+<th>Evidence</th>
+<th>Bank exposure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US consumer cards</td>
+<td>Card charge-offs improved to 3.43% (not seasonally adjusted) in the
+third quarter of 2026 from a peak near 4.7% in early 2025 (<a
+href="https://www.federalreserve.gov/Releases/ChargeOff/chgallnsa.htm">Federal
+Reserve</a>). Higher rates in 2026 could reverse the improvement.</td>
+<td>Capital One, Citi, JPMorgan, BofA, Synchrony, Amex</td>
+</tr>
+<tr>
+<td>US commercial real estate</td>
+<td>US bank CRE loans about $3.16tn (October 2026, FRED). CRE prices
+−1.3% in real terms over the year to June 2026 (<a
+href="https://www.federalreserve.gov/publications/2026-november-financial-stability-report-asset-valuations.htm">Fed
+Financial Stability Report</a>). Offices are still the weak spot.</td>
+<td>Regional banks (CRE often 2–4× capital), Japanese and German lenders
+to US CRE</td>
+</tr>
+<tr>
+<td>Private credit</td>
+<td>Fitch’s US private-credit default rate is 6.3% (trailing 12 months,
+third quarter) vs 5.4% a year earlier (<a
+href="https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis">The
+Economist</a>); BDC non-accruals rising (<a
+href="https://www.fitchratings.com/research/banks/north-american-private-credit-conditions-weaken-modestly-in-3q26-17-12-2026">Fitch
+Ratings</a>)</td>
+<td>Banks lend $465.5bn to private credit (Chapter 11)</td>
+</tr>
+<tr>
+<td>Corporate fraud and “cockroaches”</td>
+<td>Tricolor and First Brands (2025) hit some large banks (<a
+href="https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis">The
+Economist</a>)</td>
+<td>JPMorgan, Jefferies, UBS, Fifth Third and others were exposed in
+2025</td>
+</tr>
+<tr>
+<td>Energy-shock losers</td>
+<td>Airlines, chemicals and European industry, hit by Brent at $110 in
+October</td>
+<td>European corporate lenders</td>
+</tr>
+<tr>
+<td>Gulf</td>
+<td>GDP contraction (Saudi Arabia −3.2% year on year; UAE −2.1% in the
+second quarter) yet bank asset quality resilient (<a
+href="https://guest.meed.com/gcc-banks-prove-resilient-amid-turmoil/">MEED</a>)</td>
+<td>Saudi and UAE banks: lagged risk in SMEs and contractors</td>
+</tr>
+<tr>
+<td>Australian housing</td>
+<td>House prices −7.8% year on year; mostly variable-rate mortgages with
+five rate hikes in 2026 (<a
+href="https://fsm.global/sg/article/rcms414121/australia-big-four-banks-fy26-resilient-credit-profiles-and-attractive">FSM
+Global</a>)</td>
+<td>CBA, Westpac, NAB, ANZ</td>
+</tr>
+<tr>
+<td>Chinese property and local-government debt</td>
+<td>A multi-year property correction</td>
+<td>Chinese banks; heavy forbearance</td>
+</tr>
+<tr>
+<td>Hong Kong CRE</td>
+<td>Stabilising, with HSBC reporting a “very low net charge” (HSBC Q3
+2026 earnings call)</td>
+<td>HSBC, Hang Seng, BOC Hong Kong, Bank of East Asia</td>
+</tr>
+</tbody>
+</table>
+<section id="worked-example-10.3-the-2026-fed-stress-test-as-a-loss-map"
+class="level3">
+<h3>Worked example 10.3 — the 2026 Fed stress test as a loss map</h3>
+<p>In the 2026 test, the 32 large US banks absorbed more than $708bn of
+hypothetical losses under a scenario with 10% unemployment, a 39% fall
+in CRE prices and a 30% fall in house prices (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260624a.htm">Federal
+Reserve</a>):</p>
+<ul>
+<li>Credit cards about $200bn (28%).</li>
+<li>Commercial and industrial loans about $160bn (23%).</li>
+<li>CRE about $75bn (11%).</li>
+<li>The remainder came from other loans, trading and counterparty
+losses, and other items.</li>
+</ul>
+<p>The key insight: <strong>cards, not CRE, are the biggest
+severe-scenario loss driver at large banks.</strong> CRE is concentrated
+at smaller banks, which are not in the test.</p>
+</section>
+</section>
+<section id="how-regions-differ" class="level2">
+<h2>10.5 How regions differ</h2>
+<ol type="1">
+<li><strong>United States</strong>: the largest consumer-credit system,
+with cards about 9–10% of large-bank loans. Charge-off-based (CECL)
+reporting. Losses are visible quickly.</li>
+<li><strong>United Kingdom and Europe</strong>: secured lending
+dominates. Cost of risk was low in 2023–26: NatWest 24bp in the third
+quarter (NatWest Q3 2026 earnings call); HSBC guides about 45bp for 2026
+(HSBC Q3 2026 earnings call). Italian and Spanish banks have cleaned
+NPLs from the peaks of the mid-2010s to about 2–3%.</li>
+<li><strong>Emerging markets</strong>: higher margins pay for higher
+losses. Brazilian banks run cost of risk of 300–500bp; Indian private
+banks 50–100bp; Indonesian banks such as BRI 200–300bp
+(micro-lending).</li>
+<li><strong>China and Japan</strong>: low reported NPLs, but forbearance
+and restructuring hide part of the stress.</li>
+</ol>
+</section>
+<section id="the-live-debates" class="level2">
+<h2>10.6 The live debates</h2>
+<ol type="1">
+<li><strong>Is the US consumer cracking?</strong> Bulls point to low
+unemployment and improved card losses. Bears point to the 2026 rate
+hikes, higher energy prices and an approaching end to student-loan
+forbearance. The pivotal data: monthly card master-trust
+delinquencies.</li>
+<li><strong>Is private credit hiding a credit cycle?</strong> Losses
+that would have shown up in bank loan books now appear in BDCs and
+private funds. Banks are exposed indirectly through back leverage and
+fund finance (Chapter 11).</li>
+<li><strong>Have banks under-provisioned?</strong> Cost of risk has been
+below through-the-cycle levels for most of 2021–26. “Normalisation”
+alone is a 10–25bp headwind for many banks.</li>
+<li><strong>Will higher rates finally bite?</strong> Floating-rate
+borrowers (private credit, leveraged loans, Australian mortgages) feel
+2026’s hikes within months. Fixed-rate borrowers (US and French
+mortgages) are insulated.</li>
+</ol>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>10.7 What the future holds</h2>
+<ol type="1">
+<li><strong>Credit cycles become more dispersed.</strong> More risk sits
+outside banks, in private credit, insurers and securitisations. Bank
+losses in the next cycle may be lower than in 2008, but bank exposure to
+non-bank losses through leverage lines matters more.</li>
+<li><strong>Faster recognition.</strong> CECL, IFRS 9 and data analytics
+mean provisions move earlier. Expect more volatile reported earnings but
+fewer surprises.</li>
+<li><strong>AI underwriting.</strong> Better default prediction could
+lower losses for early adopters, but risks homogenised models amplifying
+the next shock if everyone uses similar signals.</li>
+<li><strong>Climate-related credit risk</strong>: flood and heat-exposed
+mortgages and transition-exposed corporates. It is slow-moving but
+increasingly priced by insurers before banks.</li>
+</ol>
+</section>
+<section id="how-to-make-sense-of-credit-news" class="level2">
+<h2>10.8 How to make sense of credit news</h2>
+<ol type="1">
+<li><strong>Separate flow from stock.</strong> Rising early
+delinquencies (30 days) are a leading indicator; rising NPLs lag.</li>
+<li><strong>Look for growth plus loosening.</strong> Which portfolio
+grew fastest in the past three years? US commercial and industrial loans
+grew at double-digit annualised rates in early 2026 (<a
+href="https://www.federalreserve.gov/releases/h8/current/default.htm">Federal
+Reserve H.8</a>), and fast growth deserves scrutiny.</li>
+<li><strong>Check coverage.</strong> Is the allowance sufficient
+relative to plausible stress losses?</li>
+<li><strong>Watch for the “cockroach” pattern.</strong> Isolated frauds
+can signal broader underwriting laxity.</li>
+<li><strong>Translate into RoTE</strong>: each doubling of cost of risk
+from about 25bp costs about 2 points of RoTE (Chapter 0).</li>
+</ol>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>Expected loss = PD × LGD × exposure; cards dominate losses despite
+small balances.</li>
+<li>IFRS 9 and CECL front-load provisions and give management discretion
+through scenario weights and overlays.</li>
+<li>Historic cycles share a pattern: the fastest-growing, most levered,
+real-estate-linked assets lose the most.</li>
+<li>In 2026, credit risk sits in pockets — US cards, CRE, private
+credit, energy-shock losers, Australian housing, Chinese property —
+rather than being systemic.</li>
+<li>Losses are increasingly outside banks, but bank exposure to them
+through lending to non-banks is rising.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>Model Bank’s cards book doubles to £10bn. What happens to its
+expected loss and its “normal” cost of risk?</li>
+<li>Why did US bank provisions spike in early 2020 and then reverse, and
+what does that tell you about IFRS 9 and CECL?</li>
+<li>In the 2026 Fed stress test, why do credit cards produce more losses
+than commercial real estate?</li>
+</ol>
+</section>
+</section>

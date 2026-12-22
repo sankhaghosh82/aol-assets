@@ -1,0 +1,346 @@
+<section
+id="chapter-5.-net-interest-income-ii-hedges-bond-books-and-why-nii-moves-slowly"
+class="level1">
+<h1>Chapter 5. Net interest income II: hedges, bond books and why NII
+moves slowly</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>A bank does not want its profits to swing every time the central bank
+moves. So it smooths income by “investing” its stable, rate-insensitive
+money — current accounts and equity — in a ladder of fixed-rate assets
+or swaps, typically averaging three to five years. Each month a slice
+matures and is reinvested at the current rate. This is called a
+<strong>structural hedge</strong> in the UK, a <strong>replicating
+portfolio</strong> in Continental Europe, and simply the
+<strong>investment portfolio</strong> (bonds and swaps) in the US.</p>
+<p>The hedge means NII responds to the average of rates over the past
+few years, not to today’s rate. That is why UK banks’ NII kept rising in
+2025–26 even after Bank Rate peaked, and why a bank can lose money on a
+bond book that was meant to make it safer (SVB).</p>
+<p>Analogy: a household that fixes its mortgage for five years is
+insulated from rate rises today but stuck with yesterday’s rate. A
+structural hedge is the bank doing the same with its deposit income:
+locking in a rate on money it knows will stay.</p>
+</section>
+<section id="how-a-structural-hedge-works" class="level2">
+<h2>5.1 How a structural hedge works</h2>
+<ol type="1">
+<li>The bank identifies <strong>stable, non-rate-sensitive
+balances</strong>: current accounts that pay 0%, the stable part of
+savings, and equity. Lloyds’ hedge notional is £246bn (Lloyds Q3 2026
+earnings call).</li>
+<li>It “invests” them in a ladder — say 1/60th maturing each month for
+five years — usually via receive-fixed interest rate swaps, sometimes
+via fixed-rate bonds.</li>
+<li>Each month the maturing tranche is reinvested at the current 5-year
+swap rate.</li>
+<li>The hedge yield is therefore approximately a rolling average of the
+past five years of swap rates.</li>
+</ol>
+<section id="worked-example-5.1-the-caterpillar-roll" class="level3">
+<h3>Worked example 5.1 — the “caterpillar” roll</h3>
+<p>Model Bank hedges £30bn (its current accounts) in a 5-year ladder, so
+£6bn matures each year.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Swap rate when the maturing tranche was set (five years
+earlier)</th>
+<th>New 5-year swap rate</th>
+<th>Hedge yield (average of the last five years’ rates)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2021</td>
+<td>—</td>
+<td>0.7%</td>
+<td>Avg(0.9, 0.8, 1.2, 0.6, 0.7) = 0.84%</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>0.9%</td>
+<td>3.5%</td>
+<td>Avg(0.8, 1.2, 0.6, 0.7, 3.5) = 1.36%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>0.8%</td>
+<td>4.2%</td>
+<td>2.04%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>1.2%</td>
+<td>3.9%</td>
+<td>2.58%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>0.6%</td>
+<td>3.8%</td>
+<td>3.22%</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>0.7%</td>
+<td>4.2%</td>
+<td>3.92%</td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. Hedge income in 2021 = £30bn × 0.84% = £0.25bn. In 2026 =
+£30bn × 3.92% = £1.18bn. That is +£0.93bn — about 29% of Model Bank’s
+NII — even though the policy rate in 2026 is about the same as in 2023.
+Step 2. Notice the lag: the hedge yield in 2026 (3.92%) is still below
+the new swap rate (4.2%). As long as new swap rates exceed the yield on
+maturing tranches, hedge income keeps rising. Step 3. Real-world check:
+Lloyds’ hedge earned an average yield of about 3% in the third quarter
+of 2026 against market rates of about 4.7%. Lloyds expects income above
+£7bn in 2026 and above £8bn in 2027, with the yield rising to about 3.3%
+next year (Lloyds Q3 2026 earnings call). NatWest expects hedge income
+to rise by more than £1bn in 2027, with about three-quarters already
+locked in (NatWest Q3 2026 earnings call).</p>
+<p>Recall cue: “The hedge is a caterpillar: the tail drops off at old
+rates, the head grows at new rates.”</p>
+</section>
+</section>
+<section id="the-trade-off-stability-vs-responsiveness" class="level2">
+<h2>5.2 The trade-off: stability vs responsiveness</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Hedge length</th>
+<th>Benefit</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Short (1–2 years)</td>
+<td>NII tracks rates quickly; small mark-to-market risk</td>
+<td>Volatile NII; very exposed to cuts</td>
+</tr>
+<tr>
+<td>Medium (3–5 years) — UK norm</td>
+<td>Smooth NII; locks in gains from high rates</td>
+<td>Slow to benefit from hikes; swap mark-to-market hits capital through
+other comprehensive income (OCI)</td>
+</tr>
+<tr>
+<td>Long (7–10 years) — some Continental and Japanese portfolios</td>
+<td>Very smooth</td>
+<td>Large losses in value if rates jump; locked into low yields for
+years</td>
+</tr>
+</tbody>
+</table>
+<p>A deeper point: <strong>the hedge does not remove interest-rate risk;
+it converts income risk into value risk.</strong> If rates rise, hedge
+income lags but the swaps lose market value. Most banks hold hedges in
+cash-flow hedge accounting, so the mark-to-market goes to OCI. HSBC
+flagged negative OCI movements from its hedge portfolio in 2026 (HSBC Q3
+2026 earnings call).</p>
+</section>
+<section id="the-bond-book-afs-htm-and-the-svb-lesson" class="level2">
+<h2>5.3 The bond book: AFS, HTM and the SVB lesson</h2>
+<p>Banks also hold large portfolios of government bonds and
+mortgage-backed securities, classified under US GAAP as:</p>
+<ul>
+<li><strong>Available for sale (AFS)</strong>: marked to market through
+OCI. Under US rules, for banks below the advanced-approaches category,
+unrealised losses were excluded from regulatory capital — until the
+December 2026 rule.</li>
+<li><strong>Held to maturity (HTM)</strong>: held at amortised cost.
+Unrealised losses are invisible in both the accounts and capital.</li>
+</ul>
+<p>IFRS uses similar categories: fair value through OCI, and amortised
+cost.</p>
+<section id="worked-example-5.2-how-svb-died-in-numbers" class="level3">
+<h3>Worked example 5.2 — how SVB died, in numbers</h3>
+<p>Step 1. By 2021, SVB had about $189bn of deposits, mostly from
+venture-backed technology firms. They were largely uninsured (over 90%
+above the $250,000 insurance limit). Step 2. It invested about $120bn in
+securities, most of it in HTM mortgage-backed securities with durations
+of about six years, at yields near 1.5–1.8%. Step 3. Rates rose by about
+4.5 percentage points. Price change ≈ −duration × Δyield = −6 × 4.5% ≈
+−27%. Even with partial pull-to-par, unrealised HTM losses were about
+$15bn — close to SVB’s entire equity of about $16bn. Step 4. Its clients
+burned cash as venture funding dried up. Deposits fell, and SVB sold
+$21bn of AFS securities at a $1.8bn loss and announced a capital raise.
+Step 5. Depositors did the arithmetic and $42bn left in one day (9 March
+2023). The FDIC closed the bank on 10 March.</p>
+<p>Three lessons that changed banking:</p>
+<ol type="1">
+<li><strong>Accounting categories do not change economics.</strong>
+Markets, and depositors with smartphones, look through to mark-to-market
+value.</li>
+<li><strong>Duration risk plus flighty deposits is fatal.</strong>
+Neither alone would have been.</li>
+<li><strong>Supervision lagged.</strong> The 2019 tailoring rules had
+relaxed requirements for banks of SVB’s size.</li>
+</ol>
+<p>The December 2026 US final rule now requires unrealised gains and
+losses on certain securities to be reflected in capital for banks with
+$100bn or more in assets (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">Federal
+Reserve</a>) — a direct response to SVB.</p>
+</section>
+</section>
+<section id="history-of-hedging-and-bond-book-practices" class="level2">
+<h2>5.4 History of hedging and bond-book practices</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Period</th>
+<th>Practice</th>
+<th>What went wrong or right</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1980s US savings and loans</td>
+<td>Funded 30-year fixed mortgages with short deposits, unhedged</td>
+<td>Volcker’s rate shock made them insolvent. More than 1,000
+failures.</td>
+</tr>
+<tr>
+<td>1990s–2000s</td>
+<td>Rise of swaps; replicating portfolios in Germany and
+Switzerland</td>
+<td>Smoother NII; ALM became a profession</td>
+</tr>
+<tr>
+<td>2010s: zero and negative rates</td>
+<td>Banks lengthened duration to find yield; the “hunt for carry”</td>
+<td>European hedge yields fell to near zero; Japanese banks held huge
+JGB books</td>
+</tr>
+<tr>
+<td>2020–21</td>
+<td>Record deposits invested in long bonds at the bottom of rates</td>
+<td>Planted the seeds of 2023</td>
+</tr>
+<tr>
+<td>2022–23</td>
+<td>Rates surged; unrealised losses about $620bn across US banks at the
+peak (FDIC, end-2022)</td>
+<td>SVB, Signature, First Republic failed</td>
+</tr>
+<tr>
+<td>2023–26</td>
+<td>UK hedges rolled up from about 1% to 3–4% yields</td>
+<td>A multi-year NII tailwind for UK banks</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>Rate re-hike; JGB yields at 2.7%</td>
+<td>Japanese banks’ bond losses vs reinvestment gains is the key debate
+(Chapter 6)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="country-and-bank-differences" class="level2">
+<h2>5.5 Country and bank differences</h2>
+<ul>
+<li><strong>UK</strong>: explicit, disclosed structural hedges (Lloyds
+£246bn, NatWest and Barclays similar in scale). The tailwind continues
+to 2028 and beyond, according to management (Lloyds and NatWest Q3 2026
+earnings calls).</li>
+<li><strong>Euro area</strong>: replicating portfolios are less
+disclosed. Spanish and Italian banks hedged late, so their NII fell
+faster when the ECB cut in 2024–25; many added hedges during 2024–25 to
+protect against further cuts.</li>
+<li><strong>US</strong>: the hedging is mostly the AFS and HTM bond
+books plus swaps. Banks such as Bank of America benefit from “fixed-rate
+asset repricing” as low-yield 2020–21 bonds mature.</li>
+<li><strong>Japan</strong>: megabanks cut JGB holdings and duration
+during 2022–25, so they can now reinvest at higher yields. Regional
+banks are more exposed to unrealised losses.</li>
+<li><strong>Australia</strong>: replicating portfolios exist (the
+“replicating portfolio benefit”), but mortgages are variable, so the
+effect is smaller.</li>
+</ul>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>5.6 What the future holds</h2>
+<ol type="1">
+<li><strong>If rates stay high through 2027–28</strong>, hedged banks
+(UK, and increasingly the euro area) keep growing NII. This is the core
+of the UK bull case.</li>
+<li><strong>If rates fall sharply</strong>, hedged banks are protected
+for two to three years, while unhedged, floating-rate banks (Spain,
+Australia, the Gulf) see faster NII declines.</li>
+<li><strong>Regulatory scrutiny of interest-rate risk in the banking
+book (IRRBB) is rising.</strong> The EBA and Basel “supervisory outlier
+test” limits how much economic value a bank can lose in a 200bp shock.
+Expect more disclosure of hedge notional, duration and OCI
+sensitivity.</li>
+<li><strong>Deposit stability assumptions will be challenged.</strong>
+If stablecoins or app-based switching shorten the behavioural life of
+current accounts, banks will have to shorten their hedges, lowering the
+smoothing benefit.</li>
+</ol>
+</section>
+<section id="how-to-make-sense-of-hedge-disclosures" class="level2">
+<h2>5.7 How to make sense of hedge disclosures</h2>
+<p>Ask four questions:</p>
+<ol type="1">
+<li><strong>Notional</strong>: how much is hedged, and is it growing or
+shrinking? A shrinking notional means stable deposits are leaving.</li>
+<li><strong>Duration</strong>: what is the average life? Lloyds’ is
+about 3.75 years.</li>
+<li><strong>Yield gap</strong>: hedge yield vs current swap rate. The
+gap × notional ÷ duration gives the approximate annual tailwind. For
+Lloyds: (4.7% − 3.0%) × £246bn ≈ £4.2bn of eventual uplift, delivered
+over about four years — roughly £1bn a year.</li>
+<li><strong>Locked-in share</strong>: how much of next year’s hedge
+income is already fixed? Lloyds says about 90–92% for 2027, NatWest
+about three-quarters.</li>
+</ol>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>Structural hedges invest stable deposits in a ladder of swaps or
+bonds, so NII reflects an average of past rates.</li>
+<li>They convert income risk into value risk, which shows up in
+OCI.</li>
+<li>SVB failed because long-duration bonds met flighty, uninsured
+deposits; accounting categories did not protect it.</li>
+<li>UK banks are in a multi-year hedge tailwind; Japanese banks are in
+an early reinvestment phase.</li>
+<li>Read notional, duration, yield gap and locked-in share.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>A bank has a £200bn hedge with a 4-year duration, a 2.8% yield and a
+4.5% swap rate. What is the approximate annual NII tailwind if rates
+stay flat? (Answer: (4.5 − 2.8) × 200 ÷ 4 ≈ £0.85bn a year.)</li>
+<li>Why did SVB’s HTM losses matter if it never intended to sell those
+bonds?</li>
+<li>Why might a Spanish bank’s NII fall faster than a UK bank’s when the
+central bank cuts?</li>
+</ol>
+</section>
+</section>

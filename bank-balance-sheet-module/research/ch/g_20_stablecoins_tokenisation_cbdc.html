@@ -1,0 +1,311 @@
+<section
+id="chapter-20.-stablecoins-tokenised-deposits-and-cbdcs-the-contest-over-what-money-means"
+class="level1">
+<h1>Chapter 20. Stablecoins, tokenised deposits and CBDCs: the contest
+over what “money” means</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>Today most money is a bank deposit — a bank’s promise to pay. Three
+new digital forms compete to become the money of the internet:</p>
+<ol type="1">
+<li><strong>Stablecoins</strong>: tokens issued by non-banks (Tether,
+Circle), backed by Treasuries and cash.</li>
+<li><strong>Tokenised deposits</strong>: bank deposits recorded on a
+blockchain (JPM Coin).</li>
+<li><strong>CBDCs</strong>: digital cash issued by the central bank (the
+digital euro).</li>
+</ol>
+<p>The stakes for banks are large. If customers hold stablecoins or CBDC
+instead of deposits, banks lose cheap funding — the core of NII (Chapter
+4). If banks issue tokenised deposits, they keep the funding and gain
+new programmable services.</p>
+<p>Analogy: think of three new kinds of shipping container for money.
+The question is whether goods (deposits) stay in the bank’s warehouse
+while travelling in its own containers (tokenised deposits), or leave
+the warehouse for someone else’s (stablecoins, CBDC).</p>
+</section>
+<section id="the-three-forms-compared" class="level2">
+<h2>20.1 The three forms compared</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Stablecoin</th>
+<th>Tokenised deposit</th>
+<th>CBDC (retail)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Issuer</td>
+<td>Non-bank or bank subsidiary</td>
+<td>Bank</td>
+<td>Central bank</td>
+</tr>
+<tr>
+<td>Claim</td>
+<td>On the issuer’s reserves</td>
+<td>On the bank (deposit)</td>
+<td>On the central bank</td>
+</tr>
+<tr>
+<td>Interest</td>
+<td>Banned for payment stablecoins under GENIUS</td>
+<td>Can pay interest</td>
+<td>Usually none (digital euro: none)</td>
+</tr>
+<tr>
+<td>Insurance</td>
+<td>Reserves insured only as the issuer’s corporate deposit</td>
+<td>Insured as a deposit (FDIC rule, 10 December 2026)</td>
+<td>Not needed (central bank money)</td>
+</tr>
+<tr>
+<td>Funds lending?</td>
+<td>No — reserves sit in Treasuries and bank deposits</td>
+<td>Yes — the bank lends</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Size, December 2026</td>
+<td>About $277bn total; USDT $170bn, USDC $69bn (<a
+href="https://defillama.com/stablecoins">DefiLlama</a>)</td>
+<td>Six banks selling (BNY, Citi, HSBC, JPM, Lloyds, StanChart)</td>
+<td>Digital euro agreed in principle; launch is years away</td>
+</tr>
+</tbody>
+</table>
+<p>The FDIC’s December 2026 rule confirms that tokenised deposits
+meeting the definition of “deposit” are insured like other deposits,
+while stablecoin reserves are insured only as the issuer’s corporate
+deposits (<a
+href="https://www.reuters.com/press-releases/claireline-2026-stablecoin-report-2027-outlook-2026-12-17/">Claireline
+via Reuters</a>).</p>
+</section>
+<section id="the-regulatory-map-in-2026" class="level2">
+<h2>20.2 The regulatory map in 2026</h2>
+<ol type="1">
+<li><strong>US — GENIUS Act</strong> (signed July 2025). The OCC and
+FDIC final rules (December 2026) cover permitted payment stablecoin
+issuers, bank subsidiaries and foreign issuers. Reserves must be 1:1 in
+cash and short Treasuries; interest payments to holders are banned. AML
+and sanctions rules follow separately (<a
+href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html">OCC</a>,
+<a
+href="https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act">FDIC</a>).</li>
+<li><strong>EU — MiCA</strong> (fully applicable since December 2024).
+Euro stablecoins (EURC, SG-Forge’s EURCV) are small. The ECB is worried
+about dollar stablecoins.</li>
+<li><strong>Digital euro.</strong> The Council and Parliament reached
+political agreement on 10 December 2026, with holding limits to protect
+bank deposits and mandatory acceptance of cash (<a
+href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/">Council
+of the EU</a>). Holding limits around €3,000 have been discussed; the
+final figure is to be set later.</li>
+<li><strong>UK</strong>: the BoE has a regime for systemic stablecoins
+with proposed holding limits; tokenised sterling deposits were tested by
+seven UK banks on a shared platform in September 2026.</li>
+<li><strong>Asia</strong>: Hong Kong’s stablecoin ordinance (2025);
+Singapore’s Project Guardian; China’s e-CNY (the largest retail CBDC
+pilot).</li>
+</ol>
+</section>
+<section id="why-banks-care-deposit-flight-arithmetic" class="level2">
+<h2>20.3 Why banks care: deposit flight arithmetic</h2>
+<section id="worked-example-20.1-stablecoin-substitution-on-model-bank"
+class="level3">
+<h3>Worked example 20.1 — stablecoin substitution on Model Bank</h3>
+<p>Step 1. Suppose 5% of Model Bank’s current-account balances (£30bn)
+migrate to stablecoins: −£1.5bn of 0% deposits. Step 2. The stablecoin
+issuer holds reserves in Treasury bills (most) and bank deposits (some).
+Suppose 20% comes back to banks as wholesale deposits at 4% — but not
+necessarily to Model Bank. Step 3. Model Bank replaces £1.5bn with
+wholesale funding at 4.6%: −£69m of NII, or −2.2%. RoTE falls about 0.8
+points. Step 4. The system-level view: a large shift into stablecoins
+drains deposits from banks into Treasury bills. That cuts the credit
+supply unless banks fund at higher cost. US Treasury estimates of up to
+$6.6tn of deposits at risk (often quoted in 2025) assumed stablecoins
+could pay interest; GENIUS bans that, which reduces the risk. Step 5.
+The opportunity: if Model Bank issues a tokenised deposit for corporate
+clients and keeps the funding, it can also earn fees for programmable
+payments, 24/7 treasury and collateral mobility.</p>
+</section>
+<section id="worked-example-20.2-cbdc-holding-limits" class="level3">
+<h3>Worked example 20.2 — CBDC holding limits</h3>
+<p>A €3,000 cap per person × 340m euro-area citizens = about €1tn
+maximum, against about €17tn of euro-area deposits (about 6%). Realistic
+take-up of 30% gives about €300bn, around 2% of deposits. The limit is
+designed so that bank funding stays intact. Without a limit, a crisis
+run into risk-free CBDC could be fast and large.</p>
+</section>
+</section>
+<section id="history" class="level2">
+<h2>20.4 History</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2009</td>
+<td>Bitcoin</td>
+</tr>
+<tr>
+<td>2014</td>
+<td>Tether launched</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>USDC; JPM Coin announced (2019)</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>Facebook Libra announced, then killed by regulators (2022) —
+triggered CBDC work worldwide</td>
+</tr>
+<tr>
+<td>2020–23</td>
+<td>e-CNY pilots; Bahamas Sand Dollar; Nigeria eNaira (low take-up)</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>TerraUSD algorithmic stablecoin collapse ($40bn); FTX collapse</td>
+</tr>
+<tr>
+<td>March 2023</td>
+<td>USDC depegs to $0.87 when $3.3bn of reserves are trapped at SVB —
+the stablecoin–bank link exposed</td>
+</tr>
+<tr>
+<td>2023–24</td>
+<td>MiCA; Hong Kong and Singapore frameworks</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>GENIUS Act; US executive order bans a US retail CBDC</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>OCC/FDIC GENIUS rules; tokenised deposits sold commercially by six
+banks; DTC tokenised assets trade live (15 July); digital euro political
+agreement; stablecoin market cap peaks at about $312bn in May, then
+falls to about $277bn</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="the-live-debate" class="level2">
+<h2>20.5 The live debate</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bulls on stablecoins</th>
+<th>Bears / bank defenders</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Faster, cheaper cross-border payments; 24/7; programmable</td>
+<td>Stablecoins are narrow banks that do not lend — they drain
+credit</td>
+</tr>
+<tr>
+<td>Dollarisation helps US Treasury demand</td>
+<td>Run risk (Terra, USDC/SVB); AML and illicit-use concerns</td>
+</tr>
+<tr>
+<td>Competition will force banks to innovate</td>
+<td>Tokenised deposits offer the same benefits inside regulation</td>
+</tr>
+<tr>
+<td>Market growth (from about $150bn in 2024 to $312bn at the May 2026
+peak)</td>
+<td>Market cap fell 8% in 2026 as the crypto market fell; payments use
+is still small against cards</td>
+</tr>
+</tbody>
+</table>
+<p>The expert view: in 2026, stablecoins are mainly a crypto-trading and
+emerging-market dollar-savings tool, not a threat to developed-market
+deposits. The real near-term change is wholesale: tokenised deposits,
+tokenised money-market funds used as collateral, and on-chain repo. Here
+big transaction banks (JPM, Citi, HSBC, BNY) are leaders, not victims.
+The long-term threat — retail deposit flight to interest-bearing tokens
+— depends on whether the interest ban holds and on how CBDCs are
+designed.</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>20.6 What the future holds</h2>
+<ol type="1">
+<li><strong>2027–28</strong>: GENIUS-licensed bank stablecoins (some
+banks issue their own); a consortium token among US regional banks (the
+Cari Network, launched by five regionals in March 2026).</li>
+<li><strong>Tokenised collateral and repo</strong> become mainstream at
+central counterparties and in intraday liquidity.</li>
+<li><strong>Digital euro</strong>: legislation finalised in 2027; a
+pilot around 2028–29; launch around 2029–30 at the earliest.</li>
+<li><strong>Cross-border</strong>: stablecoins and tokenised deposits
+compete with correspondent banking. Fees compress for SWIFT-based
+flows.</li>
+<li><strong>The yield loophole</strong>: if exchanges pay “rewards” on
+stablecoins, the interest ban weakens. This is the regulatory
+battleground for bank deposits.</li>
+</ol>
+</section>
+<section id="how-to-make-sense-of-digital-money-news" class="level2">
+<h2>20.7 How to make sense of digital-money news</h2>
+<ol type="1">
+<li>Ask: <strong>who is the issuer, and is the token
+interest-bearing?</strong></li>
+<li>Does the money <strong>stay in the banking system</strong>
+(tokenised deposit) or <strong>leave</strong> (stablecoin, CBDC)?</li>
+<li>Check <strong>holding limits</strong> (for CBDC) and <strong>reserve
+composition</strong> (for stablecoins).</li>
+<li>Separate <strong>wholesale</strong> (collateral, settlement — real
+now) from <strong>retail</strong> (still small).</li>
+<li>Watch <strong>stablecoin market cap</strong> and <strong>usage
+outside crypto trading</strong> as the test of real adoption.</li>
+</ol>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>Three forms: stablecoins (non-bank, no lending), tokenised deposits
+(bank money on-chain), CBDC (central bank money).</li>
+<li>The threat to banks is deposit substitution; the opportunity is
+programmable bank money.</li>
+<li>2026: GENIUS rules final; FDIC insures tokenised deposits; six banks
+sell tokenised deposits; the digital euro is politically agreed with
+holding limits; stablecoin market cap about $277bn.</li>
+<li>The near-term action is wholesale tokenisation; retail substitution
+depends on interest bans and CBDC design.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>Why did USDC lose its peg in March 2023?</li>
+<li>Calculate the effect on Model Bank’s NII if 10% of current accounts
+migrate to a CBDC with no return flow.</li>
+<li>Why do big transaction banks see tokenisation as an opportunity
+while small banks see a threat?</li>
+</ol>
+</section>
+</section>

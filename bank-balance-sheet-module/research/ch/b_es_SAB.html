@@ -1,0 +1,886 @@
+<section id="banco-sabadell-deep-dive" class="level1">
+<h1>Banco Sabadell — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Banco Sabadell is a Spanish universal commercial bank whose core
+earnings come from lending and deposit-taking, with fees adding a
+smaller but meaningful income stream. At 30 September 2026, its reported
+assets were €199.258bn, including TSB; the UK bank was sold during 2026,
+so the latest quarter reflects a group in transition towards a more
+Spain-centred franchise (company Q3 2026 disclosures).</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Banco Sabadell</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$214.26bn</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">1.81%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest income (NII) growth</td>
+<td style="text-align: right;">−0.6% year on year, nine months</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Return on equity (RoE)</td>
+<td style="text-align: right;">12.7%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">47.57%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Fully loaded Common Equity Tier 1 (CET1)</td>
+<td style="text-align: right;">13.12%; no target range stated here</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">185%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net loan-to-deposit ratio (LDR)</td>
+<td style="text-align: right;">98%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Non-performing loan (NPL) ratio</td>
+<td style="text-align: right;">2.4%</td>
+<td>(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">€16.2bn equivalent as quoted; US$16.2bn
+reported</td>
+<td>(market data, 22 December 2026)</td>
+</tr>
+<tr>
+<td>Price to tangible book value (P/TBV)</td>
+<td style="text-align: right;">1.68x</td>
+<td>(market data, 11 December 2026)</td>
+</tr>
+<tr>
+<td>Price-to-earnings ratio (P/E)</td>
+<td style="text-align: right;">8.08x</td>
+<td>(market data, 22 December 2026)</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">16.69%</td>
+<td>(market data, 22 December 2026)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can Sabadell keep loan growth
+and customer margins moving higher without paying materially more for
+deposits, when its LDR is already 98% and nine-month NII is still down
+year on year?</strong></p>
+<p>The central analytical point is the contrast between a good quarterly
+run-rate and a weaker year-to-date comparison. Third-quarter NII rose
+2.0% sequentially to €920m, but nine-month NII was €2,694m, down 0.6%
+year on year; management’s full-year NII growth outlook was around 1%
+(company Q3 2026 disclosures; Banco Sabadell Q3 2026 earnings-call
+transcript). That is not a collapse in earnings. It is a warning against
+treating one improving quarter as proof that the rate cycle has become
+an uncomplicated earnings tailwind.</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<p>Sabadell was founded in 1881 by local entrepreneurs in the Catalan
+industrial town of Sabadell. It grew from a business-bank rooted in
+commerce and industry into a listed universal group serving households,
+small and medium-sized businesses, larger companies and public
+institutions. That origin still helps explain why business banking sits
+alongside retail lending, rather than the franchise being defined only
+by mortgages or mass-market deposits.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1881</td>
+<td>Banco Sabadell founded in Sabadell, Catalonia</td>
+<td>The franchise began with local business relationships; its
+commercial-banking identity remains important.</td>
+</tr>
+<tr>
+<td>2000s–2010s</td>
+<td>The group expanded beyond its original Catalan base through
+acquisitions and broader national operations</td>
+<td>The modern bank is a Spanish universal group rather than a
+single-region lender.</td>
+</tr>
+<tr>
+<td>2015</td>
+<td>Sabadell acquired TSB in the United Kingdom</td>
+<td>The deal created a sizeable UK retail banking business and added
+sterling earnings and capital exposures.</td>
+</tr>
+<tr>
+<td>2024–2025</td>
+<td>BBVA pursued a contested takeover of Sabadell</td>
+<td>The bid made independence, valuation and Spain’s banking structure
+central investor questions.</td>
+</tr>
+<tr>
+<td>October 2025</td>
+<td>BBVA’s offer failed after acceptances represented 25.47% of voting
+rights, below its 30% minimum</td>
+<td>Sabadell remained independent; the result closed a major control
+debate, but did not remove the valuation question. (<a
+href="https://www.cnmv.es/webservices/verdocumento/ver?t=%7B44933ba4-ea04-4b74-b27c-036c33d82190%7D">CNMV
+takeover outcome</a>)</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>Sabadell sold TSB</td>
+<td>The group’s earnings and balance-sheet perimeter shifted towards
+Spain; earlier group comparisons need to account for the disposal.
+(company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Q3 2026</td>
+<td>Nine-month NII was down 0.6%, while quarterly NII rose 2.0%</td>
+<td>The current investment debate is now about domestic margins, funding
+and capital rather than the outcome of the takeover bid. (company Q3
+2026 disclosures)</td>
+</tr>
+</tbody>
+</table>
+<p>The TSB acquisition gave Sabadell an important second geography and a
+different funding and currency profile. Its sale in 2026 changes the way
+investors should read both historical group trends and the bank’s future
+rate exposure. The 2025 annual segment mix attributed 21.3% of segment
+core revenue to the United Kingdom, compared with 75.2% to Spain and
+3.5% to Mexico; those are pre-sale proportions, not a description of the
+post-sale group (Banco Sabadell 2025 annual financial statements, <a
+href="https://www.grupbancsabadell.com/memoria2025/en/pdf/04/consolidated-annual-financial-statements.pdf">consolidated
+annual financial statements</a>).</p>
+<p>The takeover episode also matters for investor perception. BBVA’s bid
+failed when 25.47% of voting rights were tendered, below the 30%
+minimum; this preserved Sabadell’s independent strategic choices, but
+left shareholders to judge the standalone earnings case against an
+explicit offer-period valuation reference (<a
+href="https://www.cnmv.es/webservices/verdocumento/ver?t=%7B44933ba4-ea04-4b74-b27c-036c33d82190%7D">CNMV
+takeover outcome</a>). The episode made control a live topic for Spanish
+bank investors, not simply a theoretical possibility. By December 2026,
+the more immediate question is whether Sabadell’s 12.7% RoE and 1.68x
+P/TBV can be supported by stronger, repeatable earnings.</p>
+<p>The bank’s present profile combines a meaningful corporate franchise
+with a large retail lending and deposit base. That makes its business
+more varied than a mortgage-only lender, but the latest disclosed
+consolidated loan and deposit indicators still put funding at the centre
+of the case: loans were €128.309bn at September-end, the LDR was 98%,
+and loan growth since year-end 2025 outpaced the comparable deposit
+growth measure (company Q3 2026 disclosures). Its historical evolution
+therefore points to a group that has broadened its reach, but whose
+near-term economics are still set by Spanish customer pricing and loan
+growth.</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>Sabadell earns interest on customer lending and other assets, pays
+interest on customer deposits and market funding, and keeps the
+difference as NII. Fees and commissions add a second recurring income
+stream. In Q3 2026, NII was €920m and fees and commissions were €340m,
+so core banking revenue was €1,260m; fees represented about 27% of that
+total (company Q3 2026 disclosures). The group’s 2025 reporting
+similarly showed a core-revenue mix of approximately 78% NII and 22% net
+fees before the TSB sale (<a
+href="https://www.grupbancsabadell.com/memoria2025/en/pdf/04/consolidated-annual-financial-statements.pdf">2025
+annual financial statements</a>).</p>
+<p><strong>Balance-sheet mix.</strong> At September-end, total assets
+were €199.258bn and gross customer loans were €128.309bn. The June 2026
+asset mix showed mortgages at 24.8% of assets, corporate loans at 27.9%,
+consumer and other retail loans at 3.4%, and public-sector and other
+loans at 8.3%. Cash represented 2.7%, other named assets 3.3%, and
+residual other assets 29.1%; the large residual means the named
+categories do not provide a complete asset-by-asset account (company Q3
+2026 disclosures). These loan categories are Spain-only and should not
+be mistaken for a consolidated group split.</p>
+<p>Deposits made up 66.9% of liabilities in the June mix. Covered and
+subordinated bonds together represented 5.6%, shareholders’ equity 6.0%,
+and other liabilities 21.5% (company Q3 2026 disclosures). The deposit
+share is substantial, but the LDR of 98% says that customer loans are
+close in size to customer deposits. That combination helps explain why a
+bank can report an LCR of 185% and still face a strategic question about
+the marginal price and availability of deposits: liquid assets cover
+short-term stressed outflows; they do not automatically provide low-cost
+funding for incremental lending.</p>
+<p><strong>Funding and deposits.</strong> Sabadell reported loans up
+4.4% since year-end 2025 against deposit growth of 1.4% on the stated
+comparison. Management separately said year-to-date deposits were up
+more than 4%, with growth coming from term deposits, online deposits and
+other offers (company Q3 2026 disclosures). The different reported
+growth rates need reconciliation by period and deposit definition. Until
+then, the sound conclusion is narrower: loan growth is outpacing at
+least one reported deposit measure, while the bank is actively using
+products that may carry a higher funding cost than transactional
+balances.</p>
+<p><strong>Rates and hedging.</strong> The ECB deposit facility rate
+reached 2.75% on 17 December 2026, after renewed tightening during the
+year; euro-area inflation was 3.7% in November, down from 4.0%
+previously (national statistics / central bank, December 2026). Higher
+rates can lift returns on assets as they reprice, but Sabadell reported
+that deposit costs rose 6 basis points in Q3 and trimmed its full-year
+NII growth outlook to around 1% (company Q3 2026 disclosures). Its
+reported NIM was 1.81% and customer margin was 2.86% in Q3. Those are
+different measures: the customer margin describes the
+lending-and-customer-funding spread, while NIM uses interest-earning
+assets as its denominator.</p>
+<p>The bank’s reported down-100-basis-point NII sensitivity is −2.9%. A
+specific up-100-basis-point sensitivity is not stated in the current
+figures, so the downside number should not be mirrored mechanically to
+estimate the upside. The broad hedge-related-assets measure is 12.4% of
+assets, with a stated notional of US$26.6bn; neither figure by itself
+reveals hedge direction, repricing dates or effectiveness (company Q3
+2026 disclosures). That distinction matters because a hedge can
+stabilise one exposure while leaving deposit costs or accounting
+reserves exposed elsewhere.</p>
+<p><strong>Fees.</strong> Sabadell’s Q3 fees were €340m, up 3.7% quarter
+on quarter. Payments, asset management and other services provide fee
+income alongside lending, but no detailed Q3 fee breakdown is available
+in the stated figures (company Q3 2026 disclosures). The quarter’s
+increase helped core banking revenue grow 2.4% sequentially, cushioning
+the effect of NII pressure. It is a useful offset, not yet evidence that
+fees can structurally replace a falling lending spread.</p>
+<p><strong>Worked earnings bridge — Banco Sabadell Q3 2026.</strong></p>
+<ol type="1">
+<li><strong>Start with NII:</strong> €920m in Q3, up 2.0% from Q2.
+Nine-month NII was €2,694m, down 0.6% year on year (company Q3 2026
+disclosures).</li>
+<li><strong>Add fees:</strong> €920m + €340m = <strong>€1,260m core
+banking revenue</strong>. The reported figure is the same as the
+disclosed Q3 total (company Q3 2026 disclosures).</li>
+<li><strong>Move from revenue to recurring profit:</strong> Q3 recurring
+net profit was €405m. Therefore €1,260m − €405m = <strong>€855m of
+combined deductions and other items between core revenue and recurring
+net profit</strong>. This residual includes operating costs and other
+below-revenue effects; it cannot be split into costs, provisions and tax
+using the stated quarterly numbers (company Q3 2026 disclosures).</li>
+<li><strong>Relate revenue to efficiency:</strong> the cost-to-income
+ratio was 47.57%. That is materially above CaixaBank’s 39.4% and
+Bankinter’s 34.8%, so a larger share of revenue is absorbed by operating
+costs before credit and tax effects (company Q3 2026 disclosures).</li>
+<li><strong>Connect to shareholder returns:</strong> reported RoE was
+12.7%, compared with the Spanish peer median of 16.0%. The quarter’s
+€405m recurring profit rose 13% from Q2, but the year-to-date NII
+comparison remains negative (company Q3 2026 disclosures; country
+valuation medians).</li>
+</ol>
+<p>The bridge identifies the main RoE gap without pretending the
+quarterly figures disclose a full income statement: Sabadell’s
+cost-to-income ratio is the weakest among the five listed domestic peers
+in the comparison, while its NII growth is the only negative figure. Its
+stronger CET1 of 13.12% than the 12.7% country median is a cushion, but
+capital strength does not itself close the earnings-efficiency gap
+(company Q3 2026 disclosures; domestic peers metrics).</p>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>Q3 2026 was a sequential recovery, not a clean year-on-year earnings
+acceleration. NII rose 2.0% quarter on quarter to €920m, fees rose 3.7%
+to €340m, and core banking revenue increased 2.4% to €1,260m. Recurring
+net profit was €405m, 13% higher than Q2. Against that, nine-month NII
+was down 0.6% year on year, and management lowered the full-year NII
+growth outlook to around 1% (company Q3 2026 disclosures; Banco Sabadell
+Q3 2026 earnings-call transcript).</p>
+<p>The key operating pressure was deposit repricing. Deposit costs rose
+6 basis points in Q3, even as customer margin was 2.86% and NIM was
+1.81%. Management expected customer margin to approach 290 basis points
+by year-end, which implies some improvement from Q3’s 286 basis points,
+but the full-year NII guidance remains modest (company Q3 2026
+disclosures). The gap between a positive customer-margin trajectory and
+only around 1% expected NII growth is important: balance growth, funding
+mix and other income components can prevent a higher customer margin
+from translating one-for-one into aggregate NII.</p>
+<p>The funding discussion is unusually important because reported loan
+growth and deposit growth do not line up neatly. The stated comparison
+shows loans up 4.4% and deposits up 1.4% since year-end 2025, while
+management separately described deposits as up more than 4% year to
+date. Management said growth came through term deposits, online deposits
+and other offers (company Q3 2026 disclosures). Analysts should ask
+which perimeter, customer segment and balance definition underpin each
+figure, then compare the marginal rate on those balances with the
+6-basis-point increase in deposit costs.</p>
+<p>Capital was resilient but not immune to market movements. Fully
+loaded CET1 was 13.12%, total capital was 18.05%, and management
+reported 39 basis points of capital generation before dividend accrual.
+A fair-value reserve adjustment linked to higher rates reduced CET1 by
+13 basis points during the quarter. Sabadell announced a €325m interim
+cash dividend (company Q3 2026 disclosures). The capital story is
+therefore not simply “generation covers distributions”: the rate-linked
+reserve effect was large enough to be visible in the quarterly
+ratio.</p>
+<p>What surprised was the divergence between the strong sequential
+profit rebound and the cautious NII outlook. The evidence supports a
+real Q3 improvement, but not a claim that the bank has already escaped
+deposit-cost pressure. The number to watch is the next quarter’s deposit
+cost alongside NII, not the NII growth rate alone.</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up and down 100 basis points.</strong> A basis point
+(bp) is one hundredth of a percentage point. Sabadell reports NII
+sensitivity of −2.9% for a 100bp fall in rates; it does not report a
+matching up-100bp sensitivity in the stated figures (company Q3 2026
+disclosures). The negative-rate case is therefore the only quantified
+direction. The bank’s 6bp rise in deposit costs during Q3 gives a
+concrete reason not to assume that rising rates produce an equal and
+opposite gain. Its hedge-related-assets ratio of 12.4% and notional of
+US$26.6bn do not disclose the repricing and accounting detail needed to
+build an independent sensitivity model.</p>
+<p>The ECB deposit rate was 2.75% on 17 December 2026, following the
+2.50% level in September (national statistics / central bank, December
+2026; ECB September 2026 rate decision, <a
+href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html">ECB
+decision</a>). For Sabadell, the decision point is whether loan yields
+and hedge receipts reset faster than deposit costs, not simply whether
+the policy rate rises. A symmetrical +2.9% NII outcome for a 100bp rise
+would be an unsupported assumption.</p>
+<p><strong>Cost of risk up 25bp.</strong> Cost of risk is
+credit-impairment charge relative to loans. The following calculation
+uses the reported gross loan book and a full-year equivalent shock; it
+is a mechanical sensitivity, not a forecast.</p>
+<ol type="1">
+<li>Gross customer loans at September-end: <strong>€128.309bn</strong>
+(company Q3 2026 disclosures).</li>
+<li>Additional cost-of-risk rate: <strong>25bp = 0.25% =
+0.0025</strong>.</li>
+<li>Incremental annual credit charge: <strong>€128.309bn × 0.0025 =
+€0.321bn</strong>, or about <strong>€321m</strong>.</li>
+<li>Compare with Q3 recurring net profit annualised: <strong>€405m × 4 =
+€1.620bn</strong>. The €321m gross charge is about
+<strong>19.8%</strong> of that annualised quarterly profit run-rate,
+before tax, recoveries, balance growth or management action (company Q3
+2026 disclosures).</li>
+</ol>
+<p>The calculation cannot be converted into a precise RoE or equity
+impact from the stated figures because average equity and the tax
+treatment of the incremental charge are not specified. For a Spanish
+median reference, the country median RoE is 16.0% and median LDR is 98%;
+Sabadell’s own RoE is 12.7% and its LDR is also 98% (country valuation
+medians; company Q3 2026 disclosures). The practical point is that a
+25bp credit deterioration would consume a material share of the current
+profit run-rate before shareholders saw the residual.</p>
+<p><strong>Capital and distributions.</strong> Sabadell’s fully loaded
+CET1 was 13.12%, against total capital of 18.05%. The bank reported 39bp
+of capital generation before dividend accrual, including 50bp of organic
+generation after additional Tier 1 (AT1) coupons, while the rate-linked
+fair-value reserve movement reduced CET1 by 13bp. It announced a €325m
+interim cash dividend (company Q3 2026 disclosures). The figures
+supplied here do not state Sabadell’s binding CET1 requirement,
+management target range, or risk-weighted assets; consequently, CET1
+headroom in percentage points and a regulatory buyback capacity in
+currency cannot be computed responsibly.</p>
+<p>The €325m dividend equals roughly 2.0% of the quoted US$16.2bn market
+capitalisation only if the currencies are first made consistent; no
+exchange rate is stated, so a precise percentage of market
+capitalisation is not asserted. The quoted dividend yield of 16.69% is a
+market-data measure, not proof that the same payout level is sustainable
+(market data, 22 December 2026). The more useful capital watch is the
+post-dividend CET1 ratio after reserve movements and any change in the
+bank’s regulatory requirement.</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<p><strong>1. Is Q3’s NII rebound the start of a durable
+recovery?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> NII rose 2.0% quarter on quarter to
+€920m, fees increased 3.7% to €340m, and management expected customer
+margin to approach 290bp by year-end (company Q3 2026 disclosures).</li>
+<li><strong>Bear case:</strong> Nine-month NII remained 0.6% lower year
+on year, the full-year outlook was around 1% growth, and deposit costs
+rose 6bp in Q3 (company Q3 2026 disclosures).</li>
+<li><strong>Evidence:</strong> NIM was 1.81% and customer margin 2.86%
+in Q3. These measures show the spread is earning income, but the
+negative nine-month comparison shows that the improvement has not yet
+reset the annual trajectory (company Q3 2026 disclosures).</li>
+<li><strong>What would settle it:</strong> A run of quarterly
+disclosures showing NII, customer margin, deposit costs and loan yields
+together. The key distinction is whether customer margin improvement is
+retained after deposit pricing and balance-sheet growth.</li>
+</ul>
+<p><strong>2. Can deposit gathering keep up with loan growth without
+eroding margins?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Management separately reported
+year-to-date deposit growth above 4%, using term deposits, online
+deposits and other offers; liquidity remained strong, with an LCR of
+185% and NSFR of 133% (company Q3 2026 disclosures).</li>
+<li><strong>Bear case:</strong> The stated year-end comparison was 4.4%
+loan growth against 1.4% deposit growth, while the LDR was 98%. Deposit
+costs also rose 6bp in Q3 (company Q3 2026 disclosures).</li>
+<li><strong>Evidence:</strong> The two deposit-growth statements cannot
+be treated as interchangeable without knowing their period, perimeter
+and definition. A 98% LDR leaves less room for lending growth to be
+funded by existing deposits than CaixaBank’s 90% ratio (company Q3 2026
+disclosures; domestic peers metrics).</li>
+<li><strong>What would settle it:</strong> Reconcile the deposit series,
+then disclose growth by retail, business and corporate customer; sight
+versus term; and marginal rate paid. The most useful single funding
+measure is the cost of incremental deposits, not just their balance
+growth.</li>
+</ul>
+<p><strong>3. Does the post-TSB group have a stronger earnings profile
+or a narrower one?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Selling TSB removes a large non-Spanish
+business and makes the group’s core earnings story more directly tied to
+Spanish customer lending and deposits. Spain accounted for 75.2% of 2025
+segment core revenue, before the sale (2025 annual financial statements,
+<a
+href="https://www.grupbancsabadell.com/memoria2025/en/pdf/04/consolidated-annual-financial-statements.pdf">consolidated
+annual financial statements</a>).</li>
+<li><strong>Bear case:</strong> The same change reduces geographic
+diversification. The earlier UK operation represented 21.3% of 2025
+segment core revenue; historical growth and capital comparisons must be
+adjusted for the disposal (2025 annual financial statements, <a
+href="https://www.grupbancsabadell.com/memoria2025/en/pdf/04/consolidated-annual-financial-statements.pdf">consolidated
+annual financial statements</a>).</li>
+<li><strong>Evidence:</strong> September 2026 assets of €199.258bn
+included TSB, while the disposal occurred during 2026. The reported
+quarter therefore sits across a perimeter change (company Q3 2026
+disclosures).</li>
+<li><strong>What would settle it:</strong> A clear post-sale income
+statement and capital bridge separating continuing Spanish operations,
+disposal effects and any remaining international activities.</li>
+</ul>
+<p><strong>4. Can operating efficiency catch up with domestic
+peers?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Q3 core banking revenue rose 2.4%
+sequentially, and recurring net profit increased 13% from Q2, giving the
+group a growing revenue base from which to improve efficiency (company
+Q3 2026 disclosures).</li>
+<li><strong>Bear case:</strong> Sabadell’s cost-to-income ratio was
+47.57%, versus 39.4% at CaixaBank and 34.8% at Bankinter. Its RoE of
+12.7% was also the lowest in the domestic comparison (company Q3 2026
+disclosures; domestic peers metrics).</li>
+<li><strong>Evidence:</strong> The efficiency gap is large enough to
+matter even before assuming a credit deterioration. Sabadell’s NII
+growth of −0.6% contrasts with +2.9% at CaixaBank and +6.0% at Bankinter
+(domestic peers metrics).</li>
+<li><strong>What would settle it:</strong> Quarter-by-quarter operating
+expense growth against core revenue growth, with the post-TSB perimeter
+held consistent. Investors should distinguish sustainable cost removal
+from temporary savings or revenue timing.</li>
+</ul>
+<p><strong>5. Is the capital return implied by the share price
+compatible with capital resilience?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> CET1 was 13.12%, the bank reported
+positive capital generation before dividend accrual, and it announced a
+€325m interim dividend (company Q3 2026 disclosures).</li>
+<li><strong>Bear case:</strong> A fair-value reserve movement already
+reduced CET1 by 13bp in Q3, and the published figures here do not state
+the bank-specific regulatory requirement or target range. A quoted
+16.69% dividend yield is exceptionally high relative to domestic peers,
+whose yields range from 2.44% to 5.0% in the comparison (market data, 22
+December 2026; domestic peers metrics).</li>
+<li><strong>Evidence:</strong> Sabadell’s reported dividend, CET1 and
+reserve movement need to be read together. A high indicated yield can
+reflect a market price and payout expectation; it cannot by itself
+establish the amount of distributable capital.</li>
+<li><strong>What would settle it:</strong> The next capital disclosure
+should show the fully loaded ratio after distributions, the binding
+requirement and management buffer, and the effect of market-value
+reserves.</li>
+</ul>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 8%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">NII growth</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Santander</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">10.0%</td>
+<td style="text-align: right;">14.8%</td>
+<td style="text-align: right;">12.70%</td>
+<td style="text-align: right;">42.6%</td>
+<td style="text-align: right;">99%</td>
+<td style="text-align: right;">1.75x</td>
+<td style="text-align: right;">9.76x</td>
+</tr>
+<tr>
+<td>BBVA</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">20.8%</td>
+<td style="text-align: right;">20.8%</td>
+<td style="text-align: right;">12.21%</td>
+<td style="text-align: right;">37.9%</td>
+<td style="text-align: right;">100.22%</td>
+<td style="text-align: right;">2.13x</td>
+<td style="text-align: right;">10.42x</td>
+</tr>
+<tr>
+<td>CaixaBank</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">2.9%</td>
+<td style="text-align: right;">16.0%</td>
+<td style="text-align: right;">12.50%</td>
+<td style="text-align: right;">39.4%</td>
+<td style="text-align: right;">90%</td>
+<td style="text-align: right;">2.19x</td>
+<td style="text-align: right;">11.82x</td>
+</tr>
+<tr>
+<td>Banco Sabadell</td>
+<td style="text-align: right;">1.81%</td>
+<td style="text-align: right;">−0.6%</td>
+<td style="text-align: right;">12.7%</td>
+<td style="text-align: right;">13.12%</td>
+<td style="text-align: right;">47.57%</td>
+<td style="text-align: right;">98%</td>
+<td style="text-align: right;">1.68x</td>
+<td style="text-align: right;">8.02x</td>
+</tr>
+<tr>
+<td>Bankinter</td>
+<td style="text-align: right;">1.75%</td>
+<td style="text-align: right;">6.0%</td>
+<td style="text-align: right;">20.4%</td>
+<td style="text-align: right;">13.18%</td>
+<td style="text-align: right;">34.8%</td>
+<td style="text-align: right;">96.99%</td>
+<td style="text-align: right;">1.82x</td>
+<td style="text-align: right;">10.07x</td>
+</tr>
+</tbody>
+</table>
+<p>Source: company Q3 2026 disclosures and domestic peers metrics;
+Sabadell market valuation figures are from the 11 December 2026
+valuation snapshot. The domestic median RoE is 16.0%, P/TBV 1.82x and
+implied cost of equity 10.1% (country valuation medians).</p>
+<p>Sabadell’s strongest relative metric is CET1: 13.12% is above
+Santander’s 12.70%, BBVA’s 12.21% and CaixaBank’s 12.50%, and close to
+Bankinter’s 13.18% (domestic peers metrics). That does not automatically
+make its equity safer or more valuable: risk-weighted assets, regulatory
+requirements and market-value reserve sensitivity also matter. The Q3
+reduction of 13bp from a fair-value reserve adjustment is a reminder
+that capital can move without credit losses (company Q3 2026
+disclosures).</p>
+<p>The weaker relative combination is NII growth and cost efficiency.
+Sabadell’s −0.6% nine-month NII growth was below each peer’s reported
+figure, while its 47.57% cost-to-income ratio was the highest in the
+group. The resulting 12.7% RoE is 3.3 percentage points below the 16.0%
+country median (company Q3 2026 disclosures; domestic peers metrics;
+country valuation medians). A lower P/TBV than the median is therefore
+understandable, even though Sabadell’s CET1 ratio is comparatively
+strong.</p>
+<p>Funding is not an outlier in the most alarming sense, but it is
+strategically tight. The 98% LDR is close to Santander’s 99% and below
+BBVA’s 100.22%, while well above CaixaBank’s 90%. Sabadell has strong
+LCR and NSFR readings, but those liquidity ratios do not erase the
+difference in deposit headroom (domestic peers metrics; company Q3 2026
+disclosures). Compared with CaixaBank, the clearest challenge is not
+short-term liquidity; it is obtaining enough deposits at a price that
+permits loan growth without further margin compression.</p>
+<p>Sabadell’s valuation is at the low end of the peer set on P/TBV and
+P/E, while its quoted dividend yield is far above peers. The yield
+should be treated as a market signal requiring explanation, rather than
+an independent measure of value. The market appears to recognise both
+the potential for a standalone recovery and the execution risk embedded
+in weak relative NII growth, high operating costs and deposit
+competition.</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>Sabadell’s December valuation snapshot reports a P/TBV of 1.679x and
+RoE of 12.7%; the domestic median P/TBV is 1.82x and median RoE is 16.0%
+(market valuation data, 11 December 2026; country valuation medians).
+The quoted 22 December share price was €3.414, with P/E of 8.079x and
+dividend yield of 16.69% (market data, 22 December 2026). The valuation
+snapshot and quote are from different dates and should not be presented
+as one exact-time trading screen.</p>
+<p><strong>Step 1: Compare with the global RoE regression.</strong> The
+global regression is P/TBV = 0.47 + 0.076 × RoE, with RoE expressed in
+percentage points.</p>
+<ol type="1">
+<li>Sabadell RoE: <strong>12.7%</strong>.</li>
+<li>Regression value: <strong>0.47 + (0.076 × 12.7) =
+1.435x</strong>.</li>
+<li>Observed P/TBV: <strong>1.679x</strong>.</li>
+<li>Difference: <strong>1.679 − 1.435 = 0.244x</strong>, or about 17%
+above the regression value.</li>
+<li>Inverting the relationship, the RoE associated with 1.679x is
+<strong>(1.679 − 0.47) ÷ 0.076 = 15.9%</strong>.</li>
+</ol>
+<p>This simple regression suggests that the market price embeds a higher
+sustainable return than the reported 12.7% RoE. The comparison is not a
+forecast: the regression explains only part of cross-bank valuation
+differences, and it does not account directly for Sabadell’s capital,
+deposit mix, disposal effects or earnings trajectory.</p>
+<p><strong>Step 2: Apply the Gordon P/TBV relationship.</strong> The
+relation is P/TBV ≈ (RoTE − g)/(CoE − g), where RoTE is return on
+tangible equity, g is long-term growth and CoE is cost of equity.
+Sabadell’s RoTE is not stated in the figures, so using reported RoE of
+12.7% as a proxy gives a rough implied cost of equity:</p>
+<ol type="1">
+<li>At <strong>g = 2%</strong>: CoE = (12.7 − 2) ÷ 1.679 + 2 =
+<strong>8.4%</strong>.</li>
+<li>At <strong>g = 3%</strong>: CoE = (12.7 − 3) ÷ 1.679 + 3 =
+<strong>8.8%</strong>.</li>
+</ol>
+<p>Those estimates are below the 9.47% implied cost of equity in the
+Sabadell valuation snapshot and the 10.1% domestic median (market
+valuation data, 11 December 2026; country valuation medians). This gap
+arises partly because the formula uses RoTE while the available bank
+profitability measure is RoE, and partly because the input measures and
+dates may differ. The calculation should therefore be read as a
+sensitivity, not an exact market extraction.</p>
+<p><strong>Step 3: Ask what could change the multiple.</strong> A
+re-rating needs evidence that NII growth can recover while deposit costs
+remain contained, and that the 47.57% cost-to-income ratio can move
+towards peer levels without impairing revenue generation. A de-rating
+would be more likely if deposit costs continue rising faster than loan
+yields, the 98% LDR pushes the bank towards more expensive funding, or
+rate-linked reserves continue to reduce CET1. The next NII and
+deposit-cost disclosures will be more decisive than the current 8.08x
+P/E in isolation.</p>
+<p>The exceptionally high stated dividend yield is another valuation
+tension. Sabadell announced a €325m interim dividend, but the quoted
+16.69% yield is a market-data statistic and should not be extrapolated
+into a recurring payout assumption without a distribution policy and
+post-dividend capital bridge (company Q3 2026 disclosures; market data,
+22 December 2026). For the valuation, the critical question is not
+whether the yield looks high; it is what recurring earnings and capital
+generation can support after the TSB disposal and rate-driven reserve
+movements.</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<p>The 2027–2030 outlook for Sabadell is best framed through the six
+dials in the Global Topics primer, Chapter 26: rates and curve, volumes,
+credit, costs, capital and regulation, and competition and structure.
+Spain entered this period with the ECB deposit rate at 2.75%, inflation
+at 3.7% in November and GDP growth of 2.7% year on year in Q3;
+unemployment was 10.18% in September (national statistics / central
+bank, December 2026). Those conditions leave room for loan growth, but
+do not remove the household and deposit-pricing risks.</p>
+<p><strong>Scenario 1: Margin recovery with controlled deposit
+pricing.</strong> Sabadell’s customer margin approaches management’s
+stated 290bp year-end level, loan growth continues, and deposit costs
+rise more slowly than loan yields. Under this path, fees and a better
+revenue base help the 47.57% cost-to-income ratio trend down, lifting
+RoE from 12.7% towards the 16.0% domestic median. The test is whether
+NII growth moves above the around-1% FY2026 outlook without relying on
+unusually favourable quarter-to-quarter timing (company Q3 2026
+disclosures; country valuation medians).</p>
+<p><strong>Scenario 2: Growth funded by expensive deposits.</strong>
+Loans keep growing faster than the weaker reported deposit series,
+leaving the LDR around or above 98%. Term and online balances retain
+customers but increase marginal funding costs, absorbing part of asset
+repricing. In this case, reported customer margin could remain
+respectable while total NII remains modest; the 6bp Q3 increase in
+deposit costs is the starting warning signal (company Q3 2026
+disclosures).</p>
+<p><strong>Scenario 3: Slower growth with credit and capital
+pressure.</strong> Spain’s unemployment rises further, or household
+repayment capacity weakens while rates remain high. A 25bp cost-of-risk
+increase on Sabadell’s €128.309bn loan book would imply about €321m of
+additional annual credit charges before tax, a material amount beside
+the annualised Q3 recurring-profit run-rate of €1.62bn (company Q3 2026
+disclosures). If market rates also generate further reserve losses, the
+combination would put pressure on both earnings and CET1. See the Global
+Topics primer, Chapters 10, 13 and 15.</p>
+<p><strong>Strategic options.</strong> Sabadell can first focus on
+improving the standalone Spanish franchise: grow lending selectively,
+preserve customer relationships in deposits, increase fee contribution
+and lower the cost base. Its 2025 revenue mix was heavily interest-led,
+with approximately 78% NII and 22% fees, so fee expansion could reduce
+reliance on the lending spread (<a
+href="https://www.grupbancsabadell.com/memoria2025/en/pdf/04/consolidated-annual-financial-statements.pdf">2025
+annual financial statements</a>). Technology investment is relevant
+where it improves customer acquisition, deposit retention or operating
+cost per account; there are no disclosed targets here to quantify those
+gains.</p>
+<p>Capital return is another option, but the relevant constraint is CET1
+after distributions, reserve movements and regulatory requirements—not
+the share-price yield alone. Sabadell reported 39bp of capital
+generation before dividend accrual and announced a €325m interim
+dividend, while the fair-value reserve movement reduced CET1 by 13bp
+(company Q3 2026 disclosures). Further distributions should therefore be
+judged against the next post-dividend capital bridge.</p>
+<p>M&amp;A and ownership remain part of the strategic backdrop. BBVA’s
+2025 bid failed at 25.47% of voting rights, and the 2026 European
+banking debate includes strategic stakes and cross-border consolidation
+(<a
+href="https://www.cnmv.es/webservices/verdocumento/ver?t=%7B44933ba4-ea04-4b74-b27c-036c33d82190%7D">CNMV
+takeover outcome</a>; <a
+href="https://futurebank.tabinsights.com/article/european-banking-consolidation-shifts-from-scale-to-strategic-control-">European
+banking consolidation article</a>). For Sabadell, any future strategic
+transaction would need to be assessed against the standalone value of
+its Spanish deposit franchise, the cost of integration and the capital
+implications. No particular transaction is assumed here.</p>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Number to watch</th>
+<th style="text-align: right;">Latest reference</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quarterly NII</td>
+<td style="text-align: right;">€920m in Q3</td>
+<td>Tests whether the 2.0% sequential rebound continues.</td>
+</tr>
+<tr>
+<td>Nine-month NII growth</td>
+<td style="text-align: right;">−0.6% year on year</td>
+<td>Measures whether the annual earnings trend is improving.</td>
+</tr>
+<tr>
+<td>Deposit-cost change</td>
+<td style="text-align: right;">+6bp in Q3</td>
+<td>Direct read-through to funding pressure and margin retention.</td>
+</tr>
+<tr>
+<td>Customer margin</td>
+<td style="text-align: right;">2.86% in Q3; management expected nearly
+2.90% by year-end</td>
+<td>Checks delivery against management’s stated trajectory.</td>
+</tr>
+<tr>
+<td>Loan growth versus deposit growth</td>
+<td style="text-align: right;">+4.4% versus +1.4% on the stated
+comparison</td>
+<td>Reveals whether funding growth is keeping pace; reconcile with
+management’s separate &gt;4% deposit statement.</td>
+</tr>
+<tr>
+<td>Net LDR</td>
+<td style="text-align: right;">98%</td>
+<td>Indicates how much customer lending is covered by customer
+deposits.</td>
+</tr>
+<tr>
+<td>Fully loaded CET1</td>
+<td style="text-align: right;">13.12%; Q3 reserve effect −13bp</td>
+<td>Tracks capital generation and market-value volatility.</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">47.57%</td>
+<td>Shows whether operating efficiency is converging towards domestic
+peers.</td>
+</tr>
+</tbody>
+</table>
+<p>At the next results, read NII and deposit costs together, then
+reconcile deposit growth by definition and customer type. A
+customer-margin increase without NII growth would point to balance-sheet
+mix, funding or timing effects; a sustained NII recovery with stable
+deposit costs would be stronger evidence that the earnings improvement
+is durable. After that, check CET1 after the dividend and any fair-value
+reserve movement, then compare cost-to-income with core revenue growth.
+Sabadell’s next results will be best judged by whether the 98% LDR
+remains manageable while the bank improves the two relative weaknesses
+that stand out against peers: NII growth and operating efficiency.</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>Sabadell’s Q3 recovery is real: NII rose 2.0% quarter on quarter to
+€920m, but nine-month NII remained down 0.6% year on year.</li>
+<li>Deposit repricing is the central earnings constraint: costs rose 6bp
+in Q3 and the full-year NII outlook was around 1% growth.</li>
+<li>The 98% LDR makes deposit growth and pricing a more pressing
+strategic issue than the headline LCR of 185% or NSFR of 133%
+alone.</li>
+<li>The 13.12% CET1 ratio is comparatively strong, but the 13bp Q3
+reserve reduction shows that market movements can consume capital
+headroom.</li>
+<li>Sabadell’s 47.57% cost-to-income ratio and 12.7% RoE are weaker than
+the domestic peer medians, despite its solid capital ratio.</li>
+<li>At 1.68x P/TBV, the valuation is above the global RoE regression
+estimate for a 12.7% return, implying that investors need to see a
+recovery in profitability.</li>
+</ul>
+<p><strong>Questions and answers</strong></p>
+<ol type="1">
+<li><strong>Numerical:</strong> What was Q3 core banking revenue?
+<strong>Answer:</strong> €920m NII + €340m fees =
+<strong>€1,260m</strong> (company Q3 2026 disclosures).</li>
+<li><strong>Numerical:</strong> What is the annual gross cost of a 25bp
+cost-of-risk increase on €128.309bn of loans? <strong>Answer:</strong>
+€128.309bn × 0.0025 = <strong>about €321m</strong> (company Q3 2026
+disclosures).</li>
+<li>Why is the 98% LDR important even when the LCR is 185%?
+<strong>Answer:</strong> LCR measures short-term liquidity coverage; LDR
+shows that customer loans are close in size to customer deposits. A
+strong liquidity buffer does not guarantee that incremental deposits can
+be gathered cheaply.</li>
+<li>What evidence would most clearly show that Q3’s NII rebound is
+durable? <strong>Answer:</strong> Further NII growth accompanied by
+contained deposit costs, reconciled deposit growth and a stable or
+improving customer margin—not a single sequential increase on its
+own.</li>
+</ol>
+</section>
+</section>

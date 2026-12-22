@@ -1,0 +1,453 @@
+<section
+id="chapter-4.-net-interest-income-i-the-mechanics-of-the-margin"
+class="level1">
+<h1>Chapter 4. Net interest income I: the mechanics of the margin</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>Net interest income (NII) is the gap between what a bank earns on its
+assets and what it pays on its liabilities, multiplied by the size of
+the balance sheet. When interest rates change, both sides reprice, but
+not at the same speed or by the same amount:</p>
+<ul>
+<li>Loans linked to a benchmark rate reprice immediately.</li>
+<li>Fixed-rate mortgages reprice only when they mature.</li>
+<li>Current accounts often never reprice at all.</li>
+</ul>
+<p>Whether a rate change helps or hurts a bank depends on that race
+between the two sides. The key variable in the race is the
+<strong>deposit beta</strong>.</p>
+<p>Analogy: imagine a shop that buys apples on a long contract and sells
+them at today’s market price. When apple prices rise, the shop gains
+until its contract expires. A bank with deposits that never reprice and
+loans that reprice quickly is that shop when rates rise — and the
+reverse when rates fall.</p>
+</section>
+<section id="decomposing-nii-into-its-building-blocks" class="level2">
+<h2>4.1 Decomposing NII into its building blocks</h2>
+<p>Analysts split NII into three parts. This decomposition is the most
+useful single tool in bank analysis.</p>
+<ol type="1">
+<li><strong>Asset margin (lending spread)</strong>: the loan rate minus
+a reference rate of the same maturity (the “funds transfer price”, FTP).
+A mortgage at 4.5% when the 5-year swap rate is 3.75% earns a 75bp asset
+margin. Lloyds’ mortgage completion margins were about 75bp in the third
+quarter of 2026 (Lloyds Q3 2026 earnings call).</li>
+<li><strong>Liability margin (deposit spread)</strong>: the reference
+rate minus the deposit rate. A current account paying 0% when the policy
+rate is 4% earns a 400bp deposit margin. An instant-access saver paying
+2.6% earns 140bp.</li>
+<li><strong>Treasury and other</strong>: the bond portfolio, the hedge,
+the interest on equity (equity has no cost in NII, so it earns the full
+reference rate), and mismatch positions.</li>
+</ol>
+<section id="worked-example-4.1-model-banks-nii-by-source"
+class="level3">
+<h3>Worked example 4.1 — Model Bank’s NII by source</h3>
+<p>Using Chapter 1’s balance sheet with a reference rate of 4.0%:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Source</th>
+<th>Balance (£bn)</th>
+<th>Margin</th>
+<th>NII (£bn)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mortgages</td>
+<td>50</td>
+<td>+0.50% (4.5% − 4.0%)</td>
+<td>0.25</td>
+</tr>
+<tr>
+<td>Business loans</td>
+<td>25</td>
+<td>+2.50%</td>
+<td>0.625</td>
+</tr>
+<tr>
+<td>Cards</td>
+<td>5</td>
+<td>+8.00%</td>
+<td>0.40</td>
+</tr>
+<tr>
+<td>Current accounts</td>
+<td>30</td>
+<td>+4.00% (4.0% − 0%)</td>
+<td>1.20</td>
+</tr>
+<tr>
+<td>Instant savings</td>
+<td>25</td>
+<td>+1.40%</td>
+<td>0.35</td>
+</tr>
+<tr>
+<td>Fixed-term deposits</td>
+<td>15</td>
+<td>0.00%</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>Bank bonds issued</td>
+<td>15</td>
+<td>−0.60%</td>
+<td>−0.09</td>
+</tr>
+<tr>
+<td>Equity and other funding</td>
+<td>15</td>
+<td>equity and other earn the reference rate on the assets they
+fund</td>
+<td>0.44</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td><strong>≈ 3.175</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. Deposit margins (current accounts + savings) = 1.20 + 0.35 =
+£1.55bn, or <strong>49% of NII</strong>. For European retail banks,
+deposit margins are typically about half of NII. This is why European
+bank analysts obsess over deposits. Step 2. Lending margins = 0.25 +
+0.625 + 0.40 = £1.275bn (40%). Step 3. Treasury and equity = the rest.
+Step 4. Insight: if the reference rate falls from 4% to 2% and deposit
+rates cannot go below 0%, the current-account margin halves: −£0.6bn, or
+−19% of NII. That is the “zero lower bound problem” that crushed
+European margins in the 2010s (Chapter 6).</p>
+</section>
+</section>
+<section id="deposit-beta-the-most-important-number-in-banking"
+class="level2">
+<h2>4.2 Deposit beta: the most important number in banking</h2>
+<p><strong>Deposit beta</strong> = change in the deposit rate ÷ change
+in the policy rate.</p>
+<ul>
+<li>A beta of 0 means the bank never passes on rate changes (current
+accounts, mostly).</li>
+<li>A beta of 1 means it passes on all of them (large corporate
+deposits, money-market-like accounts).</li>
+<li>The <strong>cumulative beta</strong> over a hiking cycle is what
+matters for NII.</li>
+</ul>
+<section id="typical-betas-by-product" class="level3">
+<h3>Typical betas by product</h3>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Typical cumulative beta in a hiking cycle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retail current accounts</td>
+<td>0–5%</td>
+</tr>
+<tr>
+<td>Retail instant-access savings</td>
+<td>30–60%</td>
+</tr>
+<tr>
+<td>Retail term deposits and certificates of deposit</td>
+<td>70–100%</td>
+</tr>
+<tr>
+<td>Small-business operating accounts</td>
+<td>10–30%</td>
+</tr>
+<tr>
+<td>Large corporate and wholesale deposits</td>
+<td>70–100%</td>
+</tr>
+</tbody>
+</table>
+<p>The headline beta of a bank is the weighted average of these — and,
+crucially, it changes as customers <strong>migrate</strong> between
+products. JPMorgan’s CFO described the US franchise as “barbelled”
+between very-high-beta and very-low-beta deposits, and said the key
+question in the new 2026 hiking cycle is migration rather than the
+pricing of any single product (JPMorgan Q3 2026 earnings call).</p>
+</section>
+<section id="worked-example-4.2-why-migration-matters-more-than-pricing"
+class="level3">
+<h3>Worked example 4.2 — why migration matters more than pricing</h3>
+<p>Model Bank’s £70bn of deposits: £30bn current accounts (beta 0),
+£25bn savings (beta 50%), £15bn term (beta 90%).</p>
+<p>Step 1. Static cumulative beta = (30 × 0 + 25 × 0.5 + 15 × 0.9) ÷ 70
+= (0 + 12.5 + 13.5) ÷ 70 = <strong>37%</strong>. Step 2. Now rates rise
+by 2 points, and £10bn moves from current accounts to term deposits as
+customers chase yield. Step 3. New mix: 20 / 25 / 25. Beta = (0 + 12.5 +
+22.5) ÷ 70 = <strong>50%</strong>. Step 4. Extra cost from migration =
+13 points of beta × 2% × £70bn = £0.18bn a year — 6% of NII — even
+though no product’s rate changed.</p>
+<p>This is exactly what happened in the UK in 2022–24. Term deposits
+rose from about 15% to about 30% of household savings. Lloyds says
+25–30% of its UK savings book of just over £200bn is fixed-term, rising
+by about £1bn a quarter in 2026 (Lloyds Q3 2026 earnings call). In Hong
+Kong, HSBC reports time deposits at about 38% of the mix, against a peak
+near 40% when rates were last high (HSBC Q3 2026 earnings call).</p>
+</section>
+<section id="history-of-betas-why-each-cycle-is-different"
+class="level3">
+<h3>History of betas: why each cycle is different</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Cycle</th>
+<th>US cumulative deposit beta (approximate, industry)</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1994–95</td>
+<td>~35–40%</td>
+<td>Fast hikes, limited competition</td>
+</tr>
+<tr>
+<td>2004–06</td>
+<td>~40–50%</td>
+<td>Long cycle; online banks such as ING Direct competed</td>
+</tr>
+<tr>
+<td>2015–19</td>
+<td>~25–35%</td>
+<td>Huge excess deposits after QE; slow hikes</td>
+</tr>
+<tr>
+<td>2022–23</td>
+<td>Started at about 10%, reached about 45–50%</td>
+<td>The fastest hikes in 40 years; money funds and Treasury bills
+competed; digital banks; the SVB scare</td>
+</tr>
+<tr>
+<td>2026 re-hike</td>
+<td>Starting from a higher base</td>
+<td>Customers are more rate-aware; high-yield accounts are already
+widespread</td>
+</tr>
+</tbody>
+</table>
+<p>The lesson: betas rise with the level of rates, the speed of hikes,
+the ease of switching (apps, instant payments) and the availability of
+alternatives (money-market funds, Treasury bills, stablecoins). Each of
+those has risen structurally since 2015.</p>
+</section>
+</section>
+<section id="asset-sensitivity-how-banks-measure-their-rate-exposure"
+class="level2">
+<h2>4.3 Asset sensitivity: how banks measure their rate exposure</h2>
+<p>Banks disclose a <strong>NII sensitivity</strong> (sometimes
+“earnings at risk”): the change in 12-month NII from an instant,
+parallel 100bp or 200bp rate shift, with a static balance sheet. Read it
+with care:</p>
+<ol type="1">
+<li><strong>It assumes modelled betas</strong>, which may be wrong.
+JPMorgan said it is probably “a little bit more asset sensitive than the
+EaR shows” because consumer betas have been lower than modelled
+(JPMorgan Q3 2026 earnings call).</li>
+<li><strong>It ignores mix shift</strong> (Worked example 4.2).</li>
+<li><strong>Its first-year effect is not the long-run effect.</strong>
+Hedges and fixed-rate assets reprice over years (Chapter 5).</li>
+</ol>
+<section id="worked-example-4.3-building-a-repricing-gap"
+class="level3">
+<h3>Worked example 4.3 — building a repricing gap</h3>
+<p>Step 1. Sort Model Bank’s assets and liabilities by when they
+reprice:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bucket</th>
+<th>Assets repricing (£bn)</th>
+<th>Liabilities repricing (£bn)</th>
+<th>Gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Within 3 months</td>
+<td>Business loans 25, cards 5, cash 8, 20% of mortgages = 48</td>
+<td>Savings 25 × beta 0.5 = 12.5 effective; term 5; bank bonds 5 =
+22.5</td>
+<td>+25.5</td>
+</tr>
+<tr>
+<td>3–12 months</td>
+<td>10% of mortgages, part of the bonds = 8</td>
+<td>Term 10; bonds 2 = 12</td>
+<td>−4</td>
+</tr>
+<tr>
+<td>1–5 years</td>
+<td>70% of mortgages = 35, bonds 10 = 45</td>
+<td>Bonds 8</td>
+<td>+37</td>
+</tr>
+</tbody>
+</table>
+<p>Step 2. The 12-month cumulative gap = +25.5 − 4 = +£21.5bn of
+effectively repricing assets in excess of liabilities. Step 3. A +100bp
+shift adds roughly £21.5bn × 1% × (average time remaining in year, ~0.6)
+≈ <strong>+£0.13bn</strong>, or +4% of NII in year one. That is “asset
+sensitive”. Step 4. In years two to five, the fixed-rate mortgages and
+bonds reprice too, so the long-run effect is larger, at perhaps
++£0.3–0.4bn.</p>
+</section>
+</section>
+<section
+id="how-banks-differ-by-country-preview-of-the-country-chapters"
+class="level2">
+<h2>4.4 How banks differ by country (preview of the country
+chapters)</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>System</th>
+<th>Typical mortgage rate structure</th>
+<th>Deposit beta regime</th>
+<th>Rate sensitivity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United States</td>
+<td>30-year fixed (mostly held in bonds and mortgage-backed
+securities)</td>
+<td>Competitive; higher betas</td>
+<td>Moderately asset sensitive; large bond books</td>
+</tr>
+<tr>
+<td>United Kingdom</td>
+<td>2–5 year fixed</td>
+<td>Mid betas; structural hedges</td>
+<td>Hedged: NII rises over years as the hedge rolls</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>Mixed: variable in Spain, Italy and Portugal; fixed in France,
+Germany and the Netherlands</td>
+<td>Low betas on sight deposits</td>
+<td>Spain and Italy very sensitive; France slow</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>Over 90% variable</td>
+<td>Mid betas; mortgage competition</td>
+<td>Near-neutral; competition absorbs rate changes</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>Mostly variable mortgages; large JGB holdings</td>
+<td>Betas very low after 30 years of zero rates</td>
+<td>Very sensitive to rate rises (Chapter 6)</td>
+</tr>
+<tr>
+<td>China</td>
+<td>Loan Prime Rate-linked, set administratively</td>
+<td>Deposit rates guided</td>
+<td>Policy-driven; margins at record lows</td>
+</tr>
+<tr>
+<td>Gulf (GCC)</td>
+<td>Corporate floating; dollar pegs</td>
+<td>Large non-interest-bearing current accounts (Islamic banks)</td>
+<td>Highly asset sensitive to US rates</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-the-future-holds-for-nii-mechanics" class="level2">
+<h2>4.5 What the future holds for NII mechanics</h2>
+<ol type="1">
+<li><strong>Structurally higher betas.</strong> Instant switching, open
+banking and high-yield savings apps make migration faster. A reasonable
+planning assumption is that each future hiking cycle’s beta will be 5–10
+points higher than the equivalent past cycle.</li>
+<li><strong>Tokenised money and stablecoins.</strong> If payment
+stablecoins or tokenised money-market funds become widely used for
+everyday balances, the zero-beta current account — the most valuable
+liability in banking — shrinks (Chapter 20).</li>
+<li><strong>More hedging.</strong> After 2023, banks and regulators
+prefer hedged, stable NII. Expect more European and Asian banks to adopt
+UK-style structural hedges.</li>
+<li><strong>Rate volatility as the new normal.</strong> If 2026’s
+re-hiking cycle teaches anything, it is that banks need to model two-way
+rate risk, not only “lower for longer”.</li>
+</ol>
+</section>
+<section id="how-to-make-sense-of-nii-news" class="level2">
+<h2>4.6 How to make sense of NII news</h2>
+<p>When a bank says “NII will grow X% next year”, decompose it:</p>
+<ol type="1">
+<li>How much is rates? JPMorgan attributes about a quarter of its guided
+growth to the forward curve.</li>
+<li>How much is volume?</li>
+<li>How much is mix — deposits moving to higher-cost products, loans
+moving to lower-margin segments?</li>
+<li>How much is hedging and bond roll?</li>
+<li>What deposit beta and curve does the guidance assume, and what does
+the market forward curve imply? Lloyds explicitly assumes Bank Rate
+stays at 4% through 2027, with swap rates below market (Lloyds Q3 2026
+earnings call). If market rates stay higher, its hedge income would beat
+its plan.</li>
+</ol>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>NII = asset margins + liability (deposit) margins + treasury and
+equity income.</li>
+<li>Deposit margins are often half of a retail bank’s NII.</li>
+<li>Deposit beta is the key variable, and migration between products
+matters more than headline pricing.</li>
+<li>NII sensitivity disclosures are static and can mislead; build a
+repricing gap.</li>
+<li>Countries differ enormously in mortgage structure and hedging, so
+the same rate move has opposite effects in different systems.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>Model Bank’s reference rate rises from 4% to 5%. Current accounts
+stay at 0% and the savings beta is 50%. Ignoring migration, what happens
+to deposit-margin NII? (Answer: current accounts +£0.30bn; savings 25 ×
+0.5% = +£0.125bn; total +£0.425bn.)</li>
+<li>Why did UK banks’ NII keep rising in 2025–26 even as Bank Rate
+fell?</li>
+<li>Which is more dangerous for NII: a 100bp rate cut or a 10-point
+shift of deposits from current accounts to term accounts? Calculate for
+Model Bank.</li>
+</ol>
+</section>
+</section>

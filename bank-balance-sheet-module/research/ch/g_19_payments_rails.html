@@ -1,0 +1,356 @@
+<section
+id="chapter-19.-payments-rails-the-plumbing-that-decides-who-owns-the-customer"
+class="level1">
+<h1>Chapter 19. Payments rails: the plumbing that decides who owns the
+customer</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>Payments are the most frequent interaction a customer has with a bank
+— several times a day, against a loan once in years. Whoever controls
+the payment controls the data, the relationship and, increasingly, the
+deposit.</p>
+<p>For decades, card networks (Visa, Mastercard) and banks shared the
+economics through interchange fees. Now public instant-payment rails —
+Pix in Brazil, UPI in India, FedNow in the US, SEPA Instant and Wero in
+Europe — are making account-to-account payments free and instant. That
+threatens card fees and gives fintechs a cheap way in.</p>
+<p>The expert question for each country: is payments revenue a bank
+profit pool, a network profit pool, or a free public utility?</p>
+<p>Analogy: payments rails are like roads. Card networks built toll
+motorways; governments are now building free public roads alongside
+them. The toll operators keep the premium traffic (credit, cross-border,
+rewards) while everyday journeys move to the free roads.</p>
+</section>
+<section id="how-a-card-payment-pays-everyone" class="level2">
+<h2>19.1 How a card payment pays everyone</h2>
+<section id="worked-example-19.1-the-economics-of-a-100-card-payment"
+class="level3">
+<h3>Worked example 19.1 — the economics of a £100 card payment</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Participant</th>
+<th>US credit card</th>
+<th>EU consumer credit card (capped)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Merchant pays (merchant discount rate)</td>
+<td>About $2.50 (2.5%)</td>
+<td>About €0.80–1.20</td>
+</tr>
+<tr>
+<td>Issuing bank receives interchange</td>
+<td>About $2.00</td>
+<td>€0.30 (0.3% cap)</td>
+</tr>
+<tr>
+<td>Network (Visa/Mastercard) fees</td>
+<td>About $0.15</td>
+<td>About €0.15</td>
+</tr>
+<tr>
+<td>Acquirer (merchant’s bank or processor)</td>
+<td>About $0.35</td>
+<td>Remainder</td>
+</tr>
+</tbody>
+</table>
+<p>The US issuer’s $2 funds rewards (about 1–1.5%) and credit losses,
+leaving a margin. The US card business is a big profit pool for JPM,
+Capital One, Amex and Citi.</p>
+<p>The EU cap (the Interchange Fee Regulation, 2015: 0.2% debit, 0.3%
+credit) destroyed issuer card economics in Europe, so European banks
+make little from cards. This is why EU card rewards are rare, and one
+reason European retail banking RoE was lower in the 2010s.</p>
+<p>The US debit cap (the Durbin amendment, 2011: 21¢ + 0.05% for banks
+over $10bn) cut big-bank debit revenue by about half. This is why US
+fintech debit cards partner with banks under $10bn, which are
+exempt.</p>
+</section>
+</section>
+<section id="instant-public-rails-the-2026-scoreboard" class="level2">
+<h2>19.2 Instant public rails: the 2026 scoreboard</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Rail</th>
+<th>Launched</th>
+<th>2026 scale</th>
+<th>What it did to banks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UPI (India)</td>
+<td>2016</td>
+<td>24.72bn transactions in November 2026 (about 824m a day), worth
+₹31.13 lakh crore, +21% y/y in volume; 763 banks live (<a
+href="https://www.npci.org.in/product/upi/product-statistics">NPCI</a>,
+<a
+href="https://www.businesstoday.in/latest/trends/photo/upi-in-november-about-9500-payments-every-second-and-a-record-824-million-a-day-570538-2026-12-01">Business
+Today</a>)</td>
+<td>Zero merchant fee (MDR) for UPI; payments are a public good; PhonePe
+and Google Pay hold 77% of app volume (<a
+href="https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026/">MediaNama</a>);
+banks keep the accounts but not the front end</td>
+</tr>
+<tr>
+<td>Pix (Brazil)</td>
+<td>2020</td>
+<td>Record 331.3m transactions on 18 December 2026; 76bn in
+January–October 2026, +17.6%; 55.2% of all payment transactions in H1
+2026 (<a
+href="https://www.bcb.gov.br/en/financialstability/spi-statistics">Banco
+Central do Brasil</a>, <a
+href="https://www.riotimesonline.com/brazil-fintech-2026-complete-guide/">Rio
+Times</a>)</td>
+<td>Destroyed TED/DOC transfer fees; helped Nubank; reduced cash; Pix
+Automático and Pix Parcelado (instalments) challenge cards</td>
+</tr>
+<tr>
+<td>FedNow (US)</td>
+<td>July 2023</td>
+<td>Q3 2026: 6.38m payments, $370.9bn; about 69,000 a day; over 2,000
+institutions, 98% community banks and credit unions (<a
+href="https://www.frbservices.org/resources/financial-services/fednow-service-resources/fednow-service-volume-value-statistics/">Federal
+Reserve Financial Services</a>, <a
+href="https://www.digitaltransactions.net/fednow-says-42-of-participants-only-use-it-for-instant-payments/">Digital
+Transactions</a>)</td>
+<td>Still tiny against cards and ACH; The Clearing House’s RTP (owned by
+big banks) processes about 150m a quarter</td>
+</tr>
+<tr>
+<td>Wero / EPI (Europe)</td>
+<td>2024</td>
+<td>About 60m users in Belgium, France, Germany and Luxembourg;
+e-commerce in Germany, Belgium and the Netherlands; iDEAL migration by
+end-2027; interoperability with Bizum and Bancomat (about 130m users in
+13 countries) (<a
+href="https://wero-wallet.eu/news/wero-ecommerce-netherlands">EPI/Wero</a>)</td>
+<td>A bank-owned European alternative to Visa/Mastercard and PayPal —
+“payment sovereignty”</td>
+</tr>
+</tbody>
+</table>
+<section id="worked-example-19.2-why-pix-hurt-brazilian-bank-fees"
+class="level3">
+<h3>Worked example 19.2 — why Pix hurt Brazilian bank fees</h3>
+<p>Step 1. Before Pix, a Brazilian bank charged about R$10–20 per TED
+transfer. A mid-size bank processing 50m paid TEDs a year earned about
+R$750m. Step 2. Pix is free for individuals. Nearly all TED volume moved
+to Pix within two years. Step 3. The bank lost most of that fee income,
+but gained data and cheaper cash handling. Merchants can now accept Pix
+at about 0.2–1% versus 1.5–2.5% for debit and credit cards. Step 4. The
+lesson for other countries: a public rail transfers value from banks to
+consumers and merchants. Banks that respond by competing on credit,
+investments and service keep their RoE; Itaú’s has stayed above 20%.</p>
+</section>
+</section>
+<section id="history" class="level2">
+<h2>19.3 History</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Development</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1950</td>
+<td>Diners Club, the first general-purpose charge card</td>
+</tr>
+<tr>
+<td>1958–66</td>
+<td>BankAmericard (later Visa) and Master Charge (Mastercard), owned by
+banks</td>
+</tr>
+<tr>
+<td>1970s</td>
+<td>ACH (US), BACS (UK) for batch payments; SWIFT (1973)</td>
+</tr>
+<tr>
+<td>1998–2008</td>
+<td>PayPal; Visa IPO (2008) and Mastercard IPO (2006) — networks leave
+bank ownership</td>
+</tr>
+<tr>
+<td>2008</td>
+<td>UK Faster Payments, the first major instant rail</td>
+</tr>
+<tr>
+<td>2011</td>
+<td>US Durbin debit cap</td>
+</tr>
+<tr>
+<td>2015</td>
+<td>EU interchange caps; PSD2 (2015, effective 2018) opens accounts to
+third parties</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>India UPI</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>US RTP (The Clearing House); SEPA Instant</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>Brazil Pix</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>FedNow</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>EU Instant Payments Regulation: banks must offer instant euro
+payments at no more than the price of a standard transfer (from
+January/October 2025); Wero launched</td>
+</tr>
+<tr>
+<td>2025–26</td>
+<td>Stablecoin rails (Chapter 20); agentic AI payments (Visa, Mastercard
+Agent Pay)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="the-live-debates" class="level2">
+<h2>19.4 The live debates</h2>
+<ol type="1">
+<li><strong>Will instant rails kill cards?</strong> In India and Brazil
+they have cannibalised debit and small transactions. Credit cards
+survive because they offer credit and rewards. In the US, card economics
+plus consumer habits make cards resilient. The risk is legislation: the
+Credit Card Competition Act would require a second network on credit
+cards.</li>
+<li><strong>Who owns the front end?</strong> In India, PhonePe and
+Google Pay own the UPI interface; banks are utilities behind them. In
+Brazil, banks and Nubank own the apps. In Europe, banks own Wero. Owning
+the front end is what preserves the customer relationship.</li>
+<li><strong>Interchange litigation and regulation.</strong> US merchants
+have sued Visa and Mastercard for decades. Settlements cap or lower
+fees; the UK Payment Systems Regulator has capped cross-border
+interchange.</li>
+<li><strong>Cross-border payments</strong>: an expensive, slow,
+high-margin business for correspondent banks (JPM, Citi, HSBC,
+Deutsche). It is threatened by UPI and Pix linkages (UPI is live in 11
+countries), by Project Nexus and by stablecoins.</li>
+</ol>
+</section>
+<section id="bank-level-implications" class="level2">
+<h2>19.5 Bank-level implications</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank type</th>
+<th>Exposure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US card issuers (JPM, COF, AXP, C)</td>
+<td>Large interchange and card NII profit pool; regulatory risk
+(late-fee rule, CCCA)</td>
+</tr>
+<tr>
+<td>Transaction banks (JPM, Citi, HSBC, BNY, DB)</td>
+<td>Cross-border, FX, liquidity management; threatened by tokenisation
+and stablecoins but also building them (Kinexys)</td>
+</tr>
+<tr>
+<td>Brazil (Itaú, Bradesco, Nu)</td>
+<td>Fees already compressed by Pix; competition in credit</td>
+</tr>
+<tr>
+<td>India (HDFC, ICICI, SBI)</td>
+<td>UPI is free, so banks monetise through credit (UPI credit lines) and
+deposits</td>
+</tr>
+<tr>
+<td>European banks</td>
+<td>Low card economics; Wero is a strategic bet to keep customers from
+Apple Pay and PayPal</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>19.6 What the future holds</h2>
+<ol type="1">
+<li><strong>Account-to-account payments at checkout</strong>: Pix, UPI
+and Wero spread to e-commerce and point of sale. Merchants push for them
+because they are cheaper.</li>
+<li><strong>Credit on rails</strong>: UPI credit lines and Pix
+instalments bring credit to instant rails and challenge the credit
+card’s last moat.</li>
+<li><strong>Agentic payments</strong>: AI agents that shop and pay on a
+customer’s behalf. The networks (Visa Intelligent Commerce, Mastercard
+Agent Pay) are positioning to stay in the loop.</li>
+<li><strong>Interlinking of national rails</strong> (Project Nexus, the
+UPI–PayNow link) makes cross-border retail payments cheaper.</li>
+<li><strong>Stablecoin and tokenised-deposit rails</strong> for
+corporate and cross-border use (Chapter 20).</li>
+</ol>
+</section>
+<section id="how-to-make-sense-of-payments-news" class="level2">
+<h2>19.7 How to make sense of payments news</h2>
+<ol type="1">
+<li>Ask <strong>which profit pool</strong> is at risk: interchange,
+transfer fees, FX or cross-border.</li>
+<li>Who <strong>owns the front end</strong> — the bank, a fintech,
+BigTech or a public rail?</li>
+<li>Watch <strong>regulatory caps</strong> and
+<strong>litigation</strong> on interchange.</li>
+<li>Look for <strong>credit migrating to rails</strong> (instalments,
+credit lines).</li>
+<li>Compare <strong>volumes</strong>: instant rails’ share of
+transactions versus cards.</li>
+</ol>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>Payments drive customer relationships and data; interchange is a
+major profit pool in the US but capped in the EU.</li>
+<li>Public instant rails (UPI 24.7bn transactions a month; Pix records
+of 331m a day) are making basic payments free.</li>
+<li>FedNow is still small; Wero is Europe’s sovereignty play.</li>
+<li>The front-end owner keeps the customer. The next frontier is credit
+and AI agents on rails.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>Why do US fintech debit cards typically partner with banks under
+$10bn of assets?</li>
+<li>If 20% of a US issuer’s credit card spend moved to free
+account-to-account payments, what revenue lines would it lose?</li>
+<li>Why did Pix help Nubank but not destroy Itaú?</li>
+</ol>
+</section>
+</section>

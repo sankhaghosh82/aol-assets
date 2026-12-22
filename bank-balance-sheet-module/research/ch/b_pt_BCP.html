@@ -1,0 +1,968 @@
+<section id="millennium-bcp-deep-dive" class="level1">
+<h1>Millennium bcp — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Millennium bcp is Banco Comercial Português, a privately owned
+Portuguese banking group whose main business is taking deposits and
+lending to households and companies; its international operations are
+principally in Poland, Mozambique and Angola (<a
+href="https://ind.millenniumbcp.pt//en/Institucional/investidores/Documents/Apresentacao_de_Resultados/2026/Earnings_MillenniumBCP_9M26_final_28102026.pdf">company
+business description</a>). In the nine months to 30 September 2026, the
+group increased net interest income and profit while its net interest
+margin narrowed, making the price of deposits the central test of
+earnings durability (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">9M
+2026 results release</a>).</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Millennium bcp</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$122.76bn</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Net interest margin (NIM)</td>
+<td style="text-align: right;">2.85%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Net interest income (NII) growth, 9M year on year</td>
+<td style="text-align: right;">5.8%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Return on equity (RoE) / return on tangible equity (RoTE)</td>
+<td style="text-align: right;">14.9% / 15.5%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">36.3%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Common Equity Tier 1 (CET1)</td>
+<td style="text-align: right;">15.2%; distribution condition above
+13.5%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">330%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Net loan-to-deposit ratio (LDR)</td>
+<td style="text-align: right;">69.9%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Non-performing loan (NPL) ratio</td>
+<td style="text-align: right;">2.2%</td>
+<td><a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">Company
+Q3 2026 disclosures</a></td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">€15.8bn equivalent as quoted in US
+dollars; €1.067 share price on 22 December</td>
+<td>22 December 2026 market quote</td>
+</tr>
+<tr>
+<td>Price to tangible book (P/TBV) / price to book (P/B)</td>
+<td style="text-align: right;">2.17x / 2.08x at the 11 December market
+observation</td>
+<td><a
+href="https://admiralmarkets.com/education/articles/shares/bcp-stock-millennium-bcp-december-2026">December
+2026 valuation observation</a></td>
+</tr>
+<tr>
+<td>Price-to-earnings ratio (P/E) / dividend yield</td>
+<td style="text-align: right;">14.61x / 3.22% on 22 December</td>
+<td>22 December 2026 market quote</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can BCP deliver management’s
+mid-teens Portugal NII growth in 2026 and 2027 as its retail deposit
+beta rises from about 50% to 55%–56%, without giving back the earnings
+through weaker margins?</strong> (Millennium bcp Q3 2026 earnings
+call)</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<p>Millennium bcp was founded in 1985 by a group of Portuguese
+entrepreneurs led by Jardim Gonçalves. Its growth through acquisitions
+helped build a national branch and customer franchise; the later
+integration of acquired banks left it with the scale of a major domestic
+lender and a more complex legacy than a single-market start-up.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1985</td>
+<td>Banco Comercial Português was founded by Jardim Gonçalves and other
+Portuguese entrepreneurs.</td>
+<td>The group began as a private-sector challenger in a market with a
+large state-owned incumbent.</td>
+</tr>
+<tr>
+<td>1990s</td>
+<td>BCP expanded through acquisitions, including Banco Português do
+Atlântico.</td>
+<td>Acquired scale and customers underpin the broad Portuguese retail
+and corporate franchise.</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>BCP acquired Banco Pinto &amp; Sotto Mayor and Banco Mello.</td>
+<td>Integration enlarged the domestic platform and helped establish the
+group’s position among Portugal’s leading banks.</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>BCP took control of the Polish bank that became Bank
+Millennium.</td>
+<td>Poland is now a material international operation and contributes to
+group growth and capital use.</td>
+</tr>
+<tr>
+<td>2007</td>
+<td>A proposed combination with Banco BPI did not proceed.</td>
+<td>BCP remained an independent listed group rather than becoming part
+of a larger domestic combination.</td>
+</tr>
+<tr>
+<td>2012</td>
+<td>Portugal’s banking crisis led to state-backed capital support for
+BCP through contingent convertible instruments.</td>
+<td>The episode remains relevant to how investors assess capital
+conservation, distributions and stress resilience.</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>BCP repaid the state contingent convertible instruments.</td>
+<td>Repayment marked the completion of a major part of the post-crisis
+capital repair.</td>
+</tr>
+</tbody>
+</table>
+<p>BCP’s acquired scale is visible in the current business mix: it
+serves Portuguese retail customers, small firms and large corporates,
+while consolidating Bank Millennium in Poland and operating in
+Mozambique and Angola (<a
+href="https://ind.millenniumbcp.pt//en/Institucional/investidores/Documents/Apresentacao_de_Resultados/2026/Earnings_MillenniumBCP_9M26_final_28102026.pdf">company
+business description</a>). The 50.1% holding in Bank Millennium is fully
+consolidated at group level, so Polish growth, credit quality and
+capital requirements feed through to BCP’s consolidated numbers. That
+international footprint differentiates BCP from a pure Portuguese
+mortgage-and-deposit story, but it also means that the group result is
+not a clean read-through from Portuguese monetary conditions alone.</p>
+<p>The 2012 support and 2017 repayment give the capital discussion
+particular weight. At September 2026, fully implemented CET1 was 15.2%,
+with a pro forma ratio of 16.9% excluding distributions (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">regulatory
+and capital report</a>). Management presents shareholder returns as
+conditional on capital, rather than as an unconditional commitment: the
+9M disclosures referred to distributions of up to 75% while maintaining
+CET1 above 13.5%, while the Q3 call described a higher, tiered payout
+formula tied to the year-end pre-distribution ratio (Millennium bcp Q3
+2026 earnings call). The history makes that condition more than a
+technical footnote; investors will want to see the capital retained
+after payouts, not simply the pre-distribution headline.</p>
+<p>The group’s cultural balance is visible in its current priorities.
+Management is pursuing mid-teens Portugal NII growth while also
+describing deposit pricing as competitive, credit growth as healthy and
+distributions as dependent on capital generation (Millennium bcp Q3 2026
+earnings call). In the same call, it expected credit risk in Portugal at
+or below 35 basis points, but explicitly treated that as an expectation
+rather than a commitment. BCP’s investor case is therefore not merely
+that the bank has recovered from crisis-era pressures; it is whether a
+group built through expansion and repair can sustain earnings and
+returns while growing lending, managing international exposures and
+returning capital.</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>BCP takes customer deposits and uses them to fund home loans,
+consumer lending and business credit. In 9M 2026, gross loans were
+€66.2bn and customer funds were €116.3bn; loans grew 7.8% year on year,
+faster than customer funds at 7.1% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). The 69.9% net LDR shows that deposits exceed
+customer lending by a substantial margin, but it does not tell us that
+deposits are cheap or immovable. Management said the Portuguese market
+was becoming more competitive and expected retail deposit beta to rise
+from about 50% to 55%–56% (Millennium bcp Q3 2026 earnings call).</p>
+<p>BCP’s customer businesses include Retail Banking, Companies and
+Corporate, Private Banking and International Business. Retail Banking
+includes the Portuguese branch network and ActivoBank; Companies and
+Corporate serves firms from smaller businesses to large corporates;
+International Business includes Poland, Mozambique and Angola (<a
+href="https://ind.millenniumbcp.pt//en/Institucional/investidores/Documents/Apresentacao_de_Resultados/2026/Earnings_MillenniumBCP_9M26_final_28102026.pdf">company
+business description</a>). In FY2025, NII represented about 77% of core
+income—NII plus net fees and commissions—and fees about 23%; insurance
+distribution is included in fees, while trading and other income are
+separate (<a
+href="https://ind.millenniumbcp.pt//en/Institucional/investidores/Documents/Apresentacao_de_Resultados/2026/Earnings_MillenniumBCP_9M26_final_28102026.pdf">company
+business description</a>). That 77% share makes the deposit and
+asset-pricing debate more consequential for BCP than a business model
+with a larger fee contribution.</p>
+<p>The asset mix is weighted towards mortgages, securities and corporate
+credit. Mortgages were 27.5% of assets, investment securities 24.1%, and
+corporate and commercial loans 22.1%; consumer and other retail loans
+were 7.1%. Cash and central-bank balances were 3.4%, with interbank
+placements at 0.9%. On the funding side, customer deposits were 81.2% of
+assets and issued debt securities 2.9%; equity was 8.4% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">company
+Q3 2026 disclosures</a>). Deposits are not split by holder in the
+available mix, so the retail-versus-corporate funding profile cannot be
+quantified from these percentages. The 24.1% securities share is
+material, but public figures here do not divide it fully between
+government, trading and non-trading holdings.</p>
+<p>Interest-rate transmission reaches BCP through several channels.
+Portuguese mortgages reset with euro-area reference rates to varying
+degrees; the exact share of BCP’s book by reset type is not stated here.
+Management said asset repricing had contributed more than deposit
+repricing to quarter-on-quarter NII movement, citing a large base of
+non-remunerated current accounts and lags in deposit pass-through
+(Millennium bcp Q3 2026 earnings call). It also identified loan volumes,
+the average rate of the loan portfolio and the renewal of balance-sheet
+hedges at higher rates as contributors to Portuguese NII growth.
+Maturing hedges being replaced at higher rates were described as a
+positive income factor (Millennium bcp Q3 2026 earnings call).</p>
+<p>This is an important distinction: the margin is not simply the result
+of the policy rate multiplied by loans less deposits. BCP’s 9M NIM
+declined from 2.92% to 2.85% even as NII rose 5.8% year on year (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Volume growth, delayed asset repricing and
+hedge replacement can lift total NII while the average spread on assets
+narrows. The ECB deposit rate was 2.75% on 17 December 2026, after
+reaching 2.50% in September (national statistics / central bank,
+December 2026; <a
+href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html">ECB
+September rate decision</a>). That policy rate is context, not a direct
+measure of BCP’s own asset yield or deposit cost.</p>
+<p>Fees provide a second earnings engine, but not one large enough to
+remove the importance of NII. BCP reported healthy fee growth in
+Portugal, with transactional fees and investment and bancassurance fees
+contributing; management also pointed to further fee potential in Poland
+(Millennium bcp Q3 2026 earnings call). No segment-level fee amounts are
+stated in the current figures, so the contribution cannot be
+reconstructed as a euro bridge. Operating costs rose 5.3% year on year,
+while the cost-to-income ratio was 36.3% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). The ratio supports strong operating
+efficiency, but the cost increase means that sustaining it requires
+income growth to keep pace.</p>
+<p><strong>Model Portugal Bank.</strong> Model Portugal Bank is
+illustrative and built from Portugal’s reported medians, rounded
+sensibly. Because BCP is the only listed Portuguese bank in this
+comparison, the country medians equal BCP’s reported metrics and are not
+an independent peer benchmark.</p>
+<ol type="1">
+<li><strong>Start with the reported income engine.</strong> BCP recorded
+€2,293.0m of NII in 9M 2026, up 5.8% year on year; its NIM was 2.85%,
+against 2.92% in 9M 2025 (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). NII is interest income less interest expense;
+it is not total operating income.</li>
+<li><strong>Add non-interest income.</strong> The full 9M 2026 fee,
+trading and other-income totals needed to turn NII into total operating
+income are not stated in the figures used here. The FY2025 core-income
+mix gives a reference composition—77% NII and 23% fees—but it is not a
+substitute for the 9M 2026 income statement (<a
+href="https://ind.millenniumbcp.pt//en/Institucional/investidores/Documents/Apresentacao_de_Resultados/2026/Earnings_MillenniumBCP_9M26_final_28102026.pdf">company
+business description</a>).</li>
+<li><strong>Apply operating costs.</strong> The 36.3% cost-to-income
+ratio means operating costs were 36.3 cents for each euro of operating
+income in the reported period (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Without the full operating-income denominator,
+the cost amount cannot be reconstructed from the ratio alone.</li>
+<li><strong>Account for provisions, tax and other items.</strong> The
+reported cost of risk was 34 basis points, and net profit was €873.7m
+for 9M 2026 (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). A complete numerical bridge from operating
+income through impairment, tax and exceptional items would require the
+relevant statement line amounts; those amounts are not inferred from the
+final profit.</li>
+<li><strong>Read the returns.</strong> RoE was 14.9% and RoTE was 15.5%,
+while the same figures are Portugal’s listed-bank medians because the
+comparison contains only BCP (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). The 0.6-point difference reflects the
+tangible-equity denominator being smaller than total shareholders’
+equity; it is not extra profit.</li>
+</ol>
+<p>A useful calculation from the reported figures is €873.7m of 9M net
+profit divided by €2,293.0m of NII, or 38.1%. This is not a profit
+margin: the numerator is after tax and after credit costs, while the
+denominator is a pre-cost income line. It does show why NII growth alone
+does not explain the return. BCP’s 14.9% RoE combines a 2.85% margin,
+low 36.3% cost-to-income ratio, 34bp cost of risk and capital structure;
+its domestic “median” is the same franchise, not a separate bank against
+which to claim outperformance.</p>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>The Q3 call’s key message was that management expected Portuguese NII
+to grow in the mid-teens in both 2026 and 2027, absent a major
+disruption and provided competitive pricing trends remained supportive
+(Millennium bcp Q3 2026 earnings call). Management described 13.9%
+Portugal NII growth in the period under discussion, attributing it to
+volume growth, the average rate of the portfolio, delayed repricing of
+assets and hedge renewal at higher rates (Millennium bcp Q3 2026
+earnings call). That was a Portugal-specific growth figure, not the
+group’s 9M NII increase of 5.8%.</p>
+<p>Management’s deposit explanation was unusually direct. Retail deposit
+beta in Portugal was around 50%, with an expected increase to 55%–56%;
+the bank expected only a small shift between term and demand deposits,
+around one percentage point, rather than a major change in mix
+(Millennium bcp Q3 2026 earnings call). Executives also said the market
+was becoming more competitive as customers responded more to deposit
+pricing when rates were higher. That admission is central to the debate:
+BCP’s large base of non-remunerated current accounts had helped hold
+deposit pass-through below asset repricing, but management no longer
+assumes the beta will stay flat.</p>
+<p>Analysts pressed on the drivers of quarter-on-quarter Portugal NII
+growth, the contribution from hedges and portfolio repricing, the pace
+at which loans reset, and the bank’s rate sensitivity. Management
+explained the main sources but did not give a parallel-rate NII
+sensitivity in the cited discussion; it directed analysts seeking more
+spreadsheet detail to investor relations (Millennium bcp Q3 2026
+earnings call). That leaves an analytical asymmetry: management
+describes the mechanism and direction of the hedge contribution, but the
+public figures do not quantify how much NII changes for a
+100-basis-point shock.</p>
+<p>The growth picture was broad but not uniform. Group loans grew 7.8%
+year on year to €66.2bn, while customer funds increased 7.1% to
+€116.3bn; in Portugal, loans rose 7.8% and customer funds 5.8% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Management said mortgage growth in Portugal
+was around 10% year on year, while corporate and small and medium-sized
+enterprise growth was around 5%, with the latest quarter showing faster
+sequential corporate growth (Millennium bcp Q3 2026 earnings call). The
+direction of lending mix matters for both margin and risk-weighted
+assets: management expected future growth to tilt more towards small and
+medium-sized enterprises and corporates, which it said could drive
+risk-weighted asset growth somewhat above credit growth (Millennium bcp
+Q3 2026 earnings call).</p>
+<p>On costs, management reported 5.8% cost growth in Portugal and 4.8%
+in international operations, with Portugal’s cost-to-income ratio at 33%
+on the call’s geographic measure (Millennium bcp Q3 2026 earnings call).
+The group’s reported 9M cost-to-income ratio was 36.3% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Those numbers use different scopes and should
+not be conflated. The positive surprise was the ability to combine cost
+growth with a low group ratio; the watchpoint is whether
+mid-single-digit cost inflation continues while deposit repricing slows
+income growth.</p>
+<p>Credit metrics remained contained: the group NPL ratio was 2.2%, and
+cost of risk was 34bp, with Portugal at 32bp (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Management expected Portugal’s cost of risk at
+or below 35bp, while noting that the consolidated measure had been
+affected by sovereign debt in Mozambique and the absence of loan sales
+in Poland that had benefited prior periods (Millennium bcp Q3 2026
+earnings call). The bank also warned that the NPL ratio’s low level
+makes it more sensitive to individual inflows and recoveries; it did not
+describe this as an expected deterioration trend (Millennium bcp Q3 2026
+earnings call).</p>
+<p>Capital discussion carried a more nuanced payout message than a
+single “up to 75%” headline. The call referred to a year-end payout
+formula: up to 90% if pre-distribution CET1 exceeded 17.5%, 80% in the
+band between 16% and 17.5%, and a lower payout at lower levels;
+management said the pre-distribution ratio then stood around 16.9%
+(Millennium bcp Q3 2026 earnings call). The 9M capital report showed
+15.2% fully implemented CET1 and 16.9% pro forma excluding distributions
+(<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">regulatory
+and capital report</a>). The distinction is that 15.2% is the reported
+fully implemented ratio, whereas 16.9% is a pro forma, pre-distribution
+figure. The call’s payout thresholds were not a promise that the highest
+payout would be achieved.</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up or down 100 basis points.</strong> The published
+figures cited here do not give BCP’s NII or economic-value sensitivity
+to a parallel 100bp rise or fall. A numerical euro impact would
+therefore be false precision. The directional channels are visible:
+higher rates have supported asset repricing and replacement of maturing
+hedges at higher rates, while a higher deposit beta passes more of the
+move to customers; a fall in rates can reverse some asset-yield benefit,
+with the timing shaped by loan reset dates, deposits and hedge
+maturities (Millennium bcp Q3 2026 earnings call). The ECB deposit rate
+stood at 2.75% on 17 December, up from 2.50% in September (national
+statistics / central bank, December 2026; <a
+href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html">ECB
+September rate decision</a>). For BCP, the number to request is the same
+NII sensitivity under both rate-up and rate-down scenarios, with the
+assumptions for deposits and structural hedges stated alongside it.</p>
+<p><strong>Cost of risk rises by 25bp.</strong> The following
+calculation uses the reported €66.2bn gross loan book and a 25bp annual
+increase in loss charges. It is a pre-tax earnings sensitivity, not a
+forecast of actual losses.</p>
+<ol type="1">
+<li>Convert 25 basis points to a decimal: 25bp = 0.25% = 0.0025.</li>
+<li>Apply it to gross loans: €66.2bn × 0.0025 = <strong>€165.5m annual
+additional credit cost</strong>. The loan balance is from September 2026
+company disclosures (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</li>
+<li>To express that against equity, annualise 9M net profit and infer an
+equity denominator from reported RoE: €873.7m × 4/3 = €1,164.9m
+annualised profit; €1,164.9m ÷ 14.9% = approximately <strong>€7.82bn
+implied equity</strong> (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</li>
+<li>Divide the incremental cost by that denominator: €165.5m ÷ €7.82bn =
+<strong>about 2.1 percentage points of pre-tax RoE-equivalent
+pressure</strong>. Actual after-tax RoE impact would be lower, but the
+tax effect is not calculated here.</li>
+</ol>
+<p>The global rule of thumb is that a 25bp cost-of-risk increase can
+reduce RoTE by about two points for a typical bank; this BCP calculation
+produces a similar pre-tax scale because it uses BCP’s own loans and an
+equity proxy derived from its reported profit and RoE (see the Global
+Topics primer, Chapter 10). The critical caveat is arithmetic, not
+economic: RoE uses average shareholders’ equity and the calculation
+infers a denominator from annualised nine-month profit, so the 2.1-point
+result is a sensitivity proxy rather than a reported bank measure.</p>
+<p><strong>Capital and distributions.</strong> Fully implemented CET1
+was 15.2%, against management’s stated condition of keeping CET1 above
+13.5%, giving <strong>1.7 percentage points</strong> of reported
+headroom to that condition. The 16.9% pro forma ratio excluding
+distributions is <strong>3.4 percentage points</strong> above 13.5% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">regulatory
+and capital report</a>). This is not regulatory-minimum headroom: the
+applicable bank-specific minimum requirement is not stated in the
+figures used here. Management also estimated CET1 at or slightly above
+14.25% by 2028, explicitly as its best estimate rather than a target
+(company Q3 2026 disclosures).</p>
+<p>The call described capital generation of roughly 55–65bp, with
+business growth consuming around 18–20bp through risk-weighted assets;
+it also discussed a possible 90% payout above a 17.5% pre-distribution
+ratio and 80% in the 16%–17.5% band (Millennium bcp Q3 2026 earnings
+call). A cash buyback capacity cannot be derived from those ratios
+because the relevant risk-weighted asset base, final year-end CET1,
+payout amount and regulatory distribution constraints are not all stated
+together. Nor can the percentage of the €15.8bn market capitalisation be
+computed without a defensible buyback amount. The number to watch is
+fully implemented CET1 after distributions, not the pro forma ratio
+before them.</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<section
+id="can-portugal-nii-grow-in-the-mid-teens-without-a-second-margin-squeeze"
+class="level3">
+<h3>1. Can Portugal NII grow in the mid-teens without a second margin
+squeeze?</h3>
+<p><strong>Bull case.</strong> Group NII rose 5.8% in 9M 2026, and
+management said Portugal NII grew 13.9% in the period under discussion,
+with mid-teens growth expected in 2026 and 2027 absent a major
+disruption (Millennium bcp Q3 2026 earnings call; <a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Loans grew 7.8%, portfolio repricing remained
+positive and maturing hedges were being replaced at higher rates.</p>
+<p><strong>Bear case.</strong> NIM fell from 2.92% to 2.85%, while
+management expects Portuguese retail beta to rise from about 50% to
+55%–56% (Millennium bcp Q3 2026 earnings call). Loan growth and hedge
+renewal can sustain total NII while the recurring spread narrows; the
+group’s 5.8% growth is materially below the Portugal growth rate cited
+on the call.</p>
+<p><strong>Evidence.</strong> Management attributed Portuguese growth to
+volume, portfolio rates, hedge renewal and deposit economics, but did
+not publish the split between those drivers or a 100bp sensitivity
+(Millennium bcp Q3 2026 earnings call). That means the headline guide is
+more dependent on the persistence of several operating effects than a
+simple policy-rate forecast implies.</p>
+<p><strong>What would settle it.</strong> Quarterly Portugal NII growth
+alongside NIM, loan-volume contribution, deposit beta and
+hedge-repricing contribution would show whether growth is broadening or
+being carried by a finite repricing and hedge-renewal tailwind.</p>
+</section>
+<section
+id="does-bcps-deposit-base-protect-earnings-or-just-delay-repricing"
+class="level3">
+<h3>2. Does BCP’s deposit base protect earnings or just delay
+repricing?</h3>
+<p><strong>Bull case.</strong> Customer funds reached €116.3bn and grew
+7.1%, while the net LDR was 69.9%; the LCR was 330% and the net stable
+funding ratio (NSFR) 180% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">company
+Q3 2026 disclosures</a>). Management pointed to a large base of
+non-remunerated current accounts and deposit pass-through lags
+(Millennium bcp Q3 2026 earnings call).</p>
+<p><strong>Bear case.</strong> Loans grew 7.8%, faster than customer
+funds, and Portugal funds grew 5.8%, below loan growth of 7.8% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Management expects beta to increase to
+55%–56%. A 330% LCR measures short-term liquidity, not what BCP must pay
+to retain deposits.</p>
+<p><strong>Evidence.</strong> BCP has a large deposit base relative to
+lending, but its own management says competition is intensifying. The
+margin fell 7bp over the year while the group remained profitable and
+liquid. Funding strength and margin protection are related but distinct
+questions.</p>
+<p><strong>What would settle it.</strong> Publish deposit balances and
+average rates by demand and term products, customer group and geography,
+alongside a consistent beta definition. The key quarterly comparison is
+customer-fund growth against loan growth and deposit cost against asset
+yield.</p>
+</section>
+<section
+id="can-polish-and-portuguese-loan-growth-remain-capital-efficient"
+class="level3">
+<h3>3. Can Polish and Portuguese loan growth remain
+capital-efficient?</h3>
+<p><strong>Bull case.</strong> Group lending grew 7.8%, Portugal loans
+grew 7.8%, and Bank Millennium corporate lending grew 24.5% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Management said Portuguese company growth had
+accelerated sequentially and expected more focus on small and
+medium-sized enterprises and corporates (Millennium bcp Q3 2026 earnings
+call).</p>
+<p><strong>Bear case.</strong> Management expects risk-weighted assets
+to grow somewhat faster than credit as the mix shifts towards SMEs and
+corporates, and estimated normal business-driven RWA growth at 18–20bp
+of capital in the period discussed (Millennium bcp Q3 2026 earnings
+call). Fast Polish corporate growth also requires attention to
+concentration, underwriting and local credit conditions; the growth rate
+alone does not establish future returns.</p>
+<p><strong>Evidence.</strong> The group cost of risk was 34bp and NPL
+ratio 2.2%; Portugal cost of risk was 32bp (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Management said Mozambique’s recovery remained
+transitional and expected continued caution and provisions there
+(Millennium bcp Q3 2026 earnings call). Group asset quality therefore
+combines different country and portfolio conditions.</p>
+<p><strong>What would settle it.</strong> Quarterly disclosure of
+risk-weighted asset growth, new NPL inflows, loan growth and cost of
+risk by Portugal, Poland and Mozambique would show whether faster growth
+is earning its capital cost.</p>
+</section>
+<section
+id="how-much-capital-should-bcp-return-after-its-earlier-state-support"
+class="level3">
+<h3>4. How much capital should BCP return after its earlier state
+support?</h3>
+<p><strong>Bull case.</strong> Reported CET1 of 15.2% and pro forma CET1
+of 16.9% excluding distributions leave management room to return capital
+while keeping its stated condition above 13.5% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">regulatory
+and capital report</a>). The call discussed payouts as high as 90% if
+year-end pre-distribution CET1 exceeds 17.5% (Millennium bcp Q3 2026
+earnings call).</p>
+<p><strong>Bear case.</strong> A 16.9% pre-distribution figure is not
+the same as the post-distribution ratio. Loan growth, RWA consumption,
+valuation changes and international exposures can all affect the capital
+path; management itself said it was not certain that the 17.5% threshold
+would be reached (Millennium bcp Q3 2026 earnings call).</p>
+<p><strong>Evidence.</strong> The 2012 state-backed capital support and
+its repayment in 2017 make the credibility of capital planning
+particularly salient. Current figures show headroom to management’s
+condition, but do not quantify cash buyback capacity without RWA and
+payout amounts.</p>
+<p><strong>What would settle it.</strong> Show the final year-end pre-
+and post-distribution CET1 bridge, the cash amount of each distribution,
+and the effect of expected RWA growth. Track the fully implemented ratio
+after payment.</p>
+</section>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<p>BCP is the only listed Portuguese bank in the supplied domestic
+comparison. The table therefore presents the sole observation and the
+resulting one-bank “median”; it cannot establish a ranking against
+unlisted Portuguese groups or foreign-owned competitors.</p>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Millennium bcp</td>
+<td style="text-align: right;">2.85%</td>
+<td style="text-align: right;">14.9%</td>
+<td style="text-align: right;">15.2%</td>
+<td style="text-align: right;">36.3%</td>
+<td style="text-align: right;">69.9%</td>
+<td style="text-align: right;">2.17x</td>
+<td style="text-align: right;">14.42x at 11 Dec; 14.61x quote on 22
+Dec</td>
+</tr>
+<tr>
+<td>Domestic comparison median</td>
+<td style="text-align: right;">2.85%</td>
+<td style="text-align: right;">14.9%</td>
+<td style="text-align: right;">15.2%</td>
+<td style="text-align: right;">36.3%</td>
+<td style="text-align: right;">69.9%</td>
+<td style="text-align: right;">2.17x</td>
+<td style="text-align: right;">14.42x at 11 Dec</td>
+</tr>
+</tbody>
+</table>
+<p>Company metrics: <a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">9M
+2026 results release</a> and <a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">capital
+report</a>; valuation: <a
+href="https://admiralmarkets.com/education/articles/shares/bcp-stock-millennium-bcp-december-2026">11
+December 2026 observation</a>. The 22 December P/E is from the market
+quote.</p>
+<p>The most useful comparison is not a false domestic ranking but BCP’s
+own combination of profitability, efficiency and valuation. A 14.9% RoE
+sits alongside a 36.3% cost-to-income ratio, 2.85% NIM and 15.2% CET1; a
+2.17x P/TBV prices those returns well above book value. The liquidity
+profile is also notable: LDR was 69.9%, with 330% LCR and 180% NSFR (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">company
+Q3 2026 disclosures</a>). Those ratios support funding resilience, but
+they do not prove that BCP can keep deposit costs low.</p>
+<p>The country context helps explain why the comparison universe is
+thin. Portugal’s banking system includes state-owned Caixa Geral de
+Depósitos, privately owned BCP, and subsidiaries of foreign groups such
+as Santander Totta and Banco BPI; the listed-bank observation here is
+BCP alone (national statistics / central bank, December 2026). The
+analyst should compare BCP’s deposit beta, mortgage transmission and
+capital returns with individual competitors only when their comparable
+figures are available, rather than treating BCP’s own metrics as a
+sector-wide average.</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>BCP’s 11 December 2026 observation was 2.08x book and 2.17x tangible
+book, with a 14.42x P/E; the 22 December quote was €1.067, with a 14.61x
+P/E and 3.22% dividend yield (<a
+href="https://admiralmarkets.com/education/articles/shares/bcp-stock-millennium-bcp-december-2026">December
+valuation observation</a>; 22 December 2026 market quote). The valuation
+is demanding relative to the global cross-bank regression, but the
+reported 14.9% RoE and 15.5% RoTE provide a strong earnings base. The
+question is whether those returns survive deposit repricing and capital
+distributions.</p>
+<ol type="1">
+<li><strong>Compare P/TBV with the global regression.</strong> The
+global relationship is P/TBV ≈ 0.47 + 0.076 × RoE. Using BCP RoE of
+14.9%: 0.47 + (0.076 × 14.9) = <strong>1.60x implied P/TBV</strong>.
+BCP’s observed 2.17x is about <strong>0.57x higher</strong>, or roughly
+36% above the regression value. The regression has R² of 0.24 and a
+sample of 115 banks, so it is a broad cross-bank reference rather than a
+valuation law (see the Global Topics primer, Chapter 3).</li>
+<li><strong>Apply the Gordon relationship.</strong> P/TBV ≈ (RoTE −
+g)/(CoE − g), where CoE is cost of equity and g is long-term growth.
+Using observed P/TBV of 2.17x, reported RoTE of 15.5%, and illustrative
+growth assumptions of 2% and 3%: at 2% growth, implied CoE = 2% + (15.5%
+− 2%)/2.17 = <strong>about 8.2%</strong>; at 3% growth, implied CoE = 3%
++ (15.5% − 3%)/2.17 = <strong>about 8.8%</strong>. These growth
+assumptions are a calculation scenario, not management guidance.</li>
+<li><strong>Calculate the return implied by the market using the country
+CoE reference.</strong> Portugal’s stated country valuation median CoE
+is 8.5%. At 2% growth, implied RoTE = 2.17 × (8.5% − 2%) + 2% =
+<strong>about 16.1%</strong>. At 3% growth, implied RoTE = 2.17 × (8.5%
+− 3%) + 3% = <strong>about 14.9%</strong>. The market multiple therefore
+corresponds to a return range around BCP’s reported 15.5% RoTE,
+depending on the growth assumption.</li>
+</ol>
+<p>The premium is not explained by the regression alone. BCP’s 36.3%
+cost-to-income ratio, 14.9% RoE and 15.5% RoTE are strong current
+measures, while its 3.22% quoted dividend yield adds to the
+shareholder-return proposition (company Q3 2026 disclosures; 22 December
+2026 market quote). Yet NIM declined 7bp and management expects the
+deposit beta to rise to 55%–56%. Investors paying 2.17x tangible book
+are implicitly relying on returns that remain high after deposit
+repricing, not just on current profitability.</p>
+<p>A re-rating would require evidence that Portugal’s mid-teens NII
+guide is being delivered while NIM stabilises, deposit growth remains
+sufficient relative to 7.8% loan growth, and CET1 remains strong after
+distributions. A de-rating would follow if deposit beta rose faster than
+management expects, mid-teens Portugal NII growth weakened, credit costs
+increased from 34bp, or capital returned at a rate that reduced the
+post-distribution buffer. The most informative valuation evidence is
+therefore the sequence of NIM, deposit beta, cost of risk and
+post-distribution CET1—not the policy rate or the headline yield in
+isolation.</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<section id="scenario-1-growth-with-controlled-repricing"
+class="level3">
+<h3>Scenario 1: Growth with controlled repricing</h3>
+<p>In the constructive case, Portugal’s NII grows in the mid-teens in
+2026 and 2027 as management expects, supported by loan volumes, asset
+repricing and hedge renewal, while deposit beta rises towards 55%–56%
+without preventing earnings growth (Millennium bcp Q3 2026 earnings
+call). Group loans already grew 7.8%, Portugal customer funds grew 5.8%,
+and the group LDR remained 69.9% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). The confirmation would be NII growth
+accompanied by a stable or improving NIM, not NII growth alone.</p>
+</section>
+<section id="scenario-2-deposit-repricing-absorbs-the-asset-benefit"
+class="level3">
+<h3>Scenario 2: Deposit repricing absorbs the asset benefit</h3>
+<p>In the pressure case, the bank pays more to retain deposits as rates
+rise and competitors bid for customer balances. BCP’s 7bp NIM decline,
+faster loan than customer-fund growth and management’s expected beta
+increase all point to the transmission channel (Millennium bcp Q3 2026
+earnings call; <a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). The group might still report positive NII
+growth because volumes and hedge rollovers provide support, but weaker
+margin quality would make the 2.17x P/TBV harder to sustain.</p>
+</section>
+<section id="scenario-3-credit-and-capital-take-priority-over-payouts"
+class="level3">
+<h3>Scenario 3: Credit and capital take priority over payouts</h3>
+<p>In a credit-stress case, a reversal in the currently low cost of risk
+would hit earnings as loans continue to expand. A 25bp increase applied
+to the €66.2bn loan book equates to about €165.5m of annual pre-tax cost
+in the sensitivity above. Capital would then face the combined effect of
+lower earnings, credit-risk-weighted assets and any distributions. The
+group’s 15.2% reported CET1 and 16.9% pro forma ratio provide starting
+buffers, but the post-distribution ratio is the decisive measure (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">regulatory
+and capital report</a>).</p>
+<p>BCP’s clearest strategic option is disciplined capital return, not an
+assumed acquisition. Management has described a tiered payout formula
+and said growth in Poland and Portugal remains healthy; capital retained
+for balance-sheet growth competes directly with distributions
+(Millennium bcp Q3 2026 earnings call). The earlier state support and
+repayment make transparent payout conditions especially important. A
+buyback amount cannot be inferred without RWA and the final distribution
+decision.</p>
+<p>Technology is a practical operating lever rather than a separate
+valuation story on the figures available. Active customers reached 7.5
+million, mobile customers grew 8% and represented 76% of active
+customers; digital customers grew 7% and represented 82% of active
+customers (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Management said it intended to use savings
+associated with artificial intelligence to continue investing in people
+and technology, while expecting costs to grow around the mid-single
+digits in Portugal (Millennium bcp Q3 2026 earnings call). The test is
+whether digital activity lowers servicing cost or deepens customer
+relationships without driving further price competition for
+deposits.</p>
+<p>New products and fee growth are another route to reduce dependence on
+interest spreads. Management highlighted transactional fees, investment
+products and bancassurance in Portugal, and fee potential in Poland
+(Millennium bcp Q3 2026 earnings call). The FY2025 core-income mix—77%
+NII and 23% fees—shows that even healthy fee growth starts from a
+smaller component (<a
+href="https://ind.millenniumbcp.pt//en/Institucional/investidores/Documents/Apresentacao_de_Resultados/2026/Earnings_MillenniumBCP_9M26_final_28102026.pdf">company
+business description</a>). A meaningful shift would need to show up in
+the recurring fee share, rather than in one-off trading gains.</p>
+<p>The risks that deserve priority are deposit pricing, credit quality
+by geography, and the capital cost of growth. Portugal’s cost of risk
+was 32bp, while group cost of risk was 34bp; management described
+Mozambique as still transitional, with continued caution and provisions
+expected (Millennium bcp Q3 2026 earnings call; <a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>). Growth in Bank Millennium corporate lending
+and a shift towards Portuguese SME and corporate lending may add
+earnings capacity, but management expects RWA growth to run somewhat
+ahead of credit growth. The forward question is whether those assets
+earn enough to support both the 14.9% RoE and the proposed capital
+returns.</p>
+</section>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Quarterly number</th>
+<th>Why it matters for BCP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Portugal NII growth</td>
+<td>Tests the mid-teens 2026–27 guidance and the contribution from
+volume, repricing and hedges (Millennium bcp Q3 2026 earnings
+call).</td>
+</tr>
+<tr>
+<td>Group NIM</td>
+<td>Shows whether the 2.85% margin stabilises after falling from 2.92%
+(<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</td>
+</tr>
+<tr>
+<td>Portugal retail deposit beta</td>
+<td>Tracks the expected move from about 50% to 55%–56% (Millennium bcp
+Q3 2026 earnings call).</td>
+</tr>
+<tr>
+<td>Customer-fund growth versus loan growth</td>
+<td>Measures whether deposits are keeping pace with loans, which grew
+7.8% against group funds growth of 7.1% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio and costs</td>
+<td>Tests whether the 36.3% group ratio holds as costs rise 5.3% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</td>
+</tr>
+<tr>
+<td>Cost of risk and NPL ratio</td>
+<td>Shows whether current 34bp and 2.2% levels remain contained as
+lending grows (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</td>
+</tr>
+<tr>
+<td>Fully implemented CET1 after distributions</td>
+<td>Tests the 13.5% condition and the gap between reported 15.2% and pro
+forma 16.9% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">capital
+report</a>).</td>
+</tr>
+<tr>
+<td>Risk-weighted asset growth</td>
+<td>Shows how the intended shift towards SMEs and corporates consumes
+capital relative to credit growth (Millennium bcp Q3 2026 earnings
+call).</td>
+</tr>
+</tbody>
+</table>
+<p>Read the next results in this order. First, compare Portugal NII
+growth with the group’s NIM: strong NII growth with a falling margin
+would indicate that volumes, repricing lags or hedges are doing more
+work than spread expansion. Second, compare deposit beta and customer
+funds with loan growth: a beta moving towards 55%–56% alongside slower
+fund growth would challenge the quality of the earnings guide. Third,
+inspect cost of risk by geography and new NPL inflows, rather than
+treating the 2.2% group NPL ratio as a complete credit-cycle signal.
+Finally, compare CET1 before and after distributions and reconcile RWA
+growth with management’s stated capital-generation expectations. Those
+four readings tell more about BCP’s earnings durability than a single
+quarter’s profit growth.</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>BCP’s 9M 2026 NII rose 5.8% and net profit rose 12.6%, while NIM
+declined from 2.92% to 2.85% (<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</li>
+<li>Management expects Portugal’s retail deposit beta to rise from about
+50% to 55%–56%, making funding price the key earnings test (Millennium
+bcp Q3 2026 earnings call).</li>
+<li>Loans grew 7.8% against customer-fund growth of 7.1%; the 69.9% LDR
+and 330% LCR indicate liquidity, not immunity from deposit competition
+(<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">company
+Q3 2026 disclosures</a>).</li>
+<li>Reported CET1 was 15.2%, versus 16.9% pro forma excluding
+distributions; management’s stated distribution condition is above 13.5%
+(<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/24/cpr01_notified_RABCP9M2026.pdf">capital
+report</a>).</li>
+<li>A 25bp increase in cost of risk on €66.2bn of gross loans implies
+about €165.5m annual pre-tax cost, using the September 2026 loan balance
+(<a
+href="https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/28/cpr01_notified_Earnings%20Millennium%20BCP%209M26_final.pdf">company
+Q3 2026 disclosures</a>).</li>
+<li>BCP’s 2.17x P/TBV prices in continued high returns; the clearest
+confirmation would be stable NIM, sustained Portugal NII growth and CET1
+that remains strong after distributions (<a
+href="https://admiralmarkets.com/education/articles/shares/bcp-stock-millennium-bcp-december-2026">December
+valuation observation</a>).</li>
+</ul>
+<p><strong>Questions</strong></p>
+<ol type="1">
+<li>If BCP’s €66.2bn loan book experiences a 25bp rise in cost of risk,
+what is the annual pre-tax cost?</li>
+<li>How many percentage points separate BCP’s 15.2% reported CET1 from
+management’s 13.5% distribution condition?</li>
+<li>Why can NII grow while NIM falls?</li>
+<li>What evidence would most directly test whether BCP can sustain its
+Portugal NII guide?</li>
+</ol>
+<p><strong>Answers</strong></p>
+<ol type="1">
+<li>€66.2bn × 0.0025 = <strong>€165.5m</strong> a year before tax.</li>
+<li>15.2% − 13.5% = <strong>1.7 percentage points</strong>.</li>
+<li>NII is an amount; NIM is a spread relative to assets. Loan-volume
+growth, delayed asset repricing and hedge renewal can increase total
+interest income even as deposit costs catch up and the average margin
+narrows.</li>
+<li>Compare Portugal NII growth with NIM, deposit beta, deposit and loan
+growth, and the contribution from portfolio repricing and hedge renewal.
+Management’s mid-teens guide is strongest if NII holds up while NIM
+stabilises, rather than if NII growth is carried by temporary repricing
+effects alone.</li>
+</ol>
+</section>
+</section>

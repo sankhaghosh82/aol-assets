@@ -1,0 +1,983 @@
+<section id="scotiabank-deep-dive" class="level1">
+<h1>Scotiabank — deep dive</h1>
+<section id="the-bank-in-one-page" class="level2">
+<h2>The bank in one page</h2>
+<p>Scotiabank is a Canadian universal bank with a substantial
+international franchise, a wealth business and a global markets arm; its
+four main businesses are Canadian Banking, International Banking, Global
+Wealth Management, and Global Banking and Markets. In FY2026 it combined
+a 2.47% net interest margin (NIM) with a 102% loan-to-deposit ratio
+(LDR), so the central analytical tension is improving earnings against
+comparatively heavy reliance on funding beyond customer deposits. <a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a> <a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Q426_Investor_Marketing_Presentation.pdf">Q4
+2026 investor presentation</a></p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">Scotiabank</th>
+<th>Source and period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total assets</td>
+<td style="text-align: right;">US$1,072.1bn</td>
+<td>Company Q4 2026 metrics; 31 October 2026 (company Q3 2026
+disclosures)</td>
+</tr>
+<tr>
+<td>Net interest margin</td>
+<td style="text-align: right;">2.47%</td>
+<td>FY2026 (company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Net interest income growth</td>
+<td style="text-align: right;">8% year on year</td>
+<td>Q4 2026; higher margin, loan growth and currency translation
+(Scotiabank Q4 2026 earnings call)</td>
+</tr>
+<tr>
+<td>Return on equity (RoE)</td>
+<td style="text-align: right;">12.9% reported FY2026; 13.3% in the
+comparative bank-metrics series</td>
+<td>FY2026 results; the periods or calculation bases differ across the
+two presentations (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>; company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Return on tangible equity (RoTE)</td>
+<td style="text-align: right;">Not stated</td>
+<td>Not stated in the cited FY2026 metrics</td>
+</tr>
+<tr>
+<td>Cost-to-income ratio</td>
+<td style="text-align: right;">Not stated</td>
+<td>Not stated in the cited FY2026 metrics</td>
+</tr>
+<tr>
+<td>Common Equity Tier 1 (CET1)</td>
+<td style="text-align: right;">12.7%; no operating target range
+stated</td>
+<td>31 October 2026 (<a
+href="https://financialfilings.com/filings/bank-of-nova-scotia/earnings-release/2026/77165744/">capital
+and liquidity ratios</a>)</td>
+</tr>
+<tr>
+<td>Liquidity coverage ratio (LCR)</td>
+<td style="text-align: right;">127%</td>
+<td>31 October 2026 (<a
+href="https://financialfilings.com/filings/bank-of-nova-scotia/earnings-release/2026/77165744/">capital
+and liquidity ratios</a>)</td>
+</tr>
+<tr>
+<td>Loan-to-deposit ratio</td>
+<td style="text-align: right;">102%</td>
+<td>31 October 2026 (company Q3 2026 disclosures)</td>
+</tr>
+<tr>
+<td>Non-performing-loan ratio</td>
+<td style="text-align: right;">0.97%</td>
+<td>Latest comparative bank-metrics series (company Q3 2026
+disclosures)</td>
+</tr>
+<tr>
+<td>Market capitalisation</td>
+<td style="text-align: right;">US$95.8bn</td>
+<td>22 December 2026 quote</td>
+</tr>
+<tr>
+<td>Price-to-book (P/B)</td>
+<td style="text-align: right;">1.88x</td>
+<td>Bank-metrics series; 22 December quote gives P/B rather than
+price-to-tangible-book (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</td>
+</tr>
+<tr>
+<td>Price/earnings (P/E)</td>
+<td style="text-align: right;">13.92x</td>
+<td>22 December 2026 quote</td>
+</tr>
+<tr>
+<td>Dividend yield</td>
+<td style="text-align: right;">3.94%</td>
+<td>22 December 2026 quote</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The one question that matters: can Scotiabank turn the
+management-promised margin expansion into durable earnings while growing
+deposits at least as fast as assets and rebuilding CET1 from
+12.7%?</strong> The LDR makes that more than a generic funding question:
+Scotiabank’s 102% is well above the Canadian-bank median of 70.86%,
+while management says deposits grew 6% and should keep pace with or
+exceed asset growth. (Scotiabank Q4 2026 earnings call; national sector
+medians)</p>
+</section>
+<section id="where-it-came-from" class="level2">
+<h2>Where it came from</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Event</th>
+<th>Why it matters today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1832</td>
+<td>The Bank of Nova Scotia was founded in Halifax by local
+merchants.</td>
+<td>Its original commercial-bank identity developed into a national and
+then international franchise.</td>
+</tr>
+<tr>
+<td>1900</td>
+<td>The bank expanded its national presence beyond its Nova Scotia
+origins.</td>
+<td>The name remains regional in origin, but the earnings base is now
+split among Canadian, international, wealth and markets businesses.</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>The bank acquired Montreal Trust.</td>
+<td>Trust and wealth capabilities became a more important part of a
+business that had started with deposits and lending.</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>It acquired National Trustco.</td>
+<td>The combination deepened its Canadian reach in trust, retail and
+wealth services.</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>It acquired a controlling interest in Mexico’s Grupo Financiero
+Inverlat.</td>
+<td>The move established a stronger Latin American presence and helped
+define the multi-country franchise.</td>
+</tr>
+<tr>
+<td>2012–14</td>
+<td>Scotiabank acquired ING Bank of Canada, later rebranded as
+Tangerine.</td>
+<td>The acquisition added a direct-banking platform and a distinct
+deposit-gathering channel.</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>The bank acquired BBVA Chile and expanded its wealth capabilities
+through MD Financial and Jarislowsky Fraser.</td>
+<td>The same period illustrates the dual strategy: international banking
+alongside higher-fee wealth management.</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>Scott Thomson became chief executive, succeeding Brian Porter.</td>
+<td>The current leadership period has emphasised a more focused,
+balanced franchise and improved returns.</td>
+</tr>
+<tr>
+<td>2024 onward</td>
+<td>Scotiabank announced a strategic investment in KeyCorp and continued
+portfolio changes in Latin America.</td>
+<td>The direction is not simply “more countries”: management has been
+weighing US growth and capital use against returns from international
+operations.</td>
+</tr>
+</tbody>
+</table>
+<p>The 1832 founding matters because Scotiabank’s present strategy is a
+long evolution from a regional Canadian lender, not a recent attempt to
+bolt international business onto an otherwise domestic bank.
+Acquisitions such as Inverlat and BBVA Chile gave it scale in Latin
+America, while its Canadian business remains the largest single revenue
+contributor at 35.6% of FY2026 revenue. International Banking
+contributed 29.0%, making the regional franchise material to earnings
+rather than an ancillary overseas operation. (<a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Annual_Report_2026_EN.pdf">FY2026
+annual report</a>)</p>
+<p>The franchise has also broadened beyond lending. Montreal Trust,
+National Trustco, MD Financial and Jarislowsky Fraser point to a
+recurring strategic choice: build fee businesses and customer
+relationships that are less directly tied to the spread between loan
+yields and funding costs. Global Wealth Management represented 18.4% of
+FY2026 revenue; Global Banking and Markets accounted for 17.8%. That
+diversification is meaningful, but does not remove the importance of
+deposit costs: net interest income was still 56.6% of total revenue. (<a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Annual_Report_2026_EN.pdf">FY2026
+annual report</a>)</p>
+<p>Scotiabank has not been nationalised or rescued through a
+bank-specific state recapitalisation. Its modern strategic record is
+better understood through acquisitions, regional expansion and portfolio
+refocusing than through a crisis-era public ownership episode. That
+distinction matters to investors: the key risks in the current numbers
+are the bank’s funding mix, international credit costs and capital
+deployment, not a legacy of state-directed restructuring.</p>
+<p>The acquisitions created reach, but also made execution and portfolio
+discipline central to the investment case. FY2026 International Banking
+revenue increased 4% year on year in constant-dollar terms excluding
+divested operations, while earnings fell 1%; a CAD48 million
+deferred-tax write-down related to Chilean tax reform was one specific
+drag. In the same quarter, management described continued optimisation
+of the corporate loan book. The franchise is therefore being judged not
+just on where it operates, but on whether its international assets earn
+returns commensurate with the capital they consume. (Scotiabank Q4 2026
+earnings call)</p>
+<p>Scott Thomson’s current strategic period has put more weight on
+business mix, capital velocity and return improvement. The Q4 call
+described growth in non-mortgage lending and savings and day-to-day
+deposits in Canada, and more capital-markets-oriented lending in Global
+Banking and Markets. That is a more specific agenda than simply
+expanding the balance sheet: shift the mix towards products and client
+mandates that management expects to earn more, while keeping CET1 strong
+enough to support growth and shareholder distributions. (Scotiabank Q4
+2026 earnings call)</p>
+</section>
+<section id="how-it-makes-money" class="level2">
+<h2>How it makes money</h2>
+<p>Scotiabank gathers customer deposits, wholesale funding and other
+liabilities, then uses that funding for loans, securities, reverse repos
+and markets activity. In FY2026, it reported CAD1,543.8bn of assets,
+CAD771.9bn of gross loans and CAD1,005.3bn of deposits. The bank made
+CAD22.7bn of net interest income (NII), the difference between interest
+received and funding costs, and recorded a 2.47% NIM. The NIM was up 14
+basis points year on year, but fell two basis points sequentially in Q4
+as funding costs increased. (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>; company Q3 2026 disclosures)</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>FY2026 revenue engine</th>
+<th style="text-align: right;">Share of revenue</th>
+<th>How it earns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Canadian Banking</td>
+<td style="text-align: right;">35.6%</td>
+<td>Deposits, mortgages, commercial loans, cards and payments.</td>
+</tr>
+<tr>
+<td>International Banking</td>
+<td style="text-align: right;">29.0%</td>
+<td>Retail and commercial banking, particularly in Latin America.</td>
+</tr>
+<tr>
+<td>Global Wealth Management</td>
+<td style="text-align: right;">18.4%</td>
+<td>Advice, brokerage, asset management and investment products.</td>
+</tr>
+<tr>
+<td>Global Banking and Markets</td>
+<td style="text-align: right;">17.8%</td>
+<td>Corporate financing, capital markets, client trading and cash
+management.</td>
+</tr>
+<tr>
+<td>Net interest income</td>
+<td style="text-align: right;">56.6% of total revenue</td>
+<td>Interest income less interest expense.</td>
+</tr>
+<tr>
+<td>Non-interest income</td>
+<td style="text-align: right;">43.4% of total revenue</td>
+<td>Fees, trading, insurance, associated-company income and other
+revenue.</td>
+</tr>
+</tbody>
+</table>
+<p>(<a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Annual_Report_2026_EN.pdf">FY2026
+annual report</a>)</p>
+<p>The loan book is not just a mortgage book. Mortgages were 23.8% of
+assets, consumer and other retail loans 8.3%, and corporate and
+commercial loans 18.0%. The reported consolidated loan mix sits
+alongside reverse repos and securities borrowed at 17.4% of assets,
+trading assets at 13.9%, investment securities at 10.1% and cash at
+3.7%. The reverse-repo share is high relative to domestic peers: the
+comparable figures are 12.4% at RBC, 11.1% at TD, 7.9% at BMO and 9.8%
+at CIBC. Reverse repos and trading assets reflect markets activity and
+liquidity management; they should not be read as ordinary customer
+lending. (company Q3 2026 disclosures)</p>
+<p>Customer deposits were CAD1,005.3bn, against gross loans of
+CAD771.9bn, yet the reported LDR is 102%. That difference is a reminder
+that published ratios can use different balance-sheet scopes and
+definitions; the LDR should be read as the bank’s reported metric, not
+recreated by dividing those two headline balances. Household deposits
+were 19.2% of assets and corporate deposits 43.9% in the comparative
+balance-sheet mix. Wholesale funding was 19.8% of spot assets, and repos
+were 14.2% of liabilities and equity. This funding structure makes
+deposit retention and wholesale refinancing more consequential than at
+peers with reported LDRs near 67–79%. (company Q3 2026 disclosures)</p>
+<p>The rate position is positive on the disclosed 12-month sensitivity,
+but the benefit is modest relative to the whole earnings base.
+Scotiabank’s Q3 estimate was that a sustained 100-basis-point rise would
+add CAD222m to 12-month NII, while a 100-basis-point fall would subtract
+CAD217m. Those figures are close to symmetrical. Against FY2026 NII of
+CAD22.7bn, the estimates are approximately 1.0% and 1.0%, respectively.
+The more immediate Q4 evidence is that funding costs compressed the
+margin by two basis points sequentially. (<a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q3/Q326_Investor_Presentation.pdf">Q3
+2026 rate sensitivity presentation</a>; <a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</p>
+<p>Management’s expected margin path is more constructive than the
+latest quarter alone suggests. The Q4 call attributed the all-bank
+two-basis-point quarterly compression to pre-funding, and said the bank
+forecast margin expansion each quarter in 2027. For Canadian Banking,
+management expected a one-to-two-basis-point quarterly NIM increase,
+citing faster growth in non-mortgage loans and savings and day-to-day
+deposits, while GIC balances were shrinking. This is a clear mechanism:
+commercial, business-banking and card lending can lift asset yield,
+while a more transaction-oriented deposit mix can reduce reliance on
+higher-priced term funding. (Scotiabank Q4 2026 earnings call)</p>
+<p>Fees provide a second growth engine, but their performance is not
+uniform across businesses. Global Wealth Management earnings rose 20%
+year on year to CAD536m in Q4, with revenue up 13%; spot assets under
+management grew 9% and assets under administration grew 7%. Global
+Banking and Markets revenue grew 12%, including an 18% increase in
+capital-markets revenue, but earnings rose only 1% because expenses
+increased 16%. International Banking’s earnings were down 1% despite 4%
+revenue growth in constant dollars excluding divested operations. The
+contrast is useful: revenue growth is not enough unless costs and credit
+provisions are controlled. (Scotiabank Q4 2026 earnings call)</p>
+<p><strong>Worked earnings bridge: Scotiabank FY2026.</strong> The
+reported numbers permit a clear revenue-and-provision bridge, but not a
+full reconstruction of operating expenses, tax and other below-the-line
+items from the figures stated here.</p>
+<ol type="1">
+<li><strong>Start with NII:</strong> CAD22.7bn. This is the interest
+spread earned across loans and other interest-bearing assets, after
+funding costs.</li>
+<li><strong>Add other revenue:</strong> CAD40.2bn total revenue less
+CAD22.7bn NII equals approximately CAD17.5bn of non-interest revenue.
+That agrees with non-interest income being 43.4% of total revenue after
+rounding. (<a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Annual_Report_2026_EN.pdf">FY2026
+annual report</a>)</li>
+<li><strong>Subtract credit provisions:</strong> CAD40.2bn revenue less
+CAD4.5bn provisions for credit losses leaves CAD35.7bn before operating
+costs, taxes and other items. (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</li>
+<li><strong>Reconcile to reported profit:</strong> reported net profit
+was CAD10.7bn; adjusted net profit was CAD11.1bn. The CAD25.0bn
+difference between revenue less provisions and reported profit includes
+operating expenses, taxes and other items; it is not a standalone
+expense figure. (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</li>
+<li><strong>Connect profit to RoE:</strong> reported FY2026 RoE was
+12.9% in the results summary. Dividing CAD10.7bn profit by 12.9% implies
+roughly CAD82.9bn of average common equity on that calculation basis.
+This is an implied denominator, not a separately reported balance. (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</li>
+<li><strong>Compare with the domestic median:</strong> Canadian-bank
+median RoE was 14.6%; Scotiabank’s 12.9% reported FY measure is 1.7
+percentage points lower. The bank-metrics comparison instead gives
+13.3%, still 1.3 points below the median. International and markets
+earnings, higher credit costs, funding mix and expense growth are the
+specific lines to test against that gap; the available figures do not
+support attributing it to a single cause. (national sector medians;
+company Q3 2026 disclosures)</li>
+</ol>
+<p>A typical-bank shortcut that 10bp of NIM equates to about one point
+of return on tangible equity assumes assets of roughly 15 times tangible
+equity. Scotiabank’s reported leverage ratio is 4.2%, equivalent to
+roughly 24 times leverage exposure relative to Tier 1 capital, but that
+is not the same denominator as tangible common equity and is not
+directly interchangeable with the shortcut. The practical conclusion is
+narrower: the 14bp annual NIM improvement is important, but the 12.9%
+reported RoE cannot be explained by margin alone; credit costs of
+CAD4.5bn and 10% year-on-year Q4 expense growth are also material.
+(company Q3 2026 disclosures; Scotiabank Q4 2026 earnings call)</p>
+</section>
+<section id="the-latest-quarter" class="level2">
+<h2>The latest quarter</h2>
+<p>Scotiabank reported Q4 revenue of CAD7.275bn against an estimate of
+CAD7.375bn, and earnings per share (EPS) of CAD1.54, matching the
+estimate. The post-results share move in the selected results record was
+0.00%. Revenue missed by about CAD100m, while EPS met expectations; the
+immediate read-through was therefore not a clean earnings beat but a
+quarter in which revenue, costs and the timing of funding all mattered.
+(BNS Q4 2026 earnings transcript)</p>
+<p>The margin detail was the central discussion. Management said the
+all-bank NIM fell two basis points quarter on quarter because the bank
+pre-funded expected balance-sheet growth and took a defensive position
+ahead of a short Q1, market volatility and heavier market issuance. It
+said business-line margins, particularly Canadian Banking, were
+expanding, and forecast all-bank margin growth in each quarter of 2027.
+That explanation converts the Q4 margin decline from a simple
+deterioration signal into a timing question: does the pre-funded balance
+sheet start earning enough in Q1 to recover its carry cost? (Scotiabank
+Q4 2026 earnings call)</p>
+<p>For Canadian Banking, management put product mix at the centre of the
+margin plan. Non-mortgage lending had grown faster than mortgages for a
+second consecutive quarter; commercial, business-banking and card
+balances were identified as higher-margin assets. On the funding side,
+savings and day-to-day balances were growing faster, while GICs were
+declining and moving into other parts of the business. Management
+expected one to two basis points of Canadian Banking NIM expansion per
+quarter in 2027. The test is whether those mix shifts persist after
+term-deposit competition and the planned growth in loans are reflected
+in funding costs. (Scotiabank Q4 2026 earnings call)</p>
+<p>The operating data gave management a credible starting point but not
+proof that the forecast is secured. In Q4, NII increased 8% year on
+year, with higher NIM, loan growth and favourable foreign-currency
+translation contributing. Average loans rose 3%, deposits rose 6%, and
+revenue increased 9% year on year. Expenses grew 10%, driven by
+personnel, technology and business-development spending as well as
+currency translation, leaving pre-tax, pre-provision profit growth at
+7%. The gap between 9% revenue growth and 10% expense growth is why
+positive operating leverage needs to be demonstrated, not assumed.
+(Scotiabank Q4 2026 earnings call)</p>
+<p>Analysts pressed on the cause and duration of the margin compression,
+the outlook for loan growth and how quickly growth would resume in
+businesses that had been subdued. Management’s answer was that
+pre-funding explained the Q4 all-bank decline, and that it expected
+growth across portfolios in 2027. It also indicated mid-single-digit
+growth for the bank overall in the context of the portfolio-growth
+discussion, with Global Banking and Markets expected to grow faster as
+lending shifts towards capital-markets activity. That growth mix could
+support revenue, but capital velocity and risk-adjusted returns matter
+more than gross loan expansion alone. (Scotiabank Q4 2026 earnings
+call)</p>
+<p>The segment results showed where execution was strongest and weakest.
+Wealth earnings rose 20% year on year, supported by 13% revenue growth
+and positive net flows. Global Banking and Markets delivered 12% revenue
+growth but only 1% earnings growth, as expenses rose 16%; US loans in
+that segment grew 30% year on year and 10% quarter on quarter.
+International Banking earnings declined 1%, affected by the CAD48m
+Chilean deferred-tax write-down, slower capital-markets activity and
+corporate-loan optimisation. The surprise is not a single headline
+result: it is the uneven conversion of growth into earnings across the
+four businesses. (Scotiabank Q4 2026 earnings call)</p>
+<p>Management expects FY2027 RoE above 14% and another year of
+double-digit EPS growth. In the call it also described positive
+operating leverage in Canadian Banking, another strong earnings year for
+Wealth Management and modest earnings growth for Global Banking and
+Markets after record performance. Those ambitions make the quarterly
+proof points concrete: margin progression, expense growth below revenue
+growth, and credit costs that do not overwhelm the earnings uplift. (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>; Scotiabank Q4 2026 earnings call)</p>
+</section>
+<section id="sensitivities" class="level2">
+<h2>Sensitivities</h2>
+<p><strong>Rates up and down 100 basis points.</strong> Scotiabank’s Q3
+estimate was a CAD222m increase in 12-month NII for a sustained 100bp
+rise, and a CAD217m decrease for a sustained 100bp fall. Relative to
+FY2026 NII of CAD22.7bn, those are about 0.98% and 0.96%. The
+sensitivity is close to symmetrical; the Q4 margin decline shows why the
+realised outcome also depends on the speed and price of funding
+repricing. (<a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q3/Q326_Investor_Presentation.pdf">Q3
+2026 rate sensitivity presentation</a>; <a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</p>
+<p><strong>Cost of risk rises by 25bp.</strong> Cost of risk is
+provisions for credit losses relative to loans. The following
+calculation uses the FY2026 gross loan book and treats the increase as
+an annualised, pre-tax increment.</p>
+<ol type="1">
+<li>Gross loans: CAD771.9bn.</li>
+<li>A 25bp increase is 0.25%: CAD771.9bn × 0.0025 = approximately
+CAD1.93bn of additional annual provisions.</li>
+<li>Relative to FY2026 reported net profit of CAD10.7bn, CAD1.93bn is
+about 18% of that profit before any tax effect or management
+response.</li>
+<li>Using the CAD82.9bn implied average-equity denominator from the
+reported 12.9% RoE, the pre-tax charge is about 2.3% of that equity
+denominator. It is not a post-tax RoE forecast. The global rule of thumb
+of +25bp cost of risk equalling about two RoE points is directionally
+consistent with this scale, but Scotiabank’s actual result depends on
+tax, loan mix and the denominator used. (<a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</li>
+</ol>
+<p><strong>Capital and buybacks.</strong> CET1 ended FY2026 at 12.7%,
+down 40bp sequentially and from 13.2% a year earlier. Total capital was
+16.5%. The bank repurchased 28.7m shares in FY2026, including 8.8m in
+Q4. These facts show capacity to distribute capital alongside lending,
+but not how many currency units of buyback capacity remain: the
+repurchase cost, remaining authorisation and management’s target range
+are not stated in the cited figures. Nor is a bank-specific minimum CET1
+requirement supplied here, so a precise regulatory headroom calculation
+would be false precision. (<a
+href="https://financialfilings.com/filings/bank-of-nova-scotia/earnings-release/2026/77165744/">capital
+and liquidity ratios</a>; <a
+href="https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results">FY2026
+results</a>)</p>
+</section>
+<section id="the-debates" class="level2">
+<h2>The debates</h2>
+<p><strong>1. Is Q4 margin compression temporary carry, or a warning
+about deposit pricing?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> FY2026 NIM increased 14bp year on year
+to 2.47%; deposits grew 6% in Q4 against 3% average-loan growth.
+Management attributed the two-basis-point quarterly decline to
+pre-funding and forecast margin expansion every quarter in 2027.
+(Scotiabank Q4 2026 earnings call; company Q3 2026 disclosures)</li>
+<li><strong>Bear case:</strong> The bank’s reported LDR is 102%, and
+higher funding costs already reduced the Q4 margin. A funding buffer
+acquired ahead of growth can depress returns if assets do not expand
+quickly or if customer deposits require higher rates. (company Q3 2026
+disclosures; Scotiabank Q4 2026 earnings call)</li>
+<li><strong>Evidence:</strong> Canadian Banking management expects one
+to two basis points of quarterly NIM expansion, supported by
+non-mortgage lending and savings and day-to-day deposits; it also said
+GICs were shrinking. (Scotiabank Q4 2026 earnings call)</li>
+<li><strong>What would settle it:</strong> Compare each quarter’s
+bank-wide NIM with deposit growth, loan growth and the
+savings-versus-GIC mix. If the forecast expansion arrives while deposits
+keep pace with assets, pre-funding was a timing drag; if not, deposit
+pricing is consuming the expected asset-mix benefit.</li>
+</ul>
+<p><strong>2. Can the international franchise earn returns that justify
+its balance-sheet and credit demands?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> International Banking contributed 29.0%
+of FY2026 revenue, and Q4 revenue grew 4% year on year in constant
+dollars excluding divested operations. Its NIM was 4.72%, up three basis
+points sequentially, with higher asset yields supporting the
+improvement. (Scotiabank Q4 2026 earnings call; <a
+href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Annual_Report_2026_EN.pdf">FY2026
+annual report</a>)</li>
+<li><strong>Bear case:</strong> Q4 segment earnings fell 1%, the
+segment’s impaired-provision ratio was 128bp, and the bank recorded a
+CAD48m deferred-tax write-down linked to Chilean tax reform. The bank is
+also optimising its corporate loan book, which signals that volume alone
+is not the objective. (Scotiabank Q4 2026 earnings call)</li>
+<li><strong>Evidence:</strong> Loans fell 1% year on year, with
+non-retail loans down 7% and retail loans up 5%; deposits grew 6%. The
+segment therefore had a mixed growth pattern rather than broad-based
+balance-sheet expansion. (Scotiabank Q4 2026 earnings call)</li>
+<li><strong>What would settle it:</strong> Track segment earnings growth
+against credit provisions, loan mix and deposit growth, and distinguish
+operating performance from tax adjustments and the effect of divested
+operations. A sustained rise in earnings with a stable or falling
+impaired-provision ratio would be stronger evidence than revenue growth
+alone.</li>
+</ul>
+<p><strong>3. Is the proposed Canadian business mix change enough to
+close the return gap?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> Q4 Canadian Banking earnings were
+positioned for further momentum through non-mortgage loan growth, a
+better deposit mix, fee income and expense discipline. Management
+expects positive full-year operating leverage and one to two basis
+points of quarterly NIM improvement in 2027. (Scotiabank Q4 2026
+earnings call)</li>
+<li><strong>Bear case:</strong> Scotiabank’s FY2026 reported RoE of
+12.9% was below the Canadian median of 14.6%, while Q4 expenses grew 10%
+against revenue growth of 9%. That cost pattern does not yet show
+positive operating leverage at the whole-bank level. (FY2026 results;
+Scotiabank Q4 2026 earnings call; national sector medians)</li>
+<li><strong>Evidence:</strong> Canadian non-mortgage lending grew faster
+than mortgages for a second consecutive quarter; savings and day-to-day
+balances were increasing faster, with GICs declining. Those are
+identifiable mix changes, but their earnings contribution has not yet
+been quantified in the cited disclosure. (Scotiabank Q4 2026 earnings
+call)</li>
+<li><strong>What would settle it:</strong> Look for Canadian Banking
+revenue growth to exceed expenses while the promised quarterly margin
+expansion appears. The group RoE gap will narrow only if that operating
+improvement survives provisions and capital needs.</li>
+</ul>
+<p><strong>4. How much capital should go to buybacks while CET1 is
+falling?</strong></p>
+<ul>
+<li><strong>Bull case:</strong> CET1 of 12.7% remains a substantial
+reported ratio, total capital was 16.5%, and management expects CET1 to
+remain strong in FY2027. The bank repurchased 28.7m shares during the
+year while maintaining growth plans. (FY2026 results; company Q3 2026
+disclosures)</li>
+<li><strong>Bear case:</strong> CET1 fell 40bp sequentially, and Q4
+alone included 8.8m repurchased shares. Future asset growth, higher risk
+weights or credit deterioration can compete with distributions for
+capital. (FY2026 results)</li>
+<li><strong>Evidence:</strong> The decline is measurable; its exact
+split among buybacks, risk-weighted-asset growth and other movements is
+not specified in the cited summary. That missing attribution is
+important to judging whether the fall is a planned use of capital or a
+sign of weaker capital generation.</li>
+<li><strong>What would settle it:</strong> Reconcile quarterly CET1
+movements into earnings, distributions, risk-weighted-asset growth and
+other items, then compare buybacks with management’s stated capital
+position. A stable ratio during loan growth would support current
+distributions more strongly than a ratio that continues to decline.</li>
+</ul>
+</section>
+<section id="versus-peers" class="level2">
+<h2>Versus peers</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">NIM</th>
+<th style="text-align: right;">RoE</th>
+<th style="text-align: right;">CET1</th>
+<th style="text-align: right;">Cost-to-income</th>
+<th style="text-align: right;">LDR</th>
+<th style="text-align: right;">P/TBV</th>
+<th style="text-align: right;">P/E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RBC</td>
+<td style="text-align: right;">1.54%</td>
+<td style="text-align: right;">16.9%</td>
+<td style="text-align: right;">13.3%</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">66.58%</td>
+<td style="text-align: right;">3.37x</td>
+<td style="text-align: right;">16.21x</td>
+</tr>
+<tr>
+<td>TD</td>
+<td style="text-align: right;">2.92%</td>
+<td style="text-align: right;">14.5%</td>
+<td style="text-align: right;">14.0%</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">78.59%</td>
+<td style="text-align: right;">2.83x</td>
+<td style="text-align: right;">15.71x</td>
+</tr>
+<tr>
+<td>BMO</td>
+<td style="text-align: right;">1.66%</td>
+<td style="text-align: right;">11.3%</td>
+<td style="text-align: right;">13.0%</td>
+<td style="text-align: right;">59.8%</td>
+<td style="text-align: right;">68.29%</td>
+<td style="text-align: right;">2.64x</td>
+<td style="text-align: right;">17.00x</td>
+</tr>
+<tr>
+<td>Scotiabank</td>
+<td style="text-align: right;">2.47%</td>
+<td style="text-align: right;">13.3%</td>
+<td style="text-align: right;">12.7%</td>
+<td style="text-align: right;">Not stated</td>
+<td style="text-align: right;">102.00%</td>
+<td style="text-align: right;">2.27x</td>
+<td style="text-align: right;">14.06x</td>
+</tr>
+<tr>
+<td>CIBC</td>
+<td style="text-align: right;">1.66%</td>
+<td style="text-align: right;">14.8%</td>
+<td style="text-align: right;">13.2%</td>
+<td style="text-align: right;">55.2%</td>
+<td style="text-align: right;">71.27%</td>
+<td style="text-align: right;">2.65x</td>
+<td style="text-align: right;">13.99x</td>
+</tr>
+<tr>
+<td>National Bank</td>
+<td style="text-align: right;">2.18%</td>
+<td style="text-align: right;">15.7%</td>
+<td style="text-align: right;">13.21%</td>
+<td style="text-align: right;">52.0%</td>
+<td style="text-align: right;">70.45%</td>
+<td style="text-align: right;">3.00x</td>
+<td style="text-align: right;">16.50x</td>
+</tr>
+</tbody>
+</table>
+<p>Peer and bank-metrics figures are from the comparative company
+disclosures; Scotiabank’s P/TBV, P/E and RoE are from the comparative
+valuation series, dated 11 December 2026. The Scotiabank valuation
+series reports P/TBV of 2.27x and P/E of 14.06x; the later 22 December
+quote gives P/E of 13.92x and P/B of 1.88x. They are different dates and
+different book-value measures, so they should not be combined as if they
+were one observation. (company Q3 2026 disclosures; comparative
+valuation series)</p>
+<p>The standout peer difference is funding, not NIM. Scotiabank’s 2.47%
+NIM is above RBC’s 1.54%, BMO’s and CIBC’s 1.66%, National Bank’s 2.18%,
+and below TD’s 2.92%; yet its 102% LDR is far above every listed peer. A
+higher margin therefore does not automatically mean a stronger funding
+franchise: it can coexist with a greater need for wholesale funding and
+sensitivity to deposit competition. (company Q3 2026 disclosures)</p>
+<p>Scotiabank also combines the lowest CET1 in this comparison, at
+12.7%, with a relatively low P/TBV of 2.27x and the lowest P/E in the
+peer table at 14.06x. Its 13.3% RoE is below RBC’s 16.9%, National
+Bank’s 15.7%, CIBC’s 14.8% and TD’s 14.5%, but above BMO’s 11.3%. The
+valuation discount is therefore not inexplicable: the bank’s return is
+below the country median, capital fell sequentially, and funding
+dependence is unusual. The counterpoint is that FY2026 NIM improved and
+the bank’s planned mix shift could lift returns. (company Q3 2026
+disclosures; comparative valuation series)</p>
+<p>Trading and reverse-repo shares also distinguish the franchise.
+Scotiabank’s reverse repos and securities borrowed were 23.9% of assets
+in the bank-metrics table, higher than RBC’s 12.4%, TD’s 11.1%, BMO’s
+7.9% and CIBC’s 9.8%; trading assets were 14.8%, also above the
+comparable 10.2% at RBC, 12.8% at BMO and 3.0% at CIBC. This is
+consistent with a sizeable markets operation, but also means that
+balance-sheet composition is less comparable with a peer dominated by
+conventional retail loans. (company Q3 2026 disclosures)</p>
+</section>
+<section id="valuation" class="level2">
+<h2>Valuation</h2>
+<p>Scotiabank’s valuation requires care because the latest quote
+provides P/B, while the comparative valuation observation provides
+P/TBV. The 22 December quote gives a US$95.8bn market capitalisation and
+P/E of 13.92x; the 11 December comparative series gives P/TBV of 2.27x
+and P/E of 14.06x. The calculations below use the dated P/TBV series
+where tangible book is required. (22 December 2026 quote; comparative
+valuation series)</p>
+<p><strong>Step 1: Compare with the global regression.</strong> The
+global cross-sectional relationship is P/TBV ≈ 0.47 + 0.076 × RoE, with
+R² of 0.24 across 115 observations. At Scotiabank’s 13.3% comparative
+RoE, the regression gives 0.47 + (0.076 × 13.3) = 1.48x. The observed
+2.27x P/TBV is about 0.79x above that fitted value. Inverting the same
+regression gives (2.27 − 0.47) ÷ 0.076 = approximately 23.7% RoE. That
+is a regression-implied figure, not a forecast or a reliable single-bank
+earnings expectation; the low R² means most cross-sectional valuation
+variation is not captured by RoE alone. (comparative valuation series;
+Global Topics primer, Chapter 3)</p>
+<p><strong>Step 2: Solve the Gordon relationship.</strong> The
+relationship is P/TBV ≈ (RoTE − g)/(CoE − g), where g is long-run growth
+and CoE is cost of equity. Scotiabank’s observed P/TBV is 2.27x and the
+bank-specific implied CoE in the comparative valuation series is 7.37%.
+Solving instead for RoTE gives RoTE = g + P/TBV × (CoE − g).</p>
+<ol type="1">
+<li>At 2% growth: 2% + 2.27 × (7.37% − 2%) = approximately 14.2% implied
+RoTE.</li>
+<li>At 3% growth: 3% + 2.27 × (7.37% − 3%) = approximately 12.9% implied
+RoTE.</li>
+</ol>
+<p>The calculation brackets the market’s implied sustainable RoTE at
+roughly 12.9–14.2%, given those assumptions. Reported RoE of 12.9% or
+13.3% is not the same measure as RoTE; tangible-equity adjustments are
+needed before comparing them directly. (comparative valuation series;
+Global Topics primer, Chapter 3)</p>
+<p><strong>Model Canada Bank is illustrative and built from the country
+medians, rounded sensibly.</strong> It uses median RoE of 14.6%, median
+P/TBV of 2.74x and the stated 2–3% growth range. Using RoE as a proxy
+for RoTE, the Gordon equation implies a CoE of 2% + (14.6% − 2%) ÷ 2.74
+= 6.6% at 2% growth, and 3% + (14.6% − 3%) ÷ 2.74 = 7.2% at 3% growth.
+The country median implied CoE is 7.2%, so this simple median
+illustration is close to the observed sector estimate at the upper end
+of the growth range. (national valuation medians; Global Topics primer,
+Chapter 3)</p>
+<p>The valuation debate is whether the discount to the higher-return
+peers is compensation for lower returns and funding risk, or an
+opportunity for earnings improvement to change the market’s view. A
+re-rating would be supported by evidence of recurring NIM expansion,
+deposits growing at least in line with assets, positive operating
+leverage, and CET1 stabilising as the bank grows. A de-rating would be
+supported by continued deposit-cost pressure, a further CET1 decline, or
+higher provisions that prevent the stated RoE ambition from converting
+into earnings. These are measurable conditions, not a case for a
+particular share price.</p>
+</section>
+<section id="what-the-future-holds" class="level2">
+<h2>What the future holds</h2>
+<p><strong>Scenario 1: The margin plan works and the mix
+improves.</strong> Management’s 2027 forecast is quarterly all-bank
+margin expansion, with Canadian Banking targeting one to two basis
+points per quarter. If deposit growth remains at or above asset growth,
+the 102% LDR becomes less binding over time; if non-mortgage Canadian
+lending and wealth flows continue, earnings can expand without relying
+only on policy-rate changes. The clearest confirmation would be NIM
+rising while funding costs stop taking away the sequential gains.
+(Scotiabank Q4 2026 earnings call; company Q3 2026 disclosures)</p>
+<p><strong>Scenario 2: Growth arrives, but capital and costs absorb the
+benefit.</strong> Management expects growth across portfolios and
+mid-single-digit growth for the bank overall in the portfolio-growth
+discussion, while Q4 expenses already grew 10% against revenue growth of
+9%. If loan growth raises risk-weighted assets faster than retained
+earnings, and buybacks continue, CET1 may fall further from 12.7%. This
+scenario would show up as solid NII growth but weaker operating
+leverage, lower capital and no sustained RoE convergence towards the
+FY2027 goal above 14%. (Scotiabank Q4 2026 earnings call; FY2026
+results)</p>
+<p><strong>Scenario 3: Credit deterioration overwhelms margin
+gains.</strong> FY2026 provisions were CAD4.5bn and the reported NPL
+ratio was 0.97%; the domestic macro backdrop includes 1.6% year-on-year
+GDP growth and 6.4% unemployment in November 2026. If impaired
+provisions rise, the 25bp cost-of-risk sensitivity calculated above
+implies about CAD1.93bn of additional annual pre-tax provisions on the
+FY2026 loan book. This is why asset quality, especially in international
+and commercial portfolios, is the downside variable to watch alongside
+the bank’s margin plan. (FY2026 results; national statistics / central
+bank, December 2026; company Q3 2026 disclosures)</p>
+<p>The strategic options are bounded by the current numbers. Further
+international portfolio changes could concentrate capital in businesses
+with better returns; any acquisition would need to demonstrate a
+credible path to raising earnings without worsening the 102% LDR or
+delaying capital recovery. Capital return can continue, but the 28.7m
+shares repurchased in FY2026 and 40bp sequential CET1 reduction make the
+trade-off visible. Technology investment may support the 10% Q4 expense
+increase if it improves processing, customer retention or sales
+productivity, but the evidence to watch is expense growth relative to
+revenue, not the size of the technology budget alone. (Scotiabank Q4
+2026 earnings call; FY2026 results)</p>
+<p>New product growth is most tangible in the stated Canadian mix plan:
+commercial and business-banking loans, cards, savings and day-to-day
+deposits, alongside wealth management. In Global Banking and Markets,
+management expects modest earnings growth after record performance and
+is prioritising fee-based business and cash-management mandates. That
+shift matters because Q4 markets revenue grew 12% while expenses rose
+16%; more capital-efficient fee income would address the conversion
+problem more directly than balance-sheet expansion by itself.
+(Scotiabank Q4 2026 earnings call)</p>
+</section>
+<section id="signposts-and-checklist" class="level2">
+<h2>Signposts and checklist</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Quarterly number</th>
+<th>Why it matters for Scotiabank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All-bank NIM</td>
+<td>Tests management’s forecast of expansion each quarter in 2027
+against Q4’s two-basis-point decline.</td>
+</tr>
+<tr>
+<td>Deposit growth versus asset growth</td>
+<td>Management expects deposits to match or exceed assets; the 102% LDR
+makes that a core funding test.</td>
+</tr>
+<tr>
+<td>Canadian deposit mix</td>
+<td>Savings and day-to-day growth against GIC balances tests the
+proposed lower-cost funding mix.</td>
+</tr>
+<tr>
+<td>NII growth</td>
+<td>Q4 NII grew 8% year on year; check whether growth persists after
+currency effects and margin changes.</td>
+</tr>
+<tr>
+<td>Provisions and impaired-provision ratio</td>
+<td>FY2026 provisions were CAD4.5bn; international impaired provisions
+and the group NPL ratio show whether credit is absorbing margin
+gains.</td>
+</tr>
+<tr>
+<td>CET1</td>
+<td>The 12.7% closing ratio fell 40bp sequentially; movements should be
+reconciled with earnings, distributions and risk-weighted-asset
+growth.</td>
+</tr>
+<tr>
+<td>Expense growth versus revenue growth</td>
+<td>Q4 expenses rose 10% against revenue growth of 9%; this tests the
+promised positive operating leverage.</td>
+</tr>
+<tr>
+<td>RoE</td>
+<td>FY2026 reported RoE was 12.9%, below the 14.6% Canadian median and
+management’s FY2027 ambition above 14%.</td>
+</tr>
+</tbody>
+</table>
+<p>(FY2026 results; Scotiabank Q4 2026 earnings call; company Q3 2026
+disclosures; national sector medians)</p>
+<p>Read Scotiabank’s next results in sequence rather than treating a
+single NIM or EPS figure as the verdict. First check whether deposits
+have grown at least as fast as assets; then test whether the margin has
+expanded despite that growth. Next compare revenue with expenses,
+because Q4’s 9% versus 10% pattern showed that revenue momentum alone
+does not guarantee operating leverage. Finally, reconcile provisions and
+CET1: a higher RoE supported by falling capital or rising credit charges
+is less durable than one accompanied by retained earnings and stable
+asset quality. The most informative single combination is NIM, deposit
+growth and CET1 together, because it shows whether the bank is earning
+more without weakening its funding or capital position.</p>
+</section>
+<section id="recap-and-test-yourself" class="level2">
+<h2>Recap and test yourself</h2>
+<ul>
+<li>Scotiabank’s defining balance-sheet feature is a 102% LDR, well
+above the 70.86% Canadian median; deposits growing 6% in Q4 are
+encouraging, but the required test is whether they keep pace with
+assets.</li>
+<li>FY2026 NIM rose 14bp to 2.47%, while Q4 NIM fell two basis points
+sequentially as higher funding costs and pre-funding affected the
+margin.</li>
+<li>The disclosed 100bp rate sensitivity is nearly symmetrical: +CAD222m
+for rates up and −CAD217m for rates down over 12 months.</li>
+<li>Canadian Banking’s mix strategy is concrete: faster non-mortgage
+loan growth and more savings and day-to-day deposits, with management
+targeting one to two basis points of quarterly margin expansion in
+2027.</li>
+<li>The earnings base is diversified, but conversion differs: Wealth
+earnings rose 20% in Q4, Global Banking and Markets earnings rose 1%
+despite 12% revenue growth, and International Banking earnings fell
+1%.</li>
+<li>CET1 closed at 12.7%, down 40bp sequentially; 28.7m shares were
+repurchased during FY2026, making capital allocation a central
+monitoring issue.</li>
+</ul>
+<p><strong>Question 1 — numerical:</strong> What is the estimated annual
+pre-tax provision increase if cost of risk rises by 25bp on gross loans
+of CAD771.9bn?</p>
+<p><strong>Answer:</strong> CAD771.9bn × 0.0025 = approximately
+CAD1.93bn.</p>
+<p><strong>Question 2 — numerical:</strong> How large is the disclosed
+CAD222m benefit from a 100bp rate rise relative to FY2026 NII of
+CAD22.7bn?</p>
+<p><strong>Answer:</strong> CAD222m ÷ CAD22,700m = approximately 0.98%,
+or about 1.0% of annual NII.</p>
+<p><strong>Question 3:</strong> Why did management say Q4 all-bank NIM
+fell, and what did it forecast for 2027?</p>
+<p><strong>Answer:</strong> Management attributed the two-basis-point
+sequential decline to pre-funding and higher funding costs, and forecast
+margin expansion each quarter in 2027. Canadian Banking management
+expected one to two basis points of quarterly NIM improvement.</p>
+<p><strong>Question 4:</strong> Why is the 102% LDR more important to
+Scotiabank’s margin debate than the 127% LCR alone?</p>
+<p><strong>Answer:</strong> The LDR points to lending that is high
+relative to customer deposits and therefore to the importance of funding
+beyond deposits and deposit pricing. The LCR measures short-term
+liquidity coverage; a 127% ratio does not show that replacement funding
+will be cheap or that deposits will grow as fast as assets.</p>
+</section>
+</section>
