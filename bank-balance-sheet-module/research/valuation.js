@@ -9,16 +9,20 @@ const XL='xl/';
 const CN=(window.RD&&window.RD.countries)?Object.fromEntries(window.RD.countries.map(c=>[c.cc,c.name])):{};
 
 /* ---------- engine: mirrors the Python model and the Excel workbook ---------- */
-function ri(o){const {rcn,rcz,coe,g,gr1,pers,x,N,hg}=o,dn=o.dn||0,dl=o.dl||0;
- const core=1-x;let tbv=core,pv1=0,pv2=0;const RT=coe+pers*(rcz-coe),path=[];
+function ri(o){const {rcn,rcz,coe,g,gr1,pers,x,N,hg}=o,cx=o.cx||0,Sy=o.S||4,dn=(o.dn||0)-(o.dp||0)*rcn,dl=o.dl||0;
+ const core=1-x;let tbv=core,pv1=0,pv2=0,DF=1;const RT=coe+pers*(rcz-coe),path=[];
  for(let t=1;t<=10;t++){let r=t<=N?rcn+(rcz-rcn)*t/N:rcz+(RT-rcz)*(t-N)/(10-N);r+=t<=3?dn:dl;
-  const gr=t<=hg?gr1:(hg<10?gr1+(g-gr1)*(t-hg)/(10-hg):gr1);
-  const inc=(r-coe)/100*tbv,pv=inc/Math.pow(1+coe/100,t);if(t<=5)pv1+=pv;else pv2+=pv;
-  path.push({t,r,gr,tbv,inc,pv});tbv*=1+gr/100}
- const tv=(RT+dl-coe)/100*tbv/((coe-g)/100)/Math.pow(1+coe/100,10);
- return {v:core+pv1+pv2+tv+x,parts:[['Core tangible book',core],['Excess returns, yrs 1–5',pv1],['Excess returns, yrs 6–10',pv2],['Terminal value',tv],['Excess capital at 1.0x',x]],path,RT}}
-function setup(b,s){const t=b.tax/100,x=b.x,core=r=>(r-x*b.rf*(1-t))/(1-x);
- return {rcn:core(b.rr),rcz:core(s.rn),coe:s.coe,g:Math.min(s.g,s.coe-2.5),gr1:s.gr1,pers:s.pers,x,N:b.N,hg:b.hg}}
+  const gr=t<=hg?gr1:(hg<10?gr1+(g-gr1)*(t-hg)/(10-hg):gr1);const ct=coe+cx*Math.max(0,1-(t-1)/Sy);DF/=1+ct/100;
+  const inc=(r-ct)/100*tbv,pv=inc*DF;if(t<=5)pv1+=pv;else pv2+=pv;
+  path.push({t,r,ct,gr,tbv,inc,df:DF,pv});tbv*=1+gr/100}
+ const tv=(RT+dl-coe)/100*tbv/((coe-g)/100)*DF,vb=core+pv1+pv2+tv+x,so=o.so;
+ const v=so?(1-so.bvs)*vb+so.mv:vb;
+ const parts=[['Core tangible book',core],['Excess returns, yrs 1–5',pv1],['Excess returns, yrs 6–10',pv2],['Terminal value',tv],['Excess capital at 1.0x',x]];
+ if(so){parts.forEach(p=>p[1]*=(1-so.bvs));parts.push(['Listed stakes at market',so.mv])}
+ return {v,vb,parts,path,RT,tv,pv1,pv2,core}}
+function coeOf(s){return s.rf+s.beta*s.erp+s.cbp+s.prem}
+function setup(b,s){const t=b.tax/100,x=Math.min(0.3,Math.max(0,(b.cet1-s.tgt)/b.cet1)),core=r=>(r-x*s.rf*(1-t))/(1-x),coe=coeOf(s);
+ return {rcn:core(s.rr),rcz:core(s.rn),coe,g:Math.min(s.g,coe-2.5),gr1:s.gr1,pers:s.pers,x,N:b.N,hg:b.hg,cx:s.cx,S:s.Sy,dp:b.dp||0,so:b.so}}
 function sens(b,s){const o=setup(b,s),base=ri(o).v,d=b.dR,L=[];
  const R=(n,dr)=>L.push([n,dr,ri({...o,dn:dr,dl:dr}).v]);
  R('NIM +10bp',d.nim10);R('NIM −10bp',-d.nim10);R('Policy rates −100bp (after hedges)',d.rates_down100);R('Cost of risk +50bp',d.cor50);R('Fees −10%',d.fee10);R('Costs +5%',d.cost5);R('Trading income −20%',d.trd20);R('Normalised RoTE +1pp',1);R('Normalised RoTE −1pp',-1);
@@ -29,6 +33,8 @@ function sens(b,s){const o=setup(b,s),base=ri(o).v,d=b.dR,L=[];
  return {base,L:L.map(z=>[z[0],z[1],z[2],z[2]/base-1]),stress:[dr,st,st/base-1]}}
 function grid(b,s){const o=setup(b,s);const rs=[-4,-2,0,2,4],cs=[-1.5,-0.75,0,0.75,1.5];
  return {r:rs.map(d=>o.rcz+d),c:cs.map(d=>o.coe+d),v:rs.map(dr=>cs.map(dc=>{const c=o.coe+dc;return ri({...o,coe:c,g:Math.min(o.g,c-2.5),dn:dr,dl:dr}).v}))}}
+function base0(b){return {rf:b.ce.rf,beta:b.ce.beta,erp:b.ce.erp,cbp:b.ce.cbp,prem:b.ce.prem,rr:b.rr,rn:b.rn,pers:b.pers,gr1:b.gr1,g:b.g,tgt:b.tgt,cx:b.cx||0,Sy:b.S||4}}
+window.RDVAL={ri,setup,base0,coeOf};
 
 /* ---------- UI ---------- */
 const keys=Object.keys(V).sort((a,b)=>(CN[V[a].cc]||'').localeCompare(CN[V[b].cc]||'')||V[a].n.localeCompare(V[b].n));
@@ -39,25 +45,34 @@ function initPicker(){const p=$('#vpick');if(!p||p.dataset.done)return;p.dataset
  $$('#vsl input').forEach(i=>i.oninput=()=>{S[i.dataset.k]=+i.value;draw()});
  $$('#vccy button').forEach(bt=>bt.onclick=()=>{$$('#vccy button').forEach(z=>z.classList.toggle('on',z===bt));fin();est()})}
 const $$=s=>[...document.querySelectorAll(s)];
-const SL=[['rn','Normalised RoTE (%)',-5,45,0.1],['coe','Cost of equity (%)',5,22,0.05],['g','Terminal growth (%)',0,9,0.1],['pers','Persistence of excess returns',0,1,0.05],['gr1','Stage-1 book growth (%)',0,25,0.5]];
-function reset(){const b=V[cur];S={rn:b.rn,coe:b.coe,g:b.g,pers:b.pers,gr1:b.gr1};
- $('#vsl').innerHTML=SL.map(z=>`<label class="sl"><span>${z[1]}</span><input type="range" min="${z[2]}" max="${z[3]}" step="${z[4]}" value="${S[z[0]]}" data-k="${z[0]}"><b id="vs_${z[0]}"></b></label>`).join('');
- $$('#vsl input').forEach(i=>i.oninput=()=>{S[i.dataset.k]=+i.value;draw()});
- draw();fin();info();est();story()}
-function draw(){const b=V[cur];SL.forEach(z=>{const e=$('#vs_'+z[0]);if(e)e.textContent=z[0]=='pers'?f(S[z[0]],2):f(S[z[0]],z[0]=='coe'?2:1)});
+const SL=[
+ ['Cost of equity build-up',[['rf','Risk-free rate, long run (%)',0,20,0.05,'Normalised local 10-year government yield, not today\'s spot.'],['beta','Equity beta',0.6,1.8,0.01,'One-third adjusted market beta, two-thirds business-model prior.'],['erp','Equity risk premium (%)',3,8,0.1,'Same 5.0% everywhere, so differences come from beta and country.'],['cbp','Country and policy premium (%)',0,4,0.05,'Bank taxes, directed lending, legal and political risk specific to the country.'],['prem','Bank-specific premium (%)',0,3,0.05,'Control, M&A, unlisted status or foreign earnings not captured by beta.']]],
+ ['Returns',[['rr','Starting RoTE, year 1 (%)',-5,50,0.1,'Our 2027E RoTE from the quarterly model.'],['rn','Normalised RoTE (%)',-5,50,0.1,'Our 2028E RoTE at through-cycle cost of risk.'],['pers','Persistence of excess returns',0,1,0.05,'Share of the RoTE-CoE spread that survives into the terminal value.']]],
+ ['Growth and capital',[['gr1','Book growth, years 1–5 (%)',0,30,0.5,'Balance growth from our model, then fades to long-run growth.'],['g','Long-run growth (%)',0,12,0.1,'Nominal GDP-type growth, capped 2.5 points below the cost of equity.'],['tgt','CET1 target (%)',5,25,0.1,'Capital above this is valued at 1.0x book, not at the franchise multiple.']]],
+ ['High-inflation step-down',[['cx','Extra cost of equity in year 1 (pp)',0,40,0.1,'Today\'s ten-year yield path above the long-run risk-free rate.'],['Sy','Years to fade the extra cost',1,10,1,'The extra premium falls in a straight line to zero.']]]];
+const SLF=SL.flatMap(g=>g[1]);
+function reset(){const b=V[cur];S=V[cur].ce?window.RDVAL.base0(b):{rf:b.rf,beta:1,erp:5,cbp:0,prem:0,rr:b.rr,rn:b.rn,pers:b.pers,gr1:b.gr1,g:b.g,tgt:b.tgt,cx:0,Sy:4};S0={...S};
+ $('#vsl').innerHTML=SL.filter(g=>g[0]!=='High-inflation step-down'||(b.cx||0)>0).map(g=>`<div class="ingrp"><h4>${g[0]}</h4>`+g[1].map(z=>`<label class="sl" title="${z[5]}"><span>${z[1]}</span><input type="range" min="${z[2]}" max="${z[3]}" step="${z[4]}" value="${S[z[0]]}" data-k="${z[0]}"><input type="number" class="num" min="${z[2]}" max="${z[3]}" step="${z[4]}" value="${(+S[z[0]]).toFixed(z[4]<0.05?2:z[4]<1?2:0)}" data-n="${z[0]}"><em class="bv" id="vb_${z[0]}"></em></label>`).join('')+'</div>').join('')+`<div class="coeb" id="vcoe"></div>`;
+ $$('#vsl input[type=range]').forEach(i=>i.oninput=()=>{S[i.dataset.k]=+i.value;const n=$(`#vsl input[data-n="${i.dataset.k}"]`);if(n)n.value=i.value;draw()});
+ $$('#vsl input[type=number]').forEach(i=>i.onchange=()=>{const v=+i.value;if(isNaN(v))return;S[i.dataset.n]=v;const r=$(`#vsl input[data-k="${i.dataset.n}"]`);if(r)r.value=v;draw()});
+ draw();fin();info();est();story();frame();guide()}
+let S0=null;
+function draw(){const b=V[cur];
+ SLF.forEach(z=>{const e=$('#vb_'+z[0]);if(e){const ch=Math.abs(S[z[0]]-S0[z[0]])>1e-9;e.textContent=ch?'base '+(+S0[z[0]]).toFixed(z[4]<1?2:0):'';e.classList.toggle('chg',ch)}});
  const o=setup(b,S),r=ri(o),sn=sens(b,S),P=b.p;
- const impl=P?o.g+(P-b.x)/(1-b.x)*(o.coe-o.g):null;
+ const ce=$('#vcoe');if(ce)ce.innerHTML=`<b>Cost of equity ${f(o.coe,2)}%</b> = ${f(S.rf,2)} + ${f(S.beta,2)} × ${f(S.erp,1)} + ${f(S.cbp,2)} + ${f(S.prem,2)}`+(S.cx>0?` · year-1 cost ${f(o.coe+S.cx,1)}%, falling to ${f(o.coe,1)}% by year ${S.Sy+1}`:'')+` · surplus capital ${f(o.x*100,1)}% of book`+(b.so?` · listed stakes add ${f(b.so.mv,2)}x`:'')+`<br><span class="note">Fair P/TBV with our base inputs: ${f(b.fair,2)}x. Hover any input for what it means.</span>`;
+ const impl=P?o.g+(P-o.x)/(1-o.x)*(o.coe-o.g):null;
  $('#vkpi').innerHTML=[['Model value',f(r.v,2)+'x','price / tangible book'],['Market',P?f(P,2)+'x':'unlisted','price / tangible book'],['Model vs market',P?((r.v/P-1)*100).toFixed(0)+'%':'–','positive = model above price'],['RoTE the price implies',impl!=null?f(impl,1)+'%':'–','vs normalised '+f(S.rn,1)+'%'],['Downturn stress',f(sn.stress[1],2)+'x',(sn.stress[2]*100).toFixed(0)+'% vs model'],['Terminal RoTE',f(r.RT,1)+'%','CoE '+f(o.coe,2)+'%']].map(k=>`<div class="kpi"><div class="note">${k[0]}</div><div class="kv">${k[1]}</div><div class="note">${k[2]}</div></div>`).join('');
  bridge(r);path(r,o);tornado(sn);heat(b);
  $('#vxl').href=XL+cur+'.xlsx';$('#vxl').textContent='Download '+b.n+' valuation model (Excel)';$('#vdoc').href='index.html#read/b_'+cur}
 function bridge(r){const box=$('#vbridge');box.innerHTML='';const W=520,H=230,s=el('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%'},box);
- const mx=Math.max(r.v,0.5)*1.1,bw=(W-40)/6,y=v=>H-30-(v/mx)*(H-60);let acc=0;
- r.parts.forEach((p,i)=>{const y0=y(acc),y1=y(acc+p[1]);const top=Math.min(y0,y1),h=Math.abs(y1-y0);el('rect',{x:20+i*bw+6,y:top,width:bw-12,height:Math.max(h,1),fill:p[1]<0?'#b4432f':['#6b7f99','#2f6db3','#0f7c78','#b7791f','#8a6bb3'][i],rx:2},s);
+ const n=r.parts.length;let cu=0,lo_=0,hi_=Math.max(r.v,0.5);r.parts.forEach(p=>{cu+=p[1];lo_=Math.min(lo_,cu);hi_=Math.max(hi_,cu)});const mx=hi_*1.1,mn=lo_<0?lo_*1.1:0,bw=(W-40)/(n+1),y=v=>H-30-((v-mn)/(mx-mn))*(H-60);let acc=0;
+ r.parts.forEach((p,i)=>{const y0=y(acc),y1=y(acc+p[1]);const top=Math.min(y0,y1),h=Math.abs(y1-y0);el('rect',{x:20+i*bw+6,y:top,width:bw-12,height:Math.max(h,1),fill:p[1]<0?'#b4432f':['#6b7f99','#2f6db3','#0f7c78','#b7791f','#8a6bb3','#c0703a'][i],rx:2},s);
   el('text',{x:20+i*bw+bw/2,y:top-4,'text-anchor':'middle','font-size':11},s).textContent=p[1].toFixed(2);
-  const t=el('text',{x:20+i*bw+bw/2,y:H-16,'text-anchor':'middle','font-size':9.5},s);t.textContent=p[0].replace('Excess returns, ','yrs ').replace('Core tangible book','Book').replace('Terminal value','Terminal').replace('Excess capital at 1.0x','Surplus');acc+=p[1]});
- el('rect',{x:20+5*bw+6,y:y(r.v),width:bw-12,height:y(0)-y(r.v),fill:'#1f3864',rx:2},s);
- el('text',{x:20+5*bw+bw/2,y:y(r.v)-4,'text-anchor':'middle','font-size':11,'font-weight':700},s).textContent=r.v.toFixed(2)+'x';
- el('text',{x:20+5*bw+bw/2,y:H-16,'text-anchor':'middle','font-size':9.5},s).textContent='Fair value'}
+  const t=el('text',{x:20+i*bw+bw/2,y:H-16,'text-anchor':'middle','font-size':9.5},s);t.textContent=p[0].replace('Excess returns, ','').replace('Core tangible book','Book').replace('Terminal value','Terminal').replace('Excess capital at 1.0x','Surplus').replace('Listed stakes at market','Stakes');acc+=p[1]});
+ el('rect',{x:20+n*bw+6,y:y(r.v),width:bw-12,height:Math.abs(y(0)-y(r.v)),fill:'#1f3864',rx:2},s);
+ el('text',{x:20+n*bw+bw/2,y:y(r.v)-4,'text-anchor':'middle','font-size':11,'font-weight':700},s).textContent=r.v.toFixed(2)+'x';
+ el('text',{x:20+n*bw+bw/2,y:H-16,'text-anchor':'middle','font-size':9.5},s).textContent='Fair value'}
 function path(r,o){const box=$('#vpath');box.innerHTML='';const W=520,H=210,s=el('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%'},box);
  const vals=r.path.map(p=>p.r).concat([o.coe]),mn=Math.min(...vals)-2,mx=Math.max(...vals)+2,X=t=>40+(t-1)*(W-60)/9,Y=v=>H-25-(v-mn)/(mx-mn)*(H-45);
  for(let t=1;t<=10;t++)el('text',{x:X(t),y:H-8,'text-anchor':'middle','font-size':10},s).textContent='Y'+t;
@@ -126,6 +141,76 @@ function allsc(){const box=$('#vall');if(!box||box.dataset.done)return;box.datas
  const RC={'UNI':'#2f6db3','REG':'#0f7c78','CON':'#b4432f','BD':'#8a6bb3','CUS':'#b7791f','EMG':'#c0703a','SIM':'#6b7f99'};
  pts.forEach(p=>{const c=el('circle',{cx:X(p[1]),cy:Y(p[2]),r:5,fill:RC[V[p[0]].a],'fill-opacity':.8,style:'cursor:pointer'},s);const t=el('title',{},c);t.textContent=`${V[p[0]].n}: market ${V[p[0]].p}x, model ${V[p[0]].fair}x`;c.onclick=()=>{cur=p[0];$('#vpick').value=cur;reset();$('#vtop').scrollIntoView({behavior:'smooth'})}});
  $('#vleg').innerHTML=Object.entries({'UNI':'Universal','REG':'Regional / commercial','CON':'Pure consumer','BD':'Broker-dealer style','CUS':'Custody, trust, wealth','EMG':'EM growth','SIM':'State-influenced / mutual'}).map(([k,v])=>`<span style="margin-right:12px"><i style="display:inline-block;width:10px;height:10px;border-radius:5px;background:${RC[k]};margin-right:4px"></i>${v}</span>`).join('')}
+/* ---------- framework, cross-checks and the annotated walkthrough ---------- */
+const FW={
+ UNI:{n:'Universal bank',ex:'us_JPM',what:'A diversified franchise that earns net interest income, fees and markets revenue on one capital base. Value is tangible book times how far sustainable RoTE beats the cost of equity, for how long.',
+  dr:['Normalised RoTE across the cycle: NII at a normal rate level, markets revenue at a mid-cycle level, cost of risk at through-cycle losses','Capital: CET1 above target is valued at 1.0x, so a buyback-capable bank carries a visible surplus','Persistence 0.7–0.8: scale, deposit franchise and payments make excess returns durable'],
+  coe:'Business-model beta prior 1.30, because markets revenue and investment banking rise and fall with the equity market.',trap:'Capitalising peak NII or a record trading year as if it were permanent.',x:'Gordon growth on normalised RoTE, a dividend-discount check on the same path, and P/E on steady-state economics.'},
+ REG:{n:'Regional or commercial bank',ex:'uk_LLOY',what:'A deposit-funded lender where 70–85% of income is net interest income. The value lives in the deposit franchise: cheap, sticky funding lent out at a spread.',
+  dr:['Deposit beta and mix (current accounts against term deposits) decide NII as rates move','The structural hedge or receive-fixed book: maturing low-yield tranches reinvest at today\'s swap rates','Credit concentration (commercial property, SMEs, mortgages) sets the through-cycle cost of risk'],
+  coe:'Beta prior 1.20; country and policy premium carries bank taxes, levies and redress history.',trap:'Ignoring unrealised losses on held-to-maturity bonds, or capitalising a deposit beta that will not last.',x:'Gordon growth, dividend-discount and P/E checks; market-implied RoTE against our normalised RoTE.'},
+ CON:{n:'Pure consumer bank',ex:'za_CPI',what:'A high-yield, high-loss lender. Very high RoTE is earned by pricing for credit losses, so the whole case rests on whether those losses stay inside the pricing.',
+  dr:['Through-cycle cost of risk: charge-offs, not this year\'s benign number','Revenue yield net of losses (risk-adjusted margin)','Growth that needs little extra capital: fee and transaction income on the same customer base'],
+  coe:'Beta prior 1.35; the downturn stress adds 200bp to cost of risk.',trap:'Valuing a consumer lender on benign-year losses; the stress case matters more than the base case.',x:'P/E on steady-state economics; the downturn stress as the main sanity check.'},
+ BD:{n:'Bank that behaves like a broker-dealer',ex:'us_GS',what:'Fees and trading dominate. Revenue swings with markets activity, and capital rules (surcharges, stress capital buffers) set how much equity the franchise ties up.',
+  dr:['Mid-cycle markets and advisory revenue, normalised over two years rather than three','Capital intensity: CET1 requirement and buffer set the denominator','Asset and wealth management growth, which is steadier and lifts the multiple'],
+  coe:'Beta prior 1.40, the highest of our templates, because earnings follow the market cycle.',trap:'Capitalising an exceptional trading year; P/TBV can mislead when tangible book is small relative to fee businesses.',x:'P/E cross-check carries more weight here; sum of the parts where wealth or asset management is large.'},
+ CUS:{n:'Custody, trust and wealth bank',ex:'us_BK',what:'Earns fees on assets held and serviced, plus NII on client deposits. Little credit risk and a small tangible book, so RoTE is very high and P/TBV looks expensive by design.',
+  dr:['Fee growth with assets under custody and market levels','Client-deposit NII and how fast it reprices when rates fall','Operating leverage: cost growth against fee growth'],
+  coe:'Beta prior 1.15; low credit risk but market-linked fees.',trap:'Reading a high P/TBV as stretched; it reflects a capital-light model. Check P/E as well.',x:'P/E and dividend-discount carry the weight; P/TBV is a by-product.'},
+ EMG:{n:'Emerging-market growth franchise',ex:'in_HDFCB',what:'A bank in a fast-growing economy that compounds book value for many years. Valued in local currency with a local risk-free rate, so inflation and currency risk sit inside the discount rate.',
+  dr:['Years of above-GDP loan growth (we use eight high-growth years)','Funding: whether low-cost deposits keep pace with lending','Capital: growth must be funded by retained earnings, which caps the payout'],
+  coe:'Beta prior 1.15 on a higher local risk-free rate plus a country premium.',trap:'Using a developed-market cost of equity, or assuming growth needs no capital.',x:'Dividend-discount on the same path shows how much of value is reinvested; P/E on steady-state economics.'},
+ SIM:{n:'State-influenced or mutual bank',ex:'in_SBI',what:'A bank whose owner may want policy lending, low prices or high dividends rather than maximum return. Minority holders take what is left.',
+  dr:['Directed or policy lending and its credit cost','Dividend policy set by the state or the members','Margin pressure when the state uses the bank to pass on lower rates'],
+  coe:'Beta prior 1.05 (often a defensive share), plus a country premium for directed lending.',trap:'Assuming the bank will be run for shareholders; persistence of excess returns is lower.',x:'Dividend yield against the cost of equity; Gordon growth on normalised RoTE.'}};
+function frame(){const b=V[cur],box=$('#vfw');if(!box)return;const esc=t=>String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ const tabs=Object.keys(FW).map(a=>`<button class="btn${a===b.a?' on':''}" data-a="${a}">${FW[a].n}</button>`).join('');
+ const sel=box.dataset.a&&FW[box.dataset.a]?box.dataset.a:b.a,F=FW[sel],ex=V[F.ex];
+ let exh='';if(ex){const o=setup(ex,window.RDVAL.base0(ex)),r=ri(o);exh=`<p><b>Sample bank: ${esc(ex.n)}.</b> Cost of equity ${f(o.coe,2)}% = ${f(ex.ce.rf,1)} + ${f(ex.ce.beta,2)} × ${f(ex.ce.erp,1)} + ${f(ex.ce.cbp,2)} + ${f(ex.ce.prem,2)}; RoTE ${f(ex.rr,1)}% now and ${f(ex.rn,1)}% normalised; value ${r.parts.map(p=>f(p[1],2)).join(' + ')} = <b>${f(r.v,2)}x</b> tangible book, against ${ex.p?f(ex.p,2)+'x':'no listed price'} in the market. <a href="#" data-load="${F.ex}">Load ${esc(ex.n)} into the model</a></p>`}
+ box.innerHTML=`<div class="controls">${tabs}</div><h3>${F.n}</h3><p>${F.what}</p><div class="grid2"><div><p><b>What sets the value</b></p><ol>${F.dr.map(x=>`<li>${x}</li>`).join('')}</ol></div><div><p><b>Cost of equity:</b> ${F.coe}</p><p><b>The common mistake:</b> ${F.trap}</p><p><b>Cross-checks we run:</b> ${F.x}</p></div></div>${exh}`;
+ box.querySelectorAll('button[data-a]').forEach(x=>x.onclick=()=>{box.dataset.a=x.dataset.a;frame()});
+ box.querySelectorAll('a[data-load]').forEach(x=>x.onclick=e=>{e.preventDefault();cur=x.dataset.load;box.dataset.a='';$('#vpick').value=cur;reset();$('#vtop').scrollIntoView({behavior:'smooth'})});
+ // this bank: why each input, cross-checks, SOTP, extra stresses
+ const ce=b.ce||{};let h=`<div class="scroll"><table class="t"><tr><th>Input</th><th style="text-align:right">${esc(b.n)}</th><th>Why this number</th></tr>`+
+ [['Risk-free rate',f(ce.rf,2)+'%','Normalised local ten-year government yield. We use a long-run level rather than the spot yield so the value does not swing with every move in bonds.'],
+  ['Beta',f(ce.beta,2),ce.bm!=null?`Measured ${f(ce.bm,2)} (R² ${f(ce.r2,2)}), adjusted towards 1 to ${f(ce.bb,2)}, then blended one-third measured and two-thirds the ${esc(b.an.toLowerCase())} prior of ${f(ce.bp,2)}.`:`No reliable price history, so the ${esc(b.an.toLowerCase())} prior of ${f(ce.bp,2)} is used.`],
+  ['Equity risk premium',f(ce.erp,1)+'%','One global number, so differences between banks come from beta and country risk, not from a different market premium.'],
+  ['Country and policy premium',f(ce.cbp,2)+'%',esc(ce.cbpw||'–')],['Bank-specific premium',f(ce.prem,2)+'%',esc(ce.premw||'None needed.')],
+  ['Cost of equity',f(b.coe,2)+'%','The sum of the lines above.'+((b.cx||0)>0?` In year 1 it is ${f(b.coe+b.cx,1)}% because the ten-year yield path sits ${f(b.cx,1)} points above our long-run rate; the extra falls in a straight line over ${b.S} years as inflation comes down.`:'')],
+  ['Starting and normalised RoTE',f(b.rr,1)+'% → '+f(b.rn,1)+'%',esc(b.why||'')],['Long-run growth',f(b.g,1)+'%',`Long-run nominal growth for the country (${f(ce.gcc,1)}%), capped 3.5 points below the cost of equity.`],
+  ['Persistence',f(b.pers,2),'How much of the gap between RoTE and the cost of equity survives forever. Higher for scale franchises, lower where competition or the state can take the return away.'],
+  ['CET1 against target',f(b.cet1,1)+'% vs '+f(b.tgt,1)+'%','Capital above target is valued at book (1.0x), not at the franchise multiple, because it can be returned but earns no franchise spread.']].map(r=>`<tr><td>${r[0]}</td><td style="text-align:right;white-space:nowrap">${r[1]}</td><td>${r[2]}</td></tr>`).join('')+'</table></div>';
+ if(b.xc){const X=b.xc;h+=`<h3>Cross-checks: same inputs, different methods</h3><div class="scroll"><table class="t"><tr><th>Method</th><th style="text-align:right">P/TBV</th><th>What it tells you</th></tr>`+[['Residual income (our model)',X.ri,'Book plus the present value of returns above the cost of equity.'],['Dividend discount on the same path',X.ddm,'Same cash flows seen as dividends; it must equal residual income, which proves the arithmetic.'],['Gordon growth on normalised RoTE',X.gordon,'Assumes normalised returns from day one; a gap to our model shows how much the path to normal matters.'+((b.cx||0)>0?' Here it also ignores the high early cost of equity, which is why it sits well above our model.':'')],['P/E on steady-state economics',X.pe,'Fair P/E times our 2027E RoTE; it shows the same value as an earnings multiple.'+((b.cx||0)>0?' Like Gordon growth, it uses the long-run cost of equity throughout.':'')]].concat(X.sotp?[['Bank only, before listed stakes',X.bank_only,'The banking business on its own.']]:[]).concat([['Market',X.market,'What the share price says today.']]).map(r=>`<tr><td>${r[0]}</td><td style="text-align:right">${r[1]==null?'–':f(r[1],2)+'x'}</td><td>${r[2]}</td></tr>`).join('')+'</table></div>'}
+ if(b.so){h+=`<h3>Sum of the parts: listed stakes</h3><p class="note">${esc(b.so.note||'')} ${b.so.asof?'As of '+esc(b.so.asof)+'.':''}</p><div class="scroll"><table class="t"><tr><th>Holding</th><th style="text-align:right">Stake %</th><th style="text-align:right">Value (${esc(b.ccy)} bn)</th><th style="text-align:right">Book (${esc(b.ccy)} bn)</th><th>Basis</th></tr>`+b.so.rows.map(r=>`<tr><td>${esc(r.name)}</td><td style="text-align:right">${f(r.pct,1)}</td><td style="text-align:right">${fx_(r.mv)}</td><td style="text-align:right">${fx_(r.bv)}</td><td>${esc(r.basis)}</td></tr>`).join('')+`</table></div><p>The bank is valued on its own returns (${f(b.so.vb,2)}x on the book that excludes the stakes); the stakes add ${f(b.so.mv,2)}x of group tangible book at market value.</p>`}
+ if(b.sx&&Object.keys(b.sx).length)h+='<h3>Stresses specific to this market</h3><ul>'+Object.entries(b.sx).map(([k,v])=>`<li><b>${esc(k)}:</b> ${f(v.value,2)}x (${v.chg_pct>0?'+':''}${f(v.chg_pct,1)}%). ${esc(v.why)}</li>`).join('')+'</ul>';
+ $('#vfwb').innerHTML=h;learn()}
+function learn(){const box=$('#vlearn');if(!box||box.dataset.done)return;box.dataset.done=1;const b=V.us_JPM;if(!b)return;
+ const s0=window.RDVAL.base0(b),o=setup(b,s0),r=ri(o),p1=r.path[0],p10=r.path[9],tb10=p10.tbv*(1+p10.gr/100);
+ const ST=[
+  ['Start with tangible book','Tangible book per share, scaled to 1.00','1.00','Everything is measured per unit of tangible book, so the answer comes out directly as a P/TBV multiple. Goodwill is excluded because it cannot absorb losses.'],
+  ['Set aside surplus capital',`CET1 ${f(b.cet1,1)}% vs target ${f(b.tgt,1)}%: (${f(b.cet1,1)} − ${f(b.tgt,1)}) ÷ ${f(b.cet1,1)}`,f(o.x,3),'Capital above the target could be returned tomorrow, so it is worth exactly its book value. The rest, the core book, is what earns the franchise return.'],
+  ['Core book that earns the franchise return',`1.00 − ${f(o.x,3)}`,f(r.core,3),'This is the first block of value: you get your book back.'],
+  ['Cost of equity',`${f(s0.rf,1)}% + ${f(s0.beta,2)} × ${f(s0.erp,1)}% + ${f(s0.cbp,2)}% + ${f(s0.prem,2)}%`,f(o.coe,2)+'%','The return shareholders need: risk-free rate plus beta times the equity risk premium, plus any country or bank premium. Every number has a stated source.'],
+  ['Return on that book',`RoTE ${f(b.rr,1)}% in year 1 moving to ${f(b.rn,1)}% (core ${f(o.rcn,1)}% → ${f(o.rcz,1)}%)`,f(p1.r,2)+'%','From our own quarterly model of NII, fees, costs and credit. Core RoTE removes the small return earned on surplus capital.'],
+  ['Excess return in year 1',`(${f(p1.r,2)}% − ${f(p1.ct,2)}%) × ${f(p1.tbv,3)}`,f(p1.inc,4),'Value is only created by the return above the cost of equity. A bank earning exactly its cost of equity is worth book.'],
+  ['Discount it back',`${f(p1.inc,4)} ÷ (1 + ${f(o.coe,2)}%)`,f(p1.pv,4),'Do the same for every year: book grows with retained earnings, the spread fades towards normal, and each year is discounted.'],
+  ['Years 1–5 and 6–10',`sum of the discounted excess returns`,f(r.pv1,3)+' + '+f(r.pv2,3),'Ten explicit years let returns and growth converge to sustainable levels rather than assuming today is forever.'],
+  ['Terminal value',`(${f(r.RT,2)}% − ${f(o.coe,2)}%) × ${f(tb10,3)} ÷ (${f(o.coe,2)}% − ${f(o.g,1)}%) × ${f(p10.df,3)}`,f(r.tv,3),`After year 10 only ${f(s0.pers*100,0)}% of the spread survives (persistence), so the terminal RoTE is ${f(o.coe,2)}% + ${f(s0.pers,2)} × (${f(o.rcz,1)}% − ${f(o.coe,2)}%) = ${f(r.RT,2)}%, and it grows at ${f(o.g,1)}% a year.`],
+  ['Add it up',`${f(r.core,3)} + ${f(r.pv1,3)} + ${f(r.pv2,3)} + ${f(r.tv,3)} + ${f(o.x,3)}`,f(r.v,2)+'x','Fair price to tangible book. Compare it with the market and ask what the price is assuming.'],
+  ['What the price implies',`market ${f(b.p,2)}x: RoTE = g + (P/TBV − x)/(1 − x) × (CoE − g)`,b.p?f(o.g+(b.p-o.x)/(1-o.x)*(o.coe-o.g),1)+'%':'–','Turn the model round: the sustainable RoTE that would justify today\'s price. If it is above what the bank can earn, the price already assumes more than our model does.']];
+ box.innerHTML=`<p>How to value any bank in eleven lines, using ${b.n} with our current base inputs. Read down the middle column; each note on the right points to the number it explains. The same eleven lines are the Model sheet of every Excel workbook.</p><div class="wk" id="wk">`+ST.map((z,i)=>`<div class="wkn">${i+1}</div><div class="wkl"><b>${z[0]}</b><div class="note">${z[1]}</div></div><div class="wkv" id="wkv${i}">${z[2]}</div><div class="wkc" id="wkc${i}">${z[3]}</div>`).join('')+`<svg class="wka" id="wka"></svg></div><p><a href="#" id="wkload">Load ${b.n} into the model above and change the inputs</a></p>`;
+ $('#wkload').onclick=e=>{e.preventDefault();cur='us_JPM';$('#vpick').value=cur;reset();$('#vtop').scrollIntoView({behavior:'smooth'})};
+ const arrows=()=>{const w=$('#wk'),sv=$('#wka');if(!w||!sv)return;const R0=w.getBoundingClientRect();sv.setAttribute('width',R0.width);sv.setAttribute('height',R0.height);sv.innerHTML='<defs><marker id="wkm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b4432f"/></marker></defs>';
+  if(R0.width<620)return;ST.forEach((z,i)=>{const a=$('#wkc'+i).getBoundingClientRect(),v=$('#wkv'+i).getBoundingClientRect();const x1=a.left-R0.left+2,y1=a.top-R0.top+Math.min(16,a.height/2),x2=v.right-R0.left+3,y2=v.top-R0.top+v.height/2;
+   const p=document.createElementNS(NS,'path');p.setAttribute('d',`M${x1},${y1} C${x1-18},${y1} ${x2+18},${y2} ${x2},${y2}`);p.setAttribute('fill','none');p.setAttribute('stroke','#b4432f');p.setAttribute('stroke-width','1.6');p.setAttribute('marker-end','url(#wkm)');sv.appendChild(p)})};
+ requestAnimationFrame(arrows);addEventListener('resize',arrows)}
+function guide(){const b=V[cur],box=$('#vgd');if(!box)return;const esc=t=>String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ const T={nii_guidance:'Net interest income',cost_guidance:'Costs',revenue_guidance:'Revenue',rote_target:'RoTE',roe_target:'RoE',cost_income_target:'Cost-to-income',cost_of_risk_guidance:'Cost of risk',cet1_target:'CET1',payout_policy:'Payout',dividend:'Dividend',buyback:'Buyback',loan_growth_guidance:'Loan growth',eps_or_profit_target:'Profit or EPS',nim_guidance:'NIM',other:'Other'};
+ if(!b.gd||!b.gd.length){box.innerHTML='<p class="note">No quantified guidance found in the latest releases and presentations.</p>';return}
+ const n=b.gd.filter(g=>g[5]!=null),ab=n.filter(g=>/above/.test(g[7])).length,be=n.filter(g=>/below/.test(g[7])).length;
+ box.innerHTML=`<p class="note">What management has said in its own releases and presentations, set against our own estimate for the same line where the two are comparable. ${n.length?`Of ${n.length} comparable items, our estimate is ${n.length-ab-be} in line, ${ab} above and ${be} below.`:''} Where the gap is large, the deep dive explains why we differ.</p><div class="scroll"><table class="t"><tr><th>Topic</th><th>What management said</th><th>Period</th><th>Said on</th><th style="text-align:right">Our estimate</th><th>How we compare</th></tr>`+
+ b.gd.map(g=>`<tr><td>${T[g[0]]||esc(g[0])}</td><td>${esc(g[1])}${g[4]?` <a href="${g[4]}" target="_blank" rel="noopener">source</a>`:''}</td><td>${esc(g[2]||'')}</td><td style="white-space:nowrap">${esc(g[3]||'')}</td><td style="text-align:right">${g[5]==null?'–':fx_(g[5])+(/rote|roe|income_target|cet1/.test(g[0])?'%':/risk/.test(g[0])?'bp':'')}<div class="note">${esc(g[6]||'')}</div></td><td>${esc(g[7]||'not directly comparable')}</td></tr>`).join('')+'</table></div>'}
 function go(){const sec=$('#valuation');if(!sec||sec.classList.contains('hide'))return;initPicker();if(!S)reset();allsc()}
 addEventListener('hashchange',()=>setTimeout(go,0));setTimeout(go,0);
 function story(){const b=V[cur],esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;'),md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
