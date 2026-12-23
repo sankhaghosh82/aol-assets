@@ -1,0 +1,936 @@
+<section id="chapter-35.-the-valuation-model-one-engine-seven-templates"
+class="level1">
+<h1>Chapter 35. The valuation model: one engine, seven templates</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>A bank is a box of tangible equity that earns a return. If it earns
+exactly its cost of equity, it is worth that box: 1.0x tangible book.
+Every point of return above the cost of equity, sustained for longer,
+adds value; every point below destroys it. That single idea is the whole
+valuation. What differs between JPMorgan, Lloyds, Capitec, Goldman
+Sachs, BNY, HDFC Bank and ICBC is not the arithmetic but where the
+return comes from, how long it lasts, how fast the book grows and how
+badly it breaks in a downturn. This chapter explains the engine we use
+for all 145 banks, the seven templates that adapt it to different
+business models, how operating drivers such as net interest margin,
+credit costs, fees and trading feed into it, and how to read the
+sensitivities. Every number in the bank deep dives, the Research Desk
+valuation tab and the downloadable Excel workbooks comes from this
+engine. The figures are an educational framework built from public
+disclosures. They are not recommendations.</p>
+</section>
+<section id="why-one-engine-and-why-seven-templates" class="level2">
+<h2>35.1 Why one engine, and why seven templates</h2>
+<p>Analysts often value banks with whatever multiple is fashionable for
+a region: P/E in Asia, P/TBV in the US and Europe, P/B with a growth
+overlay in India. That makes cross-border comparisons almost
+meaningless. We use one engine everywhere, a residual-income model on
+tangible book, for three reasons:</p>
+<ol type="1">
+<li>It is anchored on a balance-sheet quantity, tangible book, that
+regulators, rating agencies and investors all watch, and that is far
+more stable than one year’s earnings.</li>
+<li>It forces the analyst to state the three things that really matter:
+the sustainable return on tangible equity (RoTE), the cost of equity
+(CoE) and how long excess returns persist.</li>
+<li>Operating drivers translate cleanly into it. Ten basis points of
+margin, fifty basis points of credit cost or a 20% fall in trading
+income can each be converted into RoTE points and then into value.</li>
+</ol>
+<p>The seven templates exist because the same RoTE means different
+things in different business models. A 17% RoTE from a custody bank is a
+fee annuity on a thin balance sheet. The same 17% from a broker-dealer
+is a share of a volatile wallet. From a consumer lender it is a margin
+earned before a credit cycle that has not yet arrived. The templates
+change how quickly returns normalise, how long high growth runs, how the
+cost of equity is adjusted, and what the downturn stress hits.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Template</th>
+<th style="text-align: right;">Banks in coverage</th>
+<th style="text-align: right;">Median CoE</th>
+<th style="text-align: right;">Median normalised RoTE</th>
+<th style="text-align: right;">Median model P/TBV</th>
+<th style="text-align: right;">Median market P/TBV</th>
+<th style="text-align: right;">Median downturn stress</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Universal bank</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">9.8%</td>
+<td style="text-align: right;">14.5%</td>
+<td style="text-align: right;">1.60x</td>
+<td style="text-align: right;">1.63x</td>
+<td style="text-align: right;">−43%</td>
+</tr>
+<tr>
+<td>Regional / commercial bank</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">9.5%</td>
+<td style="text-align: right;">13.5%</td>
+<td style="text-align: right;">1.36x</td>
+<td style="text-align: right;">1.34x</td>
+<td style="text-align: right;">−38%</td>
+</tr>
+<tr>
+<td>Pure consumer bank</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">15.5%</td>
+<td style="text-align: right;">25.0%</td>
+<td style="text-align: right;">2.58x</td>
+<td style="text-align: right;">8.60x</td>
+<td style="text-align: right;">−21%</td>
+</tr>
+<tr>
+<td>Broker-dealer-style bank</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">11.3%</td>
+<td style="text-align: right;">17.5%</td>
+<td style="text-align: right;">1.43x</td>
+<td style="text-align: right;">2.27x</td>
+<td style="text-align: right;">−58%</td>
+</tr>
+<tr>
+<td>Custody, trust and wealth bank</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">9.5%</td>
+<td style="text-align: right;">20.5%</td>
+<td style="text-align: right;">2.65x</td>
+<td style="text-align: right;">2.12x</td>
+<td style="text-align: right;">−39%</td>
+</tr>
+<tr>
+<td>Emerging-market growth franchise</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">12.8%</td>
+<td style="text-align: right;">20.5%</td>
+<td style="text-align: right;">1.83x</td>
+<td style="text-align: right;">2.38x</td>
+<td style="text-align: right;">−45%</td>
+</tr>
+<tr>
+<td>State-influenced or mutual bank</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">9.3%</td>
+<td style="text-align: right;">9.5%</td>
+<td style="text-align: right;">1.12x</td>
+<td style="text-align: right;">0.76x</td>
+<td style="text-align: right;">−44%</td>
+</tr>
+</tbody>
+</table>
+<p>Two patterns stand out in this table. First, for universal and
+regional banks the market and the model agree closely at the median,
+which is what you would expect from mature franchises where investors
+and analysts share the same information. Second, the gaps are largest
+where franchise durability is hardest to pin down: the market pays far
+more than our normalised returns justify for broker-dealers,
+emerging-market compounders and Capitec, and far less for
+state-influenced banks. Those gaps are where the debates are, and the
+rest of this chapter shows how to interrogate them.</p>
+</section>
+<section id="the-engine-step-by-step" class="level2">
+<h2>35.2 The engine, step by step</h2>
+<section id="step-1-the-steady-state-shortcut" class="level3">
+<h3>Step 1: the steady-state shortcut</h3>
+<p>If a bank earns a constant RoTE for ever, grows tangible book at g
+and pays out everything it does not need to fund that growth, its value
+per unit of tangible book is:</p>
+<p>[ = ]</p>
+<p>The payout ratio this implies is (1 - g/). With RoTE 15%, CoE 10% and
+g 3%, the bank is worth (15 − 3)/(10 − 3) = 1.71x tangible book and pays
+out 80% of earnings. Two corollaries do most of the intuitive work. A
+bank earning its cost of equity is worth exactly 1.0x whatever its
+growth, because growth at zero excess return adds nothing. And growth is
+only valuable when RoTE exceeds CoE: at RoTE 15%, raising g from 3% to
+5% lifts value from 1.71x to 2.00x, but at RoTE 8% the same change cuts
+value from 0.71x to 0.60x.</p>
+</section>
+<section id="step-2-three-stages-instead-of-one" class="level3">
+<h3>Step 2: three stages instead of one</h3>
+<p>Real banks do not earn a constant return. Today’s RoTE may be
+inflated by peak rates or depressed by restructuring, and competition
+erodes excess returns over time. The engine therefore runs ten explicit
+years in three stages:</p>
+<ol type="1">
+<li>Normalisation. RoTE moves in a straight line from today’s level to
+the analyst’s normalised (sustainable) level over three years, or two
+for broker-dealers, whose returns mean-revert fastest.</li>
+<li>Fade. From the end of normalisation to year 10, RoTE fades towards a
+terminal level: (<em>{T} = + (</em>{} - )). Persistence of 1.0 means a
+permanent moat. Persistence of 0.5 means half the excess return is
+competed away by year 10.</li>
+<li>Terminal. After year 10, residual income grows at long-run nominal
+growth for ever.</li>
+</ol>
+<p>Tangible book grows at a stage-one rate for five years (eight for
+emerging-market growth franchises) and then fades linearly to long-run
+growth by year 10. Each year’s residual income is the excess return
+times opening tangible book, (_t = (<em>t - ) </em>{t-1}), discounted at
+the cost of equity. Value is:</p>
+<p>[ = 1 + _{t=1}^{10} + ]</p>
+</section>
+<section id="worked-example-1-valuing-a-bank-by-hand" class="level3">
+<h3>Worked example 1: valuing a bank by hand</h3>
+<p>Take a bank with RoTE of 18% today, normalised RoTE of 15%, CoE of
+10%, terminal growth of 3%, stage-one growth of 6% and persistence of
+0.7.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">Year</th>
+<th style="text-align: right;">RoTE</th>
+<th style="text-align: right;">Book at start</th>
+<th style="text-align: right;">Residual income</th>
+<th style="text-align: right;">Discount factor</th>
+<th style="text-align: right;">PV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">17.0%</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">0.070</td>
+<td style="text-align: right;">0.909</td>
+<td style="text-align: right;">0.064</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">16.0%</td>
+<td style="text-align: right;">1.060</td>
+<td style="text-align: right;">0.064</td>
+<td style="text-align: right;">0.826</td>
+<td style="text-align: right;">0.053</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">1.124</td>
+<td style="text-align: right;">0.056</td>
+<td style="text-align: right;">0.751</td>
+<td style="text-align: right;">0.042</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">14.8%</td>
+<td style="text-align: right;">1.191</td>
+<td style="text-align: right;">0.057</td>
+<td style="text-align: right;">0.683</td>
+<td style="text-align: right;">0.039</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">14.6%</td>
+<td style="text-align: right;">1.263</td>
+<td style="text-align: right;">0.058</td>
+<td style="text-align: right;">0.621</td>
+<td style="text-align: right;">0.036</td>
+</tr>
+<tr>
+<td style="text-align: right;">6–10</td>
+<td style="text-align: right;">14.4% to 13.5%</td>
+<td style="text-align: right;">1.338 to 1.596</td>
+<td style="text-align: right;">0.058 to 0.056</td>
+<td style="text-align: right;">0.564 to 0.386</td>
+<td style="text-align: right;">0.136 in total</td>
+</tr>
+<tr>
+<td style="text-align: right;">Terminal</td>
+<td style="text-align: right;">13.5%</td>
+<td style="text-align: right;">1.644</td>
+<td style="text-align: right;">0.058 a year, growing 3%</td>
+<td style="text-align: right;">0.386</td>
+<td style="text-align: right;">0.317</td>
+</tr>
+</tbody>
+</table>
+<p>The value bridge is 1.00x book, plus 0.23x from years 1–5, 0.14x from
+years 6–10 and 0.32x of terminal value: 1.69x in total. The steady-state
+shortcut on the normalised 15% gives 1.71x. The two are close because
+the near-term premium (17% and 16% in years 1 and 2) roughly offsets the
+fade from 15% to 13.5%. The point of the full model is to make the fade
+explicit. If you believe this bank’s 15% is a permanent moat
+(persistence 1.0), value rises to about 1.86x. If you believe
+competition removes all excess returns by year 10 (persistence 0), it
+falls to about 1.27x.</p>
+</section>
+<section id="step-3-excess-capital" class="level3">
+<h3>Step 3: excess capital</h3>
+<p>A bank running a CET1 ratio of 15% against a management target of 13%
+has surplus capital equal to (15 − 13)/15 = 13.3% of its tangible book.
+Inside the bank, that surplus earns only about the after-tax risk-free
+rate: 4.5% × (1 − 25%) = 3.4%. That return is far below a 10% cost of
+equity, so left inside the bank the surplus is worth only (3.4 − 3)/(10
+− 3) = 0.05x per unit. Returned to shareholders, it is worth 1.0x.</p>
+<p>The engine therefore separates the two. It strips the risk-free
+earnings on surplus capital out of RoTE to get a core RoTE, (_{} = ( - x
+r_f(1-t))/(1-x)), values the core franchise on that higher return, and
+adds the surplus at 1.0x. In the example, a reported 15% becomes a core
+16.8% on 86.7% of book. With no fade, value is 0.867 × (16.8 − 3)/(10 −
+3) + 0.133 = 1.84x, against 1.71x if the surplus is left blended into
+RoTE. The 0.13x difference is the value of a credible capital-return
+programme. That is why buyback announcements re-rate over-capitalised
+banks, and why the market discounts surplus capital that regulators or
+governments are unlikely to release. We cap the surplus at 30% of book,
+which binds for Capitec, Bank Central Asia and Crédit Agricole, to avoid
+paying 1.0x for capital that a bank may never distribute.</p>
+</section>
+<section id="step-4-the-cost-of-equity" class="level3">
+<h3>Step 4: the cost of equity</h3>
+<p>We build the cost of equity identically for every bank: a normalised
+local risk-free rate, plus a sector beta of 1.1 times a 5.0% equity risk
+premium, plus a bank-specific adjustment.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Component</th>
+<th>How we set it</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Local risk-free</td>
+<td>Long-run nominal government yield, not today’s spot</td>
+<td>US 4.5%, UK 4.5%, euro area 3.0–4.0%, Japan 2.2%, India 6.8%, Brazil
+10.5%</td>
+</tr>
+<tr>
+<td>Beta × ERP</td>
+<td>1.1 × 5.0% = 5.5pp for every bank</td>
+<td>Keeps cross-country comparisons clean</td>
+</tr>
+<tr>
+<td>Bank-specific adjustment</td>
+<td>−0.5 to +1.5pp for governance, funding, capital-markets gearing,
+state influence, disclosure</td>
+<td>BNY −0.5pp, JPMorgan +0.3pp, ICBC +1.0pp on a 2.5% local risk-free,
+Goldman Sachs +1.5pp</td>
+</tr>
+<tr>
+<td>Terminal growth</td>
+<td>Long-run nominal GDP, capped at CoE − 3.5pp</td>
+<td>US 3.0%, India 7.0%, Japan 2.0%</td>
+</tr>
+</tbody>
+</table>
+<p>Using a normalised rather than spot risk-free rate is deliberate. A
+bank’s value should not swing by a third because ten-year yields moved
+100bp in a quarter. Instead, the sensitivity table shows exactly what a
+1pp change in the cost of equity would do.</p>
+</section>
+</section>
+<section id="from-operating-drivers-to-rote" class="level2">
+<h2>35.3 From operating drivers to RoTE</h2>
+<p>RoTE is the product of margin, efficiency, credit, tax and
+leverage:</p>
+<p>[ (1-t) _{} ]</p>
+<p>Each sensitivity in the model is this identity, differentiated. The
+engine computes five translations for every bank:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr>
+<th>Change</th>
+<th>RoTE effect</th>
+<th style="text-align: right;">JPMorgan (leverage 16.4x)</th>
+<th style="text-align: right;">Lloyds (leverage 19.7x)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NIM +10bp</td>
+<td>0.10% × 90% earning assets × leverage × (1 − t)</td>
+<td style="text-align: right;">+1.18pp</td>
+<td style="text-align: right;">+1.33pp</td>
+</tr>
+<tr>
+<td>Cost of risk +50bp</td>
+<td>0.50% × loans/assets × leverage × (1 − t)</td>
+<td style="text-align: right;">−1.98pp</td>
+<td style="text-align: right;">−3.67pp</td>
+</tr>
+<tr>
+<td>Fees −10%</td>
+<td>10% × fee share × revenue/tangible equity × (1 − t)</td>
+<td style="text-align: right;">−1.30pp</td>
+<td style="text-align: right;">−0.74pp</td>
+</tr>
+<tr>
+<td>Costs +5%</td>
+<td>5% × cost-to-income × revenue/tangible equity × (1 − t)</td>
+<td style="text-align: right;">−1.26pp</td>
+<td style="text-align: right;">−0.96pp</td>
+</tr>
+<tr>
+<td>Trading −20%</td>
+<td>20% × trading share × revenue/tangible equity × (1 − t)</td>
+<td style="text-align: right;">−1.67pp</td>
+<td style="text-align: right;">−0.93pp</td>
+</tr>
+<tr>
+<td>Policy rates −100bp, after hedges</td>
+<td>stated NIM change per 100bp × NIM effect</td>
+<td style="text-align: right;">−0.94pp</td>
+<td style="text-align: right;">−0.93pp</td>
+</tr>
+</tbody>
+</table>
+<p>The table explains why Lloyds’ value is far more sensitive to credit
+than JPMorgan’s. Lloyds carries more loans per unit of tangible equity,
+so a 50bp rise in cost of risk takes 3.7 points off RoTE, against 2.0
+points at JPMorgan. In value terms that is −35% for Lloyds and −15% for
+JPMorgan. JPMorgan, by contrast, has a larger exposure to fees and
+trading, so a markets downturn hurts it more.</p>
+<p>Each RoTE shock is then run through the full 10-year model: applied
+to every year and the terminal value for a single-factor sensitivity,
+and to years 1–3 in full and half thereafter for the cyclical downturn
+stress. That distinction matters. A permanent 1pp loss of RoTE is a
+franchise impairment; a three-year 4pp loss is a recession.</p>
+</section>
+<section id="the-seven-templates" class="level2">
+<h2>35.4 The seven templates</h2>
+<section id="universal-bank" class="level3">
+<h3>Universal bank</h3>
+<p>What defines it: large balance sheets combining deposit-funded
+lending, a corporate and investment bank with markets, and fee
+businesses such as payments, wealth and custody. Examples are JPMorgan,
+Bank of America, Citigroup, HSBC, BNP Paribas, Santander, Mitsubishi UFJ
+and the large Canadian and Australian groups.</p>
+<p>How the template works: the standard three-year normalisation and
+five-year growth period, with the downturn stress hitting NIM by 15bp,
+cost of risk by +35bp, fees by −10%, trading by −20% and CoE by +0.75pp.
+Conceptually this is a sum of the parts collapsed into one RoTE. The
+bank deep dives show segment returns, so you can see which businesses
+earn their cost of capital and which are being carried.</p>
+<p>JPMorgan in the model: reported RoTE of 20%, normalised 17.5%, CoE
+10.3% and persistence 0.8 give a fair 2.04x, against 2.62x in the
+market. The bridge is 0.97x book, 0.54x from ten years of excess
+returns, 0.50x terminal and 0.03x surplus capital. The market price
+implies a steady-state RoTE of 22.4%, above even today’s 20%. What you
+must believe is that JPMorgan’s scale advantages in payments, deposits
+and markets let it widen its lead, not merely hold it.</p>
+<p>What to watch: the trading line (normalise it to a multi-year average
+share of the wallet), the cost of the investment bank’s capital (global
+systemically important bank surcharges, Basel III endgame) and whether
+the deposit franchise holds its beta advantage.</p>
+</section>
+<section id="regional-commercial-bank" class="level3">
+<h3>Regional / commercial bank</h3>
+<p>What defines it: deposit-funded lenders whose income is mainly net
+interest income, such as US super-regionals, UK ring-fenced banks,
+Nordic and Benelux lenders, Australian majors and most commercial banks
+in Asia, the Middle East and Latin America.</p>
+<p>How the template works: as universal, but the stress concentrates on
+margin and credit (NIM −20bp, cost of risk +40bp, fees −5%, no trading
+shock). Rate sensitivity after hedges is the swing variable, so the
+hedge scoreboard in each deep dive feeds the “policy rates −100bp” line
+directly.</p>
+<p>Lloyds in the model: reported RoTE of 17.9% (core 18.2%), normalised
+14.5%, CoE 9.75% and persistence 0.65 give a fair 1.61x, against 1.24x
+in the market. The market is pricing a sustainable RoTE of 11.4%. Put
+differently, investors doubt that structural-hedge reinvestment at
+higher swap rates will be allowed to stick once deposit competition and
+mortgage pricing catch up. The single largest sensitivity is credit:
++50bp of cost of risk removes 35% of value.</p>
+<p>What to watch: deposit mix and beta, the structural-hedge maturity
+profile and reinvestment yield (chapter 30), mortgage spreads and
+commercial real estate.</p>
+</section>
+<section id="pure-consumer-bank" class="level3">
+<h3>Pure consumer bank</h3>
+<p>What defines it: unsecured or near-prime consumer lending, very high
+NIM, high credit costs and a thin capital-markets presence. In our
+coverage the clean example is Capitec. Elsewhere the template fits card
+issuers and digital consumer lenders.</p>
+<p>How the template works: the stress is dominated by credit (cost of
+risk +200bp, NIM −25bp, CoE +1pp), because these businesses do not fail
+on margin; they fail when loss rates double. Normalised RoTE should be
+set on through-the-cycle loss rates, never on a benign year.</p>
+<p>Capitec in the model: normalised RoTE of 25%, a 15.5% CoE and 30% of
+book treated as surplus capital give a fair 2.58x, against a market
+8.6x. Here the market price implies returns no bank can sustain on its
+current book (a steady-state RoTE above 100%). The honest reading is
+that investors are valuing Capitec as a growth platform, with payments,
+insurance and business banking, whose future book is far larger than
+today’s, not as a lender earning a spread on existing equity. The
+template’s limit is exactly this: when franchise growth dwarfs the
+existing balance sheet, P/TBV becomes the wrong lens and you need an
+explicit platform model of customers, revenue per client and capital
+consumption.</p>
+</section>
+<section id="broker-dealer-style-bank" class="level3">
+<h3>Broker-dealer-style bank</h3>
+<p>What defines it: revenue driven by markets, advisory and asset
+management, with lending secondary. Examples are Goldman Sachs, Morgan
+Stanley, BTG Pactual and Macquarie.</p>
+<p>How the template works: returns normalise in two years, because
+trading windfalls mean-revert fast. The stress takes 30% off trading,
+15% off fees and adds 1pp to CoE. The risk premium is highest here (+1.0
+to +1.5pp), reflecting the capital-markets gearing of earnings.</p>
+<p>Goldman Sachs in the model: reported RoTE of 20.3%, normalised 15.5%,
+CoE 11.5% and persistence 0.65 give a fair 1.44x, against 2.03x in the
+market. The market is pricing a sustainable 20.3%, which equals today’s
+return. Trading is the dominant sensitivity: a 20% fall takes 4.5 points
+off RoTE and 43% off value.</p>
+</section>
+<section id="worked-example-2-where-trading-income-actually-comes-from"
+class="level3">
+<h3>Worked example 2: where trading income actually comes from</h3>
+<p>A client sells US$500m of a 10-year Treasury to the dealer at 99.90
+when the screen mid is 100.00. The dealer has bought 10 cents under mid:
+US$0.5m of day-one spread. Its risk is the bond’s DV01, about US$0.43m
+per basis point (US$500m × 8.6 years of modified duration × 0.01%). The
+desk sells 10-year futures with a DV01 of US$0.42m to hedge. Over three
+days, yields rise 5bp. The bond loses about US$2.15m and the futures
+gain about US$2.10m, so the hedge residual is −US$0.05m. Carry on the
+position is the bond yield of 4.30% less the 4.00% repo funding rate, on
+US$500m for three days: 0.30% × 500 × 3/360 = US$0.0125m. On day three
+the desk sells the bond to another client at 1 cent over mid, adding
+US$0.05m.</p>
+<table>
+<thead>
+<tr>
+<th>P&amp;L attribution</th>
+<th style="text-align: right;">US$m</th>
+<th>Nature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day-one spread (bought 10c under mid)</td>
+<td style="text-align: right;">+0.50</td>
+<td>Client franchise</td>
+</tr>
+<tr>
+<td>Exit spread (sold 1c over mid)</td>
+<td style="text-align: right;">+0.05</td>
+<td>Client franchise</td>
+</tr>
+<tr>
+<td>Hedge residual (bond −2.15, futures +2.10)</td>
+<td style="text-align: right;">−0.05</td>
+<td>Risk management</td>
+</tr>
+<tr>
+<td>Carry (4.30% bond vs 4.00% repo, 3 days)</td>
+<td style="text-align: right;">+0.01</td>
+<td>Balance-sheet use</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right;">+0.51</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Almost all the P&amp;L is client spread, not a directional bet. That
+is the healthy pattern. A desk that earns its money from hedge residuals
+is taking risk the model should not capitalise at a broker-dealer
+multiple. What drives the client-spread line is volume (how many
+tickets) times spread (how wide), and both rise with volatility. That is
+why trading revenues jump in volatile years such as 2020 and 2022 and
+why the template normalises them quickly. Financing (prime brokerage,
+repo, margin lending) is the more annuity-like part of markets revenue
+and deserves a higher persistence.</p>
+</section>
+<section id="custody-trust-and-wealth-bank" class="level3">
+<h3>Custody, trust and wealth bank</h3>
+<p>What defines it: fee income from assets under custody and management,
+payments and clearing, with deposits as a by-product and very little
+credit risk. Examples are BNY, State Street and Sumitomo Mitsui
+Trust.</p>
+<p>How the template works: very high RoTE on a small tangible book (much
+of shareholders’ equity is goodwill from acquisitions), so the
+excess-return persistence assumption carries the value. The stress hits
+fees (−10%) and NIM (−20bp, since custody deposits are rate-sensitive),
+with little credit.</p>
+<p>BNY in the model: normalised RoTE of 23%, CoE 9.5% and persistence
+0.8 give a fair 3.14x, against 4.92x in the market (implied 35% RoTE).
+Terminal value is 1.10x of the 3.14x, more than a third. A 10% fall in
+fees takes 31% off value. In this template, the question is never “what
+is the margin” but “how sticky is the fee per dollar of assets, and how
+much operating leverage does the platform still have”.</p>
+</section>
+<section id="emerging-market-growth-franchise" class="level3">
+<h3>Emerging-market growth franchise</h3>
+<p>What defines it: high-quality private-sector franchises in
+fast-growing economies that can compound book at mid-teens rates for a
+decade with RoTE well above a high local CoE. Examples are HDFC Bank,
+ICICI Bank, Bank Central Asia, Itaú, Al Rajhi and Banorte.</p>
+<p>How the template works: eight years of stage-one growth, a higher
+local risk-free rate and a CoE stress of +1.5pp, because the cost of
+equity, not the return, is what moves these valuations most.</p>
+<p>HDFC Bank in the model: normalised RoTE of 15.5% (core 17.4%, since
+15% of book is surplus capital after the merger with its parent), CoE
+12.8%, 13% growth and 7% terminal growth give a fair 1.77x, against
+2.32x in the market (implied RoTE 21.8%). A 1pp fall in CoE adds 21% to
+value. The market’s premium is a bet that HDFC rebuilds RoTE towards its
+pre-merger high-teens level as merger-related low-yield assets roll off
+and deposits catch up with loans.</p>
+</section>
+<section id="state-influenced-or-mutual-bank" class="level3">
+<h3>State-influenced or mutual bank</h3>
+<p>What defines it: banks where the state, a cooperative membership or a
+policy mandate shapes lending, pricing and payout. Examples are the
+large Chinese banks, State Bank of India, Banco do Brasil, Japan Post
+Bank, Rabobank and the German public-sector and cooperative groups.</p>
+<p>How the template works: returns are close to the cost of equity, so
+the value is mostly book, and the sensitivity to small changes in RoTE
+is extreme. The CoE adjustment and persistence capture governance risk:
+the probability that the state uses the balance sheet for policy at
+shareholders’ expense.</p>
+<p>ICBC in the model: normalised RoTE of 8.7% against a 9.0% CoE gives a
+fair 1.02x. The market’s 0.76x implies a sustainable RoTE of 7.6%, which
+means investors expect further margin compression from loan-prime-rate
+cuts and policy lending. A 50bp rise in cost of risk takes 57% off
+value, because when the spread to CoE is near zero, any loss falls
+straight through to a discount on book.</p>
+</section>
+</section>
+<section
+id="balance-sheet-adjustments-the-model-makes-and-the-ones-you-must-make"
+class="level2">
+<h2>35.5 Balance-sheet adjustments the model makes, and the ones you
+must make</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Item</th>
+<th>What we do</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goodwill and intangibles</td>
+<td>Value on tangible book; RoTE excludes amortisation</td>
+<td>Acquired goodwill is not loss-absorbing and is deducted from
+CET1</td>
+</tr>
+<tr>
+<td>Surplus CET1</td>
+<td>Valued at 1.0x, capped at 30% of book</td>
+<td>Surplus earns only the after-tax risk-free rate inside the bank</td>
+</tr>
+<tr>
+<td>AOCI on securities</td>
+<td>Reported tangible book includes AOCI; the deep dives show TBV
+ex-AOCI where disclosed (chapter 31)</td>
+<td>Unrealised losses on available-for-sale bonds pull back to par as
+bonds mature, adding to book without earnings</td>
+</tr>
+<tr>
+<td>Deferred tax assets</td>
+<td>Treated as part of tangible book; DTAs from losses flagged in the
+deep dives (chapter 32)</td>
+<td>Loss-carryforward DTAs are deducted from CET1 and are worthless if
+the bank does not return to profit</td>
+</tr>
+<tr>
+<td>AT1 and preference shares</td>
+<td>Excluded from tangible common equity</td>
+<td>Their coupons are a cost to common shareholders</td>
+</tr>
+<tr>
+<td>Structural hedges</td>
+<td>Feed the rate sensitivity and the RoTE path through NIM</td>
+<td>A rolling hedge book locks in today’s swap rates and delays the
+effect of rate cuts by its duration</td>
+</tr>
+<tr>
+<td>Minority interests</td>
+<td>Excluded from common equity</td>
+<td>Group RoTE must be measured on the parent’s share</td>
+</tr>
+</tbody>
+</table>
+<p>AOCI deserves one worked number because it is the cleanest example of
+value the income statement does not show. A super-regional with US$40bn
+of tangible book, of which −US$8bn is AOCI on bonds with four years of
+average remaining life, accretes roughly US$2bn of tangible book a year
+as those bonds pull to par, before any earnings. That is 5% of book a
+year of “free” tangible book growth, which is why the market values such
+banks partly on TBV ex-AOCI. The December 2026 US cross-section in
+chapter 31 shows the median super-regional with AOCI equal to −18.7% of
+tangible book, against about −7% at the money-centre banks.</p>
+</section>
+<section id="reading-what-the-market-is-pricing-in" class="level2">
+<h2>35.6 Reading what the market is pricing in</h2>
+<p>Turn the shortcut around and you can solve for the return the share
+price requires:</p>
+<p>[ _{} = g + ( - g) ]</p>
+<p>This is the most useful single number in bank valuation, because it
+converts an opaque multiple into a return you can compare with history
+and with the bank’s own targets. Some readings from the coverage:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">Market P/TBV</th>
+<th style="text-align: right;">Implied RoTE</th>
+<th style="text-align: right;">Our normalised RoTE</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JPMorgan</td>
+<td style="text-align: right;">2.62x</td>
+<td style="text-align: right;">22.4%</td>
+<td style="text-align: right;">17.5%</td>
+<td>Price needs returns above today’s 20% to be permanent</td>
+</tr>
+<tr>
+<td>Lloyds</td>
+<td style="text-align: right;">1.24x</td>
+<td style="text-align: right;">11.4%</td>
+<td style="text-align: right;">14.5%</td>
+<td>Market doubts hedge-driven returns will last</td>
+</tr>
+<tr>
+<td>Goldman Sachs</td>
+<td style="text-align: right;">2.03x</td>
+<td style="text-align: right;">20.3%</td>
+<td style="text-align: right;">15.5%</td>
+<td>Market capitalises today’s markets windfall</td>
+</tr>
+<tr>
+<td>BNY</td>
+<td style="text-align: right;">4.92x</td>
+<td style="text-align: right;">35.0%</td>
+<td style="text-align: right;">23.0%</td>
+<td>Market prices platform operating leverage</td>
+</tr>
+<tr>
+<td>HDFC Bank</td>
+<td style="text-align: right;">2.32x</td>
+<td style="text-align: right;">21.8%</td>
+<td style="text-align: right;">15.5%</td>
+<td>Market prices a return to pre-merger returns</td>
+</tr>
+<tr>
+<td>ICBC</td>
+<td style="text-align: right;">0.76x</td>
+<td style="text-align: right;">7.6%</td>
+<td style="text-align: right;">8.7%</td>
+<td>Market prices further margin compression</td>
+</tr>
+</tbody>
+</table>
+<p>The table is not a list of mispricings. It is a list of beliefs.
+Where the implied return sits above the normalised return, the market is
+paying for something the bank has not yet proved; where it sits below,
+the market is charging for a risk the analyst may be underweighting. The
+deep dives end each valuation section with a “What you must believe”
+paragraph for exactly this reason.</p>
+</section>
+<section id="how-to-read-the-sensitivities" class="level2">
+<h2>35.7 How to read the sensitivities</h2>
+<p>Each bank has three sensitivity views, in the deep dive, the
+dashboard and the workbook.</p>
+<ol type="1">
+<li>The tornado: twelve one-at-a-time changes, each run through the full
+model. For most lenders, credit (+50bp cost of risk) and the cost of
+equity (±1pp) are the largest bars, followed by NIM. For broker-dealers
+and custody banks, trading and fees dominate. For state-influenced
+banks, every bar is large because the spread over CoE is thin.</li>
+<li>The RoTE × CoE grid: value for five normalised returns (±2 and ±4pp)
+against five costs of equity (±0.75 and ±1.5pp). Read along the
+diagonal. If RoTE and CoE rise together, as they tend to when rates
+rise, value changes far less than either line alone suggests. This is
+why bank shares can rally on higher yields even as the risk-free rate
+rises.</li>
+<li>The downturn stress: one combined, cyclical shock, set per template,
+applied in full for three years and at half strength thereafter. Across
+the coverage, the median stress removes about 40% of value. That is
+roughly what bank shares lost from peak to trough in 2008–09 and 2020,
+which is a useful calibration check.</li>
+</ol>
+<p>A practical rule: if a bank’s value falls more than 50% in the stress
+and its CET1 headroom over requirements is below 200bp, the market will
+demand a discount whatever the base case says, because the stress is
+where dilution risk lives.</p>
+</section>
+<section id="using-the-workbook-and-the-dashboard" class="level2">
+<h2>35.8 Using the workbook and the dashboard</h2>
+<p>Every bank has a downloadable Excel workbook with live formulas and
+the same numbers as the dashboard.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sheet</th>
+<th>What it contains</th>
+<th>What to do with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overview</td>
+<td>Fair P/TBV, market P/TBV, implied RoTE, value bridge chart, the
+three things that matter</td>
+<td>Read first</td>
+</tr>
+<tr>
+<td>Inputs</td>
+<td>Every assumption in blue, with the reason and source beside it</td>
+<td>Change the blue cells; key assumptions are highlighted in
+yellow</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>10-year schedule: RoTE, CoE, excess return, growth, book, residual
+income, PV, implied payout</td>
+<td>Check the fade and payout make sense</td>
+</tr>
+<tr>
+<td>Sensitivity</td>
+<td>Tornado table and chart, RoTE × CoE grid, market-implied RoTE and
+CoE</td>
+<td>See what moves the value</td>
+</tr>
+<tr>
+<td>Financials</td>
+<td>Balance sheet and income statement, FY2023 to the latest period,
+local currency and US$</td>
+<td>US$ columns translate at one spot rate so trends show local
+performance</td>
+</tr>
+<tr>
+<td>Business &amp; drivers</td>
+<td>Segments, NII, fee and trading drivers, guidance, catalysts,
+challenges, outlook</td>
+<td>The story behind the numbers</td>
+</tr>
+<tr>
+<td>Hedges &amp; ALM</td>
+<td>Swaps scoreboard: programmes, notionals, rates, tenor; NII, AOCI,
+liquidity and capital effects</td>
+<td>Link the rate sensitivity to the hedge book</td>
+</tr>
+<tr>
+<td>Scenario engine</td>
+<td>Every sensitivity and grid cell re-runs the full model in one
+row</td>
+<td>Audit trail; add your own scenario rows</td>
+</tr>
+<tr>
+<td>How the model works</td>
+<td>Method and template notes</td>
+<td>Reference</td>
+</tr>
+</tbody>
+</table>
+<p>The dashboard’s valuation tab lets you pick any bank, move RoTE, CoE,
+growth and persistence with sliders and watch the value bridge, tornado
+and grid update. The JavaScript engine is the same calculation as the
+workbook and the Python model, and the three agree to within
+rounding.</p>
+</section>
+<section id="common-mistakes" class="level2">
+<h2>35.9 Common mistakes</h2>
+<ol type="1">
+<li>Valuing on peak RoTE. In 2023–24 many banks earned their highest
+returns in fifteen years on deposit betas that will not repeat.
+Normalise first.</li>
+<li>Treating growth as always good. At RoTE below CoE, growth destroys
+value, which is the trap of state-directed lending.</li>
+<li>Ignoring surplus capital. Two banks with the same RoTE but different
+CET1 headroom are worth different multiples.</li>
+<li>Confusing P/B and P/TBV. For acquisitive banks (BNY, US Bancorp,
+many European groups) goodwill makes P/B look cheap and RoE look low.
+Always work on tangible book.</li>
+<li>Annualising one quarter. Trading and fees are seasonal; first
+quarters flatter markets revenue.</li>
+<li>Forgetting the hedge lag. A bank with a five-year structural hedge
+will see NII keep rising for two to three years after rates peak, and
+keep falling for two to three years after they trough.</li>
+<li>Reading the market-implied RoTE as a forecast. It is the market’s
+price expressed as a return, not a prediction. Use it to frame the
+debate.</li>
+</ol>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>Value = tangible book + PV of returns above the cost of equity +
+surplus capital at 1.0x.</li>
+<li>The steady-state shortcut, (RoTE − g)/(CoE − g), gets you within
+about 10% of the full model for mature banks.</li>
+<li>Seven templates change normalisation speed, growth duration, risk
+premia and the downturn stress to fit business models.</li>
+<li>Operating drivers become RoTE points through leverage: NIM × 90% ×
+leverage × (1 − t); credit × loans/assets × leverage × (1 − t).</li>
+<li>Implied RoTE converts the share price into a belief you can
+test.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li>A bank earns RoTE of 12% with a CoE of 12%. What is it worth, and
+does growth change that? (1.0x tangible book; no, growth at zero excess
+return adds nothing.)</li>
+<li>Using the shortcut, value a bank with RoTE 16%, CoE 10% and g 4%.
+(2.0x.)</li>
+<li>Why does a 50bp rise in cost of risk cut Lloyds’ value by about
+twice as much as JPMorgan’s? (More loans per unit of tangible equity:
+3.7 versus 2.0 RoTE points.)</li>
+<li>A bank trades at 0.8x tangible book with CoE 11% and g 3% and no
+surplus capital. What RoTE is the market pricing? (3% + 0.8 × 8% =
+9.4%.)</li>
+<li>In the trading example, which line of P&amp;L should a valuation
+capitalise most generously, and why? (Client spread and financing,
+because they recur with client activity. Hedge residuals and inventory
+gains do not.)</li>
+</ol>
+</section>
+</section>

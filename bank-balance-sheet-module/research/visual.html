@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bank Sector Research Desk · Visual Dashboard</title>
-<link rel="stylesheet" href="desk.css?v=2">
+<link rel="stylesheet" href="desk.css?v=3">
 </head><body id="vis">
 <header class="top"><div class="bar">
 <a class="brand" href="visual.html">Bank Sector Research Desk</a>
 <span class="crumbs"><a href="https://the-art-of-learning.pplx.app/bank-balance-sheet-module/">Bank Balance Sheet Module</a> · <a href="index.html">Full Depth</a> · Visual Dashboard</span>
 <nav class="tabs" id="tabs">
-<button data-t="scatter" class="on">Value vs returns</button><button data-t="heatmap">System heatmap</button><button data-t="explore">Bank explorer</button><button data-t="dialsv">Six dials</button><button data-t="lab">Scenario lab</button><button data-t="alm">ALM and hidden capital</button><button data-t="signposts">Signposts</button>
+<button data-t="scatter" class="on">Value vs returns</button><button data-t="heatmap">System heatmap</button><button data-t="explore">Bank explorer</button><button data-t="dialsv">Six dials</button><button data-t="lab">Scenario lab</button><button data-t="alm">ALM and hidden capital</button><button data-t="valuation">Valuation model</button><button data-t="signposts">Signposts</button>
 </nav></div></header>
 <main>
 <section id="scatter">
@@ -51,6 +51,25 @@
 <div id="abars"></div><p class="note" id="anote"></p></div>
 <div class="card"><h2>Hidden capital in four pictures</h2><p>The balance-sheet items that separate book equity from loss-absorbing capital, using official 2026 figures. Read the gap between the bars as the size of the question.</p><div class="grid2" id="hcap"></div>
 <p class="note">Sources: FDIC Quarterly Banking Profile Q3 2026; Bank of America Q3 2026 10-Q; IMF Greece FSSA 2026 and Bank of Greece FSR October 2026; IMF Italy FSAP 2026; Lloyds Q3 2026 results. Detail and links are in Chapters 30–32.</p></div>
+<div class="card"><h2>US large banks: tangible book with and without AOCI</h2><p>Twenty-two US banks and brokers ranked by how much AOCI depresses tangible book. The left bars show AOCI as a percentage of tangible book ex-AOCI, and the dots on the right show how the price-to-tangible-book multiple changes when it is removed. Regionals carry roughly three times the money-centre drag. Citigroup's gap is mostly currency translation, not bond losses.</p><div id="aoci22"></div>
+<p class="note">3Q26 balances, prices of 18 December 2026. Source: Barclays Equity Research, US Large-Cap Banks valuation table, 18 December 2026. Chapter 31 has the full table and interpretation.</p></div>
+</section>
+
+<section id="valuation" class="hide">
+<div class="card" id="vtop"><h2>Valuation model: every bank on one engine</h2>
+<p>A three-stage residual-income model on tangible book, the same one used in the primer (Global Topics, Chapter 35) and in each bank's Excel workbook. Value = core tangible book + present value of excess returns (RoTE above cost of equity) over years 1–10 + a terminal value in which excess returns fade by the persistence factor + surplus capital above the CET1 target at 1.0x. Move the sliders to see what the price needs to believe.</p>
+<div class="controls"><select id="vpick"></select><button class="btn" id="vreset">Reset to base case</button><a class="btn" id="vxl" href="#" download>Download Excel</a><a class="btn" id="vdoc" href="#">Open deep dive</a></div>
+<div class="kpis" id="vkpi"></div>
+<div class="grid2"><div><div id="vsl"></div><div id="vwhy" class="note"></div></div><div><h3>Value bridge (x tangible book)</h3><div id="vbridge"></div></div></div>
+<div class="grid2"><div><h3>RoTE path against cost of equity</h3><div id="vpath"></div></div><div><h3>What moves the value (% change)</h3><div id="vtor"></div></div></div>
+<h3>Sensitivity grid: normalised core RoTE vs cost of equity (P/TBV)</h3><div class="scroll"><table class="t" id="vgrid"></table></div>
+<p class="note">Core RoTE strips out the return earned on surplus capital, which is valued separately at book. The downturn stress applies the template's shocks to margin, credit cost, fees, trading and cost of equity in full for years 1–3 and at half strength afterwards.</p></div>
+<div class="card"><h2>Financial statements</h2><div class="controls" id="vccy"><button class="btn on" data-c="loc">Local currency</button><button class="btn" data-c="usd">US dollars</button></div>
+<p class="note" id="vfxn"></p><div class="grid2"><div><h3>Balance sheet</h3><div class="scroll" id="vbs"></div></div><div><h3>Income statement</h3><div class="scroll" id="vis_"></div></div></div>
+<h3>Business mix</h3><div id="vseg"></div></div>
+<div class="card"><h2>Swaps, hedges and ALM scoreboard</h2><div id="vhedge"></div></div>
+<div class="card"><h2>All 145 banks: model value against the market</h2><p>Each dot is a listed bank. Above the dashed line the model value is higher than the market price, and below it the price already needs more than our normalised returns. Click a dot to load that bank. Values are capped at 5x.</p><div id="vall"></div><div id="vleg" class="note"></div></div>
+<p class="note">An educational framework, not a recommendation. It uses no broker ratings or price targets. Inputs come from company disclosures and December 2026 market data.</p>
 </section>
 
 <section id="signposts" class="hide">
@@ -61,5 +80,7 @@
 <footer>Research for education. No ratings, price targets or investment advice. Bank metrics come from company disclosures for the latest reported quarter, and macro data from official prints in December 2026.</footer>
 <div class="tip" id="tip"></div>
 <script src="data.js?v=2"></script>
-<script src="desk.js?v=2"></script>
+<script src="desk.js?v=4"></script>
+<script src="val.js?v=1"></script>
+<script src="valuation.js?v=1"></script>
 </body></html>

@@ -164,6 +164,18 @@ function abars(){const box=$('#abars');if(!box)return;const k=$('#ak').value,n=+
   r.onmousemove=e=>showTip(e,`<b>${b.t}</b><br>${C[b.cc].name}<br>${lbl}: ${f(v,2)}<br>Click to open the deep dive`);r.onmouseleave=hideTip;
   el('text',{x:v<0?x-6:x+w+6,y:y+14,'text-anchor':v<0?'end':'start','font-size':11.5,'font-family':'IBM Plex Mono'},s).textContent=f(v,2)});
  $('#anote').textContent=`${banks.filter(b=>b.m[k]!=null).length} of ${banks.length} banks disclose this on a comparable basis (company Q3 2026 disclosures). Ranked by absolute size.`}
+function aoci22(){const box=$('#aoci22');if(!box||box.dataset.done)return;box.dataset.done=1;
+ const D=[["ZION", -24.0, 1.28, 0.97, 16.0], ["RF", -22.9, 1.91, 1.47, 21.3], ["KEY", -22.8, 1.45, 1.12, 15.1], ["ALLY", -20.9, 0.85, 0.68, 12.5], ["C", -19.8, 1.09, 0.87, 11.5], ["FITB", -19.8, 2.11, 1.7, 15.8], ["CFG", -19.6, 1.53, 1.23, 15.1], ["TFC", -17.8, 1.32, 1.08, 6.6], ["USB", -17.1, 1.79, 1.48, 17.8], ["BNY", -16.9, 4.36, 3.63, 28.9], ["HBAN", -13.5, 1.4, 1.21, 14.4], ["PNC", -13.1, 1.85, 1.61, 18.5], ["WFC", -11.0, 1.76, 1.57, 16.3], ["STT", -9.1, 2.59, 2.36, 25.9], ["MS", -8.2, 3.12, 2.86, 22.4], ["BAC", -7.0, 1.6, 1.49, 9.4], ["JPM", -6.2, 2.7, 2.53, 19.8], ["NTRS", -5.8, 2.4, 2.26, 20.9], ["JEF", -4.3, 1.15, 1.1, 12.6], ["FCNCA", -4.1, 1.16, 1.12, 12.0], ["MTB", -3.9, 1.63, 1.57, 17.4], ["GS", -3.2, 2.41, 2.33, 20.3]];const W=box.clientWidth||700,rh=22,H=D.length*rh+34,L=70,R=W-20,mid=L+(R-L)*0.38;const s=el('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',height:H},box);
+ const sa=(mid-L-40)/25,px=v=>mid+40+(v/4.6)*(R-mid-40);
+ el('text',{x:mid-sa*12,y:14,'text-anchor':'middle','font-size':11.5},s).textContent='AOCI, % of TBV ex-AOCI';
+ el('text',{x:(mid+40+R)/2,y:14,'text-anchor':'middle','font-size':11.5},s).textContent='P/TBV: reported (blue), ex-AOCI (orange)';
+ [1,2,3,4].forEach(v=>{el('line',{x1:px(v),x2:px(v),y1:20,y2:H-12,stroke:'currentColor','stroke-opacity':.12},s);el('text',{x:px(v),y:H-1,'text-anchor':'middle','font-size':10},s).textContent=v+'x'});
+ D.forEach((x,i)=>{const y=22+i*rh;el('text',{x:L-6,y:y+13,'text-anchor':'end','font-size':12,'font-family':'IBM Plex Mono'},s).textContent=x[0];
+  const w=Math.abs(x[1])*sa;el('rect',{x:mid-w,y:y+3,width:w,height:rh-8,rx:3,fill:'#c0703a','fill-opacity':.85},s);
+  el('text',{x:mid-w-4,y:y+13,'text-anchor':'end','font-size':11,'font-family':'IBM Plex Mono'},s).textContent=x[1];
+  el('line',{x1:px(x[3]),x2:px(x[2]),y1:y+9,y2:y+9,stroke:'currentColor','stroke-opacity':.35},s);
+  el('circle',{cx:px(x[2]),cy:y+9,r:5,fill:'#2e6f9e'},s);el('circle',{cx:px(x[3]),cy:y+9,r:5,fill:'#c0703a'},s);
+  const t=el('rect',{x:0,y:y,width:W,height:rh,fill:'transparent'},s);t.onmousemove=e=>showTip(e,`<b>${x[0]}</b><br>AOCI: ${x[1]}% of TBV ex-AOCI<br>P/TBV ${x[2]}x reported, ${x[3]}x ex-AOCI<br>RoTCE 3Q26: ${x[4]}%`);t.onmouseleave=hideTip})}
 function hcap(){const box=$('#hcap');if(!box||box.dataset.done)return;box.dataset.done=1;
  const P=[['US banks: unrealised securities losses, US$bn',[['Q3 2023 peak',684],['Q3 2026',486],['of which HTM',295.5],['of which AFS',190.5]],'Only AFS losses reach CET1 for the largest banks today; Category III/IV banks phase in AOCI from 2028.'],
  ['Bank of America HTM book, US$bn (Q3 2026)',[['Amortised cost',496.4],['Fair value',392.5],['Unrealised loss',103.9]],'Yield 1.91%; US$374.6bn matures after 10 years, so pull-to-par is slow.'],
@@ -177,7 +189,7 @@ function hcap(){const box=$('#hcap');if(!box||box.dataset.done)return;box.datase
   const n=document.createElement('p');n.className='note';n.textContent=p[2];d.appendChild(n)})}
 if($('#abars')){$('#ak').onchange=abars;$('#an').onchange=abars}
 
-function visRoute(){const t=$$('main>section').find(s=>!s.classList.contains('hide'));if(!t)return;if(t.id==='scatter')scatter();if(t.id==='explore')bars();if(t.id==='alm'){abars();hcap()}}
+function visRoute(){const t=$$('main>section').find(s=>!s.classList.contains('hide'));if(!t)return;if(t.id==='scatter')scatter();if(t.id==='explore')bars();if(t.id==='alm'){abars();hcap();aoci22()}}
 addEventListener('hashchange',()=>setTimeout(visRoute,0));
 route();if(isVisual)setTimeout(visRoute,0);
 })();
