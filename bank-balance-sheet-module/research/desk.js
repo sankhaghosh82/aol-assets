@@ -152,7 +152,32 @@ function bars(){const box=$('#bars');if(!box)return;const cc=$('#bc').value,k=$(
  $('#bnote').innerHTML=bs.length?`Median for ${C[cc].name}: ${f(med,2)}. <a href="${readerURL('c_'+cc)}">Open the country chapter</a>.`:'No banks in this system disclose this metric on a comparable basis.'}
 if($('#bars')){$('#bc').innerHTML=R.countries.map(c=>`<option value="${c.cc}">${c.name}</option>`).join('');$('#bc').onchange=bars;$('#bk').onchange=bars}
 
-function visRoute(){const t=$$('main>section').find(s=>!s.classList.contains('hide'));if(!t)return;if(t.id==='scatter')scatter();if(t.id==='explore')bars()}
+/* ALM tab */
+function abars(){const box=$('#abars');if(!box)return;const k=$('#ak').value,n=+$('#an').value,lbl=$('#ak').selectedOptions[0].text;
+ const bs=banks.filter(b=>b.m[k]!=null).sort((a,b)=>Math.abs(b.m[k])-Math.abs(a.m[k])).slice(0,n);box.innerHTML='';
+ const W=box.clientWidth||700,rh=24,H=bs.length*rh+20,L=Math.min(240,W*.4);const s=el('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',height:H},box);
+ const mx=Math.max(...bs.map(b=>Math.abs(b.m[k])),0.01),neg=bs.some(b=>b.m[k]<0),z=neg?L+(W-L-60)/2:L,sc=(neg?(W-L-60)/2:(W-L-60))/mx;
+ if(neg)el('line',{x1:z,x2:z,y1:4,y2:H-6,stroke:'currentColor','stroke-opacity':.3},s);
+ bs.forEach((b,i)=>{const y=10+i*rh,v=b.m[k],w=Math.max(2,Math.abs(v)*sc),x=v<0?z-w:z;
+  el('text',{x:L-8,y:y+14,'text-anchor':'end','font-size':12},s).textContent=(()=>{const t=b.t+' ('+b.cc.toUpperCase()+')',m=Math.floor((L-12)/6.6);return t.length>m?t.slice(0,m-1)+'…':t})();
+  const r=el('rect',{x,y:y+3,width:w,height:rh-8,rx:3,fill:RC[C[b.cc].region],'fill-opacity':.8,class:'dot'},s);r.onclick=()=>location.href=readerURL(b.k);
+  r.onmousemove=e=>showTip(e,`<b>${b.t}</b><br>${C[b.cc].name}<br>${lbl}: ${f(v,2)}<br>Click to open the deep dive`);r.onmouseleave=hideTip;
+  el('text',{x:v<0?x-6:x+w+6,y:y+14,'text-anchor':v<0?'end':'start','font-size':11.5,'font-family':'IBM Plex Mono'},s).textContent=f(v,2)});
+ $('#anote').textContent=`${banks.filter(b=>b.m[k]!=null).length} of ${banks.length} banks disclose this on a comparable basis (company Q3 2026 disclosures). Ranked by absolute size.`}
+function hcap(){const box=$('#hcap');if(!box||box.dataset.done)return;box.dataset.done=1;
+ const P=[['US banks: unrealised securities losses, US$bn',[['Q3 2023 peak',684],['Q3 2026',486],['of which HTM',295.5],['of which AFS',190.5]],'Only AFS losses reach CET1 for the largest banks today; Category III/IV banks phase in AOCI from 2028.'],
+ ['Bank of America HTM book, US$bn (Q3 2026)',[['Amortised cost',496.4],['Fair value',392.5],['Unrealised loss',103.9]],'Yield 1.91%; US$374.6bn matures after 10 years, so pull-to-par is slow.'],
+ ['Greek banks: DTCs as % of CET1',[['Dec 2025',43.4],['Jun 2026',36.0]],'Legal amortisation runs to 2041; voluntary acceleration targets 2031–33.'],
+ ['Italian banks: convertible DTAs as % of CET1',[['2016',23],['2025',6]],'From 2026 new DTAs from Stage 1/2 provisions are not convertible and so are deducted.']];
+ box.innerHTML='';P.forEach(p=>{const d=document.createElement('div');d.innerHTML=`<h3 style="margin:6px 0">${p[0]}</h3>`;box.appendChild(d);
+  const W=330,rh=30,H=p[1].length*rh+10,L=110,mx=Math.max(...p[1].map(x=>x[1]));const s=el('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',height:H},d);
+  p[1].forEach((x,i)=>{const y=6+i*rh,w=(x[1]/mx)*(W-L-50);el('text',{x:L-6,y:y+17,'text-anchor':'end','font-size':12},s).textContent=x[0];
+   el('rect',{x:L,y:y+4,width:w,height:rh-10,rx:3,fill:i==0?'#2e6f9e':'#c0703a','fill-opacity':.85},s);
+   el('text',{x:L+w+5,y:y+17,'font-size':11.5,'font-family':'IBM Plex Mono'},s).textContent=x[1]});
+  const n=document.createElement('p');n.className='note';n.textContent=p[2];d.appendChild(n)})}
+if($('#abars')){$('#ak').onchange=abars;$('#an').onchange=abars}
+
+function visRoute(){const t=$$('main>section').find(s=>!s.classList.contains('hide'));if(!t)return;if(t.id==='scatter')scatter();if(t.id==='explore')bars();if(t.id==='alm'){abars();hcap()}}
 addEventListener('hashchange',()=>setTimeout(visRoute,0));
 route();if(isVisual)setTimeout(visRoute,0);
 })();

@@ -1,0 +1,1755 @@
+<section
+id="chapter-29.-bank-alm-and-interest-rate-risk-in-the-banking-book-irrbb"
+class="level1">
+<h1>Chapter 29. Bank ALM and interest-rate risk in the banking book
+(IRRBB)</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>A bank’s assets and liabilities reprice on different dates, at
+different rates and under different contractual terms. Asset-liability
+management (ALM) is the discipline of deciding which mismatches to
+accept, which to hedge, and how much capital and liquidity to hold
+against them. A bank may report rising net interest income (NII) when
+rates rise yet lose economic value because the present value of its
+long-dated assets falls more than the value of its liabilities. That is
+the central distinction: NII measures a period’s earnings; economic
+value of equity (EVE) measures the value of the balance sheet under a
+rate shock. The 2022–23 US bank failures made the cost of ignoring that
+distinction visible; the Basel Committee’s recalibrated shocks took
+effect on 1 January 2026, and its November 2026 consultation is pressing
+supervisors to scrutinise deposit and prepayment models as well as
+headline shock results. This chapter explains the machinery before
+turning to behavioural modelling (see Chapters 4, 5, 6, 7, 13, 14, 15,
+28, 30 and 31).</p>
+</section>
+<section id="from-thrift-failures-to-modern-alm" class="level2">
+<h2>29.1 From thrift failures to modern ALM</h2>
+<p>The US savings-and-loan crisis of the 1970s and 1980s was the classic
+banking-book duration mismatch. Thrifts had funded long-term, fixed-rate
+mortgages with short-term deposits. Regulation Q capped deposit rates,
+temporarily restraining funding costs; when inflation and market rates
+rose, depositors moved money to higher-yielding alternatives and thrifts
+had to pay more to retain funding. Their mortgage assets, meanwhile,
+continued to earn yesterday’s low rates. The problem was not a trading
+book taking a speculative position: it was the core business model
+repricing on two different clocks.</p>
+<p>Paul Volcker’s monetary tightening of 1979–81 made that mismatch
+acute. More than 1,000 US thrifts ultimately failed, at a cost of
+roughly $124bn to taxpayers. The episode helped establish gap reports,
+asset-liability committees (ALCOs), and the idea that an institution
+should measure rate exposure across the whole balance sheet rather than
+judge each loan or deposit in isolation. The Office of Thrift
+Supervision later became a prominent home for those supervisory
+practices. In the 1990s, duration and EVE models added a valuation view
+to the earlier, simpler repricing-gap reports.</p>
+<p>The 1994 bond-market sell-off showed that interest-rate exposure was
+not unique to deposit-funded mortgage lenders. Orange County,
+California, and leveraged mortgage-related investors suffered severe
+losses as rates rose and positions were financed short. The lesson for a
+bank treasurer was direct: a hedge that looks small against total assets
+can still produce a large loss if its duration, financing and liquidity
+are mismatched.</p>
+<p>Basel’s 2004 principles formalised the supervisory expectation that
+banks identify, measure, monitor and control interest-rate risk in the
+banking book. They treated IRRBB as a risk to be managed through
+governance, measurement and capital assessment, not as a simple trading
+limit. The Basel framework subsequently developed a more standardised
+supervisory test, but banks retained responsibility for their own risk
+measures and for explaining why a model’s assumptions were credible.</p>
+<p>After 2008, quantitative easing created a large deposit base and
+ample liquidity in many banking systems. US banks’ securities holdings
+rose by about $2tn in 2020–21. In 2022–23, the fastest rate-hiking cycle
+in decades exposed the duration accumulated during the low-rate period.
+Silicon Valley Bank’s attempted $21bn sale of available-for-sale (AFS)
+securities in March 2023 crystallised a $1.8bn loss and helped trigger a
+run; Signature Bank and First Republic also failed in March–May 2023,
+although Credit Suisse had different causes. The distinction between an
+unrealised loss and a realised loss mattered to accounting and capital,
+but not to a depositor deciding whether the bank could meet a
+withdrawal.</p>
+<p>A bank could hold a long bond to maturity and receive its contractual
+cash flows, yet still face a liquidity problem if customers withdrew
+faster than those cash flows arrived. The US Federal Deposit Insurance
+Corporation reported $486.0bn of unrealised securities losses at Q3
+2026, equal to 8.2% of amortised cost; the loss measure had peaked in Q3
+2023. The scale is a reminder that rate risk is both a valuation
+question and a funding question, not simply an accounting label (<a
+href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf">FDIC
+Q3 2026 Quarterly Banking Profile</a>; <a
+href="https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026">FDIC
+Q3 2026 remarks</a>). See Chapters 14, 25 and 31 for liquidity, crisis
+history and securities accounting.</p>
+</section>
+<section id="basel-irrbb-the-supervisory-test" class="level2">
+<h2>29.2 Basel IRRBB: the supervisory test</h2>
+<p>The Basel Committee’s 2016 IRRBB standard is a Pillar 2 framework. It
+does not impose a universal Pillar 1 capital charge for every bank’s
+banking-book rate exposure. Instead, it expects a bank to measure its
+own risk, maintain appropriate governance and capital, and submit to
+supervisory assessment. The standard defines six interest-rate shock
+scenarios for EVE—parallel up and down, steepener, flattener, short-rate
+up and short-rate down—and two scenarios for NII. A bank is an outlier
+if its largest adverse change in EVE exceeds 15% of Tier 1 capital (<a
+href="https://www.bis.org/committees/bcbs/basel-framework/standard/srp/31/inforce/2026-01-01/published/2024-07-16">Basel
+IRRBB standard, SRP31</a>).</p>
+<p>The supervisory outlier test is a warning threshold, not a
+declaration that a bank with a result below 15% is safe. A bank can have
+a material concentration in a particular currency, a fragile deposit
+base or a severe short-term earnings squeeze without breaching the EVE
+threshold. Conversely, an EVE loss can look large against Tier 1 while
+the bank has a credible hedging plan and ample liquidity. The
+supervisor’s job is to examine the assumptions and risk appetite behind
+the result, rather than treat one ratio as a verdict.</p>
+<p>The Basel standard also recognises that a bank’s earnings and value
+can move in opposite directions. A deposit franchise may reprice slowly
+when rates rise, improving near-term NII, while fixed-rate assets lose
+present value. A short-rate shock can improve the first year’s margin
+and still reduce EVE over the remaining life of the balance sheet. A
+treasurer should therefore report both measures, with an explanation of
+the scenario, horizon and assumptions; one number cannot substitute for
+the other.</p>
+<p>The July 2024 recalibration changed the supervisory shock sizes from
+1 January 2026. It uses data from 2000–2023, currency-specific factors
+and the 99.9th percentile of six-month rate changes, with a 100bp floor,
+caps of 400bp for parallel, 500bp for short and 300bp for long shocks,
+and rounding to 25bp. The recalibration recognises that the historical
+distribution of rates differs by currency; applying one global shock
+would not represent the same stress in a low-volatility currency as in a
+higher-volatility one (<a
+href="https://www.bis.org/publications/202407-standards-recalibration-shocks-interest-rate-risk-banking-book">Basel
+2024 recalibration</a>).</p>
+<table>
+<thead>
+<tr>
+<th>Currency</th>
+<th style="text-align: right;">Parallel shock</th>
+<th style="text-align: right;">Short shock</th>
+<th style="text-align: right;">Long shock</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USD</td>
+<td style="text-align: right;">200bp</td>
+<td style="text-align: right;">300bp</td>
+<td style="text-align: right;">225bp</td>
+</tr>
+<tr>
+<td>EUR</td>
+<td style="text-align: right;">225bp</td>
+<td style="text-align: right;">350bp</td>
+<td style="text-align: right;">200bp</td>
+</tr>
+<tr>
+<td>GBP</td>
+<td style="text-align: right;">275bp</td>
+<td style="text-align: right;">425bp</td>
+<td style="text-align: right;">250bp</td>
+</tr>
+<tr>
+<td>JPY</td>
+<td style="text-align: right;">100bp</td>
+<td style="text-align: right;">100bp</td>
+<td style="text-align: right;">100bp</td>
+</tr>
+<tr>
+<td>AUD</td>
+<td style="text-align: right;">350bp</td>
+<td style="text-align: right;">425bp</td>
+<td style="text-align: right;">300bp</td>
+</tr>
+<tr>
+<td>CAD</td>
+<td style="text-align: right;">200bp</td>
+<td style="text-align: right;">275bp</td>
+<td style="text-align: right;">175bp</td>
+</tr>
+<tr>
+<td>CHF</td>
+<td style="text-align: right;">175bp</td>
+<td style="text-align: right;">250bp</td>
+<td style="text-align: right;">200bp</td>
+</tr>
+<tr>
+<td>HKD</td>
+<td style="text-align: right;">225bp</td>
+<td style="text-align: right;">375bp</td>
+<td style="text-align: right;">200bp</td>
+</tr>
+<tr>
+<td>SGD</td>
+<td style="text-align: right;">175bp</td>
+<td style="text-align: right;">250bp</td>
+<td style="text-align: right;">225bp</td>
+</tr>
+<tr>
+<td>INR</td>
+<td style="text-align: right;">325bp</td>
+<td style="text-align: right;">475bp</td>
+<td style="text-align: right;">225bp</td>
+</tr>
+<tr>
+<td>KRW</td>
+<td style="text-align: right;">225bp</td>
+<td style="text-align: right;">350bp</td>
+<td style="text-align: right;">225bp</td>
+</tr>
+<tr>
+<td>CNY</td>
+<td style="text-align: right;">225bp</td>
+<td style="text-align: right;">300bp</td>
+<td style="text-align: right;">150bp</td>
+</tr>
+<tr>
+<td>BRL</td>
+<td style="text-align: right;">400bp</td>
+<td style="text-align: right;">500bp</td>
+<td style="text-align: right;">300bp</td>
+</tr>
+<tr>
+<td>MXN</td>
+<td style="text-align: right;">400bp</td>
+<td style="text-align: right;">500bp</td>
+<td style="text-align: right;">200bp</td>
+</tr>
+<tr>
+<td>ZAR</td>
+<td style="text-align: right;">325bp</td>
+<td style="text-align: right;">500bp</td>
+<td style="text-align: right;">300bp</td>
+</tr>
+<tr>
+<td>SAR</td>
+<td style="text-align: right;">275bp</td>
+<td style="text-align: right;">375bp</td>
+<td style="text-align: right;">250bp</td>
+</tr>
+<tr>
+<td>IDR</td>
+<td style="text-align: right;">400bp</td>
+<td style="text-align: right;">500bp</td>
+<td style="text-align: right;">300bp</td>
+</tr>
+</tbody>
+</table>
+<p>The currency table is not a forecast of the next rate move. It is a
+set of supervisory shocks used to expose different shapes of risk. A USD
+bank must test a 200bp parallel shock and a 300bp short-rate shock; a
+GBP bank’s corresponding short shock is 425bp. A bank with a
+cross-currency balance sheet should not net one currency’s exposure
+against another without examining basis, funding and the applicable
+supervisory treatment. Basel’s standardised framework also caps the
+treatment of non-maturity deposits (NMDs), but a standardised cap is not
+a substitute for a bank understanding its own customers.</p>
+<p>Hong Kong implemented the recalibrated shocks for positions from 31
+March 2026 (<a
+href="https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20251222-5-EN/20251222-5-EN.pdf">HKMA
+implementation notice</a>). This is a practical example of the shift
+from a Basel publication date to a local supervisory implementation
+date: a treasury function needs a control calendar for both.</p>
+</section>
+<section id="the-november-2026-basel-consultation" class="level2">
+<h2>29.3 The November 2026 Basel consultation</h2>
+<p>The Basel Committee’s November 2026 consultation proposes additional
+Pillar 2 guidance, with comments due by 9 February 2027. Its focus is
+model risk, not merely a new headline shock. It asks supervisors to
+examine backtesting and validation of NMD, prepayment and
+deposit-pricing models; stress tests, including reverse stress tests
+that reveal hedging-strategy vulnerabilities; IRRBB controls; and the
+treatment of embedded gains and losses in securities portfolios (<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">Basel
+November 2026 consultation</a>; <a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book-additional-pillar-2-guidance.pdf">consultation
+PDF</a>).</p>
+<p>The consultation’s earnings focus is important. It identifies short-
+and medium-term indicators such as shocked NII against baseline and the
+change in NII against a three-year average. It also calls for NMD
+segmentation by insured and uninsured status, balance size and pricing,
+and warns against relying solely on standardised caps. Deposit stability
+varies across the cycle: a deposit that stayed through one rate shock
+may leave when a competitor offers a higher rate, when a payment need
+arises or when confidence changes.</p>
+<p>The consultation proposes supervisory information and peer
+comparison. That can improve discipline: if a bank’s deposit beta, core
+balance or assumed duration differs sharply from peers, the difference
+should be explainable. But peer comparison cannot prove that a bank’s
+own deposit franchise behaves like the peer group. My view is that model
+governance and reverse stress testing matter more than a single
+standardised cap. The question is not only “what is the modelled EVE
+loss?” but “what sequence of customer behaviour, market rates and hedge
+roll-offs makes the strategy fail?”</p>
+</section>
+<section id="who-manages-alm-and-what-alco-decides" class="level2">
+<h2>29.4 Who manages ALM, and what ALCO decides</h2>
+<p>Treasury typically owns the bank-wide balance-sheet position, funding
+plan, interest-rate hedges and liquidity buffer. The chief investment
+office (CIO) may manage securities portfolios and derivatives, depending
+on the bank’s structure. Business lines originate loans and deposits but
+should not independently retain unpriced structural risk. A central
+funds transfer pricing (FTP) framework assigns those businesses a cost
+or credit for funding and interest-rate risk, so product decisions can
+be judged on an economically comparable basis.</p>
+<p>ALCO is the executive forum that brings the balance sheet together.
+It usually includes the chief financial officer, treasurer, risk
+leadership and heads of major businesses; its mandate is set by the
+board’s risk appetite. The board does not normally choose individual
+hedge trades, but it approves limits and the degree of earnings or value
+volatility the bank is willing to tolerate. Second-line risk
+independently challenges measurement, assumptions, limits and
+escalation; it should not be the same team that earns the P&amp;L from a
+hedge.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>ALCO pack page</th>
+<th>Decision it supports</th>
+<th>Core measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Balance-sheet snapshot</td>
+<td>What reprices, matures or funds the bank?</td>
+<td>Assets, liabilities, equity, currency and product mix</td>
+</tr>
+<tr>
+<td>Gap ladder</td>
+<td>Where are contractual repricing mismatches?</td>
+<td>Repricing by time bucket; cumulative gap</td>
+</tr>
+<tr>
+<td>NII scenarios</td>
+<td>How may earnings move over the planning horizon?</td>
+<td>NII versus baseline; parallel and non-parallel shocks</td>
+</tr>
+<tr>
+<td>EVE scenarios</td>
+<td>What is the present-value loss under shocks?</td>
+<td>ΔEVE by currency and scenario; Tier 1 comparison</td>
+</tr>
+<tr>
+<td>Deposit and loan assumptions</td>
+<td>Which model inputs drive the result?</td>
+<td>Deposit pricing, balances, prepayments and sensitivities</td>
+</tr>
+<tr>
+<td>Hedge inventory</td>
+<td>What is hedged, with which instrument and maturity?</td>
+<td>Notional, duration, basis, hedge accounting and roll-off</td>
+</tr>
+<tr>
+<td>Liquidity and funding</td>
+<td>Can cash flows be met under stress?</td>
+<td>Funding concentration, maturity ladder and liquid assets</td>
+</tr>
+<tr>
+<td>Limits and actions</td>
+<td>Is risk within appetite and what changes?</td>
+<td>Breaches, exceptions, proposed trades and accountable owner</td>
+</tr>
+</tbody>
+</table>
+<p>A useful ALCO pack gives the base case and the sensitivity around it.
+For example, “NII increases by 4% in a parallel-up scenario” is
+incomplete unless the pack also shows the horizon, deposit pass-through
+assumption, balance-sheet growth assumption, currency and the downside
+scenario. Likewise, an EVE result without a reconciliation to assets,
+liabilities, hedges and capital is difficult to challenge. ALCO should
+be able to trace a large move back to a small number of drivers.</p>
+<p>A treasurer asks whether funding, hedges and liquidity can be
+executed at acceptable cost. ALCO asks whether those choices remain
+inside risk appetite. Second-line risk asks whether the result survives
+independent challenge. A supervisor asks whether governance, measurement
+and capital are adequate. An equity analyst asks whether earnings
+persistence and capital generation are being overstated by a temporary
+repricing benefit. Those are different questions about the same balance
+sheet (see Chapters 3, 13 and 15).</p>
+</section>
+<section
+id="funds-transfer-pricing-putting-a-price-on-balance-sheet-usage"
+class="level2">
+<h2>29.5 Funds transfer pricing: putting a price on balance-sheet
+usage</h2>
+<p>FTP is an internal pricing system that assigns a funding rate to
+assets and a funding value to liabilities. It separates customer pricing
+from central Treasury’s job of managing maturity, liquidity and
+interest-rate risk. Without FTP, a five-year fixed-rate mortgage desk
+can look profitable because it compares the loan coupon with a current
+deposit rate, even though the bank has promised to fund a five-year
+asset with liabilities that can reprice tomorrow.</p>
+<p>Matched-maturity FTP charges the mortgage business a rate linked to
+the market funding cost for a similar maturity, rather than the bank’s
+current average deposit cost. A liquidity premium can be added to
+reflect the cost of holding funding against the asset’s expected life.
+Deposit businesses receive an FTP credit for the funding they provide;
+that credit can vary with product characteristics and the internal tenor
+assigned to the balance. Treasury retains the residual between the rates
+charged to asset businesses and credited to liability businesses, then
+manages the resulting structural position.</p>
+<p>The FTP curve is not a customer rate and does not create consolidated
+income. It reallocates the bank’s actual net interest income among
+business lines and Treasury. Good FTP therefore makes a loan’s margin
+comparable across maturities and discourages a business from treating
+overnight funding as if it were a stable five-year liability. The
+precise liquidity and tenor conventions are policy choices that require
+consistency and governance.</p>
+<section
+id="worked-example-29.1-matched-maturity-ftp-for-a-mortgage-and-two-deposits"
+class="level3">
+<h3>Worked example 29.1 — matched-maturity FTP for a mortgage and two
+deposits</h3>
+<p>Model Bank has a £100m five-year fixed mortgage book, £70m of
+instant-access savings and £30m of non-interest-bearing current
+accounts. These round numbers and rates are illustrative assumptions,
+not reported market data. The mortgage earns 5.20%; instant-access
+savings pay 2.40%; current accounts pay 0.00%. Treasury’s illustrative
+five-year swap funding reference is 3.60%, and the matched-maturity
+liquidity premium is 0.30%.</p>
+<p>Step 1. Set the mortgage FTP charge. The five-year base rate of 3.60%
+plus a 0.30% liquidity premium gives a matched-maturity charge of 3.90%.
+The mortgage business earns 5.20% minus 3.90% = 1.30%, or £1.30m a year
+on £100m, before operating costs, expected credit losses and capital
+costs.</p>
+<p>Step 2. Give the £70m instant-access savings book an illustrative FTP
+credit of 3.00%. This rate is an internal value for the funding
+supplied, not a claim that the deposit is contractually fixed for five
+years. The deposit business earns 3.00% minus the 2.40% customer rate =
+0.60%, or £0.42m a year. Its margin is visible rather than being hidden
+inside the mortgage desk’s funding cost.</p>
+<p>Step 3. Give the £30m current-account book an illustrative FTP credit
+of 2.80%. The current-account business earns 2.80% minus 0.00% = 2.80%,
+or £0.84m a year. The higher margin reflects the zero customer rate in
+this simplified illustration; the assigned credit remains an internal
+policy rate, not a promise that this balance will persist.</p>
+<p>Step 4. Calculate Treasury’s residual. Treasury receives £3.90m from
+the mortgage desk, pays £2.10m of FTP credit to savings (3.00% × £70m)
+and £0.84m to current accounts (2.80% × £30m). Its residual is £3.90m −
+£2.10m − £0.84m = £0.96m.</p>
+<p>Step 5. Reconcile the bank-wide margin. The three business margins
+and Treasury residual total £1.30m + £0.42m + £0.84m + £0.96m = £3.52m.
+Actual customer interest income less customer deposit interest is £5.20m
+− (£1.68m + £0.00m) = £3.52m. FTP has allocated the consolidated margin;
+it has not created extra income.</p>
+<p>Step 6. Interpret the residual. Treasury’s £0.96m is not
+automatically a free profit: it is the result of the selected internal
+transfer rates and the bank’s maturity and liquidity transformation. If
+rates change, the savings balance reprices, the mortgage remains fixed
+and the internal FTP rules are held constant, the residual can move.
+Treasury must hedge or retain that exposure within ALCO limits.</p>
+<p>Recall cue: Matched-maturity FTP makes the mortgage pay for its term,
+the deposit desk earn for funding, and Treasury own the residual
+risk.</p>
+<p>The example deliberately keeps the deposit tenor assignment simple.
+Real banks need behavioural modelling to estimate how much of an
+instant-access balance persists and how quickly its price changes; that
+subject comes after this chapter’s stopping point. The key control
+before modelling is to show exactly which FTP credit depends on a
+modelled balance and which rate curve or liquidity premium produced
+it.</p>
+</section>
+</section>
+<section id="repricing-gap-analysis-the-first-diagnostic"
+class="level2">
+<h2>29.6 Repricing gap analysis: the first diagnostic</h2>
+<p>A repricing gap report groups assets and liabilities by the date on
+which their interest rates reset or their principal matures. It is an
+accessible first view of near-term NII exposure. In a bucket, the simple
+gap is rate-sensitive assets minus rate-sensitive liabilities. A
+positive gap means more assets than liabilities reprice in that
+interval; all else equal, a rate rise can increase near-term NII. A
+negative gap points in the opposite direction.</p>
+<p>The method is useful because it is transparent, quick to reconcile
+and easy to explain to a business head. Its weakness is that it treats
+items in the same bucket as though they reprice together and by the same
+amount. It can miss basis risk, differing customer pass-through,
+optionality, timing within a bucket and exposures outside the chosen
+horizon. A gap table is a map, not a valuation model.</p>
+<section id="worked-example-29.2-a-simple-repricing-ladder"
+class="level3">
+<h3>Worked example 29.2 — a simple repricing ladder</h3>
+<p>Model Bank has the following illustrative rate-sensitive positions.
+The amounts are round-number assumptions. In the first bucket, the bank
+has £20bn of assets repricing within three months and £28bn of
+liabilities repricing within three months. Subsequent buckets are
+defined by the next contractual repricing or maturity date.</p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Repricing bucket</th>
+<th style="text-align: right;">Rate-sensitive assets</th>
+<th style="text-align: right;">Rate-sensitive liabilities</th>
+<th style="text-align: right;">Period gap (assets − liabilities)</th>
+<th style="text-align: right;">Cumulative gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–3 months</td>
+<td style="text-align: right;">£20bn</td>
+<td style="text-align: right;">£28bn</td>
+<td style="text-align: right;">−£8bn</td>
+<td style="text-align: right;">−£8bn</td>
+</tr>
+<tr>
+<td>3–12 months</td>
+<td style="text-align: right;">£25bn</td>
+<td style="text-align: right;">£20bn</td>
+<td style="text-align: right;">+£5bn</td>
+<td style="text-align: right;">−£3bn</td>
+</tr>
+<tr>
+<td>1–3 years</td>
+<td style="text-align: right;">£30bn</td>
+<td style="text-align: right;">£22bn</td>
+<td style="text-align: right;">+£8bn</td>
+<td style="text-align: right;">+£5bn</td>
+</tr>
+<tr>
+<td>3–5 years</td>
+<td style="text-align: right;">£15bn</td>
+<td style="text-align: right;">£10bn</td>
+<td style="text-align: right;">+£5bn</td>
+<td style="text-align: right;">+£10bn</td>
+</tr>
+<tr>
+<td>Over 5 years</td>
+<td style="text-align: right;">£10bn</td>
+<td style="text-align: right;">£20bn</td>
+<td style="text-align: right;">−£10bn</td>
+<td style="text-align: right;">£0bn</td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. Read the first bucket. The £8bn negative gap means £8bn more
+liabilities than assets reset or mature within three months. If both
+sides moved one-for-one with a 100bp rise for a full year, the crude
+annualised NII effect would be −£8bn × 1% = −£80m.</p>
+<p>Step 2. Adjust for the bucket’s time in the year. A three-month reset
+does not necessarily earn a full year’s benefit or cost. If the
+repricing occurs evenly through the first quarter, a simple first-year
+approximation might apply a 0.875-year exposure factor: −£8bn × 1% ×
+0.875 = −£70m. The approximation is still crude because actual reset
+dates and customer rates differ.</p>
+<p>Step 3. Include the next bucket. The £5bn positive 3–12-month gap
+partly offsets the first bucket over a longer horizon. Adding period
+gaps yields a cumulative −£3bn through 12 months. A cumulative gap
+alone, however, cannot tell ALCO the exact NII impact unless the reset
+timing and repricing betas are also specified.</p>
+<p>Step 4. Identify what the table does not say. It does not show
+whether a floating-rate asset references the same index as a liability,
+whether either has a floor, whether customers prepay, or how much of an
+instant-access deposit balance remains. Nor does it show the
+present-value loss on a fixed-rate asset beyond the bucket horizon.</p>
+<p>Recall cue: A positive gap points towards higher near-term NII in a
+rising-rate scenario; it does not prove that EVE rises.</p>
+</section>
+</section>
+<section id="nii-sensitivity-and-eve-answer-different-questions"
+class="level2">
+<h2>29.7 NII sensitivity and EVE answer different questions</h2>
+<p>NII sensitivity estimates the change in interest income minus
+interest expense over a defined period, usually one or more years, under
+a rate scenario. It is a flow measure. The result depends on what the
+bank assumes about balance-sheet size, new business, deposit pricing,
+loan floors, prepayments and hedges. A static-balance-sheet NII test
+holds balances broadly constant; a dynamic test incorporates a
+management plan. Those are different experiments and should not be
+compared without saying which was used.</p>
+<p>EVE is the present value of expected asset cash flows minus the
+present value of liability cash flows, with hedges included according to
+the measure’s scope. A rate shock changes discount factors and, where
+cash flows are rate-sensitive, may change projected cash flows as well.
+EVE is a stock measure: it estimates how much economic value is lost or
+gained across the remaining life of the balance sheet, not merely what
+happens to next year’s reported interest margin.</p>
+<p>A parallel shock is only one possible shape. A steepener can hurt a
+bank with long-duration assets funded by short-duration liabilities
+differently from a parallel rise. A flattener can compress NII even when
+the overall level of rates rises. Basel’s six EVE scenarios exist
+because a single parallel shock can miss the curve exposure that matters
+most to a particular bank (<a
+href="https://www.bis.org/committees/bcbs/basel-framework/standard/srp/31/inforce/2026-01-01/published/2024-07-16">Basel
+IRRBB standard, SRP31</a>).</p>
+<section
+id="worked-example-29.3-duration-eve-and-a-rising-rate-nii-benefit"
+class="level3">
+<h3>Worked example 29.3 — duration, EVE and a rising-rate NII
+benefit</h3>
+<p>Model Bank has £100bn of fixed-rate assets with modified duration 4.0
+years and £90bn of liabilities with modified duration 2.0 years. Equity
+is £10bn, since assets less liabilities equal equity. These are
+simplified assumptions for a first-order duration calculation. The bank
+also has a separate near-term repricing position: £30bn of assets
+reprice over the next year, while £20bn of liabilities reprice. Assume a
++200bp parallel shock, a full-year effect on those rate-sensitive
+balances, and one-for-one repricing purely to illustrate the
+arithmetic.</p>
+<p>Step 1. Estimate the asset-value change using the duration
+approximation: ΔA ≈ −D × A × Δr. Therefore ΔA ≈ −4.0 × £100bn × 0.02 =
+−£8.0bn. The approximation assumes a small, parallel yield change and
+ignores convexity and changes in cash flows.</p>
+<p>Step 2. Estimate the liability-value change. ΔL ≈ −2.0 × £90bn × 0.02
+= −£3.6bn. A rise in rates reduces the present value of the fixed
+liability cash flows, which is favourable to the bank’s economic
+equity.</p>
+<p>Step 3. Calculate the EVE change. Since equity value is asset value
+less liability value, ΔEVE ≈ ΔA − ΔL = −£8.0bn − (−£3.6bn) = −£4.4bn.
+Against the starting £10bn of equity, that is a 44% loss in this highly
+simplified example. The asymmetry arises because the assets have more
+duration than the liabilities.</p>
+<p>Step 4. Estimate the one-year NII effect from the repricing gap. The
+£30bn asset position earns an additional £30bn × 2% = £600m; the £20bn
+liability position costs an additional £20bn × 2% = £400m. The
+first-order NII change is +£200m for a full year.</p>
+<p>Step 5. Compare the clocks. Model Bank can show a £200m NII benefit
+over the next year and a £4.4bn EVE loss on the full balance sheet under
+the same direction of rate shock. The NII result comes from a positive
+near-term repricing gap; the EVE result comes from the larger duration
+of the entire asset portfolio. Neither calculation contradicts the
+other.</p>
+<p>Step 6. Read the limitations. A real bank would include the full
+cash-flow profile, convexity, curve shape, basis, floors, prepayments,
+deposit pricing, hedges and supervisory conventions. The example is not
+a forecast or capital estimate; it isolates the arithmetic of duration
+and repricing. A model that reports only the +£200m NII result would
+omit the most important balance-sheet fact in this example.</p>
+<p>Recall cue: NII asks what the next year earns; EVE asks what the
+remaining cash flows are worth today.</p>
+</section>
+</section>
+<section id="why-nii-can-rise-while-eve-falls" class="level2">
+<h2>29.8 Why NII can rise while EVE falls</h2>
+<p>The first mechanism is repricing asymmetry. When rates rise,
+floating-rate loans may reset quickly, while a deposit bank may
+initially pay less than the full market move on its current accounts.
+Asset income then rises faster than funding expense, lifting short-term
+NII. At the same time, a fixed-rate bond or mortgage pays cash flows
+contracted at old rates; discounting those cash flows at higher yields
+reduces their present value.</p>
+<p>The second mechanism is maturity transformation. A bank may fund a
+five-year fixed-rate mortgage with deposits that can reprice or leave
+much sooner. If deposit prices move slowly, the mismatch improves
+earnings in the first year of a rate rise. But the contractual asset
+still has a long cash-flow life, so a duration-based EVE measure can
+show a substantial loss. An eventual deposit repricing can reverse some
+of the earnings benefit even if the market rate remains high.</p>
+<p>The third mechanism is hedge accounting and the location of gains and
+losses. A receive-fixed swap used as a cash-flow hedge of floating-rate
+assets can place the effective hedge reserve in other comprehensive
+income (OCI). The accounting path differs from the economic risk path.
+For US Category I and II banks, AOCI is included in CET1, including the
+relevant cash-flow hedge reserve under the US rule. Under the EU CRR,
+the cash-flow hedge reserve is filtered from CET1, while FVOCI reserves
+count. These filters change reported capital volatility; they do not
+erase the underlying rate exposure (see Chapters 13 and 31).</p>
+<p>US accounting and capital treatment also explains why AFS and
+held-to-maturity (HTM) portfolios attract different attention. At Q3
+2026, US banks had $190.5bn of AFS unrealised losses and $295.5bn of HTM
+losses. AFS losses can affect AOCI and, depending on the bank’s capital
+regime, CET1; HTM losses generally do not enter regulatory capital
+through AOCI while the securities remain HTM. Yet a sale, funding need
+or credit event can make a mark economically consequential. The 2026
+FDIC data showed total securities losses of $486.0bn, while realised
+securities losses in the quarter were $8.48bn (<a
+href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf">FDIC
+Q3 2026 Quarterly Banking Profile</a>).</p>
+<p>The $103.9bn gross unrealised loss on Bank of America’s HTM portfolio
+at Q3 2026 illustrates the scale that can sit outside fair-value capital
+recognition: its HTM amortised cost was $496.4bn against fair value of
+$392.5bn. The book yield was 1.91%, and $374.6bn of the portfolio
+matured after ten years at a 2.12% yield (<a
+href="https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/R29.htm">Bank
+of America Q3 2026 Form 10-Q</a>). The key analytical question is not
+whether the accounting label is correct; it is whether the bank can fund
+itself without selling assets before cash flows mature.</p>
+<p>Pull-to-par is real but often oversold. A bond bought at par that is
+now below par can accrete towards par as it approaches maturity, so a
+bank that can hold it and collect contractual cash flows may recover
+value over time. A rough annual accretion intuition is loss divided by
+remaining life, with mortgage prepayments potentially accelerating cash
+flows. But pull-to-par does not provide cash today, does not remove
+opportunity cost and does not protect a bank facing withdrawals. It is
+an accounting and cash-flow trajectory, not a liquidity facility.</p>
+</section>
+<section id="the-two-clocks-earnings-and-value" class="level2">
+<h2>29.9 The two clocks: earnings and value</h2>
+<p>The earnings clock is measured in quarters and financial years. It is
+driven by the timing of resets, deposit pricing, loan growth, hedge
+roll-off and the assumptions used in the NII scenario. The market-value
+clock extends across the remaining life of assets, liabilities and
+derivatives. It is driven by the present value and optionality of those
+cash flows. A bank that reports a stable NII forecast can still have a
+large EVE sensitivity; a bank with a sizeable EVE mark can still report
+near-term NII resilience.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Question</th>
+<th>NII sensitivity</th>
+<th>EVE sensitivity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measurement</td>
+<td>Interest income less interest expense</td>
+<td>Present value of assets less liabilities</td>
+</tr>
+<tr>
+<td>Typical horizon</td>
+<td>One to several years</td>
+<td>Remaining life of positions</td>
+</tr>
+<tr>
+<td>Main drivers</td>
+<td>Reset dates, pricing, volumes and hedge roll-off</td>
+<td>Duration, curve shape, cash flows and discounting</td>
+</tr>
+<tr>
+<td>Best use</td>
+<td>Earnings planning and margin risk</td>
+<td>Structural value risk and capital discussion</td>
+</tr>
+<tr>
+<td>Common blind spot</td>
+<td>Long-dated value loss beyond the horizon</td>
+<td>Near-term earnings and customer repricing path</td>
+</tr>
+</tbody>
+</table>
+<p>A treasurer should watch both clocks alongside liquidity. If the NII
+forecast improves because deposits reprice slowly, the ALCO should ask
+whether the assumed deposit pricing remains plausible under competition
+and stress. If EVE falls sharply, the treasurer should identify whether
+the exposure is in securities, fixed-rate loans, derivatives or
+liabilities, and whether hedges can be adjusted without crystallising
+unacceptable cost.</p>
+<p>A supervisor should compare the reported NII and EVE results with the
+bank’s business model, deposit mix, securities book and hedge strategy.
+The November 2026 Basel consultation’s proposed emphasis on reverse
+stress tests is sensible because a bank should identify the combination
+of rates, withdrawals, model error and hedge roll-off that defeats its
+stated risk appetite (<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">Basel
+November 2026 consultation</a>). A board should receive that failure
+path in plain language, not only a chart of shock outcomes.</p>
+<p>An equity analyst should separate recurring margin from temporary
+repricing benefits and from valuation changes in OCI or securities
+disclosures. A one-year NII gain does not automatically imply a higher
+sustainable return on equity if it is paired with an EVE loss, rising
+deposit costs or capital volatility. The analyst should reconcile
+earnings sensitivity with securities marks, funding stability and the
+bank’s capital treatment (see Chapters 3, 6, 7, 13 and 31).</p>
+<p>The most useful number to watch is not a single shock result. It is
+the reconciliation between the bank’s NII sensitivity and its EVE
+sensitivity, with the largest assumption drivers quantified. A bank that
+can explain why a +200bp scenario adds to NII but reduces EVE—and show
+how it funds itself through the transition—has measured its ALM problem.
+A bank that offers only one headline sensitivity has not.</p>
+</section>
+<section id="behavioural-models-where-irrbb-really-lives"
+class="level2">
+<h2>29.10 Behavioural models: where IRRBB really lives</h2>
+<p>A bank’s contractual repricing dates are not its economic repricing
+dates. A current account may be withdrawable today, yet its balance can
+persist for years; a fixed-rate mortgage may contractually run for
+decades, yet the borrower can refinance next month. Interest-rate risk
+in the banking book (IRRBB) therefore turns on behavioural assumptions:
+how long deposits stay, how quickly deposit rates move, and when
+borrowers prepay. Those assumptions determine both the modelled value of
+equity (EVE) and the hedge a treasury chooses.</p>
+<p>A derivatives specialist will recognise the structure: the bank is
+modelling embedded options and uncertain cash flows, then hedging a
+portfolio whose effective duration is partly behavioural. The
+distinctive feature is that these options are exercised by depositors
+and borrowers, not necessarily by counterparties under a standard ISDA
+schedule. A model change can alter both reported risk and the hedge
+position without any customer transaction taking place.</p>
+<section
+id="non-maturity-deposits-the-banks-most-consequential-behavioural-assumption"
+class="level3">
+<h3>Non-maturity deposits: the bank’s most consequential behavioural
+assumption</h3>
+<p>A non-maturity deposit (NMD) has no contractual maturity date. A
+customer can withdraw it on demand, while the bank may expect much of
+the balance to persist. Treasury divides the balance into behavioural
+components, with names varying by institution:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Component</th>
+<th>Behaviour</th>
+<th>Typical ALM treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Core or stable</td>
+<td>Balance persists through rate cycles and customer activity</td>
+<td>Assign a behavioural life; hedge or invest through a maturity
+ladder</td>
+</tr>
+<tr>
+<td>Non-core or volatile</td>
+<td>Likely to leave or reprice quickly</td>
+<td>Treat as short-dated funding; hedge little or not at all</td>
+</tr>
+<tr>
+<td>Rate-sensitive</td>
+<td>Balance may remain, but the customer demands a higher rate</td>
+<td>Model a high deposit beta or short repricing lag</td>
+</tr>
+<tr>
+<td>Operational</td>
+<td>Required for payments, payroll or cash management</td>
+<td>Model separately from savings balances; operational need can support
+persistence</td>
+</tr>
+</tbody>
+</table>
+<p>“Core” and “rate-insensitive” are not synonyms. A household may leave
+a current account in place for years but move its savings to a
+higher-paying account. The balance is persistent while its price is not.
+A model that captures only balance decay and ignores deposit pricing
+will overstate the value of the franchise in a rising-rate
+environment.</p>
+<p>The <strong>deposit beta</strong> measures how much the customer rate
+changes relative to a market-rate change. If the policy or reference
+rate rises by 100 basis points and the average deposit rate rises by 30
+basis points, the observed beta is 30%. Banks also model timing: a 30%
+pass-through after six months is not equivalent to an immediate 30%
+pass-through. The relevant inputs are the beta, the lag, the
+segmentation and the balance response.</p>
+<p>The 2022–24 hiking cycle exposed why a single, static beta is
+inadequate. A bank may initially hold down rates on non-interest-bearing
+and low-rate transaction accounts, then raise savings rates as
+competitors attract balances. Customers can migrate within a bank from
+current accounts into higher-paying products without leaving the group;
+that migration still raises funding expense. In the aggregate, deposit
+rates can lag policy rates, but the lag is neither fixed nor uniform
+across customer types or cycle phases. The supervisor’s 2026 Basel
+consultation specifically calls for stronger model-risk management and
+backtesting of deposit-pricing and NMD assumptions, and for segmentation
+by insured status, size and pricing (<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">November
+2026 Basel consultation</a>).</p>
+<p>A <strong>decay curve</strong> describes the expected survival of a
+deposit balance through time. If a model says 80% of a cohort remains
+after one year, 60% after three years and 40% after five, it is
+assigning that cohort a long behavioural life even though every dollar
+is legally withdrawable. A deposit’s effective duration is then a model
+output, not a contractual fact. Some banks instead use a core/non-core
+split and assign each part a repricing or maturity profile. Either
+approach needs observed data across rate cycles, customer cohorts and
+product types; a long history from a low-rate period is not proof of
+stability under a rapid hiking cycle.</p>
+</section>
+<section
+id="worked-example-29.1-the-core-deposit-assumption-changes-both-eve-and-the-hedge"
+class="level3">
+<h3>Worked example 29.1 — the core-deposit assumption changes both EVE
+and the hedge</h3>
+<p>Model Bank has $100bn of non-maturity deposits. The example uses
+round numbers to isolate the mechanism, not to predict any bank’s
+measured EVE. Assume a flat 3% starting curve, a parallel +200bp shock,
+no deposit-rate pass-through in the first year, and a 4% discount rate
+for the simplified duration calculation.</p>
+<table>
+<thead>
+<tr>
+<th>Assumption</th>
+<th style="text-align: right;">Case A: 70% core</th>
+<th style="text-align: right;">Case B: 40% core</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Core deposits</td>
+<td style="text-align: right;">$70bn</td>
+<td style="text-align: right;">$40bn</td>
+</tr>
+<tr>
+<td>Non-core deposits</td>
+<td style="text-align: right;">$30bn</td>
+<td style="text-align: right;">$60bn</td>
+</tr>
+<tr>
+<td>Behavioural duration assigned to core</td>
+<td style="text-align: right;">4 years</td>
+<td style="text-align: right;">4 years</td>
+</tr>
+<tr>
+<td>Duration assigned to non-core</td>
+<td style="text-align: right;">0.5 years</td>
+<td style="text-align: right;">0.5 years</td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. Estimate the liability duration using a balance-weighted
+average. Case A gives $70bn × 4 years + $30bn × 0.5 years = 295bn-years,
+or 2.95 years on $100bn. Case B gives $40bn × 4 years + $60bn × 0.5
+years = 190bn-years, or 1.90 years.</p>
+<p>Step 2. Approximate the liability-value change under a +200bp shock
+with the first-order duration formula:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>L</mi><mo>≈</mo><mi>−</mi><mi>D</mi><mo>×</mo><mi>L</mi><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>r</mi></mrow><annotation encoding="application/x-tex">\Delta L \approx -D \times L \times \Delta r</annotation></semantics></math>.
+Case A gives approximately −2.95 × $100bn × 2% = −$5.9bn. Case B gives
+approximately −1.90 × $100bn × 2% = −$3.8bn. The lower assumed core
+share reduces the modelled fall in the value of deposit liabilities by
+about $2.1bn.</p>
+<p>Step 3. EVE is the change in the value of assets less the change in
+the value of liabilities. If assets are unchanged between the two runs,
+Case A’s longer-duration deposit liability produces about $2.1bn more
+EVE benefit under this upward shock than Case B. A downward shock
+reverses the direction: the same long-duration liability becomes a
+larger EVE cost when rates fall.</p>
+<p>Step 4. The hedge response is not “hedge all $70bn”. The bank may
+hedge the stable portion with a ladder and leave the volatile portion
+short, while separately hedging the expected deposit-rate pass-through.
+Changing the core assumption from 70% to 40% cuts the modelled
+long-duration balance by $30bn. That can mean less receive-fixed
+exposure or shorter investment duration, depending on the bank’s asset
+profile and risk limit.</p>
+<p>Step 5. The first-order calculation omits convexity, a changing
+curve, deposit repricing and customer migration. The practical lesson is
+not the illustrative $2.1bn: it is that a behavioural assumption can
+move EVE and hedge size at once, even though no contractual cash flow
+changed.</p>
+<p>Recall cue: “Core share is not just a deposit statistic; it is a
+duration input that changes both the EVE result and the hedge
+ticket.”</p>
+</section>
+<section
+id="insured-and-uninsured-balances-are-different-behavioural-cohorts"
+class="level3">
+<h3>Insured and uninsured balances are different behavioural
+cohorts</h3>
+<p>Deposit insurance affects the depositor’s incentive to monitor bank
+credit risk and the speed at which a large balance may move. It does not
+make every insured balance permanent, nor every uninsured balance
+flight-prone. A treasury model should segment by insurance coverage,
+account size, customer type, collateral or operational purpose, channel
+and rate paid. The Basel consultation explicitly proposes
+insured/uninsured and size segmentation, and warns against relying
+solely on standardised core-deposit caps (<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">November
+2026 Basel consultation</a>).</p>
+<p>SVB is the essential counter-example to a simplistic “deposit
+franchise is a hedge” claim. A large share of its funding was
+concentrated, uninsured and connected to a common technology and
+venture-capital ecosystem. In March 2023, withdrawals accelerated as
+customers communicated and acted together. The bank’s long-duration
+securities and funding structure left little time to realise liquidity
+without recognising losses. The key lesson is not that all uninsured
+deposits run; it is that a deposit’s behavioural duration can collapse
+when confidence, concentration and the ease of transferring funds change
+together (see Chapter 7 and Chapter 25).</p>
+<p>At Q3 2026, uninsured deposits across US insured institutions were
+$8.86tn, or 44.75% of deposits after exclusions, compared with 40.4% in
+Q1 2024 (<a
+href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf">FDIC
+Q3 2026 Quarterly Banking Profile</a>). That is a system-wide stock, not
+a direct measure of run risk. The number to watch for an individual bank
+is not just uninsured share: it is uninsured share multiplied by
+depositor concentration, correlated cash needs, rate sensitivity and the
+time needed to monetise liquid assets.</p>
+</section>
+<section id="mortgage-prepayment-borrower-options-change-asset-duration"
+class="level3">
+<h3>Mortgage prepayment: borrower options change asset duration</h3>
+<p>A borrower’s prepayment right is a call option on the mortgage. When
+market rates fall, refinancing becomes attractive and the borrower
+repays the old, higher-rate loan. The lender receives principal earlier
+than expected and must reinvest at lower yields. When rates rise,
+prepayments slow; the lender is left holding below-market coupons for
+longer. This is negative convexity: the asset’s duration tends to
+shorten when rates fall and lengthen when rates rise, just when a plain
+fixed-income hedge would suggest the opposite response.</p>
+<p>The US 30-year fixed-rate mortgage makes this effect especially
+visible. The borrower generally has a valuable free-prepayment option,
+and agency mortgage-backed securities pass the resulting cash-flow
+uncertainty to investors. A mortgage bank or servicer may have an
+offsetting mortgage-servicing right (MSR): higher rates can slow
+prepayments and increase the expected value of servicing income. The MSR
+is a US-specific, rate-sensitive intangible-like asset, not a perfect
+hedge; its valuation, capital treatment and hedge basis must be modelled
+separately (see Chapter 31 and Chapter 32).</p>
+<p>UK and many European fixed-rate mortgages typically reset after
+shorter contractual fixed periods. Early repayment charges can reduce,
+but do not eliminate, the borrower’s incentive to refinance. The bank
+must model the fixed-rate period, contractual charge, portability,
+refinancing behaviour and the competing product offered at reset. In
+Spain, Portugal and Finland, variable-rate mortgages pass market-rate
+changes to borrowers faster, supporting bank NII in rising-rate periods
+but increasing borrower debt-service risk. The EBA’s June 2026
+assessment found stronger NII resilience in variable-rate mortgage
+markets, alongside greater credit risk, and reported that repositioning
+reduced NII volatility while worsening EVE outcomes in upward shocks (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>).</p>
+<p><strong>Pipeline risk</strong> begins before a mortgage is on the
+balance sheet. A bank may offer a customer a fixed rate today, receive
+the application, and fund the loan weeks or months later. If rates move
+before completion, the customer may still take the offered rate while
+the bank’s hedge or funding cost has changed. Pipeline models therefore
+estimate conversion, cancellation, drawdown timing and the customer’s
+option to abandon the offer. A derivative hedge sized to the full
+pipeline can over-hedge if applications do not complete; hedging only
+completed loans leaves the bank exposed to rate moves during the
+commitment period. The practical control is a regularly re-estimated
+pipeline, with explicit stress tests for conversion and pull-through
+assumptions.</p>
+</section>
+<section id="basis-option-and-credit-spread-risks" class="level3">
+<h3>Basis, option and credit-spread risks</h3>
+<p>IRRBB is not simply a parallel shift in a government curve. Three
+risk classes often explain why a hedge that looks right on a headline
+duration measure disappoints in P&amp;L or EVE:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Mechanism</th>
+<th>Typical example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basis risk</td>
+<td>Two rates or curves do not move together</td>
+<td>Deposit pricing follows a retail rate while a hedge references
+SONIA, SOFR or a swap curve</td>
+</tr>
+<tr>
+<td>Option risk</td>
+<td>Customer or issuer changes cash flows as rates move</td>
+<td>Mortgage prepayment, deposit withdrawal, callable bond or capped
+lending rate</td>
+</tr>
+<tr>
+<td>Credit-spread risk in the banking book (CSRBB)</td>
+<td>Market spread changes alter the economic value of banking-book
+instruments</td>
+<td>A bond’s credit spread widens while the risk-free curve is
+unchanged</td>
+</tr>
+</tbody>
+</table>
+<p>Basis risk can arise between term and overnight rates, currencies,
+product rates and reference curves. A bank may receive fixed on a swap
+to offset a fixed-rate asset but retain a mismatch between the asset’s
+benchmark and the swap curve. Retail deposit rates add a behavioural
+basis: they are administered by the bank and reflect competition,
+customer inertia and product migration. The hedge may be correct on the
+risk-free curve and wrong on the customer price.</p>
+<p>Option risk requires more than a single duration number. A mortgage
+prepayment model should be shocked with rates, refinancing incentives
+and housing or customer behaviour. An NMD model should be stressed for
+faster pass-through and faster runoff together, rather than assuming
+that a balance can remain stable while its price is held down
+indefinitely. The Basel consultation calls for stress testing, including
+reverse stress tests that expose vulnerabilities in hedging strategies
+(<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">November
+2026 consultation</a>).</p>
+<p>CSRBB is the risk of credit-spread changes on banking-book positions,
+distinct from default and migration risk and distinct from pure
+interest-rate risk. A bond can lose fair value because its issuer’s
+spread widens even if the government curve is unchanged. The distinction
+matters for both risk governance and hedge design: a vanilla
+interest-rate swap offsets the benchmark-rate component, not the credit
+spread. Supervisors expect banks to identify and monitor CSRBB alongside
+IRRBB; an interest-rate-only EVE result is not a complete account of a
+securities portfolio’s value risk (see Chapter 31).</p>
+</section>
+</section>
+<section
+id="the-regulatory-toolkit-shocks-outliers-and-supervisory-judgement"
+class="level2">
+<h2>29.11 The regulatory toolkit: shocks, outliers and supervisory
+judgement</h2>
+<p>The Basel IRRBB standard is a Pillar 2 framework, not a universal
+Pillar 1 capital formula. The 2016 standard gives supervisors a common
+framework for measuring economic value and earnings sensitivity, setting
+limits and identifying outlier banks. Its six EVE scenarios are parallel
+up, parallel down, steepener, flattener, short-rate up and short-rate
+down. The two prescribed NII scenarios are short-rate up and short-rate
+down. The Basel outlier test identifies a bank where the largest
+prescribed ΔEVE is more than 15% of Tier 1 capital (<a
+href="https://www.bis.org/committees/bcbs/basel-framework/standard/srp/31/inforce/2026-01-01/published/2024-07-16">Basel
+Framework SRP31</a>).</p>
+<p>The 2024 recalibration, effective 1 January 2026, uses data from
+2000–2023, currency-specific shock factors based on the 99.9th
+percentile of six-month rate changes, a 100bp floor, caps of 400bp
+parallel, 500bp short and 300bp long, and rounding to 25bp (<a
+href="https://www.bis.org/publications/202407-standards-recalibration-shocks-interest-rate-risk-banking-book">Basel
+recalibration standard</a>). The prescribed parallel, short and long
+shocks are:</p>
+<table>
+<thead>
+<tr>
+<th>Currency</th>
+<th style="text-align: right;">Parallel (bp)</th>
+<th style="text-align: right;">Short (bp)</th>
+<th style="text-align: right;">Long (bp)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USD</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">225</td>
+</tr>
+<tr>
+<td>EUR</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">200</td>
+</tr>
+<tr>
+<td>GBP</td>
+<td style="text-align: right;">275</td>
+<td style="text-align: right;">425</td>
+<td style="text-align: right;">250</td>
+</tr>
+<tr>
+<td>JPY</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td>AUD</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">425</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr>
+<td>CAD</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">275</td>
+<td style="text-align: right;">175</td>
+</tr>
+<tr>
+<td>CHF</td>
+<td style="text-align: right;">175</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">200</td>
+</tr>
+<tr>
+<td>HKD</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;">375</td>
+<td style="text-align: right;">200</td>
+</tr>
+<tr>
+<td>SGD</td>
+<td style="text-align: right;">175</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">225</td>
+</tr>
+<tr>
+<td>INR</td>
+<td style="text-align: right;">325</td>
+<td style="text-align: right;">475</td>
+<td style="text-align: right;">225</td>
+</tr>
+<tr>
+<td>KRW</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">225</td>
+</tr>
+<tr>
+<td>CNY</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">150</td>
+</tr>
+<tr>
+<td>BRL</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr>
+<td>MXN</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">200</td>
+</tr>
+<tr>
+<td>ZAR</td>
+<td style="text-align: right;">325</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr>
+<td>SAR</td>
+<td style="text-align: right;">275</td>
+<td style="text-align: right;">375</td>
+<td style="text-align: right;">250</td>
+</tr>
+<tr>
+<td>IDR</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">300</td>
+</tr>
+</tbody>
+</table>
+<p>The table is not a prediction of the next central-bank move. It is a
+standardised supervisory stress applied to a bank’s positions and
+behavioural assumptions. The six EVE scenarios also include steepener,
+flattener and short-rate shocks; the parallel/short/long values above
+are the shock magnitudes used to construct the applicable scenario
+curves. Standardised NMD core-deposit caps also constrain the
+behavioural life that can be recognised in the standardised framework. A
+bank should not mistake a cap for evidence that its actual customer
+balances are stable.</p>
+<section id="europe-eve-and-nii-are-both-supervisory-tests"
+class="level3">
+<h3>Europe: EVE and NII are both supervisory tests</h3>
+<p>The EBA Guidelines on IRRBB and CSRBB, EBA/GL/2022/14, became fully
+applicable on 31 December 2023. The EU supervisory outlier tests (SOTs)
+set an EVE threshold of 15% of Tier 1 and an NII “large decline”
+threshold of 5% of Tier 1. The NII test uses a constant balance sheet
+and a one-year horizon; the 5% threshold was higher than the 2.5%
+proposed in the draft. The delegated regulation entered into force on 14
+May 2024.</p>
+<p>The EBA’s Q4 2025 evidence showed weighted-average EVE impact under
++200bp of about −7% of Tier 1, with several banks close to the 15%
+outlier threshold. Aggregate NII sensitivity to +200bp was about +0.5%
+over one year. The different signs are not a contradiction: a bank can
+earn more near-term interest income as assets reprice while losing
+economic value because long-duration assets or liabilities reprice
+differently. The EBA reported fewer outliers for both measures, but
+continued asymmetry between ΔEVE and ΔNII; recalibrated Basel shocks
+would increase outliers, particularly for NII. The EBA has considered
+recalibrating the 5% NII threshold (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>; <a
+href="https://eba.europa.eu/publications-and-media/press-releases/eba-outlines-medium-long-term-objectives-its-interest-rate-risk-banking-book-heatmap">EBA
+heatmap objectives, January 2026</a>).</p>
+<p>SREP turns these metrics into supervisory action. Under the 2026 SREP
+Guidelines, an NII SOT outlier prompts analysis of further dimensions:
+market-value changes in fair-value instruments, the worst NII result
+against administrative expenses and fees, and embedded gains or losses.
+Pillar 2 requirements typically start from the more severe of the EVE
+and NII SOT outcomes. A bank therefore cannot assume that a favourable
+one-year NII shock neutralises an adverse EVE result.</p>
+</section>
+<section id="uk-australia-and-the-united-states" class="level3">
+<h3>UK, Australia and the United States</h3>
+<p>The UK’s supervisory treatment follows the Basel-style focus on IRRBB
+measurement, governance and supervisory review rather than the
+Australian advanced-bank Pillar 1 model. In practice, UK ALCOs and
+supervisors examine both EVE and earnings sensitivity, the behavioural
+assumptions behind them, hedge accounting and the effect on capital and
+liquidity. The UK bank analyst should distinguish regulatory EVE
+sensitivity from the reported NII outlook: they use different horizons,
+assumptions and balance-sheet conventions.</p>
+<p>Australia is an important exception to the general Pillar 2 framing.
+APRA’s revised APS 117, in force from 1 October 2025, retains IRRBB in
+Pillar 1 for advanced banks and changed the treatment so hedge settings
+affect capital (<a href="https://www.apra.gov.au/standards/aps-117">APRA
+APS 117</a>). The result is that swap-rate moves and
+replicating-portfolio settings can alter IRRBB risk-weighted assets and
+CET1 even when the hedge is intended to stabilise earnings. CBA reported
+a 28bp IRRBB capital impact over the year associated with structural
+hedging, and its 3Q26 update identified a 22bp CET1 effect from higher
+IRRBB RWA; ANZ reported a 29bp CET1 impact including the temporary
+effect of hedges executed in advance (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Presentation.pdf">CBA
+FY26 presentation</a>; <a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/3Q26-Trading-Update.pdf">CBA
+3Q26 update</a>; <a
+href="https://announcements.asx.com.au/asxpdf/20261109/pdf/076cdxdy7ry16p.pdf">ANZ
+FY26 results</a>).</p>
+<p>The United States has no general Basel-style Pillar 1 IRRBB capital
+charge. Federal supervisors use examinations, internal limits,
+sensitivity analysis and stress testing. That places greater weight on
+whether bank management has identified concentration, funding and model
+risk before the accounting or regulatory capital ratio gives a clear
+signal. It also makes disclosure comparisons harder: two banks can
+report similar rate shocks while embedding different deposit betas,
+balance-sheet growth and hedge assumptions.</p>
+</section>
+<section
+id="what-the-november-2026-basel-consultation-is-trying-to-change"
+class="level3">
+<h3>What the November 2026 Basel consultation is trying to change</h3>
+<p>The Basel Committee’s November 2026 consultation is additional Pillar
+2 guidance, with comments due 9 February 2027. It does not replace the
+2016 standard or the 2024 shock recalibration. Its thrust is to make the
+model and governance framework more credible under conditions in which
+historical deposit behaviour may not hold (<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">consultation
+page</a>; <a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book-additional-pillar-2-guidance.pdf">consultation
+PDF</a>).</p>
+<p>The proposed supervisory emphasis covers:</p>
+<ul>
+<li><strong>Model risk and backtesting:</strong> validate NMD,
+prepayment and deposit-pricing models against observed behaviour, and
+investigate errors rather than treating them as benign noise.</li>
+<li><strong>Stress and reverse stress:</strong> test combinations that
+damage a hedge strategy, such as faster deposit repricing, faster runoff
+and a curve move that makes replacement funding expensive.</li>
+<li><strong>Customer segmentation:</strong> distinguish insured and
+uninsured deposits, account size and pricing; do not infer stable life
+from an aggregate balance.</li>
+<li><strong>Cycle dependence:</strong> recognise that deposit stability
+varies through the cycle. A customer’s behaviour during a long low-rate
+period is weak evidence about behaviour when competitors offer
+materially higher rates.</li>
+<li><strong>Securities marks:</strong> improve treatment and reporting
+of embedded gains and losses, rather than viewing the banking book only
+through accounting classification.</li>
+<li><strong>Earnings indicators:</strong> examine shocked NII against
+baseline and changes in NII relative to a three-year average, alongside
+EVE.</li>
+<li><strong>Supervisory information:</strong> develop reporting and peer
+comparison that let supervisors compare assumptions, not just headline
+outputs.</li>
+</ul>
+<p>The central change is a shift from asking “Did the bank pass the
+prescribed shock?” to asking “Would its behavioural assumptions and
+hedge still make sense under a customer and market stress?” The
+standardised core-deposit cap remains useful as a common yardstick, but
+a bank that relies on it without internal segmentation or reverse stress
+is not demonstrating sound model governance.</p>
+</section>
+<section
+id="how-to-read-pillar-3-irrbb1-and-nii-sensitivity-disclosures"
+class="level3">
+<h3>How to read Pillar 3 IRRBB1 and NII sensitivity disclosures</h3>
+<p>A Pillar 3 IRRBB1 table is a map of model outputs, not a
+mark-to-market report for the entire bank. Start by identifying the
+measure, reporting date, currency scope and scenario. Then establish
+what the bank held constant. “EVE under a shock” and “NII sensitivity
+over one year” answer different questions; neither can be compared
+responsibly without the assumptions beside it.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>What to check</th>
+<th>Why it matters</th>
+<th>Analyst question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measure: ΔEVE or ΔNII</td>
+<td>EVE is value over the life of positions; NII is earnings over a
+stated horizon</td>
+<td>Is the result a stock-value measure or a one-year flow?</td>
+</tr>
+<tr>
+<td>Scenario and shock size</td>
+<td>Parallel, steepener, flattener and short-rate shocks can produce
+different winners</td>
+<td>Is the bank showing the worst case or only a favourable case?</td>
+</tr>
+<tr>
+<td>Currency scope</td>
+<td>Currency-specific shocks and balance-sheet mixes differ</td>
+<td>Are material currencies shown separately or aggregated?</td>
+</tr>
+<tr>
+<td>Balance-sheet assumption</td>
+<td>Static balance sheets hold positions or volumes constant; dynamic
+forecasts can include growth, replacement and management action</td>
+<td>Is the result a sensitivity or a business plan?</td>
+</tr>
+<tr>
+<td>Deposit assumptions</td>
+<td>Beta, lag, decay, core share and customer segmentation drive the
+result</td>
+<td>What changes if deposit pricing catches up faster?</td>
+</tr>
+<tr>
+<td>Prepayment and pipeline</td>
+<td>Cash flows change when customers refinance, cancel or draw</td>
+<td>Are options modelled under the shock, or held at baseline?</td>
+</tr>
+<tr>
+<td>Hedge inclusion</td>
+<td>A hedge-inclusive result can look stable while gross exposure is
+large</td>
+<td>What is the unhedged position and what is the hedge’s basis
+risk?</td>
+</tr>
+<tr>
+<td>NII convention</td>
+<td>“Ramp” changes rates progressively; an instantaneous shock applies
+the change at once</td>
+<td>What path and timing does the reported sensitivity assume?</td>
+</tr>
+<tr>
+<td>Management actions</td>
+<td>Dynamic forecasts may assume repricing, balance-sheet growth or
+hedge execution</td>
+<td>Are those actions operationally available in the stress?</td>
+</tr>
+<tr>
+<td>Capital denominator</td>
+<td>The Basel EVE outlier is measured against Tier 1</td>
+<td>Is the result comparable to the regulatory threshold?</td>
+</tr>
+</tbody>
+</table>
+<p>For <strong>EVE</strong>, ask whether the bank reports the largest
+adverse result across scenarios or a selected scenario, whether
+non-maturity deposits are subject to caps, and whether embedded options
+are revalued. For <strong>NII</strong>, distinguish an instantaneous
+shock from a ramp, and a static balance sheet from a dynamic one. A
+static one-year test often assumes maturing balances are replaced on
+defined terms but does not incorporate the full commercial response of
+an operating bank. A dynamic forecast can be more realistic but is
+easier to improve with optimistic assumptions about deposit pricing,
+loan growth and customer retention.</p>
+<p>A useful disclosure reconciliation is to compare the sensitivity with
+the hedge book and reported earnings. Lloyds’ structural hedge, for
+example, was £246bn with a weighted-average life of about 3.75 years and
+an average yield near 3% in Q3 2026, against market rates around 4.7%;
+the group expected more than £7bn of hedge income in 2026 and more than
+£8bn in 2027 (<a
+href="https://www.sec.gov/Archives/edgar/data/1160106/000165495426009203/a8900a.htm">Lloyds
+Q3 2026 interim management statement</a>). Such a hedge can mute
+one-year NII sensitivity while leaving the bank exposed to the speed at
+which the book rolls and to changes in the market rate relative to its
+locked-in yield. A small disclosed ΔNII is not proof of low economic
+risk.</p>
+<p>The common analyst error is to compare two banks’ “+200bp NII”
+figures as though they were standardised bond sensitivities. One bank
+may assume rapid deposit pass-through and another slow pass-through; one
+may include planned hedge rolls and another may hold the balance sheet
+static. The number to watch is the movement in sensitivity when
+assumptions are stressed, together with the actual disclosed hedge and
+deposit profile.</p>
+</section>
+</section>
+<section id="the-arguments-that-matter" class="level2">
+<h2>29.12 The arguments that matter</h2>
+<section id="eve-or-nii-which-should-lead" class="level3">
+<h3>EVE or NII: which should lead?</h3>
+<p><strong>The case for EVE primacy:</strong> EVE captures the value of
+all expected cash flows over the life of banking-book positions. It
+exposes a bank that funds long fixed-rate assets with short or unstable
+deposits, even if current NII is strong. SVB demonstrated that a
+favourable near-term income profile cannot repair a duration and
+liquidity mismatch once funding runs. For a fixed-income structurer, EVE
+is the closest banking-book analogue to a portfolio valuation
+measure.</p>
+<p><strong>The case for NII primacy:</strong> A bank is a going concern,
+and recurring margin pays operating costs, supports provisions and
+replenishes capital. EVE can be highly sensitive to long-dated deposit
+assumptions that customers do not contractually promise. A model can
+show a large liability-value gain under rising rates because it assumes
+stable, low-cost deposits, even while the bank must raise rates to
+retain them. NII reveals the franchise economics that the EVE model may
+abstract away.</p>
+<p><strong>My view:</strong> neither metric should lead alone. EVE is
+the discipline against pretending that long assets have no funding
+duration; NII is the test of whether the bank can earn through the
+transition. Supervisors should use the more adverse result as a trigger,
+then investigate the assumption that drives the divergence. The EBA’s
+combination of a 15% Tier 1 EVE threshold and 5% Tier 1 NII threshold is
+a better starting point than choosing one metric, although the NII
+threshold and shock calibration warrant continued review as rate regimes
+change.</p>
+</section>
+<section id="should-irrbb-be-pillar-1" class="level3">
+<h3>Should IRRBB be Pillar 1?</h3>
+<p><strong>The case for Pillar 1:</strong> Common formulae improve
+comparability and reduce the scope for a bank to use a favourable
+internal deposit model. Australia’s APS 117 shows that capital can
+respond directly to hedge settings and risk. A minimum charge can make
+economic duration visible to boards and investors before a stress
+event.</p>
+<p><strong>The case against a universal Pillar 1 formula:</strong>
+Banking books differ in customer franchises, mortgage options,
+currencies, accounting and funding models. A rigid formula can reward
+modelled hedges that do not survive customer behaviour, or penalise a
+bank for a conservative hedge that stabilises earnings. Standardised
+shocks still require behavioural assumptions, so Pillar 1 does not
+remove model risk; it can make a weak assumption appear more
+objective.</p>
+<p><strong>My view:</strong> a standardised supervisory floor is useful,
+but a single global Pillar 1 charge would create false precision. Pillar
+2 should remain the main framework, with consistent disclosure and
+stress testing. Australia’s Pillar 1 choice is consequential because it
+makes hedge design a capital decision as well as a risk and earnings
+decision; it should not be read as proof that one formula fits every
+jurisdiction.</p>
+</section>
+<section id="is-the-deposit-franchise-a-hedge" class="level3">
+<h3>Is the deposit franchise a hedge?</h3>
+<p><strong>The franchise argument:</strong> A bank with granular,
+low-cost transaction deposits can fund loans and securities more cheaply
+than wholesale markets. Customer inertia and payment relationships can
+make balances persist; the resulting funding advantage is valuable and
+can offset asset repricing. A modelled stable deposit base can justify a
+laddered structural hedge rather than treating all liabilities as
+overnight.</p>
+<p><strong>The counter-argument:</strong> “Stable” is not “free”, and a
+relationship is not an irrevocable maturity. Customers can move balances
+to higher-paying products or withdraw them quickly, particularly when
+rates rise or confidence falls. The deposit franchise is a contingent
+funding advantage, not a fixed-rate liability. SVB showed how a
+concentrated uninsured base can shorten dramatically. Even a diversified
+retail base can create substantial NII exposure when deposit betas catch
+up.</p>
+<p><strong>My view:</strong> treat the franchise as a source of
+conditional duration, not as a hedge that is automatically available.
+Credit its persistence only by cohort and cycle; charge the model for
+rate pass-through and liquidity stress at the same time. A bank that
+assumes stable balances, low betas and low runoff in one scenario is
+counting the same customer inertia three times.</p>
+</section>
+<section id="should-htm-losses-count" class="level3">
+<h3>Should HTM losses count?</h3>
+<p><strong>The case for recognition:</strong> A large unrecognised mark
+reduces a bank’s flexibility to sell assets, raise liquidity or change
+its business model without crystallising a loss. SVB’s attempted $21bn
+AFS sale in March 2023, with a $1.8bn loss, helped trigger its run. A
+securities book’s economic value matters even when management labels it
+held to maturity. AOCI recognition can make capital more sensitive to
+market values and expose thin buffers sooner.</p>
+<p><strong>The case against treating every HTM mark as a current capital
+loss:</strong> A bond bought at par and held to maturity repays par; as
+it approaches maturity, its market-value loss pulls to par, with
+accretion back to tangible book value over time and cash flows. A forced
+sale is not the only outcome. Immediate capital recognition can create
+incentives to sell into stressed markets and can make capital volatile
+without changing contractual cash flows.</p>
+<p><strong>My view:</strong> keep accounting classification and
+prudential transparency distinct. HTM treatment should not pretend that
+the mark is irrelevant to liquidity or optionality; equally, the full
+mark should not automatically be treated as an immediate realised loss
+for every bank. The supervisor needs both the mark and a credible
+liquidity plan. The 2026 US capital rule illustrates the distinction: it
+changes AOCI treatment for Category III and IV banks but leaves HTM
+treatment unchanged.</p>
+</section>
+</section>
+<section id="how-to-read-the-news-on-alm" class="level2">
+<h2>29.13 How to read the news on ALM</h2>
+<p>When a bank announces a rate-sensitive earnings result, identify
+which of four things changed: the market curve, customer pricing, the
+balance-sheet mix or the hedge. Headlines often attribute a higher NII
+forecast to “rates”, when the actual mechanism is a lagged deposit beta
+or a structural hedge rolling from old coupons to new ones. The same
+rate move can help current NII while hurting EVE.</p>
+<p>Use this sequence:</p>
+<ol type="1">
+<li><strong>Start with the rate path.</strong> Is the report describing
+a parallel shock, a policy-rate move, a curve steepening or a change in
+swap spreads? The repricing tenor matters as much as the direction.</li>
+<li><strong>Separate asset and liability repricing.</strong> Identify
+floating-rate loans, fixed-rate securities, term deposits, current
+accounts and savings balances. A loan repricing faster than deposits can
+lift NII in the short run; that does not settle the longer-run EVE
+result.</li>
+<li><strong>Ask what customers do.</strong> Look for deposit beta,
+migration to higher-paying products, runoff, mortgage prepayment and
+pipeline completion. If a bank gives only a single aggregate
+sensitivity, treat its behavioural assumptions as the missing
+information.</li>
+<li><strong>Read the hedge as a cash-flow schedule.</strong> Notional
+alone is insufficient. Ask for duration, average yield, maturity ladder,
+hedge-accounting designation and sensitivity to basis. A £200bn hedge
+with a three-year average life is not a static £200bn offset.</li>
+<li><strong>Connect earnings to capital and liquidity.</strong> A hedge
+can stabilise NII but change EVE, AOCI, IRRBB RWA or collateral needs.
+The balance-sheet effect may appear in capital or liquidity before it
+appears in the income statement (see Chapters 13, 14 and 31).</li>
+<li><strong>Check the denominator.</strong> A percentage of Tier 1, a
+percentage of NII and a basis-point NIM change are not interchangeable.
+Translate each into currency and compare it with earnings, capital and
+operating costs.</li>
+</ol>
+<p>A practical example is a bank saying that +100bp increases NII. Ask
+whether it assumes a static balance sheet, what deposit beta and lag it
+uses, whether the result includes hedges, and what happens to EVE under
+the same scenario. Then ask how much of the benefit remains if deposits
+reprice faster and loan growth slows. That is the difference between
+quoting a sensitivity and analysing ALM.</p>
+<p>For securities news, distinguish an unrealised loss from a realised
+sale and from an earnings impairment. US insured institutions reported
+$486.0bn of unrealised securities losses at Q3 2026, 8.2% of amortised
+cost; the loss was up $159.4bn quarter on quarter, while the quarter’s
+realised securities losses were $8.48bn (<a
+href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf">FDIC
+Q3 2026 Quarterly Banking Profile</a>; <a
+href="https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026">FDIC
+Q3 2026 remarks</a>). A repositioning sale crystallises an accounting
+loss in exchange for a different future yield profile. The analyst
+should compare the after-tax loss with incremental NII, payback period,
+duration change and liquidity consequences, not call every sale either
+“risk reduction” or “distress”.</p>
+</section>
+<section id="what-comes-next" class="level2">
+<h2>29.14 What comes next</h2>
+<p>Stablecoins and faster payment rails could shorten deposit lives by
+reducing the friction of moving money. A customer’s account may remain
+operationally important while its marginal balance becomes more mobile.
+That makes the old distinction between “transaction account” and “stable
+funding” less reliable. The bank needs to monitor actual transfer speed,
+concentration and intraday outflow patterns, not infer persistence from
+product labels (see Chapter 14).</p>
+<p>AI-enabled pricing will make deposit betas more granular and
+potentially faster. A bank can target offers to customers likely to
+leave, which may reduce aggregate runoff while raising the marginal cost
+of retaining valuable balances. The resulting feedback loop matters: a
+competitor’s targeted offer changes the customer’s outside option; the
+bank’s own model responds; and historical average betas can understate
+the speed of repricing. Better pricing analytics do not eliminate model
+risk; they create a more dynamic behaviour to validate.</p>
+<p>The IASB’s proposed Risk Mitigation Accounting model addresses
+another limitation: today’s hedge accounting can struggle to represent
+dynamic management of interest-rate risk across portfolios. The December
+2025 exposure draft proposes a risk-mitigation adjustment and benchmark
+derivatives, replacing IAS 39 macro hedging, including the EU carve-out
+that permits macro fair-value hedging of core demand deposits. Comments
+were extended to 30 November 2026 (<a
+href="https://www.ifrs.org/content/dam/ifrs/project/dynamic-risk-management/ed-iasb-2025-4-risk-mitigation-accounting-ifrs9-ifrs7.pdf">IASB
+exposure draft</a>; <a
+href="https://www.pwc.ch/en/insights/accounting/iasb-risk-mitigation-accounting.html">PwC
+analysis</a>; <a
+href="https://iasplus.com/en-gb/projects/iasb-and-ifrs-projects/major/macro-hedge-accounting">IAS
+Plus project timeline</a>). The objective is better alignment between
+dynamic risk management and reported accounts, not the elimination of
+economic risk. Model assumptions about core deposits and customer
+behaviour will still determine what the bank thinks it is hedging.</p>
+<p>The December 2026 US capital rule also moves the boundary between
+economic risk and reported capital. From 1 January 2028, Category III
+and IV banks will generally recognise most AOCI in CET1, with an
+optional five-year phase-in to full recognition from 1 January 2033; HTM
+treatment is unchanged (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">Federal
+Reserve final rule</a>; <a
+href="https://www.federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-risk-based-capital-gsib-surcharge-20261210.pdf">Federal
+Reserve staff memorandum</a>). The consequence for ALM is that
+securities classification, hedge accounting and capital planning become
+more tightly connected for those banks. A treasury hedge can reduce
+economic exposure yet introduce accounting-reserve or capital effects
+that need to be planned rather than discovered at quarter end.</p>
+<p>The strongest future ALM teams will join deposit analytics,
+behavioural modelling, derivatives execution, securities accounting,
+liquidity management and capital planning in one set of stress
+narratives. A rate shock that raises NII but lowers EVE, accelerates
+uninsured runoff and widens securities spreads is not four separate
+risks. It is one balance-sheet scenario viewed through four measurement
+systems.</p>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<ul>
+<li>NMDs have no contractual maturity; their modelled duration comes
+from core share, decay, beta, pass-through and customer
+segmentation.</li>
+<li>A deposit can be stable in balance but rate-sensitive in price.
+Model both dimensions and stress them together.</li>
+<li>Insured status matters, but concentration, common customer behaviour
+and transfer speed explain why uninsured deposits can run rapidly. SVB
+is the warning against treating a deposit franchise as a guaranteed
+hedge.</li>
+<li>Mortgage prepayment creates negative convexity. US 30-year mortgages
+have a particularly valuable free-prepayment option; shorter European
+fixed periods and floating-rate markets create different risk
+profiles.</li>
+<li>Basis, option and credit-spread risk can remain after a plain
+interest-rate hedge is in place.</li>
+<li>Basel’s 2026 framework uses six EVE scenarios, two NII shocks and a
+15% of Tier 1 EVE outlier threshold. The EU adds a 5% of Tier 1 one-year
+NII SOT.</li>
+<li>EVE measures value across the life of positions; NII measures
+earnings over a stated horizon. Neither should be read without
+balance-sheet and behavioural assumptions.</li>
+<li>The November 2026 Basel consultation puts model validation,
+segmentation, reverse stress testing and embedded securities gains and
+losses closer to the centre of supervisory review.</li>
+<li>The number to watch is the sensitivity of the result to faster
+deposit repricing and runoff, not a single headline rate-shock
+output.</li>
+</ul>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<p><strong>1. Why can a deposit be core but
+rate-sensitive?</strong><br />
+Because the balance can remain with the bank while the customer moves
+into a higher-paying product or demands a higher rate. Persistence and
+pricing are separate model dimensions.</p>
+<p><strong>2. What is a deposit beta of 30%?</strong><br />
+For a 100bp market-rate increase, the model or observation implies a
+30bp change in the deposit rate over the stated measurement period. The
+lag and customer segment must also be specified.</p>
+<p><strong>3. In Worked example 29.1, what changes when the core
+assumption falls from 70% to 40%?</strong><br />
+The simplified balance-weighted duration falls from 2.95 to 1.90 years.
+Under the assumed +200bp shock, the modelled liability-value reduction
+falls from about $5.9bn to $3.8bn, changing EVE and the long-duration
+hedge need.</p>
+<p><strong>4. Why does SVB matter to deposit behavioural
+models?</strong><br />
+It showed that concentrated uninsured deposits can leave rapidly and
+together. A long historical average balance life is not reliable when
+confidence and transfer speed change.</p>
+<p><strong>5. Why are US fixed-rate mortgages negatively
+convex?</strong><br />
+Borrowers tend to prepay when rates fall, shortening asset duration just
+as reinvestment rates fall; when rates rise, prepayments slow and
+duration extends.</p>
+<p><strong>6. What is the Basel EVE outlier threshold, and what
+additional EU NII test applies?</strong><br />
+The Basel outlier test is a ΔEVE loss greater than 15% of Tier 1. The EU
+also tests a one-year, constant-balance-sheet NII large decline of 5% of
+Tier 1.</p>
+<p><strong>7. Why is a small NII sensitivity not proof of low
+IRRBB?</strong><br />
+It may reflect a favourable deposit beta, a particular hedge, a static
+or dynamic balance-sheet assumption, or a one-year horizon. EVE, runoff
+stress, basis risk and the hedge’s future roll can still be
+material.</p>
+<p><strong>8. What is the key question when a bank says its hedge
+protects earnings?</strong><br />
+Ask which cash flows it hedges, how long the protection lasts, what
+deposit and prepayment behaviour is assumed, and whether the same
+scenario changes EVE, capital or liquidity.</p>
+</section>
+</section>

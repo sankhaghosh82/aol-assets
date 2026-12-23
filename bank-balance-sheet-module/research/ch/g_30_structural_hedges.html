@@ -1,0 +1,1639 @@
+<section id="chapter-30.-structural-hedges-and-replicating-portfolios"
+class="level1">
+<h1>Chapter 30. Structural hedges and replicating portfolios</h1>
+<section id="the-big-idea-in-one-paragraph" class="level2">
+<h2>The big idea in one paragraph</h2>
+<p>A structural hedge turns the portion of a bank’s funding that is
+expected to stay—non-interest-bearing current accounts, the stable
+fraction of savings deposits and shareholders’ equity—into a planned
+stream of relatively stable interest income. The bank does this by
+holding fixed-rate assets or, commonly in the UK, by adding
+receive-fixed swaps to floating-rate assets. The structure is a rolling
+portfolio, not a single bet on where rates go: a tranche matures or
+rolls each month or year, then is reinvested at the prevailing rate.
+That roll means income follows a multi-year average of rates rather than
+today’s rate. Lloyds’ £246bn hedge had a weighted average life of about
+3.75 years and an average yield near 3% in Q3 2026, below the roughly
+4.7% market rate it cited; the difference is the cost of having locked
+in income earlier, while the reinvestment ladder is what makes income
+rise with a lag (<a
+href="https://www.sec.gov/Archives/edgar/data/1160106/000165495426009203/a8900a.htm">Lloyds
+Q3 2026 interim management statement</a>; <a
+href="https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf">Lloyds
+Q3 2026 results presentation</a>).</p>
+</section>
+<section id="what-is-hedged-and-why" class="level2">
+<h2>30.1 What is hedged, and why</h2>
+<p>A bank funds loans and securities with deposits, wholesale borrowing
+and equity (see Chapter 28). Some deposits reprice quickly: a fixed-term
+deposit has a contractual maturity, while an easy-access savings account
+can have its rate changed by the bank and its balance withdrawn by the
+customer. A non-interest-bearing current account has no explicit deposit
+rate, but its balance can still leave. The first job of ALM is therefore
+to separate the balance that is stable enough to support a multi-year
+investment from the balance that must remain liquid or reprice quickly
+(see Chapter 7).</p>
+<p>The principal pools used for structural hedging are:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Pool</th>
+<th>Why it can support a hedge</th>
+<th>Main uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Non-interest-bearing current accounts</td>
+<td>No contractual interest rate; balances often persist in
+aggregate</td>
+<td>Customers can transfer funds or move into interest-bearing
+products</td>
+</tr>
+<tr>
+<td>Stable fraction of savings balances</td>
+<td>A model can estimate the portion that remains through rate
+cycles</td>
+<td>Deposit beta, migration and runoff change with rates and
+competition</td>
+</tr>
+<tr>
+<td>Equity</td>
+<td>No contractual maturity or customer withdrawal right</td>
+<td>The amount available changes with earnings, dividends, growth and
+capital policy</td>
+</tr>
+</tbody>
+</table>
+<p>A bank cannot treat every pound in a current account as permanent
+five-year funding. The customer owns the option to withdraw; the bank
+owns a portfolio of observed balances and a model of how those balances
+behave. A stable balance is thus a statistical estimate, not a legal
+maturity. That distinction matters more as rates rise: the customer may
+move from a low-paid current account into a savings product, so the bank
+can lose both the balance and the cheap funding advantage at once.</p>
+<p>The exposure can be described in two complementary ways. A deposit
+that can be withdrawn or repriced at short notice is economically
+short-duration funding: its effective repricing date may be today, even
+when the average observed balance has lasted for years. If the bank uses
+that funding to hold long fixed-rate assets, it has a
+long-fixed-asset/short-funding mismatch. Rising rates reduce the present
+value of the fixed asset while the funding cost can rise; falling rates
+improve the asset’s relative value but can compress reinvestment income.
+The structural hedge assigns part of the stable funding pool a modelled
+longer life and invests or hedges that portion at fixed rates, reducing
+the speed at which NII changes.</p>
+<p>Equity creates a related but distinct issue. It does not pay interest
+to a depositor, yet it funds assets and has an economic cost:
+shareholders expect a return, and regulators require it to support
+risk-weighted assets. A bank may include some equity in its structural
+portfolio because it is a durable funding source. That does not make
+equity a deposit, or make all capital available for investment.
+Liquidity requirements, capital plans and internal risk limits constrain
+the amount and tenor that ALCO can allocate (see Chapters 13 and
+14).</p>
+<p>There is no contradiction between saying that a deposit is short
+floating funding and saying that its stable core can be modelled as
+long-lived. The first describes the customer’s contractual option; the
+second describes the bank’s estimate of aggregate behaviour. Structural
+hedging uses the second estimate to manage earnings, while the first
+remains a reason to run liquidity stress tests and to avoid treating the
+hedge as a substitute for cash. The distinction became visible in the
+2022–23 US failures: a long-duration asset could be economically
+impaired even when management expected deposits to remain, and a rapid
+outflow could force sale before pull-to-par had time to work (see
+Chapters 14 and 25).</p>
+<p>A fixed-rate asset funded by a core deposit gives the bank fixed
+income for a period, but can leave it exposed to falling rates when the
+asset matures and must be reinvested. A receive-fixed/pay-floating swap
+over a floating-rate asset has a similar earnings effect: the floating
+asset income plus the swap’s fixed receipt and floating payment is
+approximately a fixed return, subject to basis, tenor and
+hedge-accounting details. The hedge therefore changes the timing and
+distribution of income; it does not create free yield or eliminate the
+deposit customer’s option (see Chapters 4 and 5).</p>
+</section>
+<section id="history-and-vocabulary-across-banking-systems"
+class="level2">
+<h2>30.2 History and vocabulary across banking systems</h2>
+<p>The structural-hedge idea grew from a recurring asset-liability
+problem. US savings and loans in the 1970s and 1980s funded long
+fixed-rate mortgages with short deposits constrained by Regulation Q.
+When rates rose sharply during the Volcker tightening of 1979–81,
+funding costs could overtake the fixed mortgage yield. More than 1,000
+thrifts failed, with a taxpayer cost commonly put at about $124bn. The
+episode helped embed gap analysis, duration measurement and ALCO
+discipline in bank practice. Gap analysis asks when assets and
+liabilities reprice; duration and EVE analysis ask how their values
+respond to a curve move (see Chapter 29).</p>
+<p>The vocabulary reflects different balance-sheet structures and
+reporting conventions rather than different laws of economics.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Market</th>
+<th>Common term</th>
+<th>Typical construction or emphasis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United Kingdom</td>
+<td>Structural hedge</td>
+<td>A rolling portfolio against stable current accounts, savings
+balances and sometimes equity; often implemented with swaps and
+fixed-rate assets</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>Replicating portfolio; sometimes ‘tractor’ in company reporting</td>
+<td>Modelled portfolio that represents the repricing behaviour of
+deposits and equity; banks disclose portfolio yield and roll-forward
+effects</td>
+</tr>
+<tr>
+<td>Continental Europe</td>
+<td>Replicating portfolio</td>
+<td>Modelled maturity and repricing profile for non-maturity deposits,
+often represented through internal deposit models and investment
+portfolios</td>
+</tr>
+<tr>
+<td>Canada</td>
+<td>Core-deposit hedge or replicating portfolio terminology</td>
+<td>Treasury models stable deposits and manages the resulting duration
+through assets and derivatives; product and bank practice differ</td>
+</tr>
+<tr>
+<td>United States</td>
+<td>Securities portfolio, investment portfolio or balance-sheet
+hedge</td>
+<td>More emphasis in public discussion on securities, asset duration and
+swaps used to convert floating-rate loan exposures into fixed-rate
+income</td>
+</tr>
+</tbody>
+</table>
+<p>UK structural hedges are often discussed as a distinct earnings
+engine because banks report their size, duration, yield and expected
+income. Australia also reports portfolios against equity and deposits.
+CBA disclosed an average A$54bn domestic equity hedge with a 3.82%
+average yield and 3.91% exit yield, and a A$129bn deposit hedge with a
+3.30% average yield and 3.58% exit yield; the disclosed terms were three
+and five years respectively. Its presentation reported A$183bn of
+structural hedges and a 2.05% NIM (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Presentation.pdf">CBA
+FY26 full-year results presentation</a>). CBA uses the label ‘tractor’
+in its reporting of the replicating portfolios; the useful analytical
+point is to examine the stated average and exit yields, not to infer a
+separate instrument from the label.</p>
+<p>Continental European banks commonly describe the same modelling
+question as the maturity of non-maturity deposits. A deposit account has
+no contractual maturity, so a model must estimate the stable core, the
+rate paid as market rates change, and the runoff under stress. A
+modelled maturity is an input to interest-rate risk, not a claim that
+customers are legally locked in for that period. Basel’s standardised
+IRRBB framework includes caps on the treatment of core non-maturity
+deposits, while supervisors expect banks to understand the assumptions
+behind their own models (see §30.8).</p>
+<p>US public discussion often starts from the securities book because
+banks accumulated substantial securities balances during the post-2008
+QE period and especially in 2020–21, when US bank securities increased
+by about $2tn. US banks also use receive-fixed swaps to change
+floating-rate loan income into fixed income. That can be economically
+similar to a structural hedge, but the stated hedge object may be the
+loan book or a portfolio layer rather than a named stable-deposit pool.
+US GAAP’s portfolio layer method, established by FASB ASU 2022-01,
+permits fair-value hedging of multiple layers in a closed portfolio of
+prepayable assets. Its accounting designation is different from the UK
+structural-hedge label; neither should be confused with the bank’s
+behavioural deposit model.</p>
+<p>The 1994 bond-market sell-off, including Orange County’s losses,
+showed that leverage and extension risk can turn a rate view into a
+solvency problem. The 2008 crisis had a different centre of gravity:
+Northern Rock was principally a funding crisis, not a structural-hedge
+failure. After 2008, QE and deposit growth supported large purchases of
+long securities; when rates rose rapidly in 2022–23, the interaction
+between funding behaviour, duration and accounting classification became
+central. SVB’s attempted $21bn AFS sale in March 2023 crystallised an
+approximately $1.8bn loss and helped trigger the run. The lesson for
+structural hedging is that a modelled stable funding base cannot make a
+liquid-asset sale painless.</p>
+</section>
+<section id="how-a-structural-hedge-is-implemented" class="level2">
+<h2>30.3 How a structural hedge is implemented</h2>
+<p>A treasury team can create a fixed-rate return on the stable pool in
+several ways. The right comparison is not ‘swap or no swap’; it is the
+all-in economics, accounting, liquidity, capital and optionality of the
+available instruments.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Instrument</th>
+<th>Earnings mechanism</th>
+<th>Advantages</th>
+<th>Main costs or risks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fixed-rate bond</td>
+<td>Coupon income is fixed until maturity or sale</td>
+<td>Simple cash instrument; can provide liquidity if eligible</td>
+<td>Fair-value exposure; sale crystallises price changes; duration and
+credit risk</td>
+</tr>
+<tr>
+<td>Receive-fixed/pay-floating swap</td>
+<td>Fixed receipt offsets a floating payment; combined with a floating
+asset it can produce fixed income</td>
+<td>Flexible tenor and notional; can hedge a portfolio without buying
+long bonds</td>
+<td>Counterparty, collateral, basis, curve and hedge-accounting
+risks</td>
+</tr>
+<tr>
+<td>Fixed-rate mortgage or loan</td>
+<td>Contractual asset yield stays fixed for the loan period</td>
+<td>Direct asset income; can match a stable funding profile</td>
+<td>Prepayment, credit, liquidity and customer-option risks</td>
+</tr>
+<tr>
+<td>Mixed ladder</td>
+<td>Bonds, swaps and loans contribute to successive maturity
+buckets</td>
+<td>Diversifies instrument and runoff profiles</td>
+<td>More complex hedge attribution, operational controls and stress
+analysis</td>
+</tr>
+</tbody>
+</table>
+<p>A receive-fixed swap is not automatically a hedge of a deposit
+liability. Its role depends on the rest of the balance sheet. For
+example, a floating-rate loan plus a receive-fixed/pay-floating swap can
+have fixed-rate cash flows: the loan’s floating receipt and the swap’s
+floating payment approximately cancel, leaving the swap’s fixed receipt
+plus the loan spread. The bank has synthetically fixed the asset yield.
+The deposit funding still has its own beta and withdrawal behaviour;
+ALCO must model the net position, rather than count the swap notional as
+a standalone answer.</p>
+<p>For hedge accounting, a bank may designate a receive-fixed swap as a
+cash-flow hedge of forecast floating-rate interest on an asset. The
+effective part of the derivative’s fair-value change is recorded in the
+cash-flow hedge reserve in OCI and recycled as the hedged cash flows
+affect earnings. That treatment can reduce accounting volatility, but it
+does not alter the derivative’s market value, collateral needs or
+economic exposure. Under IFRS, the cash-flow hedge reserve is filtered
+out of CET1 under CRR Article 33, while FVOCI reserves are treated
+differently; under US rules for Category I and II banks, AOCI is
+generally recognised in CET1, including the relevant cash-flow hedge
+reserve (see Chapters 13 and 31).</p>
+<p>A bank may also hold fixed-rate securities without designating them
+as an accounting hedge. In that case, the instrument’s accounting
+classification—AFS, HTM or fair value through profit and loss—affects
+where unrealised marks appear and whether a sale changes reported
+earnings or capital. A structural-hedge programme should therefore be
+analysed at three levels: economic cash flows, accounting classification
+and regulatory capital. A fixed yield is not a complete description of
+the position.</p>
+<p>Tenor and ladder design determine the speed of pass-through from
+market rates into reported income. A one-year ladder resets faster than
+a five-year ladder; a five-year ladder reduces near-term sensitivity but
+retains more exposure to rates set several years earlier. A level ladder
+allocates roughly equal notional to each maturity bucket. A shaped
+ladder can put more notional in particular years to reflect expected
+deposit persistence, liquidity needs, curve views or a bank’s preferred
+NII profile. A bullet hedge concentrates maturity risk and is less
+effective at smoothing annual reinvestment.</p>
+<p>The choice of maturity is also a behavioural assumption. If the
+stable core is expected to persist for five years, a five-year average
+life might be defensible in a base case; it is not defensible simply
+because five-year swap rates look attractive. A bank needs runoff and
+deposit-rate assumptions by customer segment, product, balance size and
+rate paid. Insured and uninsured balances, operational accounts and
+rate-sensitive savings can behave differently. The 2023 US failures
+showed that aggregate historical stability does not guarantee stability
+under a concentrated confidence shock.</p>
+<p>Sizing starts with the deposit model, not the desired hedge yield. A
+typical sequence is:</p>
+<ol type="1">
+<li>Segment balances by product, customer type, size and rate
+sensitivity.</li>
+<li>Estimate the stable core and the portion likely to reprice or leave
+under base and stress conditions.</li>
+<li>Set a maximum hedgeable balance after liquidity, capital and
+concentration limits.</li>
+<li>Choose a target average life and maturity ladder.</li>
+<li>Allocate maturities among swaps, securities and other assets,
+including collateral and accounting constraints.</li>
+<li>Reforecast the hedge as balances, customer pricing and market curves
+change.</li>
+</ol>
+<p>Rebalancing is required when the observed balance migrates. If a
+current-account customer moves to a term deposit, the total deposit may
+remain but the repricing profile changes. If a savings balance leaves
+the bank, the hedge asset or swap may remain while its intended funding
+base has disappeared. Treasury can reduce hedge notional, shorten it, or
+identify replacement stable funding; each action has different
+transaction costs and may crystallise a mark. A bank must not keep a
+hedge sized to a historical balance simply because reducing it would
+reveal a loss.</p>
+<p>CBA described structural hedging as providing earnings stability
+through the cycle at the cost of short-term capital effects. Its FY26
+presentation reported that replicating-portfolio and capital hedges
+contributed 5bp to margin in FY26; its transcript said structural
+hedging produced stability at the cost of short-term capital headwinds,
+with a 28bp IRRBB capital impact over the year. Its 3Q26 update
+attributed a 22bp CET1 reduction to higher IRRBB RWA from higher swap
+rates and hedge settings (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Transcript.pdf">CBA
+FY26 results transcript</a>; <a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/3Q26-Trading-Update.pdf">CBA
+3Q26 trading update</a>). A hedge can stabilise NII and still increase
+measured capital requirements when its market value and risk profile
+change.</p>
+</section>
+<section id="the-ladder-how-income-rolls-through-time" class="level2">
+<h2>30.4 The ladder: how income rolls through time</h2>
+<p>A ladder is a portfolio of fixed-rate exposures with staggered
+maturities. When the oldest tranche expires, the bank reinvests it at
+the then-current market rate. The resulting portfolio yield is the
+weighted average of the rates on all live tranches. With five equal
+annual tranches, one-fifth of the portfolio resets each year; with
+monthly tranches, the income path is smoother.</p>
+<section id="worked-example-30.1-a-five-year-ladder-rolls"
+class="level3">
+<h3>Worked example 30.1 — a five-year ladder rolls</h3>
+<p>Model Bank has £50bn of stable balances and a five-year ladder
+divided into five equal £10bn tranches. Each tranche earns a fixed rate
+until it rolls. The rates below are illustrative Model Bank assumptions,
+not reported market observations. In 2022 the live tranches earn 0.8%,
+1.0%, 1.8%, 3.0% and 3.8%. Thereafter, each year the oldest tranche is
+replaced with the stated reinvestment rate.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr>
+<th>Year</th>
+<th>Live tranche yields after the annual roll</th>
+<th style="text-align: right;">Weighted-average hedge yield</th>
+<th style="text-align: right;">Annual gross income on £50bn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2022</td>
+<td>0.8%, 1.0%, 1.8%, 3.0%, 3.8%</td>
+<td style="text-align: right;">2.08%</td>
+<td style="text-align: right;">£1.04bn</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>1.0%, 1.8%, 3.0%, 3.8%, 4.0%</td>
+<td style="text-align: right;">2.72%</td>
+<td style="text-align: right;">£1.36bn</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>1.8%, 3.0%, 3.8%, 4.0%, 3.5%</td>
+<td style="text-align: right;">3.22%</td>
+<td style="text-align: right;">£1.61bn</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>3.0%, 3.8%, 4.0%, 3.5%, 3.0%</td>
+<td style="text-align: right;">3.46%</td>
+<td style="text-align: right;">£1.73bn</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>3.8%, 4.0%, 3.5%, 3.0%, 2.5%</td>
+<td style="text-align: right;">3.36%</td>
+<td style="text-align: right;">£1.68bn</td>
+</tr>
+<tr>
+<td>2027</td>
+<td>4.0%, 3.5%, 3.0%, 2.5%, 2.0%</td>
+<td style="text-align: right;">3.00%</td>
+<td style="text-align: right;">£1.50bn</td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. In 2022, the arithmetic mean is (0.8 + 1.0 + 1.8 + 3.0 + 3.8)
+÷ 5 = 2.08%. Model Bank’s gross fixed income is £50bn × 2.08% =
+£1.04bn.</p>
+<p>Step 2. In 2023, the 0.8% tranche matures and is reinvested at 4.0%.
+The yield rises by one-fifth of the rate difference: 20% × (4.0% − 0.8%)
+= 0.64 percentage points. The portfolio yield becomes 2.72%, and income
+becomes £1.36bn.</p>
+<p>Step 3. In 2024 and 2025, the ladder continues to replace old
+tranches at the stated new rates. The yield rises to 3.22% and then
+3.46%, even though the reinvestment rate has eased from 4.0% to 3.0%.
+The still-low 2022 and 2023 tranches are leaving faster than the newly
+invested tranches are reducing the average.</p>
+<p>Step 4. In 2026, the oldest remaining tranche earns 3.0% and is
+replaced at 2.5%. The portfolio yield falls from 3.46% to 3.36%: 20% ×
+(2.5% − 3.0%) = −0.10 percentage points. The ladder does not rise just
+because the policy rate rose earlier; it follows the actual sequence of
+maturing yields and reinvestment rates.</p>
+<p>Step 5. In 2027, another high-rate tranche rolls down to 2.0%. The
+portfolio yield falls to 3.00%. This is the reversal that a one-year
+spot-rate forecast misses: a ladder can still report rising income after
+rates stop rising, then report falling income while today’s market rate
+remains above the portfolio yield.</p>
+<p>The example abstracts from monthly rolls, fees, basis, credit
+spreads, balance changes and hedge ineffectiveness. It isolates the
+governing arithmetic: if a fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+of the notional rolls, then the yield change is approximately
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+times the difference between the new reinvestment rate and the yield on
+the maturing slice. For an equal five-year annual ladder,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">m=20\%</annotation></semantics></math>;
+a monthly ladder uses approximately
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>60</mn></mrow><annotation encoding="application/x-tex">m=1/60</annotation></semantics></math>
+each month. The actual bank calculation must use the live maturity
+schedule, not this shortcut.</p>
+<p>Recall cue: A ladder’s yield moves by the fraction that rolls
+multiplied by the new rate minus the old rate.</p>
+</section>
+</section>
+<section id="forecasting-next-years-hedge-income" class="level2">
+<h2>30.5 Forecasting next year’s hedge income</h2>
+<p>A treasury forecast should begin with the current notional and yield,
+the maturity profile, and the rate available on the replacement hedge. A
+simple annual approximation for a level ladder is:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>Y</mi><mi>t</mi></msub><mo>+</mo><mi>m</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>n</mi><mi>e</mi><mi>w</mi></mrow></msub><mo>−</mo><msub><mi>R</mi><mrow><mi>m</mi><mi>a</mi><mi>t</mi><mi>u</mi><mi>r</mi><mi>i</mi><mi>n</mi><mi>g</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Y_{t+1}=Y_t+m(R_{new}-R_{maturing})</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math>
+is the current portfolio yield,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+is the fraction rolling next year,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>n</mi><mi>e</mi><mi>w</mi></mrow></msub><annotation encoding="application/x-tex">R_{new}</annotation></semantics></math>
+is the reinvestment rate and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>m</mi><mi>a</mi><mi>t</mi><mi>u</mi><mi>r</mi><mi>i</mi><mi>n</mi><mi>g</mi></mrow></msub><annotation encoding="application/x-tex">R_{maturing}</annotation></semantics></math>
+is the rate earned by the tranche leaving. If notional changes, the
+forecast must also include additions and removals. If the hedge is a
+swap overlay, the relevant rate is the matched swap rate, not
+necessarily the policy rate or the government-bond yield.</p>
+<section
+id="worked-example-30.2-turn-a-roll-schedule-into-an-income-forecast"
+class="level3">
+<h3>Worked example 30.2 — turn a roll schedule into an income
+forecast</h3>
+<p>Model Bank has a £100bn structural hedge earning 3.00%. Its five-year
+ladder has 20% of notional rolling during the next year. The maturing
+slice earns 1.50%; the matched reinvestment swap rate is 4.00%. Assume
+no balance migration, no change in basis and no other costs.</p>
+<p>Step 1. The amount rolling is £100bn × 20% = £20bn.</p>
+<p>Step 2. The replacement rate is 2.50 percentage points above the
+maturing rate: 4.00% − 1.50% = 2.50%.</p>
+<p>Step 3. The portfolio yield rises by 20% × 2.50 percentage points =
+0.50 percentage points, from 3.00% to 3.50%.</p>
+<p>Step 4. Current annual gross income is £100bn × 3.00% = £3.00bn.
+Forecast next-year gross income is £100bn × 3.50% = £3.50bn, an increase
+of £0.50bn before balance changes, costs, tax and any other ALM
+effects.</p>
+<p>Step 5. If the maturing slice instead earned 3.80%, with all else
+unchanged, the yield change would be 20% × (4.00% − 3.80%) = 0.04
+percentage points. A high replacement rate does little when the rate
+rolling off is already high. If the replacement rate falls below the
+maturing rate, the same equation predicts declining income.</p>
+<p>Recall cue: Forecast the roll, not the headline rate: notional
+rolling × (new rate − maturing rate).</p>
+<p>For a real bank, the next-year forecast is a schedule rather than a
+single multiplication. Treasury maps each month’s maturities, applies
+the relevant swap curve, accounts for any existing forward-starting
+hedges, and adds changes in the modelled stable balance. It then
+reconciles the result to reported NII, including the floating asset
+income and funding cost that sit beside the hedge. Analysts should ask
+whether management has disclosed the maturing yield, new-money yield and
+balance assumption; a forecast that gives only a total income number is
+harder to test.</p>
+<p>Lloyds’ reported profile illustrates the lag. Its £246bn hedge had a
+weighted average life of about 3.75 years and an average yield around 3%
+in Q3 2026, against a market rate near 4.7%. Lloyds expected more than
+£7bn of hedge income in 2026 and more than £8bn in 2027; about 90% of
+2027 was locked, with a forecast yield around 3.3% in 2027 (<a
+href="https://www.sec.gov/Archives/edgar/data/1160106/000165495426009203/a8900a.htm">Lloyds
+Q3 2026 interim management statement</a>; <a
+href="https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf">Lloyds
+Q3 2026 results presentation</a>). The key comparison is not simply 3%
+versus 4.7%; it is the income on each maturing tranche versus the rate
+already secured on its replacement.</p>
+<p>A five-year weighted average life does not mean every pound resets
+exactly after five years. It is an average over a maturity distribution.
+Two portfolios with the same weighted average life can have different
+near-term income sensitivity if one has a flat ladder and the other has
+a large maturity wall. For forecasting, the maturity histogram is more
+informative than weighted average life alone.</p>
+</section>
+</section>
+<section id="gross-hedge-income-is-not-the-hedge-benefit"
+class="level2">
+<h2>30.6 Gross hedge income is not the hedge benefit</h2>
+<p>NatWest frames incremental structural-hedge income as hedge income
+less SONIA. This comparison is economically useful because a
+receive-fixed swap is not a free fixed coupon: the bank pays a floating
+rate on the swap. If the fixed receipt is 3.5% and the floating payment
+is SONIA at 4.0%, the swap-only carry is negative 0.5% on its notional.
+But the swap may be paired with a floating-rate asset that earns SONIA
+plus a loan spread. The asset’s floating receipt and the swap’s floating
+payment offset, leaving the fixed receipt plus the asset spread. The
+right measure depends on what the bank is comparing: gross receipts,
+derivative carry, or the incremental earnings contribution against the
+unhedged alternative.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Measure</th>
+<th>What it includes</th>
+<th>What it can conceal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gross hedge income</td>
+<td>Fixed coupon or fixed swap receipt on the portfolio</td>
+<td>Floating payment, funding alternative, balance runoff and hedge
+costs</td>
+</tr>
+<tr>
+<td>Swap net carry</td>
+<td>Fixed receipt less floating payment</td>
+<td>Income on the underlying asset and its spread</td>
+</tr>
+<tr>
+<td>Incremental income over SONIA</td>
+<td>Fixed hedge return compared with a floating-rate benchmark</td>
+<td>Deposit beta, funding cost, customer migration and capital
+effects</td>
+</tr>
+<tr>
+<td>Total NII contribution</td>
+<td>Asset income, hedge cash flows and allocated funding cost</td>
+<td>Allocation conventions and counterfactual assumptions</td>
+</tr>
+</tbody>
+</table>
+<p>NatWest reported a £203bn hedge notional in H1 2026, up from £198bn,
+with about 95% sterling. It expected hedge income to rise by more than
+£1.5bn in 2026 versus 2025 and by more than £1.0bn in 2027 versus 2026.
+Its disclosed framing treats incremental income as hedge income less
+SONIA; the swaps are booked as cash-flow hedges of floating-rate assets
+(<a
+href="https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm">NatWest
+H1 2026 results filing</a>). That convention prevents a gross fixed
+receipt from being presented as if the floating leg did not exist.</p>
+<p>The comparison is still not the full bank-level benefit. If the
+unhedged asset would earn SONIA plus 200bp, and the hedge replaces SONIA
+with a fixed 3.5%, the incremental asset return relative to the floating
+benchmark is not the whole contribution to NII. The bank must also
+account for the deposit rate paid, deposit beta, stable balance and any
+alternative asset. Structural hedge attribution is a counterfactual: it
+asks what NII would have been without the hedge, using a defined
+replacement assumption.</p>
+<p>Barclays’ disclosures show why a hedge may be valuable despite a
+negative standalone carry when rates exceed the locked-in yield. Its Q3
+2026 structural hedge derivatives had £240.6bn notional and an average
+duration of about 3.5 years; gross contributions were £5,352m for 9M26,
+against £4,313m for 9M25. Barclays describes receive-fixed swaps
+covering non-interest-bearing current accounts, fixed portions of
+instant-access savings and equity, and says the hedge underpins income
+growth until at least 2030 (<a
+href="https://www.sec.gov/Archives/edgar/data/312069/000031206926000240/bplcq326resultsannouncement.htm">Barclays
+Q3 2026 results announcement</a>). If market rates exceed the hedge
+yield, the swap viewed alone can be a drag; its purpose is income
+certainty across a multi-year funding base, not maximising today’s
+carry.</p>
+</section>
+<section id="sensitivity-duration-and-the-rate-cycle-lag"
+class="level2">
+<h2>30.7 Sensitivity, duration and the rate-cycle lag</h2>
+<p>A one-basis-point change in the market curve does not change all
+structural-hedge income immediately. The effect arrives as a function of
+hedge maturities, forward starts, asset repricing, deposit beta and the
+horizon used in the sensitivity. A parallel shift can affect derivative
+fair values immediately, while NII changes only as floating legs reset
+or fixed tranches roll. EVE and NII therefore answer different questions
+(see Chapter 29).</p>
+<p>NatWest disclosed structural-hedge income sensitivities to a ±25bp
+rate change of £43m in year one, £134m in year two and £223m in year
+three (<a
+href="https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm">NatWest
+H1 2026 results filing</a>). The increasing disclosed sensitivity across
+the three years is consistent with more of the ladder and its related
+cash flows responding over time. It is not a reason to multiply the
+first-year figure by four to manufacture a four-year estimate: maturity
+schedules, curve shapes and balance assumptions matter.</p>
+<p>The practical lag arithmetic is simple but powerful. For a level
+ladder, if the new rate is higher than the rate rolling off, the average
+yield rises. The annual income change is approximately:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>I</mi><mo>≈</mo><mi>N</mi><mo>×</mo><mi>m</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>n</mi><mi>e</mi><mi>w</mi></mrow></msub><mo>−</mo><msub><mi>R</mi><mrow><mi>m</mi><mi>a</mi><mi>t</mi><mi>u</mi><mi>r</mi><mi>i</mi><mi>n</mi><mi>g</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Delta I \approx N \times m \times (R_{new}-R_{maturing})</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+is hedge notional. At £100bn notional, 20% rolling, and a 200bp uplift
+from the maturing yield to the reinvestment rate, the approximate gross
+income increase is £100bn × 20% × 2.00% = £400m. That is a model
+calculation, not a bank forecast. It excludes deposit migration, balance
+changes, fees and the floating-rate opportunity cost.</p>
+<p>The same arithmetic explains why the sign can change while the policy
+rate is stable. If the tranche rolling off was fixed at a low rate
+during the prior low-rate period and the replacement remains at a higher
+rate, income rises. Once those low-rate tranches have left, the gap
+between the new rate and the maturing rate narrows. If rates fall below
+the maturing yield, the next roll reduces income. The highest market
+rate is therefore not necessarily the year of maximum reported
+structural-hedge income.</p>
+<p>For ALCO, the forecast should separate at least four effects: the
+contracted roll schedule; the reinvestment curve; changes in
+stable-balance assumptions; and customer pricing. A fall in SONIA can
+improve swap carry but reduce reinvestment rates. The net NII result
+depends on whether deposit rates fall, how quickly they fall, and what
+share of balances stays in the low-cost pool. A bank that reports only
+the hedge yield can obscure the larger deposit-beta assumption.</p>
+</section>
+<section id="who-uses-the-number-and-what-they-should-test"
+class="level2">
+<h2>30.8 Who uses the number, and what they should test</h2>
+<p><strong>The treasurer</strong> manages the ladder as an earnings and
+liquidity programme. The treasurer needs the notional by maturity,
+average and marginal yield, hedge-accounting designation, collateral
+profile, and forecast balance. The key daily decision is not whether to
+predict the next central-bank move; it is whether the bank is adding
+fixed income at a tenor consistent with the stable-balance estimate and
+risk limits. Replacing a five-year tranche with a one-year position may
+reduce near-term duration but accelerates the next reset.</p>
+<p><strong>ALCO</strong> decides how much balance to designate as
+stable, how long to hedge it and what risk to retain. It should compare
+base, rising-rate, falling-rate and deposit-migration cases, and inspect
+both NII and EVE. A ladder that improves one-year NII stability can
+worsen EVE under a particular shock, especially if fixed-rate assets or
+receive-fixed swaps extend the bank’s asset duration. Stress tests
+should include deposit runoff and repricing rather than assuming that
+the base-case core survives unchanged (see Chapter 15).</p>
+<p><strong>The supervisor</strong> asks whether the behavioural model is
+controlled, tested and conservative enough for the bank’s products and
+customer base. Basel’s 2016 IRRBB standard is Pillar 2, not Pillar 1,
+and specifies six EVE shocks and two NII shocks; the outlier threshold
+is a ΔEVE greater than 15% of Tier 1. The Basel standardised framework
+also caps core-deposit recognition. The July 2024 shock recalibration,
+effective 1 January 2026, uses currency-specific factors derived from
+2000–2023 data and a 99.9th percentile of six-month changes, with a
+100bp floor and specified caps. Those shocks make the risk measurement
+more locally sensitive, but they do not validate a bank’s own deposit
+model (<a
+href="https://www.bis.org/committees/bcbs/basel-framework/standard/srp/31/inforce/2026-01-01/published/2024-07-16">Basel
+IRRBB standard SRP31</a>; <a
+href="https://www.bis.org/publications/202407-standards-recalibration-shocks-interest-rate-risk-banking-book">Basel
+shock recalibration</a>).</p>
+<p>In November 2026, the Basel Committee consulted on additional Pillar
+2 guidance. It proposed greater attention to model risk and backtesting
+for non-maturity deposits, prepayments and deposit pricing; stress
+testing, including reverse stress tests; securities gains and losses;
+short- and medium-term earnings measures; and deposit segmentation by
+insured status, size and pricing. Comments are due by 9 February 2027
+(<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">consultation
+page</a>; <a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book-additional-pillar-2-guidance.pdf">consultation
+paper</a>). The direction is important: supervisors are pressing banks
+not to rely solely on standardised deposit caps or a single long-run
+maturity assumption when deposit stability changes through the
+cycle.</p>
+<p><strong>The equity analyst</strong> asks whether structural-hedge
+growth is recurring, already locked, and visible in reported NII. The
+analyst should compare hedge income with NIM, deposit costs, total NII
+and the disclosed market-rate sensitivity. A higher hedge contribution
+can temporarily mask pressure in lending margins or higher savings
+rates. The strongest disclosure is a bridge from current hedge income to
+next year’s estimate, with the roll schedule and repricing assumptions.
+The weakest is a headline gross-income forecast with no explanation of
+the floating-leg benchmark.</p>
+<p>The analyst also needs to separate income from capital. A swap can
+support NII but change derivative fair value, OCI and regulatory
+capital. For US Category I and II banks, AOCI is recognised in CET1;
+from 1 January 2028, US Category III and IV banks will generally have to
+recognise most AOCI in CET1, subject to an optional five-year phase-in.
+That rule includes cash-flow hedge reserves and will make the capital
+consequences of some hedge portfolios more visible (see Chapters 13 and
+31). A bank’s hedge income forecast cannot be read in isolation from the
+capital treatment of the hedge.</p>
+</section>
+<section id="the-debate-stabilise-more-or-preserve-responsiveness"
+class="level2">
+<h2>30.9 The debate: stabilise more, or preserve responsiveness?</h2>
+<p>The case for a larger or longer hedge is strongest when a bank has a
+demonstrably stable low-cost funding base and shareholders value
+predictable earnings. A longer ladder dampens the immediate effect of a
+rate fall on reinvestment income and reduces dependence on the next
+quarter’s market rate. Lloyds’ disclosed £246bn portfolio and expected
+increase from more than £7bn of 2026 income to more than £8bn in 2027
+show how a multi-year roll can support a forward earnings profile (<a
+href="https://www.sec.gov/Archives/edgar/data/1160106/000165495426009203/a8900a.htm">Lloyds
+Q3 2026 interim management statement</a>).</p>
+<p>The case against simply extending the hedge is that it fixes the bank
+into yesterday’s rates and can make its NII less responsive when market
+rates rise. Barclays explicitly notes that when rates exceed the hedge
+yield, the hedge in isolation is a drag; that is the cost of certainty,
+not evidence that the hedge has failed (<a
+href="https://www.sec.gov/Archives/edgar/data/312069/000031206926000240/bplcq326resultsannouncement.htm">Barclays
+Q3 2026 results announcement</a>). A long hedge can also increase EVE
+sensitivity and collateral needs, and a modelled stable deposit may
+migrate just when the hedge is least convenient to unwind.</p>
+<p>The more important disagreement is about how much of the deposit base
+deserves a long modelled life. Historical persistence supports a stable
+core; rapid rate rises and digital transfers expose the weakness of
+extrapolating calm-period behaviour. The Nov 2026 Basel consultation’s
+focus on segmentation and backtesting reflects this tension. The right
+answer is not to discard behavioural models; it is to make the maturity
+profile conditional on rates, pricing gaps and runoff stress, then size
+the hedge to that profile rather than to total deposits.</p>
+<p>The consensus can also overstate the economic benefit by focusing on
+gross fixed income. NatWest’s incremental-over-SONIA framing is a useful
+corrective, but no single benchmark captures the entire counterfactual.
+The bank must show what income would have been on the same assets and
+deposits without the hedge. For an analyst, the number to watch is the
+difference between disclosed gross hedge income and the bank’s
+incremental NII contribution, alongside the maturity schedule. If the
+first rises while the second does not, the hedge may be replacing
+floating income rather than adding earnings.</p>
+<p>My view is that model quality and repricing disclosure matter more
+than headline hedge size. A £200bn hedge with a transparent maturity
+ladder and tested segment-level balances is easier to assess than a
+larger portfolio supported by one stable-deposit assumption. The most
+useful forward indicator is the annual rate uplift on the tranche
+rolling, multiplied by the notional actually rolling, then adjusted for
+the SONIA opportunity cost and deposit migration. That calculation
+identifies whether a forecast is being driven by market rates, old
+low-yield tranches leaving, or a changing balance assumption.</p>
+</section>
+<section id="what-to-watch-after-2026" class="level2">
+<h2>30.10 What to watch after 2026</h2>
+<p>The next phase of structural-hedge analysis will be shaped by three
+linked developments. First, deposit pricing is likely to remain a
+competitive variable: the stable balance may persist while its rate beta
+rises, so balance stability and margin stability must be modelled
+separately. Second, regulators are asking for more credible
+behavioural-model governance, reverse stress tests and earnings
+measures, rather than treating a standardised cap as a complete account
+of risk. Third, capital rules will make the accounting and regulatory
+path of hedge reserves more consequential for some US banks from
+2028.</p>
+<p>Australia illustrates that a hedge can affect capital even when it
+supports earnings. ANZ reported an Australia equity balance of about
+A$36bn and a replicating portfolio of about A$57bn, for about A$93bn in
+total, with around 86% hedged, a five-year term and 2.7-year duration.
+It expected a 4bp NIM benefit in FY27 and reported a 29bp CET1 reduction
+from IRRBB RWA, including the temporary impact of hedges executed in
+advance (<a
+href="https://announcements.asx.com.au/asxpdf/20261109/pdf/076cdxdy7ry16p.pdf">ANZ
+FY26 results</a>). APRA’s revised APS 117, in force from 1 October 2025,
+retains IRRBB in Pillar 1 for advanced banks and changed the treatment
+so hedge settings affect capital (<a
+href="https://www.apra.gov.au/standards/aps-117">APRA APS 117</a>). The
+implication is direct: portfolio design must be evaluated against
+earnings, EVE and capital together.</p>
+<p>CBA’s FY26 material gives the same trade-off from another angle. Its
+A$183bn of structural hedges supported margin, while the firm also
+reported that higher swap rates and hedge settings raised IRRBB
+risk-weighted assets in its 3Q26 update. A one-line claim that the hedge
+is ‘protective’ is incomplete; the position protects a defined earnings
+profile and can consume capital under the applicable measurement.</p>
+<p>The product of a structural hedge is not a forecast of rates. It is a
+chosen distribution of earnings across rate paths, funded by a
+behavioural estimate of deposits and bounded by liquidity and capital
+rules. The practical review is therefore specific: identify the stable
+balance, inspect the maturity ladder, compute the yield on each tranche
+rolling, compare the new rate with the maturing rate, subtract the
+floating-rate alternative, and then test how the result changes when
+balances migrate. That is the minimum needed to distinguish a durable
+earnings stream from a favourable year in the roll cycle. ## 30.11 The
+hedges around the world in numbers</p>
+<p>A structural hedge turns stable, low-rate-sensitive funding into a
+rolling stream of fixed-rate income. A UK bank typically identifies
+non-interest-bearing current accounts, the stable portion of
+instant-access savings and sometimes equity; it then holds a ladder of
+fixed-rate assets or receive-fixed swaps against that balance. A hedge
+yield is therefore an average of rates locked over several years, not a
+mark-to-market forecast of the next Bank Rate decision. For the basic
+mechanism, see Chapter 5; for the effect on reported NII, see Chapter
+4.</p>
+<p>The country labels differ. UK banks usually call this a structural
+hedge; Australian banks commonly describe replicating portfolios;
+euro-area banks may discuss replication portfolios or behavioural
+interest-rate risk management. The economic question is similar in each
+case: how much of a stable balance can be assigned a maturity, and how
+should its income respond as rates and customer behaviour change?</p>
+<section id="uk-a-large-slow-moving-earnings-portfolio" class="level3">
+<h3>UK: a large, slow-moving earnings portfolio</h3>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">Hedge notional</th>
+<th style="text-align: right;">Duration or weighted average life</th>
+<th>What management guides or discloses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HSBC</td>
+<td style="text-align: right;">About $655bn</td>
+<td style="text-align: right;">3.2 years</td>
+<td>Notional and duration (company disclosures); no earnings guide
+specified here</td>
+</tr>
+<tr>
+<td>Barclays</td>
+<td style="text-align: right;">£240.6bn</td>
+<td style="text-align: right;">About 3.5 years</td>
+<td>Gross structural-hedge contribution of £5,352m in 9M26, against
+£4,313m in 9M25; management describes income growth continuing at least
+to 2030 (<a
+href="https://www.sec.gov/Archives/edgar/data/312069/000031206926000240/bplcq326resultsannouncement.htm">Barclays
+Q3 2026 results</a>)</td>
+</tr>
+<tr>
+<td>Lloyds</td>
+<td style="text-align: right;">£246bn</td>
+<td style="text-align: right;">About 3.75 years</td>
+<td>More than £7bn hedge income in 2026 and more than £8bn in 2027;
+about 90% of 2027 locked; expected hedge yield about 3.3% in 2027 (<a
+href="https://www.sec.gov/Archives/edgar/data/1160106/000165495426009203/a8900a.htm">Lloyds
+Q3 2026 interim management statement</a>; <a
+href="https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf">Lloyds
+Q3 2026 presentation</a>)</td>
+</tr>
+<tr>
+<td>NatWest</td>
+<td style="text-align: right;">£203bn</td>
+<td style="text-align: right;">Not specified in the cited
+disclosure</td>
+<td>Hedge income expected to increase by more than £1.5bn in 2026 versus
+2025 and more than £1.0bn in 2027 versus 2026; about 95% sterling (<a
+href="https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm">NatWest
+H1 2026 filing</a>)</td>
+</tr>
+<tr>
+<td>Santander UK</td>
+<td style="text-align: right;">About $153bn</td>
+<td style="text-align: right;">2.6 years</td>
+<td>Notional and duration (company disclosures); no earnings guide
+specified here</td>
+</tr>
+<tr>
+<td>Nationwide</td>
+<td style="text-align: right;">About $113bn</td>
+<td style="text-align: right;">2.5 years</td>
+<td>Notional and duration (company disclosures); no earnings guide
+specified here</td>
+</tr>
+<tr>
+<td>Standard Chartered</td>
+<td style="text-align: right;">About $97bn</td>
+<td style="text-align: right;">2.7 years</td>
+<td>Notional and duration (company disclosures); no earnings guide
+specified here</td>
+</tr>
+</tbody>
+</table>
+<p>The differences in reported currencies reflect the disclosure
+figures, not a like-for-like conversion. The table’s useful comparison
+is scale and tenor: UK structural hedges are measured in hundreds of
+billions and generally roll over roughly three to four years. A bank
+with a shorter hedge transfers more of a rate change into earnings
+sooner; a longer hedge delays both the upside from higher reinvestment
+rates and the benefit of lower rates.</p>
+<p>Lloyds’ 9M26 underlying NII was £11.1bn, up 10%, and its banking NIM
+was 3.21%, up 17 basis points, with stronger structural-hedge income
+identified as a contributor. Its hedge yield was about 3% against a
+market rate of about 4.7%, so the portfolio was still reinvesting below
+current market levels. The management guide is consequently a
+roll-forward story: income rises as old, lower-yielding tranches mature,
+rather than because the entire £246bn reprices at once (<a
+href="https://www.sec.gov/Archives/edgar/data/1160106/000165495426009203/a8900a.htm">Lloyds
+Q3 2026 interim management statement</a>; <a
+href="https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf">Lloyds
+Q3 2026 presentation</a>).</p>
+<p>NatWest books swaps as cash-flow hedges of floating-rate assets. It
+defines incremental hedge income as hedge income less SONIA, which is a
+more informative measure than gross swap receipts because a
+receive-fixed/pay-floating hedge can have substantial gross flows while
+delivering a much smaller net contribution. Its £203bn notional was up
+from £198bn, and its reported sensitivities to a 25bp move were £43m,
+£134m and £223m in years one, two and three respectively. The rising
+annual sensitivity shows how a rolling hedge can have a modest near-term
+effect but a larger later effect (<a
+href="https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm">NatWest
+H1 2026 filing</a>).</p>
+<p>Barclays’ gross structural-hedge contribution rose to £5,352m in 9M26
+from £4,313m a year earlier. The portfolio covers non-interest-bearing
+current accounts and fixed portions of instant-access savings and
+equity, using receive-fixed swaps. When market rates exceed the hedge
+yield, the swap position can be a drag considered in isolation; its
+purpose is not to beat the market every quarter, but to make income on
+balances with uncertain customer behaviour more predictable (<a
+href="https://www.sec.gov/Archives/edgar/data/312069/000031206926000240/bplcq326resultsannouncement.htm">Barclays
+Q3 2026 results</a>).</p>
+</section>
+<section id="australia-hedge-income-and-capital-are-linked"
+class="level3">
+<h3>Australia: hedge income and capital are linked</h3>
+<p>Australian replicating portfolios are often described as separate
+equity and deposit hedges. CBA reported a $54bn average domestic equity
+hedge with a 3.82% “tractor” rate and 3.91% exit rate, on a three-year
+term. Its $129bn deposit hedge had a 3.30% tractor rate and 3.58% exit
+rate, on a five-year term. Together, the two hedges were $183bn; CBA’s
+NIM was 2.05% (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Presentation.pdf">CBA
+FY26 presentation</a>).</p>
+<p>“Tractor” refers to the current portfolio rate used in the bank’s
+reported hedge mechanics; “exit” is the rate at which the relevant hedge
+position would be replaced or run off under the disclosed convention.
+These are not interchangeable with a market swap rate or a forecast of
+the total portfolio’s next-year yield. CBA said replicating-portfolio
+and capital hedges added 5bp to margin in FY26, while its transcript
+characterised structural hedging as earnings stability through the cycle
+purchased at a short-term capital cost. The reported IRRBB capital
+impact was 28bp over the year (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Presentation.pdf">CBA
+FY26 presentation</a>; <a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Transcript.pdf">CBA
+FY26 transcript</a>).</p>
+<p>CBA’s 3Q26 update attributed a 22bp CET1 reduction to higher IRRBB
+risk-weighted assets following higher swap rates and hedge settings.
+That is a reminder that hedge economics and regulatory capital are not
+the same calculation: a hedge may smooth accounting NII while the change
+in its interest-rate-risk profile increases capital requirements under
+the applicable framework (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/3Q26-Trading-Update.pdf">CBA
+3Q26 trading update</a>).</p>
+<p>ANZ reported about A$36bn of Australian equity and A$57bn of
+replicating portfolios, or about A$93bn in total, with about 86% hedged.
+The term was five years and duration 2.7 years. ANZ expected a 4bp NIM
+benefit in FY27 and reported a 29bp CET1 impact from IRRBB risk-weighted
+assets, including a temporary effect from hedges executed in advance (<a
+href="https://announcements.asx.com.au/asxpdf/20261109/pdf/076cdxdy7ry16p.pdf">ANZ
+FY26 results</a>).</p>
+<p>APRA’s revised APS 117 came into force on 1 October 2025. Australia
+retains IRRBB in Pillar 1 for advanced banks, and the revised treatment
+makes hedge settings relevant to capital. A treasurer therefore tests a
+proposed tenor against at least three measures: expected NII stability,
+economic value sensitivity and the IRRBB RWA or capital effect.
+Comparing CBA’s 28bp and ANZ’s 29bp reported capital impacts with their
+NIM contributions makes the trade-off visible; those measures are not
+directly nettable (<a
+href="https://www.apra.gov.au/standards/aps-117">APRA APS 117</a>).</p>
+<p>CBA also said that about A$2bn reinvests monthly, and that another 12
+months of tailwind was expected. That monthly flow is the operational
+engine of the portfolio: a slow-moving aggregate can still have a
+sizeable amount repricing each month. Morningstar’s analysis argues that
+higher replicating-portfolio returns can be competed away through lower
+lending spreads, so a higher hedge yield need not become a lasting
+shareholder margin increase (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Transcript.pdf">CBA
+FY26 transcript</a>; <a
+href="https://arc2.morningstar.com.au/Document/Preview/291915">Morningstar
+analysis of CBA’s replicating portfolio</a>).</p>
+</section>
+<section id="euro-area-mortgage-structure-changes-the-hedge"
+class="level3">
+<h3>Euro area: mortgage structure changes the hedge</h3>
+<p>The EBA’s Q4 2025 observations show why a single “European bank
+hedge” model is misleading. Weighted-average EVE impact under a +200bp
+shock was about −7% of Tier 1, with several banks near the 15% outlier
+threshold, while aggregate NII sensitivity to +200bp was about +0.5%
+over one year. Repositioning had reduced NII volatility but worsened EVE
+outcomes in upward shocks (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>).</p>
+<p>In Spain and Portugal, a greater prevalence of variable-rate
+mortgages can pass market-rate changes into asset yields relatively
+quickly. That tends to support NII resilience when rates rise, but it
+transfers more rate movement to mortgage borrowers and can increase
+credit risk. A bank with rapid asset repricing may have less need to use
+a long fixed-rate hedge to protect immediate NII, while still needing to
+manage deposit repricing, EVE and the risk that customers refinance or
+move balances.</p>
+<p>German, Dutch and French banks generally face a different mix of
+fixed-rate mortgages, savings products and customer behaviours. Longer
+fixed-rate loan cash flows make EVE and funding duration more prominent;
+deposit franchises and fixed-rate asset books can also create a mismatch
+even when near-term NII appears stable. The practical comparison is not
+“floating mortgages need no hedges, fixed mortgages need hedges”; it is
+that mortgage reset frequency changes the natural asset-side offset and
+the residual risk left for swaps, bonds and deposit assumptions.</p>
+<p>The EBA’s supervisory outlier framework measures EVE and NII
+separately. The delegated NII test uses a “large decline” threshold of
+5% of Tier 1, a one-year horizon and a constant balance sheet; the EVE
+outlier threshold is 15% of Tier 1. EBA reporting found asymmetric ΔEVE
+and ΔNII outcomes, and recalibrated Basel shocks could increase
+outliers, particularly for NII. Its 2026 SREP guidance also asks
+supervisors to examine market-value changes in fair-value instruments,
+weak NII relative to administration expenses and fees, and embedded
+gains or losses when the NII test is breached (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>; <a
+href="https://eba.europa.eu/publications-and-media/press-releases/eba-outlines-medium-long-term-objectives-its-interest-rate-risk-banking-book-heatmap">EBA
+heatmap objectives, January 2026</a>).</p>
+</section>
+<section
+id="nordic-banks-deposit-behaviour-matters-as-much-as-the-swap-curve"
+class="level3">
+<h3>Nordic banks: deposit behaviour matters as much as the swap
+curve</h3>
+<p>A Nordic bank’s structural hedge cannot be inferred from its
+country’s policy rate alone. Mortgage funding structures, covered-bond
+markets, competition for household deposits and the availability of
+floating-rate lending all change the natural offset between assets and
+liabilities. In a market where borrowers’ mortgage rates reset quickly,
+asset income may reprice faster than the bank’s deposit base; where
+fixed-rate mortgage exposure is larger, duration and prepayment
+assumptions take more weight. The practitioner’s question is the same as
+in the euro area: what customer cash flows remain after contractual
+resets, and how much of that residual is hedged?</p>
+<p>The EBA’s cross-bank finding that repositioning can reduce NII
+volatility while worsening EVE in up-shocks is relevant to Nordic
+treasurers as well as euro-area peers. An earnings hedge is not
+necessarily a value hedge; a bank that solves the first metric can
+worsen the second (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>).</p>
+</section>
+<section
+id="canada-do-not-confuse-a-hedge-policy-with-a-disclosed-hedge-book"
+class="level3">
+<h3>Canada: do not confuse a hedge policy with a disclosed hedge
+book</h3>
+<p>The figures in this chapter do not include a comparable Canadian
+structural-hedge notional, duration or income guide. A Canadian analyst
+should therefore avoid copying a UK hedge-yield model without
+bank-specific disclosure. The relevant due diligence is to identify the
+split between floating and fixed-rate loans, non-maturity deposits,
+securities, derivatives and capital, then compare the reported NII and
+EVE sensitivities. The calculation should distinguish contractual
+repricing from behavioural assumptions, just as a US or UK ALCO
+would.</p>
+<p>This lack of a common disclosed notional is itself useful: a
+comparison table with an empty cell is better research than an invented
+portfolio estimate. The same discipline applies to other countries in
+which management reports sensitivity outcomes but not a single
+“structural hedge” balance.</p>
+</section>
+<section id="united-states-securities-often-did-the-hedging"
+class="level3">
+<h3>United States: securities often did the hedging</h3>
+<p>US banks often manage the asset-liability gap through a combination
+of securities, loan pricing, deposits and swaps rather than through a
+separately labelled UK-style structural hedge. After the post-2008
+deposit glut, banks bought about $2tn of additional securities during
+2020–21. Those bonds became a de facto hedge for deposits that were
+assumed to be stable and low cost: fixed-rate securities generated
+income, but their market values fell sharply as rates rose in
+2022–23.</p>
+<p>A bank holding fixed-rate AFS securities can use pay-fixed,
+receive-floating swaps to reduce duration exposure: the bond loses value
+when yields rise, while the swap can gain value. That hedge has basis,
+timing, collateral and accounting consequences. It does not erase the
+bond’s cash-flow profile, and the gain on the swap may be recognised
+differently from the AFS mark. US banks also use receive-fixed swaps
+against floating-rate loans when they want to lock part of the asset
+yield; that stabilises income against falling rates but loses market
+value when rates rise.</p>
+<p>The 2023 regional-bank episode showed the danger of confusing the
+hedge instrument with the underlying risk. Some banks had securities and
+deposit assumptions that left them exposed to rising rates and
+concentrated, uninsured funding. Swaps could offset a specified duration
+exposure, but could not prevent depositors from moving funds, make
+unencumbered liquidity appear, or remove the need to realise losses when
+cash was needed. SVB’s attempted $21bn AFS sale in March 2023, with a
+reported $1.8bn loss, helped trigger its run; the broader failures of
+SVB, Signature and First Republic in March–May 2023 combined rate
+exposure with funding fragility. Credit Suisse had a different primary
+cause.</p>
+<p>The securities book is thus often the most visible US hedge, and also
+the source of the most visible valuation loss. At Q3 2026, FDIC-insured
+institutions had $486.0bn of unrealised securities losses, 8.2% of
+amortised cost, up $159.4bn from Q2; the peak was Q3 2023, at about
+$684bn or 12.2%. AFS losses were $190.5bn and HTM losses $295.5bn. These
+marks do not by themselves establish an inability to meet cash outflows,
+but they sharply constrain the distinction between “hold to maturity”
+and “sell to fund” (<a
+href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf">FDIC
+Quarterly Banking Profile, Q3 2026</a>; <a
+href="https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026">FDIC
+Q3 2026 remarks</a>).</p>
+<p>The accounting distinction matters. AFS securities are carried at
+fair value, with unrealised marks generally flowing through AOCI; HTM
+securities are carried at amortised cost if the bank can support the
+intent-and-ability classification, while their fair values remain
+disclosed. Bank of America’s Q3 2026 HTM portfolio had $496.4bn
+amortised cost and $392.5bn fair value, a $103.9bn gross unrealised
+loss. Its AFS debt had $333.6bn amortised cost and a $5.1bn unrealised
+loss. Those company numbers show why a securities portfolio can dominate
+a bank’s economic duration even when it is not presented as a labelled
+structural hedge (<a
+href="https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/R29.htm">Bank
+of America Q3 2026 10-Q</a>).</p>
+</section>
+</section>
+<section id="japan-a-different-capital-filter-a-changing-rate-regime"
+class="level2">
+<h2>30.12 Japan: a different capital filter, a changing rate regime</h2>
+<p>Japanese domestic-standard banks have historically had less incentive
+to manage securities valuation marks through regulatory capital because
+valuation gains and losses on securities are not included in regulatory
+capital for those banks. The Bank of Japan’s October 2026 Financial
+System Report described rising valuation losses on yen bonds, especially
+at regional and shinkin banks, and reported that many institutions had
+cut yen-bond holdings or shortened duration. Banks continued to show
+gains on equities alongside losses on bonds; some regional banks were
+buying short-to-medium JGBs for carry (<a
+href="https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm">BoJ
+Financial System Report, October 2026</a>).</p>
+<p>That capital treatment does not make duration risk disappear. A bond
+sold before maturity crystallises a loss; a deposit attracted with a
+high rate may prove less sticky than the bank assumed; and a
+short-to-medium JGB can lose value if yields rise before it is sold. The
+BoJ’s departure from an extended low-rate environment therefore changes
+both sides of the balance sheet: bond carry becomes more attractive, but
+deposit competition and customer rate sensitivity also rise.</p>
+<p>A Japanese ALCO should test at least three channels separately: the
+securities valuation effect, the speed at which deposit costs respond,
+and the economic value of equity under a yield shock. A capital filter
+can reduce reported CET1 volatility without reducing any of those
+underlying exposures. Japan’s 2003 Resona episode is a historical
+warning that accounting recognition and capital recognition can affect
+the timing and severity of a problem; auditors limited DTA recognition,
+the capital ratio collapsed and a public injection followed.</p>
+</section>
+<section id="accounting-and-capital-plumbing" class="level2">
+<h2>30.13 Accounting and capital plumbing</h2>
+<p>A hedge has at least three lives: the contractual cash flows, the
+accounting designation and the regulatory-capital treatment. The
+fixed-income structurer may focus on DV01 and basis risk; the controller
+asks whether hedge accounting is available; the treasurer asks how much
+NII volatility is removed; the supervisor asks whether the assumed hedge
+remains credible under stress. A single swap can therefore be
+economically effective but still produce noisy reported equity or
+capital.</p>
+<section id="cash-flow-hedge-reserve" class="level3">
+<h3>Cash-flow hedge reserve</h3>
+<p>A receive-fixed swap used to hedge the variable cash flows of
+floating-rate assets is commonly designated as a cash-flow hedge. The
+effective part of the derivative’s fair-value change is recorded in OCI
+and accumulated in the cash-flow hedge reserve, then reclassified to
+profit or loss as the hedged cash flows affect earnings. The designation
+changes the timing of accounting recognition; it does not change the
+contractual swap cash flows.</p>
+<p>The reserve can move in the opposite direction from the cash flows
+that the hedge is intended to stabilise. For example, when rates rise, a
+receive-fixed/pay-floating swap can lose fair value even as
+floating-rate loan income increases. The accounting reserve records that
+mark before all of the higher loan income has been earned. The analyst
+should therefore compare the hedge reserve, the expected
+reclassification schedule and the asset repricing profile, rather than
+treating one quarter’s reserve movement as the hedge’s total
+economics.</p>
+<p>Under EU CRR Article 33(1)(a), the cash-flow hedge reserve is
+filtered out of CET1. The filter reduces the regulatory-capital effect
+of marks on derivatives hedging cash flows not yet recognised in profit,
+while FVOCI securities reserves remain a different capital issue. This
+distinction is especially important when comparing a European bank with
+a large US bank: similar derivative economics can meet different capital
+filters.</p>
+<p>For US Category I and II banks, AOCI is included in CET1, including
+the relevant cash-flow hedge reserve under the US AOCI treatment. The US
+regulatory change announced on 10 December 2026 will require Category
+III and IV banks to recognise most AOCI in CET1, removing their former
+opt-out from the 2013 treatment. The final rule is effective 1 January
+2028, with an optional five-year phase-in and full recognition by 1
+January 2033. The covered AOCI includes AFS marks, the cash-flow hedge
+reserve, pension AOCI and specified HTM amounts in AOCI following
+transfers; the HTM accounting treatment itself is unchanged (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">Federal
+Reserve final capital rule, 10 December 2026</a>; <a
+href="https://www.federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-risk-based-capital-gsib-surcharge-20261210.pdf">Federal
+Reserve staff memorandum</a>).</p>
+<p>The capital rule’s long-run estimated AOCI effect is an increase of
+3.2% in the CET1 requirement for Category III and IV banks, set against
+a 6.7% reduction from the revised standardised approach and a 1.7%
+reduction from stress-test reforms, for a net reduction of 5.2%. The net
+result is not a reason to ignore the AOCI channel: a bank can face a
+lower aggregate requirement but a sharper quarter-to-quarter CET1
+response to rates. Category III and IV banks also move to the Category I
+and II deductions framework, affecting DTA and mortgage-servicing-rights
+thresholds (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">Federal
+Reserve final capital rule, 10 December 2026</a>; <a
+href="https://www.cov.com/en/news-and-insights/insights/2026/12/banking-agencies-finalize-wide-ranging-capital-reforms-five-things-to-know">Covington
+summary of the final rule</a>).</p>
+<p>The EU capital comparison has a further wrinkle: AFS or FVOCI marks
+can enter capital even as the cash-flow hedge reserve is filtered. Basel
+treatment of DTAs, pension balances, MSRs and significant investments
+also changes the numerator. For the broader CET1 deductions map,
+including the differing US thresholds for smaller banks, see Chapter 13
+and Chapter 32. For the securities accounting interaction, see Chapter
+31.</p>
+</section>
+<section id="the-iasbs-proposed-risk-mitigation-accounting"
+class="level3">
+<h3>The IASB’s proposed risk mitigation accounting</h3>
+<p>The IASB’s December 2025 exposure draft, ED/2025/1, proposes a risk
+mitigation accounting model intended to replace IAS 39 macro hedge
+accounting. It addresses dynamic management of interest-rate risk by
+linking the accounting result to the risk mitigation strategy and a
+benchmark derivative, with a risk mitigation adjustment. The comment
+deadline was extended to 30 November 2026 (<a
+href="https://www.ifrs.org/content/dam/ifrs/project/dynamic-risk-management/ed-iasb-2025-4-risk-mitigation-accounting-ifrs9-ifrs7.pdf">IASB
+exposure draft</a>; <a
+href="https://www.pwc.ch/en/insights/accounting/iasb-risk-mitigation-accounting.html">PwC
+analysis</a>; <a
+href="https://iasplus.com/en-gb/projects/iasb-and-ifrs-projects/major/macro-hedge-accounting">IAS
+Plus project timeline</a>).</p>
+<p>The proposal matters particularly for banks that dynamically hedge
+core demand deposits, whose balances have no contractual maturity but
+whose observed behaviour can be stable over time. The EU carve-out from
+IAS 39 has allowed macro fair-value hedging of core demand deposits; the
+proposed replacement would end that carve-out. The core design challenge
+is to recognise the managed risk without pretending that behavioural
+deposits are fixed contractual liabilities. Treasury will care about
+whether the model follows actual hedge decisions; investors will care
+about whether it creates a more intelligible link between the hedge and
+reported earnings.</p>
+<p>US GAAP already has a separate route for some portfolio hedges: FASB
+ASU 2022-01 introduced the portfolio layer method for fair-value hedges
+of closed portfolios of prepayable assets, including multiple layers. It
+is not the same as the IASB’s proposed dynamic risk-mitigation model. A
+structurer working across US and IFRS banks should not assume that
+identical swap books produce identical accounting results.</p>
+</section>
+</section>
+<section id="live-debates-what-the-hedge-does-not-promise"
+class="level2">
+<h2>30.14 Live debates: what the hedge does not promise</h2>
+<section id="is-the-hedge-a-free-lunch" class="level3">
+<h3>Is the hedge a free lunch?</h3>
+<p>No. A hedge exchanges one risk for another and charges for certainty
+through foregone responsiveness, basis risk, execution cost, capital
+consumption and sometimes lower lending spreads. Barclays explicitly
+notes that when market rates are above the hedge yield, the hedge in
+isolation is a drag; the benefit is more predictable income on balances
+whose customer pricing may not follow market rates one-for-one (<a
+href="https://www.sec.gov/Archives/edgar/data/312069/000031206926000240/bplcq326resultsannouncement.htm">Barclays
+Q3 2026 results</a>).</p>
+<p>The consensus error is to call every increase in hedge income a
+permanent improvement in franchise economics. If a bank competes for
+mortgages or business lending, competitors can use the same higher
+funding and hedge returns to price more aggressively. Morningstar makes
+this point for CBA’s replicating portfolio: higher hedge returns may be
+competed into lending spreads rather than retained as shareholder margin
+(<a
+href="https://arc2.morningstar.com.au/Document/Preview/291915">Morningstar
+analysis of CBA’s replicating portfolio</a>). The right measure is not
+gross hedge income alone; it is incremental NII after funding costs,
+deposit pricing, loan repricing, hedging costs and any capital
+effect.</p>
+</section>
+<section id="should-banks-lengthen-hedges-at-the-top-of-the-rate-cycle"
+class="level3">
+<h3>Should banks lengthen hedges at the top of the rate cycle?</h3>
+<p>A longer hedge can lock in current rates for longer and reduce the
+immediate impact of a rate decline. It can also leave the bank earning
+yesterday’s rate if market rates rise further, increase EVE sensitivity
+and make a future repositioning more expensive. A treasurer should not
+treat a policy-rate peak as a signal to maximise hedge tenor: the
+relevant inputs are the forward curve, deposit stability, the bank’s
+risk appetite for both NII and EVE, and the cost of the hedge under the
+bank’s own capital rules.</p>
+<p>The EBA’s finding that repositioning reduced NII volatility but
+worsened EVE outcomes in upward shocks is a direct warning against
+optimising a single metric. In 2026, supervisors were also consulting on
+more detailed IRRBB guidance covering model risk, reverse stress tests,
+NMD segmentation and the embedded gains or losses in securities
+portfolios. The Basel Committee’s November 2026 consultation emphasises
+that deposit stability changes through the cycle and that banks should
+not rely solely on standardised non-maturity deposit caps (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>; <a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">Basel
+Committee consultation</a>; <a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book-additional-pillar-2-guidance.pdf">consultation
+PDF</a>).</p>
+</section>
+<section id="what-if-deposits-migrate-to-savings" class="level3">
+<h3>What if deposits migrate to savings?</h3>
+<p>A hedge sized to non-interest-bearing current accounts can become too
+large if customers move those balances into rate-paying savings
+products. The liability has not necessarily left the bank, but its
+behavioural beta has changed: the customer now receives more of the
+market-rate increase, reducing the spread the hedge was meant to
+stabilise. If the bank keeps the same receive-fixed position, it may
+retain a derivative income profile against a deposit balance that now
+costs more.</p>
+<p>This is why a non-maturity deposit model needs segmentation by
+insured and uninsured status, balance size and pricing behaviour. The
+Basel Committee’s November 2026 consultation calls for those dimensions,
+model validation and backtesting, and stress tests—including reverse
+stress tests—that expose vulnerabilities in the hedge strategy. Deposit
+stability is not a permanent property of a product label; the 2023 US
+bank runs demonstrated how quickly large, uninsured balances can move
+(<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">Basel
+Committee consultation</a>; <a
+href="https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026">FDIC
+Q3 2026 remarks</a>).</p>
+</section>
+<section id="what-do-rate-cuts-in-202728-do" class="level3">
+<h3>What do rate cuts in 2027–28 do?</h3>
+<p>The following is a deliberately simplified Model UK Bank, not a
+forecast. It has a £100bn three-year structural hedge, evenly split into
+three £33.3bn annual tranches. All tranches initially earn 3%; each
+year, one tranche rolls into a new rate. The reference funding rate is
+assumed to move with each year’s new rate. The table shows hedge yield
+and the hedge contribution above that reference rate, before deposit
+repricing, fees, basis, credit, capital or competition.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Model UK Bank path</th>
+<th style="text-align: right;">New rate on annual reinvestment: years 1
+/ 2 / 3</th>
+<th style="text-align: right;">Hedge yield: year 1</th>
+<th style="text-align: right;">Hedge yield: year 2</th>
+<th style="text-align: right;">Hedge yield: year 3</th>
+<th style="text-align: right;">Hedge contribution vs reference: years 1
+/ 2 / 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flat</td>
+<td style="text-align: right;">3% / 3% / 3%</td>
+<td style="text-align: right;">3.00%</td>
+<td style="text-align: right;">3.00%</td>
+<td style="text-align: right;">3.00%</td>
+<td style="text-align: right;">£0bn / £0bn / £0bn</td>
+</tr>
+<tr>
+<td>Cuts</td>
+<td style="text-align: right;">2% / 1% / 0%</td>
+<td style="text-align: right;">2.67%</td>
+<td style="text-align: right;">2.00%</td>
+<td style="text-align: right;">1.00%</td>
+<td style="text-align: right;">+£0.67bn / +£1.00bn / +£1.00bn</td>
+</tr>
+<tr>
+<td>Rises</td>
+<td style="text-align: right;">4% / 5% / 6%</td>
+<td style="text-align: right;">3.33%</td>
+<td style="text-align: right;">4.00%</td>
+<td style="text-align: right;">5.00%</td>
+<td style="text-align: right;">−£0.67bn / −£1.00bn / −£1.00bn</td>
+</tr>
+</tbody>
+</table>
+<p>Step 1. In year one, two-thirds of the portfolio remains at 3% and
+one-third is reset. In the cuts path, yield is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>×</mo><mn>3</mn><mi>%</mi><mo>+</mo><mn>2</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>3</mn><mo>=</mo><mn>2.67</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(2\times3\%+2\%)/3=2.67\%</annotation></semantics></math>;
+in the rises path, it is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>×</mo><mn>3</mn><mi>%</mi><mo>+</mo><mn>4</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>3</mn><mo>=</mo><mn>3.33</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(2\times3\%+4\%)/3=3.33\%</annotation></semantics></math>.</p>
+<p>Step 2. In year two, the original tranche has rolled, leaving
+one-third at 3%, one-third at the year-one reinvestment rate and
+one-third at the year-two rate. Under cuts, the yield is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mi>%</mi><mo>+</mo><mn>2</mn><mi>%</mi><mo>+</mo><mn>1</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>3</mn><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(3\%+2\%+1\%)/3=2\%</annotation></semantics></math>;
+under rises it is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mi>%</mi><mo>+</mo><mn>4</mn><mi>%</mi><mo>+</mo><mn>5</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>3</mn><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(3\%+4\%+5\%)/3=4\%</annotation></semantics></math>.</p>
+<p>Step 3. In year three, all three tranches have reset. The hedge yield
+is 1% under the cut path and 5% under the rising path. A falling rate
+path lowers the gross hedge yield, but the assumed reference funding
+rate falls faster at first; that produces a positive contribution in
+this stylised example. A rising path lifts gross hedge yield but
+produces a negative contribution against the higher reference rate.
+Actual bank NII also includes deposit betas, asset repricing, loan
+volumes and hedge accounting.</p>
+<p>Recall cue: A ladder delays a rate move; it does not decide whether
+the bank wins the whole repricing cycle.</p>
+</section>
+</section>
+<section id="how-an-analyst-models-the-hedge-in-five-steps"
+class="level2">
+<h2>30.15 How an analyst models the hedge in five steps</h2>
+<p>An equity or credit analyst should model hedge income as a portfolio
+roll, not as a multiple of the current swap rate. Five steps make the
+model auditable and keep it separate from the rest of NII (see Chapters
+3, 4 and 30).</p>
+<ol type="1">
+<li><p><strong>Set the balance and its behavioural basis.</strong> Start
+with the disclosed notional, currency, hedge-eligible deposit or equity
+base, and proportion hedged. Separate customer balances from equity and
+avoid adding them twice. For example, CBA reports a $54bn equity hedge
+and a $129bn deposit hedge; ANZ reports about A$93bn of Australian
+equity and replicating portfolios, with about 86% hedged (<a
+href="https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-Presentation.pdf">CBA
+FY26 presentation</a>; <a
+href="https://announcements.asx.com.au/asxpdf/20261109/pdf/076cdxdy7ry16p.pdf">ANZ
+FY26 results</a>).</p></li>
+<li><p><strong>Build the maturity ladder.</strong> Use disclosed
+weighted average life or duration where available, then map the
+portfolio into annual or monthly cohorts. Lloyds’ about 3.75-year
+weighted average life and Barclays’ roughly 3.5-year average duration
+imply that the whole portfolio does not reset at once. If management
+discloses only notional, mark the maturity profile as an assumption, not
+a reported fact.</p></li>
+<li><p><strong>Apply a rate path to new tranches, not the entire
+book.</strong> For each maturity cohort, use the relevant market rate
+when it is reinvested. Keep deposit pricing and asset repricing as
+separate lines. A shock of 100bp to the curve does not mean 100bp of
+immediate hedge-income change when only a fraction of the portfolio
+rolls each year.</p></li>
+<li><p><strong>Calculate net contribution and sensitivities.</strong>
+Subtract the correct benchmark or funding cost. NatWest’s incremental
+hedge income is hedge income less SONIA, which avoids mistaking gross
+swap flows for incremental NII. Check reported sensitivities against the
+model; NatWest’s disclosed £43m, £134m and £223m sensitivities to 25bp
+in years one, two and three provide a useful three-year profile (<a
+href="https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm">NatWest
+H1 2026 filing</a>).</p></li>
+<li><p><strong>Reconcile earnings, EVE, capital and accounting.</strong>
+Show the NII effect, the economic-value effect, AOCI or cash-flow hedge
+reserve and the regulatory-capital treatment separately. For a US bank,
+include the AOCI transition applicable to its category; for an EU bank,
+reflect the cash-flow hedge reserve filter; for an Australian advanced
+bank, include APS 117 IRRBB RWA. Do not convert a positive hedge-income
+forecast into a CET1 benefit without that reconciliation.</p></li>
+</ol>
+<p>A treasurer uses those five steps to size and execute the ladder;
+ALCO uses them to set limits for NII and EVE; a supervisor tests deposit
+and prepayment assumptions; an equity analyst translates the result into
+earnings persistence and capital volatility. Jill Cetina’s December 2026
+discussion with Empyrean Solutions’ Brian Gilbert makes the same
+practical point in its US ALM context: bank treasury work links model
+governance, risk measurement and business decisions, rather than
+treating ALM as a derivatives-only function (<a
+href="https://jillcetina.substack.com/p/talking-us-bank-treasury-and-alm">Jill
+Cetina, “Talking US bank treasury and ALM risk management at Texas
+A&amp;M with Brian Gilbert”</a>).</p>
+</section>
+<section id="signposts-to-watch" class="level2">
+<h2>Signposts to watch</h2>
+<ul>
+<li><strong>Roll rates and locked proportions:</strong> Lloyds’ roughly
+90% of 2027 hedge income locked gives more near-term visibility than a
+portfolio with substantial unhedged maturities. Compare the locked share
+with the remaining maturity ladder, not just the headline notional (<a
+href="https://www.lloydsbankinggroup.com/assets/pdfs/investors/financial-performance/lloyds-banking-group-plc/2026/q3/2026-lbg-q3-ims.pdf">Lloyds
+Q3 2026 presentation</a>).</li>
+<li><strong>Deposit beta and migration:</strong> track current-account
+balances, savings mix, pricing and insured versus uninsured composition.
+The FDIC reported $8.86tn of uninsured deposits, 44.75% of deposits
+after exclusions, at Q3 2026; a stable average balance does not prove a
+stable funding cost (<a
+href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf">FDIC
+Quarterly Banking Profile, Q3 2026</a>).</li>
+<li><strong>Hedge contribution after funding:</strong> compare
+incremental hedge income with the benchmark funding rate, not gross
+receipts. NatWest’s hedge-income-minus-SONIA convention is a useful
+disclosure model (<a
+href="https://www.sec.gov/Archives/edgar/data/844150/000110465926088997/nwg-20260630x6k.htm">NatWest
+H1 2026 filing</a>).</li>
+<li><strong>NII and EVE together:</strong> a strategy that lowers NII
+volatility can worsen EVE under a rate shock. Watch both supervisory
+outlier measures, embedded securities gains and losses, and stress-test
+results (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>; <a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">Basel
+Committee consultation</a>).</li>
+<li><strong>Capital response:</strong> monitor AOCI, cash-flow hedge
+reserves, IRRBB RWA and CET1 transitions. US Category III and IV AOCI
+treatment changes from 1 January 2028; Australia’s APS 117 treatment
+already makes hedge settings relevant to Pillar 1 capital (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">Federal
+Reserve final capital rule</a>; <a
+href="https://www.apra.gov.au/standards/aps-117">APRA APS 117</a>).</li>
+<li><strong>Securities repositioning:</strong> distinguish a realised
+loss taken to improve future income from a loss caused by liquidity
+pressure. The FDIC recorded $8.48bn of realised securities losses in Q3
+2026, described as repositioning trades; the future NII uplift must be
+compared with the after-tax loss and payback period (<a
+href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf">FDIC
+Quarterly Banking Profile, Q3 2026</a>).</li>
+<li><strong>Model changes and accounting:</strong> follow Basel’s
+deposit-model consultation and the IASB’s risk mitigation accounting
+project. A change to deposit segmentation or macro hedge accounting can
+alter reported sensitivities without changing the contractual cash flows
+(<a
+href="https://www.bis.org/publications/interest-rate-risk-banking-book---additional-pillar-2-guidance">Basel
+Committee consultation</a>; <a
+href="https://www.ifrs.org/content/dam/ifrs/project/dynamic-risk-management/ed-iasb-2025-4-risk-mitigation-accounting-ifrs9-ifrs7.pdf">IASB
+exposure draft</a>).</li>
+</ul>
+</section>
+<section id="recap" class="level2">
+<h2>Recap</h2>
+<p>A structural hedge is a rolling investment or swap ladder against
+stable balances, usually measured in years and hundreds of billions at
+major UK banks. Lloyds, NatWest and Barclays show the core pattern:
+substantial notional, income that rolls through over time, and
+management attention to both the hedge yield and the market funding
+benchmark.</p>
+<p>Australia makes the trade-off unusually visible because replicating
+portfolios contribute to NIM while APS 117 makes hedge settings relevant
+to capital. CBA and ANZ reported capital effects of 28bp and 29bp
+respectively in FY26; those figures should be read alongside their NIM
+contribution and portfolio design, not as a separate footnote.</p>
+<p>The same hedge can improve earnings stability and worsen EVE, AOCI or
+regulatory capital. In the US, securities often carry much of the
+duration risk; in Japan, capital filters have historically muted bond
+valuation marks for domestic-standard banks; across Europe, mortgage
+reset structures change the natural asset-side offset. The number to
+watch is incremental hedge income after funding and customer pricing,
+reconciled to EVE and CET1.</p>
+</section>
+<section id="test-yourself" class="level2">
+<h2>Test yourself</h2>
+<ol type="1">
+<li><p><strong>Why does a three-to-five-year structural hedge respond
+slowly to a policy-rate move?</strong><br />
+Because only the maturing slice resets at current market rates; the rest
+continues earning rates fixed in earlier years.</p></li>
+<li><p><strong>Why should an analyst subtract SONIA or another benchmark
+from gross hedge income?</strong><br />
+Gross receipts can include offsetting floating legs. The net
+contribution shows the income added by the hedge relative to its
+benchmark funding cost.</p></li>
+<li><p><strong>How can a hedge reduce NII volatility but worsen
+EVE?</strong><br />
+A hedge can stabilise near-term cash flows while changing the present
+value of long-dated assets and liabilities. The EBA observed this
+trade-off in repositioning outcomes.</p></li>
+<li><p><strong>What is the key behavioural risk in a hedge against
+non-maturity deposits?</strong><br />
+The customer balance, pricing beta or stability can change. Migration
+into rate-paying savings can leave a receive-fixed hedge against a more
+expensive liability.</p></li>
+<li><p><strong>Why do variable-rate mortgage markets alter a bank’s
+hedge requirement?</strong><br />
+Mortgage assets reprice faster, providing a more immediate NII offset to
+rate moves, but borrowers bear more payment risk and credit risk can
+rise.</p></li>
+<li><p><strong>What is the difference between the EU and US cash-flow
+hedge reserve treatment described here?</strong><br />
+EU CRR filters the cash-flow hedge reserve out of CET1, while US
+Category I and II banks include AOCI, including the relevant cash-flow
+hedge reserve, in CET1 treatment.</p></li>
+<li><p><strong>What changes for US Category III and IV banks from
+2028?</strong><br />
+They must recognise most AOCI in CET1, with an optional five-year
+phase-in and full recognition by 1 January 2033; their former AOCI
+opt-out is removed.</p></li>
+<li><p><strong>What is the most useful single number for assessing hedge
+earnings quality?</strong><br />
+Incremental hedge income after the benchmark funding cost and customer
+repricing, checked against EVE, AOCI and capital effects—not gross hedge
+income alone.</p></li>
+</ol>
+</section>
+</section>

@@ -113,7 +113,7 @@ policy-rate figure also needs date discipline: the latest macro snapshot
 says 4.75% on 15 December, whereas several bank disclosures and the
 country’s earlier rate snapshot use 4.50%. Those are not interchangeable
 observations. (Banco Central de Chile, December 2026; national
-statistics, December 2026; <a target="_blank" rel="noopener" href="https://www.bcentral.cl/">Banco
+statistics, December 2026; <a href="https://www.bcentral.cl/">Banco
 Central de Chile</a>; Ministry of Finance, Chile)</p>
 <p>The market is concentrated around large universal banks, with
 BancoEstado as a major state-owned competitor. The listed companies in
@@ -617,7 +617,7 @@ liquidity arrangements and has financial-stability responsibilities. The
 Ministry of Finance and legislation set the wider legal and policy
 framework. Banking supervision moved into the CMF in 2019, and the
 General Banking Law (GBL), modernised by Law 21.130, provides the core
-banking framework. (<a target="_blank" rel="noopener" href="https://www.cmfchile.cl/">CMF</a>; <a
+banking framework. (<a href="https://www.cmfchile.cl/">CMF</a>; <a
 href="https://www.bcentral.cl/">Banco Central de Chile</a>; <a
 href="https://britcham.cl/cms/wp-content/uploads/2025/12/DBC_2025_BANKING-and-Fintech.pdf">Doing
 Business in Chile Guide 2025</a>)</p>
@@ -672,7 +672,7 @@ System-level resilience should not be used to infer that each bank has
 the same capacity to absorb a property downturn, a rise in credit losses
 or a securities valuation shock. (<a
 href="https://www.imf.org/en/Countries/CHL">IMF, Chile country
-material</a>; <a target="_blank" rel="noopener" href="https://www.bcentral.cl/">Banco Central de
+material</a>; <a href="https://www.bcentral.cl/">Banco Central de
 Chile</a>)</p>
 <p>Deposit protection in Chile is limited by law and differs between
 sight and time deposits. The historical full guarantee of demand and
@@ -684,7 +684,7 @@ not a guarantee that every creditor will be made whole or that an
 insolvent bank will be rescued. (<a
 href="https://www.bcentral.cl/documents/33528/133323/DPE_16.pdf/c714df4c-a17b-ce56-b6ec-85a78479f405?t=1697709650440">Banco
 Central de Chile, “Improving banking systems: the Chilean
-experience”</a>; <a target="_blank" rel="noopener" href="https://www.cmfchile.cl/">CMF</a>)</p>
+experience”</a>; <a href="https://www.cmfchile.cl/">CMF</a>)</p>
 <p>The resolution framework is rooted in the GBL and subsequent
 supervisory reforms. The post-crisis rules strengthened CMF supervisory
 powers and defined procedures for dealing with troubled institutions;
@@ -1257,6 +1257,441 @@ not erase the later high LDR (company Q3 2026 disclosures). The specific
 debate is whether deposit momentum can reduce reliance on other funding
 while credit quality, measured by the highest reported NPL here, remains
 contained.</p>
+</section>
+<section id="balance-sheet-alm-hedges-aoci-and-deferred-tax"
+class="level2">
+<h2>Balance sheet, ALM, hedges, AOCI and deferred tax</h2>
+<section id="what-the-system-balance-sheet-looks-like" class="level3">
+<h3>What the system balance sheet looks like</h3>
+<p>The clearest picture is a loan-led banking system with meaningful
+inflation-linked business, but public balance-sheet detail is uneven.
+Loans are the main earning assets at the large universal banks; Chile’s
+use of the inflation-indexed unidad de fomento (UF) means that inflation
+can also change the peso value of income and balances. Banco de Chile
+reported CLP40.8 trillion of loans at September 2026, up 2.9% year on
+year, including commercial loans of CLP21 trillion. Its reported mix was
+65.7% retail and 34.3% wholesale lending, with no one commercial sector
+above 20% of the total (Banco de Chile Q3 2026 earnings call).</p>
+<p>The published figures do not support a complete system-wide split
+between household mortgages, consumer credit, corporate loans and
+small-business lending. There is also no comparable disclosure here for
+aggregate retail versus corporate deposits, deposit insurance coverage,
+covered bonds or central-bank borrowing. BancoEstado held 19.8% of
+Chilean deposits at December 2025, with individuals accounting for
+59.95% of its deposits; those are bank-specific figures, not a system
+funding mix. Chilean deposit protection is limited by law and differs
+between sight and time deposits, but a system-wide insured share is not
+stated here (<a
+href="https://britcham.cl/cms/wp-content/uploads/2025/12/DBC_2025_BANKING-and-Fintech.pdf">Doing
+Business in Chile Guide 2025</a>).</p>
+<p>Deposits are not an equally ample funding source at every bank.
+Santander Chile’s September 2026 loan-to-deposit ratio (LDR) was 94.5%,
+whereas BCI was at 134.4% and Scotiabank Chile at 165.5%. Itaú Chile was
+at 70.8%. These ratios show why a national average would obscure the
+funding question: BCI and Scotiabank lend materially more than their
+reported deposits, while Itaú’s loans are well below deposits. Santander
+reported deposits of CLP33.3 trillion at September 2026; BCI reported
+deposits of US$53.3 billion (company Q3 2026 disclosures).</p>
+<p>Securities are important, but the reported measures are not perfectly
+comparable across institutions. The available bank metrics put the
+median securities share at 14.1% of assets. Itaú Chile reports a much
+larger 55.4%, while Banco de Chile reports 11.7% and Santander 14.1%. A
+securities percentage does not reveal currency, maturity, issuer or
+accounting classification; nor does it tell us how much of the portfolio
+can be sold without a material capital or earnings consequence. Banco de
+Chile’s trading assets were 5.2% of assets and Santander’s were 20.3%,
+which should not be read as a substitute for their securities-book
+composition (company Q3 2026 disclosures).</p>
+<table>
+<colgroup>
+<col style="width: 8%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bank</th>
+<th style="text-align: right;">FVOCI / assets</th>
+<th style="text-align: right;">HTM / assets</th>
+<th style="text-align: right;">Securities / assets</th>
+<th style="text-align: right;">Hedge measure / assets</th>
+<th style="text-align: right;">Structural hedge notional</th>
+<th style="text-align: right;">Hedge duration</th>
+<th style="text-align: right;">Cash / assets</th>
+<th style="text-align: right;">LDR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Banco de Chile</td>
+<td style="text-align: right;">6.5%</td>
+<td style="text-align: right;">0.8%</td>
+<td style="text-align: right;">11.7%</td>
+<td style="text-align: right;">16.3%</td>
+<td style="text-align: right;">US$8.885bn</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">1.7%</td>
+<td style="text-align: right;">n.d.</td>
+</tr>
+<tr>
+<td>Santander Chile</td>
+<td style="text-align: right;">6.2%</td>
+<td style="text-align: right;">7.3%</td>
+<td style="text-align: right;">14.1%</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">94.5%</td>
+</tr>
+<tr>
+<td>BCI</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">134.4%</td>
+</tr>
+<tr>
+<td>BancoEstado</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">105.3%</td>
+</tr>
+<tr>
+<td>Itaú Chile</td>
+<td style="text-align: right;">10.6%</td>
+<td style="text-align: right;">1.7%</td>
+<td style="text-align: right;">55.4%</td>
+<td style="text-align: right;">4.4%</td>
+<td style="text-align: right;">US$2.22bn</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">70.8%</td>
+</tr>
+<tr>
+<td>Scotiabank Chile</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">n.d.</td>
+<td style="text-align: right;">165.5%</td>
+</tr>
+</tbody>
+</table>
+<p>FVOCI means fair value through other comprehensive income; HTM means
+held to maturity. The table uses the reported fields and the most recent
+available ratios, which are not all dated to the same quarter. “n.d.”
+means not disclosed in the figures used here. Hedge measures are
+notional-style balance-sheet indicators, not proof of hedge
+effectiveness or duration. LDRs for Santander, BCI and Itaú are
+September 2026 figures; BancoEstado’s 105.3% and Scotiabank’s 165.5% are
+reported without a matching quarter in the bank metrics (company Q3 2026
+disclosures).</p>
+<p>Chile has a concentrated market shaped by large domestic and
+foreign-owned banks alongside state-owned BancoEstado. The 1982–83
+banking crisis led to a stronger supervisory framework, including the
+1986 General Banking Act; later reforms brought capital rules closer to
+Basel standards (<a
+href="https://www.bcentral.cl/documents/33528/133323/DPE_16.pdf/c714df4c-a17b-ce56-b6ec-85a78479f405?t=1697709650440">Central
+Bank of Chile, “Improving banking systems: the Chilean experience”</a>).
+That history matters for balance-sheet analysis: assess each bank’s
+funding and risk position, rather than assuming that a strong
+system-level liquidity ratio settles institution-level questions.</p>
+</section>
+<section id="how-banks-here-manage-rate-risk" class="level3">
+<h3>How banks here manage rate risk</h3>
+<p>For Chilean banks, the policy rate is only one part of the earnings
+transmission. The UF links some lending and other financial balances to
+inflation, so a change in inflation can affect reported income even when
+the policy rate is unchanged. The latest macro snapshot puts Chile’s
+policy rate at 4.75% on 15 December 2026, inflation at 4.8% in November
+and core inflation at 3.3%; several bank earnings calls, reporting on
+Q3, instead discussed a 4.5% policy-rate assumption (national statistics
+/ central bank, December 2026; Banco de Chile Q3 2026 earnings call;
+Banco Santander Chile Q3 2026 earnings call). The difference is a
+reminder to date the rate assumption, not treat a company’s planning
+premise as the current rate.</p>
+<p>The public evidence does not establish a system-wide split between
+fixed- and floating-rate lending, mortgage reset periods, or deposit
+betas. A deposit beta measures how much deposit pricing changes relative
+to a market-rate move. The Bank of Chile’s disclosed sensitivity is more
+specific: a 100-basis-point change in inflation translates into CLP91.1
+billion of net financial income, while a 100-basis-point interest-rate
+change represents approximately 30 basis points of net interest margin
+(NIM) once assets and liabilities have fully repriced, in about three
+years (Banco de Chile Q3 2026 earnings call). This is bank-specific, not
+a sector sensitivity. The bank’s inflation-linked net asset position was
+CLP9.11 trillion in September 2026, up from CLP8.339 trillion a year
+earlier.</p>
+<p>Santander’s Q3 margin illustrates why inflation indexation should not
+be collapsed into policy-rate sensitivity. Its quarterly NIM declined
+from 4.7% in Q2 to 3.8% in Q3 as UF variation fell from 2.46% to 0.58%;
+interest income was stable quarter on quarter. Management expected a 4%
+NIM in 2027, assuming 3.1% UF variation and a 4.5% monetary policy rate,
+with loan growth of 6%–7% supporting the margin (Banco Santander Chile
+Q3 2026 earnings call). The call also said that its UF gap sensitivity
+for 2027 was about 15 basis points of NIM per 100-basis-point inflation
+move. These figures are not interchangeable with Banco de Chile’s CLP
+income sensitivity: one is a margin response, the other a currency
+amount of net financial income, and the banks have different balance
+sheets.</p>
+<p>Funding repricing is another missing part of the public picture.
+Santander said demand deposits grew 5.5% year on year and paid no
+interest, while time deposits grew 19.9% and were priced at the policy
+rate less a spread; the bank also reduced its longer-duration UF bond
+portfolio. That helps explain its funding choices, but does not publish
+a full deposit-beta series. Banco de Chile described its demand-deposit
+base as stable, but no dated, comparable deposit-price sensitivity is
+available here (Banco Santander Chile Q3 2026 earnings call; Banco de
+Chile Q3 2026 earnings call).</p>
+<p>The available evidence points to structural hedging at Banco de Chile
+and Itaú Chile, but not a comparable replicating-portfolio disclosure
+across the banks. Banco de Chile reports a structural hedge notional of
+US$8.885 billion and hedge measure of 16.3% of assets; Itaú reports
+US$2.22 billion and 4.4%. Neither figure supplies the hedge duration,
+the underlying exposure, accounting designation or rate-shock result. A
+hedge notional is not the same thing as a guaranteed earnings offset.
+See the Global Topics primer, Chapter 29, for interest-rate risk in the
+banking book (IRRBB), and Chapter 30 for structural hedges; the
+Chile-specific diligence question is what those reported notionals
+hedge, in which currency and over what repricing horizon.</p>
+<p>No bank in this set publishes a comparable numerical net interest
+income sensitivity for plus or minus 100 basis points. The available
+values are instead selected sensitivities: Banco de Chile’s
+approximately 30bp eventual NIM response to a 100bp rate move, and its
+CLP91.1bn net financial income response to a 100bp inflation move;
+Santander’s 15bp NIM response to a 100bp inflation move. BCI says more
+than 60% of its loan portfolio is floating and more than 80% of
+commercial loan originations over the prior two years were floating, but
+that is not a quantified NII shock disclosure (Banco de Chile Q3 2026
+earnings call; Banco Santander Chile Q3 2026 earnings call; Banco BCI
+Chile Q3 2026 earnings call).</p>
+<p>For 2027–28, a rate-up scenario is not automatically a margin-up
+scenario. Floating-rate loans can reprice, but time deposits may renew
+at higher cost, while securities can lose value; the magnitude cannot be
+calculated from the published bank sensitivities. In a flat-rate
+scenario, the decisive evidence would be UF variation, loan growth and
+deposit mix: Santander’s 2027 plan assumed a stable 4.5% policy rate,
+while Banco de Chile expected portfolio growth to offset part of the
+effect of lower inflation (Banco Santander Chile Q3 2026 earnings call;
+Banco de Chile Q3 2026 earnings call). In a rate-down scenario, cheaper
+funding may arrive before some asset yields reset, but lower inflation
+can simultaneously reduce UF-linked income. Santander’s Q3 experience
+demonstrates that the latter channel can dominate a quarter even when
+the policy-rate story is not quantified.</p>
+</section>
+<section id="securities-unrealised-losses-and-capital" class="level3">
+<h3>Securities, unrealised losses and capital</h3>
+<p>A security can create two distinct exposures: income and market
+value. Chilean bank disclosures in this set report
+fair-value-through-other-comprehensive-income (FVOCI) and
+held-to-maturity (HTM) percentages for some banks, but do not give
+enough information to map the full portfolios by issuer, currency,
+maturity and accounting treatment. Banco de Chile reports FVOCI
+securities equal to 6.5% of assets and HTM at 0.8%; Santander reports
+6.2% and 7.3%, respectively; Itaú reports 10.6% and 1.7%. Those
+percentages describe asset shares, not unrealised-loss amounts (company
+Q3 2026 disclosures).</p>
+<p>The local capital treatment of unrealised losses cannot be
+established from those percentages. Do not import the United States’
+accumulated other comprehensive income (AOCI) rule, the European Union’s
+treatment, or Japan’s domestic-standard approach into a Chilean bank
+analysis without a Chile-specific rule or bank reconciliation. In the
+United States, a December 2026 final rule requires Category III and IV
+banks to recognise most AOCI in Common Equity Tier 1 (CET1) from 2028,
+with a five-year phase-in option; HTM treatment remains unchanged (<a
+href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">Federal
+Reserve, 10 December 2026</a>). In the European Union, the EBA reports
+separate economic-value and net-interest-income tests for interest-rate
+risk, while the treatment of cash-flow hedge reserves differs from the
+United States’ approach (<a
+href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-june-2026">EBA
+Risk Assessment Report, June 2026</a>). Japan’s domestic-standard banks
+do not include securities valuation gains and losses in regulatory
+capital, illustrating a different regime rather than a Chilean precedent
+(<a href="https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm">Bank
+of Japan Financial System Report, October 2026</a>). See the Global
+Topics primer, Chapter 31, for AOCI and HTM mechanics.</p>
+<p>Chile does have a concrete example of securities-related capital
+sensitivity, but it is not evidence of a Chilean sovereign-bond loss.
+BCI said unrealised losses on its available-for-sale portfolio, driven
+by higher US Treasury yields, reduced CET1 by 34 basis points in the
+quarter; management described the effect as transitory (Banco BCI Chile
+Q3 2026 earnings call). That tells analysts to track the bank’s
+valuation category and capital reconciliation, not to infer the same
+treatment or exposure at other Chilean banks.</p>
+<p>The sovereign-bank nexus is present through the role of Chilean
+sovereign bonds as liquid peso assets and potential central-bank
+collateral. The available material does not quantify each bank’s
+sovereign holdings, concentration, duration or use as collateral (<a
+href="https://www.bcentral.cl/">Central Bank of Chile</a>). Banco de
+Chile’s securities were 11.7% of assets, Santander’s 14.1%, and Itaú’s
+55.4%, but portfolio shares alone do not identify sovereign exposure.
+Itaú is largest by that reported share; the bank with the greatest
+duration risk cannot be ranked because duration is not disclosed.
+Santander’s 20.3% trading-assets figure is also not a duration measure
+(company Q3 2026 disclosures).</p>
+<p>A rise in yields can lower the market value of securities; whether it
+also lowers CET1 depends on accounting category and local regulatory
+filters. For Chile, the missing bridge is a bank-by-bank reconciliation
+from fair-value changes to reported regulatory capital. System-wide
+capital adequacy of 17.2% at December 2025 is useful context, but does
+not show which institutions bear the largest valuation exposure (<a
+href="https://britcham.cl/cms/wp-content/uploads/2025/12/DBC_2025_BANKING-and-Fintech.pdf">Doing
+Business in Chile Guide 2025</a>).</p>
+</section>
+<section id="deferred-tax-and-other-capital-deductions" class="level3">
+<h3>Deferred tax and other capital deductions</h3>
+<p>Deferred tax assets (DTAs) become relevant to capital when a bank’s
+ability to use them depends on future taxable profits, or when tax-rate
+changes force a remeasurement. The Chile-specific evidence here is about
+earnings effects, not the size of DTA deductions from CET1. Santander
+expected a CLP40 billion one-off expense from remeasuring deferred tax
+assets after a corporate tax-rate change; Itaú expected a CLP32 billion
+negative fourth-quarter impact from deferred-tax remeasurement (Banco
+Santander Chile Q3 2026 earnings call; Itau Chile Q3 2026 earnings
+call). These are separate company estimates, not system-wide DTA
+balances.</p>
+<p>The right conclusion is that DTA effects are visible in reported
+earnings, while their aggregate capital importance cannot be ranked from
+the available bank disclosures. Chilean Basel III capital rules include
+minimum capital and buffers, but no bank-level schedule here identifies
+DTA deductions, deferred tax liabilities netted against assets, or
+amounts risk-weighted rather than deducted (<a
+href="https://www.bcentral.cl/documents/33528/133323/DPE_16.pdf/c714df4c-a17b-ce56-b6ec-85a78479f405?t=1697709650440">Central
+Bank of Chile, “Improving banking systems: the Chilean experience”</a>).
+See the Global Topics primer, Chapter 32, for DTA treatment and capital
+deductions.</p>
+<p>No quantified Chilean system evidence here shows goodwill, pension
+items, mortgage-servicing rights, insurance holdings or other deductions
+as a major capital driver. That makes them unrankable, not automatically
+immaterial. The more concrete current signal is that BCI’s CET1 ratio
+was 11.01%, with a reported 201-basis-point buffer over its regulatory
+minimum, and the bank cited both risk-weighted-asset growth and the 34bp
+securities valuation effect in explaining its capital movement (Banco
+BCI Chile Q3 2026 earnings call). Itaú’s tax remeasurement is an
+earnings charge; it should not be mistaken for a disclosed CET1
+deduction.</p>
+</section>
+<section id="worked-example" class="level3">
+<h3>Worked example</h3>
+<p>This Model Chile Bank is illustrative and built from reported
+medians.</p>
+<ol type="1">
+<li>Start with a simple funding unit: the median LDR is 105.3%. Set
+loans at 100 units. Deposits implied by that ratio are 100 ÷ 1.053 =
+94.97 units.</li>
+<li>The difference is 100 − 94.97 = 5.03 units. The model therefore has
+loans exceeding deposits by about 5.0 units per 100 units of loans. This
+is a funding gap to be financed by other liabilities or balance-sheet
+resources; it is not a measure of a liquidity shortfall.</li>
+<li>The median securities share is 14.1% of assets, but the model cannot
+convert that share into units alongside loans because no median
+loans-to-assets ratio is given. That limitation matters: the 14.1% does
+not tell us how much of the 5.03-unit funding difference is funded by
+securities or how much liquidity could be raised from them.</li>
+<li>The median LCR is 172.3%, comfortably above the 100% regulatory
+minimum used in the Chilean bank profiles. The model therefore combines
+a loan book larger than deposits with a substantial short-term liquidity
+buffer. LCR measures liquid assets against stressed short-term outflows;
+it does not eliminate refinancing exposure or establish the cost of
+replacing non-deposit funding (company Q3 2026 disclosures).</li>
+<li>The median CET1 ratio is 11.32%, but that is a ratio to
+risk-weighted assets, not to the 100-unit loan base. It cannot be added
+to the funding calculation or used to infer how much additional
+balance-sheet growth the model can support.</li>
+<li>The most important ALM inference is consequently not a made-up
+±100bp NII result: it is that deposit funding is below loans at the
+median, while the available rate-sensitivity disclosures are too sparse
+to quantify how rapidly asset income offsets deposit repricing. A
+bank-level LDR, deposit mix and disclosed rate-shock table would convert
+this model into a useful earnings and liquidity assessment.</li>
+</ol>
+</section>
+<section id="what-an-expert-watches" class="level3">
+<h3>What an expert watches</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Signpost</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chilean policy rate and inflation</td>
+<td>The policy rate was 4.75% on 15 December 2026, while November
+inflation was 4.8%; UF-linked income makes inflation distinct from the
+rate channel (national statistics / central bank, December 2026).</td>
+</tr>
+<tr>
+<td>UF sensitivity by bank</td>
+<td>Banco de Chile cited CLP91.1bn of net financial income per 100bp
+inflation move; Santander cited 15bp of NIM per 100bp (Banco de Chile Q3
+2026 earnings call; Banco Santander Chile Q3 2026 earnings call).</td>
+</tr>
+<tr>
+<td>Deposit repricing and composition</td>
+<td>Santander said demand deposits grew 5.5% year on year and time
+deposits 19.9%; comparable bank-wide deposit betas are not disclosed
+(Banco Santander Chile Q3 2026 earnings call).</td>
+</tr>
+<tr>
+<td>LDRs and stable funding</td>
+<td>BCI at 134.4% and Scotiabank at 165.5% sit well above Itaú at 70.8%;
+compare these with liquidity and wholesale funding, not in isolation
+(company Q3 2026 disclosures).</td>
+</tr>
+<tr>
+<td>Securities classification and duration</td>
+<td>Itaú’s securities were 55.4% of assets, but duration and sovereign
+composition are not disclosed; BCI reported a 34bp CET1 valuation effect
+(company Q3 2026 disclosures; Banco BCI Chile Q3 2026 earnings
+call).</td>
+</tr>
+<tr>
+<td>DTA remeasurement and capital bridge</td>
+<td>Santander’s CLP40bn and Itaú’s CLP32bn expected tax charges show the
+earnings channel; the corresponding CET1 deductions or offsets are not
+stated (Banco Santander Chile Q3 2026 earnings call; Itau Chile Q3 2026
+earnings call).</td>
+</tr>
+</tbody>
+</table>
+<p>Chile’s hidden balance-sheet strength is the combination of
+substantial liquidity ratios at reporting banks and a deposit franchise
+that is especially visible at BancoEstado, alongside banks that can earn
+from both lending and UF indexation. The weakness analysts should not
+overlook is the combination of high LDRs at BCI and Scotiabank,
+materially different securities shares and sparse, non-comparable rate
+sensitivities. The single most useful disclosure to watch is a
+bank-by-bank rate and inflation shock table that reconciles NII,
+securities valuation and CET1, because it would connect the system’s
+most distinctive earnings channel to its capital and funding
+consequences.</p>
+</section>
 </section>
 <section id="valuation" class="level2">
 <h2>Valuation</h2>
