@@ -330,6 +330,680 @@ credit lines).</li>
 <li>Compare <strong>volumes</strong>: instant rails’ share of
 transactions versus cards.</li>
 </ol>
+<!--g5-->
+</section>
+<section id="from-batch-ledgers-to-always-on-settlement" class="level2">
+<h2>19.8 From batch ledgers to always-on settlement</h2>
+<p>Payments rails are not one technology replacing another. They are
+layers: a customer interface, a message that instructs a payment, rules
+for identifying and authorising it, a clearing process that calculates
+obligations, and settlement in central-bank or commercial-bank money. A
+new rail may change only one layer. That is why a payment can look
+instant to a customer while banks still manage separate liquidity, fraud
+and reconciliation processes behind the screen.</p>
+<section id="the-institutional-timeline" class="level3">
+<h3>The institutional timeline</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Period</th>
+<th>Episode and named systems</th>
+<th>Structural significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1970–79</td>
+<td>CHIPS began operations in 1970, initially as a New York clearing
+system for international dollar payments. US ACH associations developed
+electronic batch processing in the early 1970s. SWIFT was founded in
+1973 and began operating in 1977. Japan’s Zengin interbank system also
+began in 1973.</td>
+<td>Banks moved payment instructions away from paper and telex. But
+messaging was not settlement: SWIFT carried authenticated instructions,
+while correspondent accounts and clearing systems moved the money. Batch
+cut-offs and operating hours remained central constraints. (SWIFT, 2023;
+Federal Reserve, 2024; Japanese Bankers Association, 2023)</td>
+</tr>
+<tr>
+<td>1980–99</td>
+<td>CHIPS introduced multilateral netting in 1970 and progressively
+developed its risk controls. Switzerland’s SIC began in 1987. The euro
+area’s TARGET system began in 1999.</td>
+<td>Netting reduced the liquidity needed to settle a large gross flow of
+payments. The trade-off was that settlement depended on a controlled
+clearing cycle and safeguards against a participant failing to pay.
+High-value systems therefore developed strict participation, collateral
+and loss-allocation rules. (BIS, 2005; Swiss National Bank, 2024;
+European Central Bank, 2024)</td>
+</tr>
+<tr>
+<td>2000–09</td>
+<td>Visa completed its initial public offering in 2008; Mastercard had
+listed in 2006. The UK Faster Payments Service began in 2008. The
+European Payments Council created SEPA credit-transfer schemes, with
+SEPA credit transfers starting in 2008.</td>
+<td>Card networks increasingly operated as independent, global scheme
+businesses rather than bank-owned utilities. Faster Payments showed that
+near-real-time domestic transfers could be built around bank accounts,
+not cards. The two models had different economics: network rules and
+merchant acceptance on one side, bank account access and transfer
+pricing on the other. (Visa, 2008; Mastercard, 2006; Pay.UK, 2024;
+European Payments Council, 2023)</td>
+</tr>
+<tr>
+<td>2010–19</td>
+<td>The EU’s SEPA Instant Credit Transfer scheme began in 2017. The
+Clearing House launched RTP in the US in 2017. India launched UPI in
+2016, Thailand launched PromptPay in 2017, and Singapore introduced FAST
+in 2014 and PayNow in 2017.</td>
+<td>The design moved towards round-the-clock account-to-account
+payments. India’s UPI added a common interface and interoperable
+addressing across participating banks, making it easier for third-party
+apps to compete for the customer relationship. The US chose a bank-owned
+real-time system alongside existing ACH and wire services, rather than
+replacing them with one mandatory retail rail. (NPCI, 2024; The Clearing
+House, 2024; European Payments Council, 2024; Bank of Thailand,
+2023)</td>
+</tr>
+<tr>
+<td>2020–26</td>
+<td>Brazil launched Pix in 2020; the Federal Reserve launched FedNow in
+July 2023. The EU adopted its Instant Payments Regulation in 2024, with
+phased obligations beginning in 2025. The Eurosystem’s TARGET Instant
+Payment Settlement service has provided settlement in central-bank money
+since 2018.</td>
+<td>Public authorities increasingly set minimum availability, reach and
+pricing conditions, while banks and private operators continue to build
+customer-facing services. Through 2026, the important institutional
+question is not simply which rail is fastest: it is who sets access
+rules, bears fraud losses, holds settlement liquidity and controls the
+interface. (Banco Central do Brasil, 2020; Federal Reserve, 2023;
+European Union, 2024; European Central Bank, 2018)</td>
+</tr>
+</tbody>
+</table>
+<p>A useful distinction is between message speed and finality. A payment
+message can arrive in seconds; the legal point at which the receiver has
+an unconditional claim, and the payer’s bank has an irrevocable
+settlement obligation, depends on the system’s rules. FedNow and many
+other instant systems settle individually and continuously in
+central-bank money. By contrast, a card purchase generally involves
+authorisation first, followed by clearing and settlement later.
+Authorisation reserves capacity and tests controls; it is not the same
+as final settlement between banks.</p>
+<p>This distinction matters to bank funding. A high-volume instant rail
+can create intraday outflows before matching inflows arrive. A bank that
+was comfortable with end-of-day net settlement may need more immediately
+available liquidity, better forecasting and reliable access to its
+settlement account. Faster payments do not necessarily increase the
+total daily outflow, but they can make its timing less predictable. The
+relevant exposure is therefore peak net outflow and the time needed to
+replenish it, not just gross transaction value.</p>
+<p>Another historical change is the separation of the customer interface
+from the underlying account. Visa and Mastercard built global acceptance
+networks; banks maintained the accounts and credit exposure. With
+app-based account-to-account systems, an independent app can initiate a
+transfer while the customer’s bank holds the deposit and makes the
+settlement payment. Control of the interface, authentication and
+transaction data can consequently move without the deposit moving. The
+profit pool and the customer relationship need not sit with the same
+firm.</p>
+</section>
+</section>
+<section
+id="the-mechanics-price-liquidity-risk-and-two-bank-scale-examples"
+class="level2">
+<h2>19.9 The mechanics: price, liquidity, risk and two bank-scale
+examples</h2>
+<p>A bank assessing a rail should trace one transaction through four
+ledgers. The customer ledger records the debit or credit. The scheme
+ledger records the instruction and its status. The bank’s settlement
+ledger records the obligation to another participant. The finance ledger
+records fees, funding, fraud losses and operating costs. Confusing these
+ledgers leads to overstatement: gross payment value is not bank revenue,
+and a fast authorisation is not a completed settlement.</p>
+<p>For a card purchase, the issuer approves or declines the transaction,
+typically using available credit, fraud controls and account status. The
+merchant’s acquirer submits the transaction through the card scheme.
+Clearing determines the amounts owed by issuers and acquirers;
+settlement then pays the net obligations. Interchange is generally an
+amount paid by the acquirer to the issuer under scheme rules. The
+merchant discount rate is the merchant’s total acquiring charge; it also
+covers scheme fees and the acquirer’s service and risk costs. The
+precise components vary by jurisdiction, card type and contract.</p>
+<p>For an instant account-to-account payment, the payer’s bank
+authenticates the instruction, checks account status and applicable
+fraud or sanctions controls, and sends it through the system. The
+receiver’s bank accepts the credit and makes funds available under the
+scheme rules. Settlement may occur individually in central-bank money or
+through another arrangement. The banks must reconcile transaction
+records, handle exceptions, respond to fraud reports and comply with
+legal obligations. An instant rail can reduce the time a payment is in
+flight, but it does not eliminate scams, mistaken payments or the need
+for dispute processes.</p>
+<section
+id="worked-example-19.3-issuer-economics-on-us10bn-of-annual-card-spend"
+class="level3">
+<h3>Worked example 19.3 — issuer economics on US$10bn of annual card
+spend</h3>
+<p>Consider a large issuer with US$10.0bn of annual purchase volume.
+This example isolates the transaction contribution; it excludes interest
+income from revolving balances, annual card fees, fixed overhead and
+capital costs.</p>
+<ol type="1">
+<li>Assume an average interchange yield of 1.65%. Issuer interchange is
+US$10.0bn × 0.0165 = US$165.0m.</li>
+<li>Assume rewards cost 1.00% of purchase volume. Rewards cost US$10.0bn
+× 0.0100 = US$100.0m.</li>
+<li>Assume fraud losses attributable to purchases are 0.10%. Fraud cost
+is US$10.0bn × 0.0010 = US$10.0m.</li>
+<li>Assume transaction processing and servicing cost 0.12%. Cost is
+US$10.0bn × 0.0012 = US$12.0m.</li>
+<li>Assume two days of average payment float before cash collection, on
+a 365-day year. Average float is US$10.0bn × 2 ÷ 365 = US$54.795m.</li>
+<li>At a 5.0% annual funding cost, funding cost on that float is
+US$54.795m × 0.05 = US$2.740m.</li>
+<li>Transaction contribution before fixed costs is US$165.0m − US$100.0m
+− US$10.0m − US$12.0m − US$2.740m = US$40.260m.</li>
+</ol>
+<p>The contribution is 0.4026% of purchase volume. A 10-basis-point
+reduction in interchange, with all else unchanged, reduces contribution
+by US$10.0bn × 0.0010 = US$10.0m, or about 24.8% of the example’s
+US$40.260m contribution. That is why a modest change in pricing can
+matter more than a large change in gross payment volume. In practice,
+rewards are not uniform, and revolving balances may make interest income
+a larger part of total issuer economics.</p>
+</section>
+<section
+id="worked-example-19.4-replacing-paid-transfers-with-an-instant-rail"
+class="level3">
+<h3>Worked example 19.4 — replacing paid transfers with an instant
+rail</h3>
+<p>Consider a bank processing 200m domestic transfers a year, with
+average value US$100. This is a bank-scale illustration, not a forecast
+for any named institution.</p>
+<ol type="1">
+<li>Annual transfer value is 200m × US$100 = US$20.0bn.</li>
+<li>Before migration, assume the bank earns an average customer fee of
+US$0.20 per transfer. Gross fee income is 200m × US$0.20 =
+US$40.0m.</li>
+<li>Assume legacy processing costs US$0.05 per transfer. Cost is 200m ×
+US$0.05 = US$10.0m.</li>
+<li>Legacy contribution is US$40.0m − US$10.0m = US$30.0m.</li>
+<li>After migration, assume the instant transfer is free to the retail
+customer. Variable rail and processing cost is US$0.015 per transfer:
+200m × US$0.015 = US$3.0m.</li>
+<li>Assume annual fixed technology and operations cost of US$8.0m, and
+fraud and exception losses of US$0.002 per transfer: 200m × US$0.002 =
+US$0.4m.</li>
+<li>New direct contribution is US$0 − US$3.0m − US$8.0m − US$0.4m =
+negative US$11.4m.</li>
+<li>The direct annual deterioration against the legacy contribution is
+negative US$11.4m − US$30.0m = negative US$41.4m.</li>
+</ol>
+<p>This is not automatically a US$41.4m fall in total bank profit. The
+bank may avoid cash-handling costs, retain deposits that would otherwise
+leave, gain customer activity, or earn revenue from adjacent services.
+It may also face investment costs not shown above. The example
+identifies the direct transfer-fee and operating-cost bridge; a bank
+analyst should then test the offsetting effects separately rather than
+assume that transaction growth compensates for lost fees.</p>
+<p>The rail’s rules also determine which risks change hands. Card
+schemes commonly provide defined chargeback and dispute processes.
+Instant transfers can be difficult to reverse after settlement,
+especially where a payer has been deceived into authorising a transfer.
+Banks therefore need to distinguish unauthorised account access from
+authorised-push-payment fraud, and to measure fraud by both count and
+value. Limits, confirmation of payee, velocity controls, recipient
+checks and timely customer support can reduce losses, but can also
+create friction or false declines.</p>
+</section>
+</section>
+<section id="why-the-same-rail-has-different-economics-by-market"
+class="level2">
+<h2>19.10 Why the same rail has different economics by market</h2>
+<p>A payment rail inherits its economics from local institutions. The
+key differences are the role of central banks, the strength of card
+acceptance, the price of transfers, whether customers use bank accounts
+or mobile money, and who is legally responsible when a payment goes
+wrong. A system’s headline transaction count alone cannot show whether
+it displaced cash, cards, bank transfers or another public rail.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Market</th>
+<th>Main structural feature</th>
+<th>Implication for banks and structurers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US</td>
+<td>Cards are deeply embedded in retail commerce and consumer credit.
+The Clearing House’s RTP and the Federal Reserve’s FedNow coexist with
+ACH, wires and card networks.</td>
+<td>Instant account payments compete first in use cases such as business
+disbursements, bill payments and urgent transfers. Card rewards, credit
+and broad acceptance support card resilience. Banks must assess network
+access, settlement liquidity and the possible effect of interchange or
+routing rules. (Federal Reserve, 2023; The Clearing House, 2024)</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>SEPA provides common euro transfer schemes across national borders.
+TIPS settles instant payments in central-bank money, and the EU Instant
+Payments Regulation sets obligations for euro-area providers. National
+card and account-transfer habits remain uneven.</td>
+<td>Cross-border reach is a potential advantage, but banks still face
+national differences in customer habits, fraud patterns and app
+adoption. Pricing, verification of payee and compliance with phased
+regulatory duties affect the cost of participation. (European Union,
+2024; European Central Bank, 2024)</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Faster Payments has long supported near-real-time bank transfers.
+The Open Banking framework has enabled authorised third parties to
+initiate payments, while confirmation-of-payee measures address
+misdirected payments.</td>
+<td>The competitive question is whether account-to-account payments can
+gain merchant acceptance at scale, not simply whether a transfer can be
+made quickly. Banks face a balance between preserving payment
+convenience and controlling fraud and reimbursement costs. (Pay.UK,
+2024; Financial Conduct Authority, 2023)</td>
+</tr>
+<tr>
+<td>Nordics</td>
+<td>Mobile payment services such as Denmark’s MobilePay and Sweden’s
+Swish developed alongside highly digitised banking and domestic clearing
+arrangements. Nordic countries retain different currencies and national
+systems despite close regional links.</td>
+<td>Strong digital adoption can make a local wallet powerful without
+creating one uniform Nordic settlement market. Banks should separate
+wallet usage, underlying account access and the currency and settlement
+arrangements used for cross-border flows. (Danmarks Nationalbank, 2023;
+Sveriges Riksbank, 2024)</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>SIC provides domestic interbank settlement in Swiss francs; SIC
+Instant entered service in 2024. The Swiss franc market is outside the
+euro-area payment framework.</td>
+<td>Swiss banks combine domestic instant-payment investment with the
+requirements of a major international banking centre. Swiss-franc
+settlement, foreign-currency correspondent services and domestic retail
+payments should be analysed as distinct businesses. (Swiss National
+Bank, 2024)</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>Zengin is a long-standing domestic interbank transfer system,
+alongside card, cash and other payment methods. Japan’s financial
+infrastructure has developed through established bank and industry
+arrangements.</td>
+<td>A mature bank-transfer network does not by itself guarantee rapid
+customer migration from cash or cards. Banks should examine operating
+hours, service availability, use cases and the cost of sustaining legacy
+channels alongside newer services. (Japanese Bankers Association,
+2023)</td>
+</tr>
+<tr>
+<td>China</td>
+<td>Alipay and WeChat Pay made app-based QR payments central to daily
+commerce. The People’s Bank of China operates the national interbank
+payment infrastructure, including the Internet Banking Payment System
+and the cross-border CIPS system for renminbi settlement.</td>
+<td>The customer interface can be controlled by a platform even where a
+bank account or bank settlement remains involved. Banks need to
+distinguish domestic retail wallet economics from international renminbi
+clearing and settlement. (People’s Bank of China, 2023; CIPS, 2024)</td>
+</tr>
+<tr>
+<td>India</td>
+<td>UPI connects participating bank accounts through a common system
+operated by NPCI. The market has a large role for third-party payment
+apps and policy-driven financial inclusion.</td>
+<td>Banks may hold the deposit and bear account, liquidity and
+compliance responsibilities while apps own much of the user interaction.
+Zero or very low direct payment pricing makes adjacent products, service
+costs and deposit retention important to the business case. (NPCI, 2024;
+Reserve Bank of India, 2024)</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>The New Payments Platform began in 2018 and supports near-real-time
+payments and PayID addressing. Card networks remain important in retail
+acceptance.</td>
+<td>Banks need to weigh real-time business payments and convenient
+account addressing against card economics and fraud controls.
+Participation costs and the ability to use richer payment data can
+matter as much as basic processing speed. (Australian Payments Plus,
+2024; Reserve Bank of Australia, 2023)</td>
+</tr>
+<tr>
+<td>Brazil</td>
+<td>Pix, operated by Banco Central do Brasil, is a widely used public
+instant-payment system. It coexists with cards, boleto and other
+services.</td>
+<td>Free person-to-person use puts pressure on transfer charges;
+merchant acceptance and business features determine how far the effect
+reaches into card economics. Credit and instalments are separate
+questions from the underlying transfer rail. (Banco Central do Brasil,
+2024)</td>
+</tr>
+<tr>
+<td>Gulf</td>
+<td>National systems differ: the UAE launched Aani in 2023; Saudi Arabia
+has domestic instant-payment services; Bahrain and other Gulf states
+have their own domestic arrangements. AFAQ supports cross-border
+payments among participating Arab monetary authorities.</td>
+<td>It is not one uniform Gulf market. Banks should map each country’s
+local currency, central-bank settlement, participation rules and
+cross-border links. High remittance and expatriate-payment needs make
+foreign exchange, compliance and recipient access central to economics.
+(Central Bank of the UAE, 2023; Arab Monetary Fund, 2020)</td>
+</tr>
+</tbody>
+</table>
+<p>The comparison suggests three broad patterns. First, where cards
+provide credit, extensive merchant acceptance and rewards,
+account-to-account rails may capture simple transfers without replacing
+the full card proposition. Second, where a public rail makes transfers
+cheap and broadly available, banks can lose direct fee income while
+retaining the account and funding relationship. Third, where a platform
+controls the interface, banks may keep deposits but surrender some data,
+customer attention and opportunities to cross-sell.</p>
+<p>For a cross-border structurer, domestic instant payment does not
+automatically mean instant international payment. A cross-border
+transaction needs currency conversion, screening, a legal and
+operational route between systems, a method of funding the receiving
+institution and a way to resolve exceptions. Interlinking national rails
+can improve the customer experience, but it does not remove
+foreign-exchange spreads, sanctions obligations or differences in
+consumer protection. Correspondent banks may lose some low-value
+transfer fees while retaining liquidity, foreign-exchange and compliance
+services.</p>
+</section>
+<section
+id="the-2026-debates-what-the-143-bank-model-can-and-cannot-tell-us"
+class="level2">
+<h2>19.11 The 2026 debates: what the 143-bank model can and cannot tell
+us</h2>
+<p>The 2026 argument is often framed as a contest between public rails
+and card networks. For bank earnings, that is too simple. A rail can
+take volume while leaving credit income, deposits or customer ownership
+intact; conversely, a bank can retain the account but lose transaction
+fees and customer data. The correct question is how much of the affected
+profit pool is exposed, and whether the bank has a credible offset.</p>
+<p>AGG covers 143 banks, but it does not report payment volumes, card
+spend, interchange income, transfer fees, acquiring revenue or fraud
+losses. It cannot establish the market share of instant payments or
+calculate a payments-specific earnings forecast. It does provide a scale
+check for how large a payment shock would need to be to matter at
+aggregate earnings level.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>AGG measure</th>
+<th style="text-align: right;">Global</th>
+<th style="text-align: right;">Americas</th>
+<th style="text-align: right;">Europe</th>
+<th style="text-align: right;">Asia-Pacific</th>
+<th style="text-align: right;">Middle East and Africa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Banks</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr>
+<td>2028 net income, US$bn</td>
+<td style="text-align: right;">1,048.7</td>
+<td style="text-align: right;">292.2</td>
+<td style="text-align: right;">261.7</td>
+<td style="text-align: right;">436.8</td>
+<td style="text-align: right;">58.0</td>
+</tr>
+<tr>
+<td>2028 NII, US$bn</td>
+<td style="text-align: right;">1,978.9</td>
+<td style="text-align: right;">534.5</td>
+<td style="text-align: right;">525.6</td>
+<td style="text-align: right;">834.8</td>
+<td style="text-align: right;">84.0</td>
+</tr>
+<tr>
+<td>2027–28 NII growth</td>
+<td style="text-align: right;">4.8% / 3.9%</td>
+<td style="text-align: right;">5.0% / 3.3%</td>
+<td style="text-align: right;">5.5% / 4.2%</td>
+<td style="text-align: right;">4.2% / 3.8%</td>
+<td style="text-align: right;">5.9% / 5.4%</td>
+</tr>
+</tbody>
+</table>
+<p>The global 2028 net-income aggregate is US$1,048.7bn. One per cent of
+that is US$1,048.7bn × 0.01 = US$10.487bn. Five per cent is US$1,048.7bn
+× 0.05 = US$52.435bn. These are scale thresholds, not estimated payment
+losses. They give a disciplined way to state materiality: an identified,
+recurring after-tax payments effect of about US$10.5bn across the model
+would equal roughly 1% of its 2028 net income; a US$52.4bn effect would
+equal about 5%.</p>
+<section
+id="question-will-instant-account-payments-make-cards-structurally-uneconomic"
+class="level3">
+<h3>Question: Will instant account payments make cards structurally
+uneconomic?</h3>
+<p>The case for disruption is that a low-cost public rail can displace
+transaction types where the card’s credit, rewards and dispute functions
+add little value. Once consumers and merchants have a usable
+alternative, the card fee becomes visible and contestable. This is
+strongest for domestic transfers and low-value payments, and where a
+government sets low or zero customer pricing.</p>
+<p>The case for resilience is that cards bundle more than moving money.
+They offer widely accepted credentials, payment guarantees defined by
+scheme rules, credit at point of sale, rewards and mature fraud
+operations. A real-time transfer does not automatically reproduce those
+services. Credit-linked products on instant rails could narrow the
+difference, but their economics still depend on who funds the credit and
+bears losses.</p>
+<p>Our quantified stance: the 143-bank model supports a conclusion about
+aggregate earnings capacity, not a measured card-displacement estimate.
+Global NII grows from US$1,817.4bn in 2026 to US$1,905.2bn in 2027 and
+US$1,978.9bn in 2028, while net income rises from US$966.7bn to
+US$1,048.7bn by 2028. That makes a material payments shock worth
+measuring, but does not show that one exists. We would treat a
+persistent 1% of AGG 2028 net income, or US$10.5bn after tax, as a
+meaningful global threshold for payments-related effects; we would not
+attribute such a loss to rails without bank-level revenue and cost
+evidence.</p>
+</section>
+<section
+id="question-does-owning-the-app-matter-more-than-owning-the-rail"
+class="level3">
+<h3>Question: Does owning the app matter more than owning the rail?</h3>
+<p>One side argues that the interface captures engagement, data and
+cross-selling opportunities; banks that become invisible account
+utilities risk losing customer economics even if their deposits remain.
+The other side argues that regulated banks retain valuable control of
+deposits, customer due diligence, credit decisions and payment access.
+An app with high transaction counts may still have weak monetisation or
+high customer-acquisition costs.</p>
+<p>Our quantified stance: the model’s regional earnings distribution
+shows where an issue could be material, but not who owns payment
+interfaces. In 2028, Asia-Pacific accounts for US$436.8bn of AGG net
+income, against US$292.2bn in the Americas and US$261.7bn in Europe. The
+largest region is not necessarily the most exposed: those totals are not
+payment-revenue shares. We would require bank-level measures of active
+users, primary-account status, deposits retained, payment contribution
+and app acquisition costs before treating interface ownership as an
+earnings advantage.</p>
+</section>
+<section
+id="question-can-cross-border-rail-links-remove-correspondent-bank-economics"
+class="level3">
+<h3>Question: Can cross-border rail links remove correspondent-bank
+economics?</h3>
+<p>The disruption case is that interlinking national systems can reduce
+processing time, intermediary steps and customer charges. The
+countercase is that foreign exchange, liquidity, screening, exception
+handling and local payout access remain necessary, even if the payment
+instruction travels more directly.</p>
+<p>Our quantified stance: AGG’s regional totals do not isolate
+cross-border payments. They therefore cannot support a numerical
+forecast for lost correspondent revenue. We would distinguish
+transfer-fee savings for the customer from the bank’s total economic
+loss: a lower fee can coexist with retained foreign-exchange income or
+new service costs. The appropriate threshold test is a disclosed
+bank-level bridge from cross-border fee revenue, foreign-exchange
+margin, transaction cost, liquidity usage and compliance cost—not a
+count of linked rails.</p>
+<p>The broad conclusion is measured rather than binary. Public instant
+rails can redistribute fees and customer access, but the model does not
+justify turning that mechanism into a quantified forecast for any
+region. A bank-level view should separate transaction revenue, credit
+revenue, acquiring revenue, deposit value and fraud cost. AGG’s 2028
+estimate of US$1,048.7bn net income gives a denominator for scale, not
+an answer about payments exposure.</p>
+</section>
+</section>
+<section id="scenarios-indicators-and-decisions-for-bank-teams"
+class="level2">
+<h2>19.12 2030–35: scenarios, indicators and decisions for bank
+teams</h2>
+<p>By 2030–35, payments are likely to be more interoperable and more
+automated, but not necessarily simpler. Multiple rails will persist
+because retail checkout, payroll, high-value settlement, cross-border
+trade and securities transactions have different needs. The strategic
+contest will be over access, data, liability and the ability to attach
+credit or other services to a payment—not speed alone.</p>
+<section id="forces-shaping-the-next-decade" class="level3">
+<h3>Forces shaping the next decade</h3>
+<ol type="1">
+<li>Interoperability and common standards. ISO 20022 adoption, richer
+remittance data and links between domestic instant systems can reduce
+reconciliation work. The benefit depends on consistent implementation: a
+common message standard does not guarantee common identifiers, fraud
+rules or legal finality.</li>
+<li>Credit on account-to-account rails. Overdrafts, instalments and
+credit lines can make an instant transfer compete with a credit card.
+The decisive economics are funding cost, loss rates, underwriting
+quality and the party responsible for the customer promise. A rail that
+moves money cheaply can still support expensive credit.</li>
+<li>Fraud and liability rules. As irreversible or near-instant payments
+grow, authorities and banks will continue to debate who should reimburse
+victims of scams, how much verification is proportionate and how much
+friction is acceptable. A change in liability can alter a rail’s cost
+base even if transaction pricing is unchanged.</li>
+<li>Tokenised deposits and regulated digital money. New forms of bank
+money may support programmable settlement, especially for wholesale and
+cross-border use. Adoption will depend on legal certainty,
+interoperability, operational resilience and whether clients gain a
+clear advantage over existing systems. A new ledger is not automatically
+a new profit pool.</li>
+<li>Automated and delegated payments. Digital assistants and connected
+devices may initiate payments under customer-defined limits. Networks
+and banks will need strong authentication, delegated authority, audit
+trails and clear responsibility when an agent makes a disputed purchase.
+Automated initiation raises the value of reliable identity and
+controls.</li>
+<li>Resilience and concentration. Banks may depend on a small number of
+processors, cloud providers, scheme operators or mobile platforms.
+Faster service increases the cost of outages and cyber incidents.
+Supervisory attention to operational resilience, recovery times and
+third-party concentration is likely to remain important.</li>
+</ol>
+</section>
+<section id="indicators-to-watch" class="level3">
+<h3>Indicators to watch</h3>
+<p>A treasurer should monitor peak intraday net outflows,
+settlement-account balances, liquidity buffers by currency, payment
+cut-off exposure, concentration by counterparty and the share of
+outgoing payments that cannot be delayed. Scenario tests should include
+a sudden shift in customer behaviour, a major participant outage and an
+increase in fraud disputes. Daily average liquidity is not enough where
+payments settle throughout the day.</p>
+<p>A structurer should track merchant discount and interchange yields by
+card type, acquiring take rates, payment volume by channel, average
+ticket size, cross-border foreign-exchange margin, chargebacks and fraud
+losses. For account-to-account rails, add cost per transaction,
+instant-payment share of eligible flows, failed-payment and exception
+rates, reimbursement expense and the share of customers using credit at
+checkout. Separate volume growth from contribution growth.</p>
+<p>A bank analyst should ask each institution to reconcile payment
+revenue with the income statement and operating-cost base. Useful
+evidence includes payment-related fee income, card purchase volumes,
+debit and credit mix, rewards expense, processing costs, fraud
+provisions, app engagement, deposit retention and the amount spent on
+technology and compliance. Compare trends across banks only after
+checking whether each discloses gross or net fees and how it classifies
+interchange and scheme costs.</p>
+</section>
+<section id="what-each-role-should-do" class="level3">
+<h3>What each role should do</h3>
+<p>For the treasurer, map every material rail to its settlement asset,
+operating hours, prefunding requirement and intraday liquidity profile.
+Stress the largest plausible outflow, not just the expected average.
+Agree escalation triggers with operations and liquidity risk, and check
+that currency liquidity remains available during weekends and holidays
+where the system operates continuously.</p>
+<p>For the structurer, identify which party owns each cash flow and risk
+in the transaction chain. In a card-linked funding or merchant-acquiring
+structure, distinguish the merchant’s gross fee, scheme charges,
+interchange, acquirer margin, issuer rewards and credit losses. For
+instant payments, document settlement finality, refund rights, fraud
+liability, service levels and the allocation of operating costs. Avoid
+treating transaction value as a proxy for revenue or treating a rail’s
+public ownership as proof that use is free to the bank.</p>
+<p>For the bank analyst, build a bridge with four parts: revenue at
+risk, avoidable cost, incremental cost and plausible offsets. Revenue at
+risk includes transfer fees, interchange and acquiring income. Avoidable
+cost can include cash handling or legacy processing. Incremental cost
+includes rail participation, fraud controls, customer support and
+liquidity. Offsets may include deposits retained, lower cash expense or
+adjacent product income, but should be supported by disclosed evidence.
+Run a low, central and high adoption case rather than assume all payment
+volume migrates at once.</p>
+<p>A practical decision rule is to keep three scorecards separate. The
+customer scorecard measures convenience, acceptance, price and trust.
+The operating scorecard measures uptime, settlement, exceptions,
+liquidity and fraud. The financial scorecard measures contribution after
+processing, rewards, funding, losses and investment. A rail can win on
+customer convenience and still lose financially for one participant; a
+bank can lose a fee line and nevertheless improve its overall
+relationship economics.</p>
+<p>The central 2030–35 judgement is that payments will become less
+dependent on a single dominant channel, while bank balance sheets and
+regulated responsibilities remain important. The winners in each market
+will be determined by the combination of reach, trust, credit, data
+rights, fraud performance and settlement design. The analyst’s task is
+not to count transactions alone, but to trace where revenue, risk and
+liquidity land after the payment has finished.</p>
+</section>
 </section>
 <section id="recap" class="level2">
 <h2>Recap</h2>

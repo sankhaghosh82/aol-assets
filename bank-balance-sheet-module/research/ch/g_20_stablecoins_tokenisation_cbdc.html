@@ -283,6 +283,623 @@ now) from <strong>retail</strong> (still small).</li>
 <li>Watch <strong>stablecoin market cap</strong> and <strong>usage
 outside crypto trading</strong> as the test of real adoption.</li>
 </ol>
+<!--g5-->
+</section>
+<section
+id="how-digital-money-evolved-from-faster-payment-rails-to-programmable-claims"
+class="level2">
+<h2>20.8 How digital money evolved: from faster payment rails to
+programmable claims</h2>
+<p>The present contest did not begin with blockchains. It began with the
+separation of money from paper and the gradual automation of payment
+messages. The important distinction is between a new way to move an
+existing bank claim and a new kind of claim with a different issuer,
+legal status and balance-sheet treatment.</p>
+<section id="s-to-2008-electronic-movement-not-new-money"
+class="level3">
+<h3>1970s to 2008: electronic movement, not new money</h3>
+<p>In 1970, the US Clearing House Interbank Payments System, or CHIPS,
+began operating for large-value dollar payments. The Federal Reserve’s
+Fedwire service also developed into a central real-time gross settlement
+rail. SWIFT was founded in 1973 to standardise financial messages
+between institutions. These systems made payment instructions
+electronic, but the money settled through commercial-bank balances and
+central-bank money. A message network is not itself money: its failure
+can delay a payment, but it does not change who owes the underlying
+claim.</p>
+<p>During the 1980s and 1990s, card networks, automated clearing houses,
+online banking and later mobile banking made retail access faster. Visa
+and Mastercard expanded card-based payments; ACH became central to
+recurring US payments; internet banking changed customer access to
+deposits. Yet the deposit remained a liability of a bank, and interbank
+settlement still depended on established payment systems. The innovation
+was predominantly in access, messaging and processing.</p>
+</section>
+<section id="to-2019-the-issuer-question-returns" class="level3">
+<h3>2008 to 2019: the issuer question returns</h3>
+<p>Bitcoin’s 2008 white paper proposed transfer without a conventional
+central operator. Bitcoin is not a stable-value claim on a bank or
+government, but it demonstrated that a shared ledger could record
+ownership and transfer without the usual payment intermediary (Nakamoto,
+2008). Tether began issuing a dollar-referenced token in 2014.
+Ethereum’s launch in 2015 made general-purpose smart contracts more
+accessible, allowing transfers to be conditional on code rather than
+only on a payment instruction.</p>
+<p>The 2019 announcement of Facebook’s Libra project, later renamed
+Diem, made the policy issue concrete. A technology company with a global
+user base proposed a privately issued currency basket and payment
+network. Regulators and central banks raised concerns about monetary
+sovereignty, financial stability, privacy and the potential scale of a
+private payment system. The project was discontinued in 2022. Its
+significance was less its eventual operating scale than the speed with
+which it prompted official work on digital currencies and payment
+infrastructure.</p>
+<p>Banks also began testing ledger-based claims. JPMorgan announced JPM
+Coin in 2019 for institutional payments. The important design choice was
+that a bank, rather than a separate crypto issuer, remained liable for
+the tokenised value. That linked a new ledger to an existing deposit
+relationship and the bank’s own control framework.</p>
+</section>
+<section id="to-2025-pilots-failures-and-legal-regimes" class="level3">
+<h3>2020 to 2025: pilots, failures and legal regimes</h3>
+<p>The Bahamas launched the Sand Dollar in 2020, becoming the first
+country to issue a retail central-bank digital currency nationally.
+China’s e-CNY pilots expanded from 2020 and included use at the Beijing
+Winter Olympics in 2022. These projects tested distribution, offline or
+low-connectivity use, privacy settings and merchant acceptance. Their
+existence did not establish that a retail CBDC would displace cash or
+bank deposits at scale.</p>
+<p>The 2022 collapse of TerraUSD showed that a token seeking a stable
+value through an algorithmic market mechanism could fail abruptly. The
+failure was distinct from a fully reserved stablecoin, but it sharpened
+scrutiny of redemption rights, reserve quality and liquidity. In March
+2023, USDC briefly traded below par after Circle disclosed that US$3.3bn
+of its reserves were held at Silicon Valley Bank. The episode
+demonstrated that a reserve-backed token can transmit stress between a
+non-bank issuer and the banks holding its reserves. USDC returned to par
+after official action supported the banking system and Circle confirmed
+access to its deposits (Federal Reserve, 2023).</p>
+<p>In 2023, the Federal Reserve launched FedNow, adding an
+instant-payment rail in the United States. FedNow did not create a new
+form of money: it changed the speed and availability of payments between
+participating institutions. In the euro area, the Eurosystem began
+exploratory work on settling wholesale financial transactions using
+distributed-ledger technology in 2024. The distinction between a faster
+rail and a new liability remains essential when assessing such
+programmes.</p>
+<p>The EU’s Markets in Crypto-Assets Regulation, or MiCA, introduced a
+harmonised regime for crypto-assets, including asset-referenced tokens
+and e-money tokens. Its stablecoin provisions began applying in June
+2024 (European Union, 2023). In the United States, the GENIUS Act was
+signed in July 2025 and established a federal framework for payment
+stablecoins (United States Congress, 2025). The operational detail,
+supervisory practice and interaction with state rules remain matters to
+monitor; enactment alone does not demonstrate adoption or eliminate run
+risk.</p>
+</section>
+<section id="reading-2026-without-confusing-plans-with-outcomes"
+class="level3">
+<h3>Reading 2026 without confusing plans with outcomes</h3>
+<p>By 2026, the practical institutional question is not whether every
+announced token will succeed. It is whether a design can settle a real
+obligation, identify the legal debtor, provide credible redemption and
+operate under stress. CBDC legislation, pilots, bank consortia and
+commercial launches should be described according to their actual stage:
+proposal, law, test, production service or material customer use. A
+political agreement is not a live currency; a pilot transaction is not
+evidence of durable scale. That discipline prevents a press announcement
+from being mistaken for a change in bank funding.</p>
+</section>
+</section>
+<section
+id="the-balance-sheet-mechanics-claims-settlement-and-two-worked-examples"
+class="level2">
+<h2>20.9 The balance-sheet mechanics: claims, settlement and two worked
+examples</h2>
+<p>The simplest way to analyse any digital-money structure is to follow
+the liability through a complete payment. Ask who owes the holder, where
+the backing asset sits, what happens when the holder redeems, and which
+institution provides final settlement. A ledger can make ownership and
+transfer visible without changing the economic debtor. Conversely, a
+token with a different issuer can change funding even if it looks
+identical in a wallet.</p>
+<section id="the-four-ledger-view" class="level3">
+<h3>The four-ledger view</h3>
+<p>A bank treasurer should map four linked records. First is the
+customer claim: a deposit account, a stablecoin balance or a
+central-bank claim. Second is the issuer’s balance sheet: the asset held
+against that claim and any maturity or liquidity mismatch. Third is the
+transfer ledger: the system that updates ownership and applies controls.
+Fourth is the settlement asset: the money used to discharge obligations
+between institutions. The same token can move on a private ledger while
+the corresponding bank payment settles later through a conventional
+rail. In that case, the user sees continuous transfer, but the financial
+system still has a settlement and credit exposure between the two
+events.</p>
+<p>A tokenised deposit remains a bank liability only if the legal and
+operational arrangements preserve that claim. The bank must know which
+account owns it, how a transfer changes the account balance, how errors
+are corrected and what happens if the ledger operator fails. A
+stablecoin holder normally has a claim defined by the issuer’s terms and
+applicable law; reserve assets do not automatically give each holder a
+direct claim on each reserve bank or Treasury security. A CBDC is a
+central-bank liability, but a retail user may access it through a
+private intermediary. The intermediary’s role does not make the
+underlying claim a commercial-bank deposit.</p>
+</section>
+<section
+id="worked-example-20.3-deposit-migration-and-replacement-funding"
+class="level3">
+<h3>Worked example 20.3 — deposit migration and replacement funding</h3>
+<p>Consider a bank with US$600bn of customer deposits. Assume US$30bn of
+operational and savings balances move to a dollar stablecoin over one
+year. This is a scenario, not a forecast. Assume 20% of the associated
+reserve balances return to the same bank as deposits of the stablecoin
+issuer, while the other 80% is held in Treasury bills or at other
+institutions.</p>
+<p>Step 1. Customer deposits leaving the bank equal US$30bn.</p>
+<p>Step 2. Deposits returning to the same bank through the issuer equal
+US$30bn × 20% = US$6bn.</p>
+<p>Step 3. The bank’s net funding gap is US$30bn − US$6bn = US$24bn.</p>
+<p>Step 4. Assume the bank replaces 70% of the gap with wholesale
+funding at 4.8%. That is US$24bn × 70% = US$16.8bn. The old deposits
+cost 0.4%, so the annual incremental cost is US$16.8bn × (4.8% − 0.4%) =
+US$16.8bn × 4.4% = US$739.2m.</p>
+<p>Step 5. Assume the remaining 30% is retained through higher rates on
+replacement deposits, at 3.2%. That is US$24bn × 30% = US$7.2bn.
+Relative to the old 0.4% cost, the incremental annual cost is US$7.2bn ×
+(3.2% − 0.4%) = US$7.2bn × 2.8% = US$201.6m.</p>
+<p>Step 6. Total incremental annual funding cost is US$739.2m +
+US$201.6m = US$940.8m, before any changes in asset yields, fees, hedges,
+taxes or deposit pricing elsewhere.</p>
+<p>Step 7. As a sense check, US$940.8m divided by the original US$600bn
+deposit base is 0.157%, or about 15.7 basis points. The effect on net
+interest income is not simply 15.7 basis points times all assets; it
+depends on which deposits leave, replacement tenor, asset repricing and
+the bank’s response to competitors.</p>
+<p>The example also shows why the system-wide reserve split matters less
+to an individual bank than the location and stability of deposits. A
+stablecoin can keep some reserve deposits in the banking sector while
+still moving funding away from the bank that lost the customer
+relationship. If reserve holdings are concentrated in a few banks, the
+aggregate banking system may retain deposits while smaller institutions
+face the sharper marginal funding shock.</p>
+</section>
+<section
+id="worked-example-20.4-a-tokenised-corporate-deposit-proposition"
+class="level3">
+<h3>Worked example 20.4 — a tokenised corporate deposit proposition</h3>
+<p>Consider a large bank converting US$8bn of average corporate
+operating balances into tokenised deposits. The claim remains a deposit
+at the bank. The commercial case is therefore not a new source of total
+funding; it is improved service, retention, transaction revenue or
+collateral mobility.</p>
+<p>Step 1. Assume customers receive an additional 25 basis points of
+interest to use the service. Annual incremental interest expense is
+US$8bn × 0.25% = US$20m.</p>
+<p>Step 2. Assume the bank earns US$28m a year from transaction and
+service fees associated with the relevant customer activity. This is a
+stated scenario assumption, not an observed market average.</p>
+<p>Step 3. Assume operating, technology, cyber-security and compliance
+costs total US$16m a year.</p>
+<p>Step 4. Assume reduced reconciliation and intraday liquidity costs
+are worth US$6m a year. This benefit should be counted only if treasury
+can evidence lower balances, fewer manual breaks or reduced settlement
+exposure.</p>
+<p>Step 5. The annual pre-tax contribution is US$28m + US$6m − US$20m −
+US$16m = negative US$2m.</p>
+<p>Step 6. At unchanged assumptions, the fee income needed to reach
+break-even is US$20m + US$16m − US$6m = US$30m. Against US$8bn of
+average balances, that is US$30m ÷ US$8bn = 0.375%, or 37.5 basis points
+of balance per year.</p>
+<p>This is not a case against the service. It clarifies that a tokenised
+deposit may initially be a retention and infrastructure investment
+rather than a near-term earnings product. The economics improve if the
+service attracts additional balances, supports higher-value payment
+flows, reduces costly prefunding or enables collateral use that
+customers will pay for. They worsen if the bank has to hold duplicate
+liquidity, maintain parallel ledgers or compensate clients for
+functionality they already receive elsewhere.</p>
+</section>
+<section id="liquidity-capital-and-control-consequences" class="level3">
+<h3>Liquidity, capital and control consequences</h3>
+<p>A change in the speed of transfer can change the speed of a run. A
+deposit that can be moved at any hour through a wallet may have a
+shorter behavioural duration than a similar balance requiring a branch
+or business-hours transfer. For liquidity modelling, banks should test
+intraday as well as end-of-day outflows, concentrated wallet providers,
+weekend redemption and correlated requests. The relevant issue is not
+the word token; it is the holder’s ability and incentive to demand cash
+at speed.</p>
+<p>Accounting and prudential treatment follow legal substance and the
+applicable rules, not the ledger label. A tokenised deposit should not
+be assumed to receive different deposit treatment solely because it is
+represented on-chain. Stablecoin reserves require analysis of ownership,
+custody, maturity, encumbrance, concentration and access in insolvency.
+Operational resilience must cover key management, permission changes,
+smart-contract upgrades, ledger governance, cyber incidents and
+reconciliation to the general ledger. A ledger that settles instantly
+but cannot reverse an erroneous or fraudulent transaction creates a
+different control problem, not a free efficiency gain.</p>
+</section>
+</section>
+<section
+id="the-regional-map-common-technology-different-monetary-constraints"
+class="level2">
+<h2>20.10 The regional map: common technology, different monetary
+constraints</h2>
+<p>The same product can be economically different across jurisdictions
+because deposit insurance, payment infrastructure, legal tender rules,
+currency controls and central-bank access differ. The table focuses on
+the institutional design question, not on token market size. Projects
+and laws change; a pilot or consultation should not be read as a
+production service.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Region</th>
+<th>Institutional emphasis</th>
+<th>What matters for bank funding and structuring</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United States</td>
+<td>Large private payment networks, deep Treasury markets, Fedwire and
+FedNow; federal payment-stablecoin legislation enacted in 2025 (United
+States Congress, 2025). No retail CBDC has been issued.</td>
+<td>Dollar stablecoins can scale globally and invest backing in short
+government securities. For banks, the key distinction is whether
+reserves sit in bank deposits or bills, and whether permitted issuers
+compete for payment balances. FedNow improves instant-payment access but
+does not itself create a new liability.</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>MiCA applies to e-money and asset-referenced tokens; the Eurosystem
+is exploring wholesale DLT settlement. A digital euro remains a policy
+and project question rather than an issued retail currency (European
+Union, 2023; European Central Bank, 2024).</td>
+<td>Fragmented national banking markets and the role of commercial-bank
+deposits make holding limits, distribution through intermediaries and
+offline design central. Dollar-denominated tokens also create a
+monetary-sovereignty question if they gain everyday use.</td>
+</tr>
+<tr>
+<td>United Kingdom</td>
+<td>The Bank of England and HM Treasury have examined a digital pound;
+the Bank and FCA have developed work on systemic stablecoins and payment
+regulation (Bank of England and HM Treasury, 2023).</td>
+<td>Sterling tokenisation is likely to be judged against the established
+Faster Payments and CHAPS services. Any retail CBDC design must address
+deposit substitution, privacy and the boundary between the central bank
+and commercial-bank customer services.</td>
+</tr>
+<tr>
+<td>Nordics</td>
+<td>Sweden’s Riksbank has studied and piloted an e-krona; Norway and
+other Nordic authorities have examined CBDC and payment resilience. Cash
+use is low in parts of the region (Sveriges Riksbank, 2023).</td>
+<td>The policy case centres on access to public money, resilience if
+private payment services fail, and inclusion of users who cannot rely on
+digital-only services. Low cash usage can strengthen that case while
+also making deposit and payment continuity more sensitive.</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>The Swiss National Bank has tested wholesale CBDC and
+tokenised-asset settlement through Project Helvetia, alongside
+established market infrastructure (Swiss National Bank, 2023).</td>
+<td>Wholesale settlement and delivery-versus-payment are more immediate
+than a retail Swiss franc CBDC. Structurers should identify whether
+central-bank money, commercial-bank deposits or a settlement token
+discharges the obligation.</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>The Bank of Japan began a CBDC pilot in 2023. Japan’s legal
+framework permits regulated stablecoin issuance by defined entities,
+subject to statutory requirements (Bank of Japan, 2023; Financial
+Services Agency Japan, 2023).</td>
+<td>A mature bank-centred system and a large domestic payment market
+mean that interoperability and the role of banks as distributors matter.
+Yen settlement design must be distinguished from yen-denominated crypto
+trading.</td>
+</tr>
+<tr>
+<td>China</td>
+<td>The e-CNY has been tested across cities and use cases since 2020.
+The People’s Bank of China has also participated in cross-border
+wholesale work, including mBridge (People’s Bank of China, 2021; BIS,
+2024).</td>
+<td>The state-led model, capital-account controls and domestic payment
+platforms make direct comparison with open-market stablecoin systems
+misleading. International use depends on legal access, convertibility
+and participating jurisdictions, not only technical capacity.</td>
+</tr>
+<tr>
+<td>India</td>
+<td>The Reserve Bank of India began retail and wholesale digital-rupee
+pilots in 2022, alongside the large Unified Payments Interface network
+(Reserve Bank of India, 2022).</td>
+<td>The core question is coexistence: whether public digital money adds
+resilience and settlement utility without weakening low-cost bank
+deposits or duplicating a widely used instant-payment rail. Cash
+distribution and inclusion remain important design constraints.</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>The Reserve Bank of Australia and industry have studied tokenised
+assets and wholesale settlement, including Project Acacia, while the New
+Payments Platform supports fast retail payments (Reserve Bank of
+Australia, 2024).</td>
+<td>Near-term opportunity is more likely to involve wholesale
+settlement, tokenised deposits and asset delivery than a broad retail
+CBDC. Legal finality, interoperability and the treatment of non-bank
+payment providers are key.</td>
+</tr>
+<tr>
+<td>Brazil</td>
+<td>The central bank’s Drex project tests tokenised financial services
+and settlement, building on Pix, the widely used instant-payment system
+(Banco Central do Brasil, 2023).</td>
+<td>Pix already provides low-friction retail payments, so the
+incremental case for a digital currency differs from that in countries
+with slower rails. Drex’s potential lies more in programmable financial
+transactions, collateral and asset settlement.</td>
+</tr>
+<tr>
+<td>Gulf</td>
+<td>UAE and regional authorities have pursued CBDC and cross-border
+settlement work, including participation in mBridge; the Gulf also
+includes dollar-pegged currencies and international financial centres
+(BIS, 2024).</td>
+<td>Cross-border wholesale settlement, trade finance and links between
+local currencies and the dollar are central. Banks must examine local
+licensing, reserve custody, convertibility and whether a token is usable
+across borders or only within a domestic pilot.</td>
+</tr>
+</tbody>
+</table>
+<p>Three comparisons are especially useful. First, a country with fast,
+reliable instant payments has a weaker case for a new retail rail based
+only on speed. Second, a country with a large offshore use of
+foreign-currency cash or tokens may care more about monetary sovereignty
+and convertibility. Third, wholesale central-bank settlement can be
+useful even where a retail CBDC has little public demand. Regional
+analysis should therefore separate the payment problem being solved from
+the technology chosen to solve it.</p>
+</section>
+<section
+id="the-2026-debate-where-is-the-material-threat-to-bank-earnings"
+class="level2">
+<h2>20.11 The 2026 debate: where is the material threat to bank
+earnings?</h2>
+<p>The live debate is not whether digital money can exist. It is whether
+non-bank tokens or public digital money will displace enough bank
+deposits to change funding costs and credit supply, and whether
+tokenised bank liabilities can capture enough activity to offset the
+cost of new infrastructure. The answer differs between near-term
+wholesale use and broad retail substitution.</p>
+<section
+id="question-will-stablecoins-take-a-material-share-of-bank-deposits"
+class="level3">
+<h3>Question: will stablecoins take a material share of bank
+deposits?</h3>
+<p>The case for a large effect is that stablecoins can be transferred
+around the clock, used across platforms and held outside the
+conventional account relationship. If redemption is reliable and
+customers can use the tokens for commerce, payroll or savings, the
+issuer can compete for transaction balances. Reserve holdings in
+Treasury bills would shift some funding away from banks and towards
+government securities. Digital distribution also means a product can
+scale faster than a branch-based deposit campaign.</p>
+<p>The counter-case is that payment use remains distinct from crypto
+trading and dollar saving. A holder may need an exchange, wallet or
+merchant willing to accept the token; legal protections and redemption
+access vary. A fully reserved stablecoin does not create bank credit in
+the way a deposit-funded bank does. If interest is prohibited or
+limited, a stablecoin may be less attractive as a persistent savings
+balance. If interest-like rewards are offered by an intermediary,
+regulators may assess the economic substance rather than the label. The
+USDC-SVB episode also showed that reserve assets and issuer liquidity do
+not remove operational and banking-system links.</p>
+<p>Our 2026 stance is that the immediate earnings risk is concentrated
+and institution-specific, not yet a broad system-wide deposit run. This
+is a judgemental overlay, not an output from AGG’s bank-by-bank models:
+AGG contains 143 banks and earnings aggregates, but it does not contain
+stablecoin balances, deposit beta by customer segment or bank-level
+wallet exposure. We assign a central-case annual earnings drag of 0.25%
+of AGG’s 2028 global NII as a scenario allowance. The arithmetic is
+US$1,978.9bn × 0.25% = US$4.95bn. Against AGG 2028 net income of
+US$1,048.7bn, this is US$4.95bn ÷ US$1,048.7bn = 0.47%.</p>
+<p>For a severe but still bounded sensitivity, a 1.0% drag on 2028 NII
+is US$1,978.9bn × 1.0% = US$19.79bn, or US$19.79bn ÷ US$1,048.7bn =
+1.89% of modelled net income. These figures are not estimated losses
+from known token exposure. They provide scale for a scenario overlay and
+should be replaced when a bank discloses exposure, runoff, replacement
+costs and customer behaviour. The difference between the two cases is
+large enough that an analyst should not attach a single-point valuation
+effect to market-cap headlines.</p>
+</section>
+<section
+id="question-can-tokenised-deposits-preserve-the-bank-franchise"
+class="level3">
+<h3>Question: can tokenised deposits preserve the bank franchise?</h3>
+<p>The positive case is that a tokenised deposit retains the bank as
+debtor while supporting conditional payments, intraday transfers and
+delivery-versus-payment. A corporate can move a claim between approved
+counterparties without waiting for a conventional batch process, while
+the bank keeps the customer relationship and can continue to lend
+against its funding base. Large transaction banks may also earn custody,
+payment, cash-management and collateral services revenue.</p>
+<p>The caution is that tokenising a liability does not automatically
+create demand. Banks may need to maintain multiple ledgers, pay clients
+for adoption, fund 24-hour operations and reconcile token balances to
+core systems. If a customer can move a token instantly to another bank
+or stablecoin, the technology could make deposits more contestable. A
+shared network can also create coordination and governance risk:
+participants may disagree on eligibility, liability for errors, upgrade
+rights or cyber controls. The relevant test is measurable customer use
+and unit economics, not the existence of a pilot.</p>
+<p>AGG provides context for the scale of the banking sector’s earnings
+base, not for tokenisation’s direct contribution. The 143-bank group has
+2028 NII of US$1,978.9bn and net income of US$1,048.7bn. Americas
+accounts for US$534.5bn of 2028 NII; Europe US$525.6bn; Asia-Pacific
+US$834.8bn; Middle East and Africa US$84.0bn. Regional aggregate NII
+growth in 2028 is 3.3% in the Americas, 4.2% in Europe, 3.8% in
+Asia-Pacific and 5.4% in Middle East and Africa. These are broad
+earnings aggregates, not evidence that any region’s digital-money
+exposure is higher.</p>
+</section>
+<section id="question-do-cbdcs-create-a-new-kind-of-bank-run"
+class="level3">
+<h3>Question: do CBDCs create a new kind of bank run?</h3>
+<p>The concern is that central-bank money removes private-bank credit
+risk for the holder. In a period of doubt, a customer may transfer a
+deposit to a CBDC quickly, even outside banking hours. A holding limit
+reduces the maximum balance but may not prevent large payments or
+coordinated transfers. A capped wallet can still be a route into public
+money if it is replenished automatically or used as a temporary safe
+haven.</p>
+<p>The opposing view is that a CBDC can be designed as a payment
+instrument rather than a store of value. Holding limits, no or low
+remuneration, tiered remuneration, intermediary distribution and
+conversion controls can make it less attractive for large precautionary
+balances. Existing cash already provides a public safe asset, though it
+is less convenient for large digital transfers. The central-bank design
+must balance access, privacy, operational resilience and the risk that a
+limit is circumvented through multiple accounts or intermediaries.</p>
+<p>Our position is that a retail CBDC is a low-probability source of
+acute bank funding stress in the near term where it is not issued or
+remains at pilot stage. The tail risk is more relevant in jurisdictions
+that launch a highly convenient, unlimited, remunerated instrument.
+Stress tests should therefore model speed, concentration and design
+choices rather than assume that a headline holding cap alone controls
+runoff.</p>
+</section>
+</section>
+<section id="what-to-do-now-and-what-could-change-by-20302035"
+class="level2">
+<h2>20.12 What to do now, and what could change by 2030–2035</h2>
+<p>Over the next decade, the likely path is not a single replacement for
+bank deposits. It is a layered system in which conventional deposits,
+tokenised deposits, stablecoins, central-bank settlement assets and
+existing payment rails coexist. Which layer grows will depend on legal
+certainty, interoperability, liquidity and customer economics. The
+largest structural change may be the ability to move collateral and
+settle transactions outside business hours, rather than a wholesale
+switch in household money.</p>
+<section id="forces-through-20302035" class="level3">
+<h3>Forces through 2030–2035</h3>
+<p>Regulation is the first force. Clear rules on issuer eligibility,
+reserve custody, redemption, insolvency, disclosure and supervisory
+access can support adoption, but different national regimes may produce
+fragmented tokens. Cross-border recognition is especially important: a
+token redeemable in one jurisdiction may not be accepted as settlement
+in another. Stablecoin rules will also be tested by rewards, wallet
+arrangements and products that divide the issuer from the
+customer-facing platform.</p>
+<p>Interoperability is the second force. A token that operates only on
+one bank’s ledger has limited network value. Shared standards must
+specify identity, permissions, settlement finality, transaction
+screening, error handling and governance. Interoperability need not mean
+one global ledger. It may mean agreed interfaces between bank networks,
+payment systems and central-bank settlement services. The challenge is
+to connect systems without creating a single operational concentration
+point.</p>
+<p>Collateral and securities settlement are the third force. Tokenised
+government securities, money-market fund shares and deposits can
+potentially move together, reducing the time between payment and
+delivery. The institutional benefit is strongest where there is a real
+cost from trapped collateral, failed settlement or manual
+reconciliation. It is weaker where conventional systems already deliver
+reliable same-day settlement at low cost. A pilot that demonstrates a
+transfer is not enough; the test is repeat volume, reduced balance usage
+and reliable performance during stress.</p>
+<p>Customer behaviour is the fourth force. The adoption threshold is not
+a wallet download; it is repeated use for payroll, supplier payments,
+commerce, treasury or collateral. For households, deposit insurance,
+dispute resolution, privacy and convenience may matter more than
+settlement speed. For corporates, programmability is valuable only if it
+reduces reconciliation, counterparty or liquidity costs. In emerging
+markets, access to a stable foreign currency can be a stronger driver
+than a marginal improvement in domestic payment speed.</p>
+<p>By 2030–2035, a plausible base case is wider institutional use of
+tokenised deposits and tokenised collateral, with stablecoins remaining
+significant in crypto markets and some cross-border or dollar-savings
+use. Retail CBDC outcomes will remain country-specific. This is a
+scenario, not a dated product forecast. A step-change would require
+broad merchant acceptance, predictable law, simple redemption and
+evidence that customers hold tokens through ordinary market conditions,
+not just during a technology trial.</p>
+</section>
+<section id="indicators-to-watch" class="level3">
+<h3>Indicators to watch</h3>
+<p>Treasurers and analysts should track: stablecoin balances by currency
+and issuer; the share of reserves in bank deposits versus government
+securities; redemption performance under stress; evidence of payment use
+outside exchange settlement; bank deposit pricing and runoff by customer
+type; tokenised-deposit balances and repeat transaction volumes; the
+proportion of transactions settling in central-bank money; settlement
+fails and intraday credit usage; customer concentration by wallet and
+platform; and incidents involving keys, smart contracts or ledger
+outages.</p>
+<p>For each indicator, establish a baseline and a denominator.
+Stablecoin growth should be compared with transaction deposits, not only
+with crypto-market capitalisation. Tokenised-deposit volumes should be
+separated into transfers that replace an existing bank payment and
+activity that creates new business. A CBDC pilot should be assessed
+against users who transact repeatedly, not registrations alone.
+Liquidity analysis should use peak-hour and weekend outflows as well as
+monthly averages.</p>
+</section>
+<section id="practical-agenda-by-role" class="level3">
+<h3>Practical agenda by role</h3>
+<p>A treasurer should map deposit concentrations and identify which
+balances are operational, rate-sensitive or held through intermediaries.
+Run separate scenarios for customer deposits leaving the bank, reserve
+deposits returning to the same bank, reserves returning elsewhere, and
+funding replaced by wholesale issuance. Stress the tenor and price of
+replacement funding, not just the net outflow. Confirm whether tokenised
+balances count toward operational liquidity, how they reconcile
+overnight and who can freeze or transfer them in a disruption. Do not
+treat all stablecoin reserve deposits as stable core funding.</p>
+<p>A structurer should document the claim and settlement chain for every
+product. Identify the legal issuer, holder rights, redemption timing,
+custodian, reserve assets, governing law, insolvency treatment,
+settlement asset and ledger operator. For a tokenised deposit, confirm
+that transfers update the bank’s deposit liability and that controls
+cover sanctions screening, permissions, transaction limits and erroneous
+transfers. For collateral transactions, specify when delivery and
+payment become final, what happens if one ledger is unavailable and
+whether the transaction creates intraday credit exposure.</p>
+<p>A bank analyst should separate three earnings channels. The first is
+deposit substitution and repricing. The second is fee income or cost
+savings from payment and collateral services. The third is
+implementation and control expense, including duplicated infrastructure
+and resilience requirements. Do not infer direct exposure from aggregate
+bank earnings or token market size. AGG’s global figures—US$1,978.9bn of
+2028 NII and US$1,048.7bn of net income across 143 banks—are useful
+denominators for transparent stress scenarios, but they do not contain
+the customer-level data needed to estimate token-driven runoff. State
+the assumed runoff, replacement cost, pass-through and adoption rate
+explicitly.</p>
+<p>The best institutional discipline is to distinguish a new
+representation from a new economic claim. A deposit moved to a ledger
+can still be bank funding. A stablecoin reserve held at a bank is not
+necessarily a stable customer deposit for that bank. A faster payment
+rail is not a CBDC. A pilot is not recurring adoption. Once those
+distinctions are kept clear, the analysis becomes a conventional
+exercise in liability behaviour, liquidity, legal claims and unit
+economics—with new operational risks, but no need to abandon
+balance-sheet logic.</p>
+</section>
 </section>
 <section id="recap" class="level2">
 <h2>Recap</h2>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bank Sector Research Desk · Visual Dashboard</title>
-<link rel="stylesheet" href="desk.css?v=3">
+<link rel="stylesheet" href="desk.css?v=5">
 </head><body id="vis">
 <header class="top"><div class="bar">
 <a class="brand" href="visual.html">Bank Sector Research Desk</a>
@@ -64,10 +64,20 @@
 <div class="grid2"><div><h3>RoTE path against cost of equity</h3><div id="vpath"></div></div><div><h3>What moves the value (% change)</h3><div id="vtor"></div></div></div>
 <h3>Sensitivity grid: normalised core RoTE vs cost of equity (P/TBV)</h3><div class="scroll"><table class="t" id="vgrid"></table></div>
 <p class="note">Core RoTE strips out the return earned on surplus capital, which is valued separately at book. The downturn stress applies the template's shocks to margin, credit cost, fees, trading and cost of equity in full for years 1–3 and at half strength afterwards.</p></div>
+<div class="card" id="vglc"><h2>At a glance: our call in 60 seconds</h2><div id="vgl"></div></div>
 <div class="card"><h2>Financial statements</h2><div class="controls" id="vccy"><button class="btn on" data-c="loc">Local currency</button><button class="btn" data-c="usd">US dollars</button></div>
 <p class="note" id="vfxn"></p><div class="grid2"><div><h3>Balance sheet</h3><div class="scroll" id="vbs"></div></div><div><h3>Income statement</h3><div class="scroll" id="vis_"></div></div></div>
 <h3>Business mix</h3><div id="vseg"></div></div>
-<div class="card"><h2>Swaps, hedges and ALM scoreboard</h2><div id="vhedge"></div></div>
+<div class="card"><h2>Swaps, hedges and ALM scoreboard (our model)</h2><div id="vhedge"></div></div>
+<div class="card"><h2>Our estimates: 2027E–2028E</h2><p class="note">Own model, built only from company filings, central-bank and official statistics, and market prices. Starting point is the reported 2026 run-rate. NII = last year's NII grown with balances, plus the disclosed (or peer-calibrated) rate sensitivity times our policy-rate change, plus the hedge roll-over uplift.</p>
+<div class="grid2"><div><h3>P&amp;L and returns</h3><div id="vest"></div></div><div><h3>NII bridge</h3><div id="vnii"></div><h3>Rate path we use</h3><div id="vrates"></div></div></div>
+<div class="grid2"><div><h3>Capital generation and distributions</h3><div id="vcap"></div></div><div><h3>Rates, AOCI and capital</h3><div id="vcapr"></div></div></div>
+<h3>Evidence from filings</h3><div id="vev" class="note"></div></div>
+<div class="card"><h2>How the business breaks down</h2><div id="vbz"></div></div>
+<div class="card"><h2>What our model tells management</h2><p class="note">Each shock is applied on its own to our 2028E estimates; bars show the change in 2028E RoTE (percentage points), ranked by size. Cushions show how far things can move before RoTE falls to the cost of equity.</p><div class="grid2"><div id="vmgc"></div><div id="vmgk"></div></div><h3>What to watch</h3><div id="vwa"></div></div>
+<div class="card"><h2>What a structurer could suggest</h2><div id="vst"></div></div>
+<div class="card"><h2>How it compares: home market, region and the world</h2><div class="scroll" id="vpe"></div></div>
+
 <div class="card"><h2>All 145 banks: model value against the market</h2><p>Each dot is a listed bank. Above the dashed line the model value is higher than the market price, and below it the price already needs more than our normalised returns. Click a dot to load that bank. Values are capped at 5x.</p><div id="vall"></div><div id="vleg" class="note"></div></div>
 <p class="note">An educational framework, not a recommendation. It uses no broker ratings or price targets. Inputs come from company disclosures and December 2026 market data.</p>
 </section>
@@ -81,6 +91,6 @@
 <div class="tip" id="tip"></div>
 <script src="data.js?v=2"></script>
 <script src="desk.js?v=4"></script>
-<script src="val.js?v=1"></script>
-<script src="valuation.js?v=1"></script>
+<script src="val.js?v=4"></script>
+<script src="valuation.js?v=4"></script>
 </body></html>

@@ -274,6 +274,618 @@ cost side of AI.</li>
 <li>Watch <strong>customer-agent and open-banking</strong> rules: they
 decide whether AI raises deposit betas.</li>
 </ol>
+<!--g5-->
+</section>
+<section
+id="from-batch-processing-to-general-purpose-models-what-changed-and-what-did-not"
+class="level2">
+<h2>21.9 From batch processing to general-purpose models: what changed,
+and what did not</h2>
+<p>Banking technology has repeatedly changed the cost and speed of
+handling information. The important distinction is that earlier waves
+mostly automated defined transactions; modern AI can also interpret
+unstructured material and produce a first draft of a decision or
+response. That widens the possible use cases, but does not remove the
+need for accountable human judgement, reliable data or controls.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Period</th>
+<th>Episode and named systems</th>
+<th>Banking significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1970s</td>
+<td>CHIPS began operating in 1970 for large-value dollar payments. SWIFT
+was founded in 1973 and began live messaging in 1977.</td>
+<td>Banks standardised and accelerated payment messages. The systems
+moved instructions, not the underlying need to reconcile, screen and
+settle transactions.</td>
+</tr>
+<tr>
+<td>1980s</td>
+<td>ATMs spread beyond early adopters; credit bureaus and statistical
+scoring became more influential in US consumer lending.</td>
+<td>Routine cash access became cheaper per transaction. Credit decisions
+became more repeatable, while banks still needed staff to handle
+exceptions and customer contact.</td>
+</tr>
+<tr>
+<td>1990s</td>
+<td>The internet became a distribution channel. Security First Network
+Bank opened as an internet-only bank in 1995; SWIFT introduced SWIFTNet
+in 2002.</td>
+<td>Banks began serving customers and exchanging instructions
+electronically. Legacy core systems remained a constraint: a new channel
+did not automatically simplify the underlying account architecture.</td>
+</tr>
+<tr>
+<td>2000s</td>
+<td>Online banking, automated clearing and straight-through processing
+matured.</td>
+<td>Standard transactions could pass through with less manual
+intervention. Poor reference data, exceptions and fragmented systems
+continued to generate costly repair work.</td>
+</tr>
+<tr>
+<td>2010s</td>
+<td>Smartphones, cloud services and machine-learning fraud systems
+became ordinary parts of bank technology strategies. DBS and other
+digital leaders invested in mobile-first services; Nubank built a large
+digital distribution model in Brazil.</td>
+<td>Data and distribution became strategic assets. Machine learning was
+effective in bounded tasks such as ranking suspicious transactions, but
+model outputs were usually scores rather than open-ended explanations or
+actions.</td>
+</tr>
+<tr>
+<td>2019–22</td>
+<td>JPMorgan described COiN, its contract-intelligence system, as able
+to review large volumes of commercial loan agreements. ChatGPT became
+publicly available in November 2022.</td>
+<td>Banks had already automated document extraction, but generative
+models made conversational interfaces and text production accessible to
+many more employees. A public chatbot was not, by itself, suitable for
+confidential bank work.</td>
+</tr>
+<tr>
+<td>2023–26</td>
+<td>Banks moved from experiments towards controlled internal assistants,
+software-development support and task-specific agents. The EU AI Act
+entered into force in 2024, with obligations phased in.</td>
+<td>The strategic question shifted from whether a model can answer a
+question to whether an entire controlled process can be redesigned,
+measured and operated safely at scale.</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: CHIPS, SWIFT, Security First Network Bank, European Union
+and JPMorgan Chase public histories and disclosures (various years);
+European Union, 2024.</p>
+<p>Three historical lessons matter. First, infrastructure adoption is
+not the same as productivity: SWIFT made messages more standard, but
+banks still had to maintain customer records and manage exceptions.
+Second, an interface can create more work as well as remove it. ATMs
+changed branch work; online banking created digital servicing, fraud and
+authentication requirements. Third, benefits depend on complementary
+investment. A model placed on top of poor data and fragmented
+permissions can make a bad process faster without making it better.</p>
+<p>The new feature is flexibility. A conventional rules engine generally
+applies pre-defined logic to structured fields. A language model can
+summarise a covenant, compare a customer letter with a policy, or draft
+a response. But it can also produce a fluent error. Banks therefore need
+a distinction between assistance and authority: an assistant may prepare
+evidence or propose an action, while an authorised system and person
+retain control over consequential decisions.</p>
+<p>By 2026, the likely dividing line is not simply between banks that
+have a model and those that do not. It is between banks that can connect
+models to governed data, identity controls, workflow records and tested
+fallback processes, and those that run isolated demonstrations. The
+history of technology in banking suggests that the first group can scale
+capability. It does not establish that the group will retain all the
+economic value.</p>
+</section>
+<section
+id="the-operating-mechanics-where-value-is-created-where-it-leaks-and-two-bank-scale-calculations"
+class="level2">
+<h2>21.10 The operating mechanics: where value is created, where it
+leaks, and two bank-scale calculations</h2>
+<p>The useful unit of analysis is a process, not a model. A process has
+a volume, a cost per case, a rate of exceptions, a service standard and
+a consequence when it fails. AI creates value only if it improves one or
+more of those measures after implementation, review and control
+costs.</p>
+<p>A practical cost bridge is:</p>
+<p>Annual net benefit = cases handled × (old cost per case − new cost
+per case) − recurring technology cost − control cost − annualised change
+cost − loss from errors.</p>
+<p>That expression is deliberately broader than staff time. A bank may
+save minutes per case but retain the same staffing level because service
+volumes rise, queues are reallocated, or employees spend longer on
+difficult cases. Conversely, faster decisions may produce value through
+customer retention or lower operational losses even when payroll changes
+little.</p>
+<section id="worked-example-21.3-document-operations-at-a-large-bank"
+class="level3">
+<h3>Worked example 21.3 — document operations at a large bank</h3>
+<p>Assume a large international bank processes 12 million
+business-customer documents a year. Documents include company records,
+invoices and loan-supporting material. These are illustrative
+assumptions, not a claim about a named bank.</p>
+<ol type="1">
+<li>Each document currently consumes 4.0 minutes of direct handling.
+Total handling time is 12,000,000 × 4.0 = 48,000,000 minutes.</li>
+<li>Convert minutes to hours: 48,000,000 ÷ 60 = 800,000 hours.</li>
+<li>At 1,600 productive hours per employee each year, the work
+represents 800,000 ÷ 1,600 = 500 full-time-equivalent years.</li>
+<li>At a fully loaded annual employment cost of US$90,000, the direct
+annual labour pool is 500 × US$90,000 = US$45.0m.</li>
+<li>Suppose a model extracts and classifies information correctly enough
+to reduce average handling time by 45%, from 4.0 to 2.2 minutes. The
+time released is 12,000,000 × (4.0 − 2.2) = 21,600,000 minutes, or
+360,000 hours.</li>
+<li>That equals 360,000 ÷ 1,600 = 225 FTEs, and a theoretical labour
+value of 225 × US$90,000 = US$20.25m a year.</li>
+<li>Suppose 20% of cases still require full manual review and 10% need
+additional exception handling. To avoid double-counting, assume measured
+time-and-motion testing shows only 70% of the theoretical time value can
+actually be removed or redeployed. Realisable value is US$20.25m × 70% =
+US$14.175m.</li>
+<li>Annual model, integration and infrastructure costs are US$4.0m.
+Independent testing, monitoring, information security and audit cost
+US$2.5m. Annualised implementation cost is US$1.5m. Total annual cost is
+US$4.0m + US$2.5m + US$1.5m = US$8.0m.</li>
+<li>Expected error and remediation cost is estimated at US$1.0m
+annually. Net annual benefit is US$14.175m − US$8.0m − US$1.0m =
+US$5.175m.</li>
+</ol>
+<p>The result is positive but much smaller than the headline labour
+pool. If released hours are not converted into lower hiring, fewer
+contractors, increased capacity or demonstrably better service, even the
+US$14.175m realisable value is not a cash saving. The bank should
+therefore report both capacity released and expense removed, rather than
+calling them the same thing.</p>
+</section>
+<section
+id="worked-example-21.4-a-deposit-retention-assistant-and-the-cost-of-competing-for-balances"
+class="level3">
+<h3>Worked example 21.4 — a deposit-retention assistant and the cost of
+competing for balances</h3>
+<p>An assistant that helps customers compare savings products can
+increase retention, but it can also make rate differences easier to
+find. Consider a bank with US$80bn of rate-sensitive deposits. The
+calculation below isolates the pricing effect; it does not forecast a
+particular bank.</p>
+<ol type="1">
+<li>Assume the assistant and related service improvements retain an
+additional US$4bn of balances that would otherwise leave. That is US$4bn
+÷ US$80bn = 5% of the starting balance pool.</li>
+<li>Assume the retained balances would have left for wholesale funding
+costing 4.50%. The avoided annual funding cost is US$4bn × 4.50% =
+US$180m.</li>
+<li>To retain those customers, the bank raises the deposit rate on the
+US$4bn by 35 basis points, or 0.35%. The extra interest expense is
+US$4bn × 0.35% = US$14m.</li>
+<li>Assume the bank also raises rates by 10 basis points on the other
+US$76bn because customers compare rates more easily. The additional
+expense is US$76bn × 0.10% = US$76m.</li>
+<li>Gross funding benefit after the targeted repricing is US$180m −
+US$14m = US$166m. After the broader repricing, the net annual benefit is
+US$166m − US$76m = US$90m.</li>
+<li>If the assistant costs US$12m annually to run and control, the
+residual before tax is US$90m − US$12m = US$78m.</li>
+<li>If the broader rate response is 20 basis points rather than 10, its
+cost is US$76bn × 0.20% = US$152m. The residual becomes US$166m −
+US$152m − US$12m = US$2m.</li>
+</ol>
+<p>This is why customer-facing automation cannot be judged as a
+contact-centre project alone. It can affect the price sensitivity of the
+liability franchise. A credible test should measure incremental retained
+balances, the rate paid on those balances, changes in rates paid to
+customers who would have stayed anyway, and substitution into other
+products.</p>
+<p>For both examples, controls belong inside the process design. Measure
+accuracy by document type and customer group, not only as one average.
+Set thresholds at which a human must review the result. Record the model
+version, evidence used, overrides and final action. Test degraded
+service if the model or vendor is unavailable. For credit, eligibility,
+fraud blocks and financial-crime decisions, legal duties and adverse
+customer outcomes matter alongside speed. A faster incorrect decision
+can increase remediation expense, conduct risk and litigation
+exposure.</p>
+</section>
+</section>
+<section
+id="the-same-model-meets-different-markets-regional-operating-and-supervisory-differences"
+class="level2">
+<h2>21.11 The same model meets different markets: regional operating and
+supervisory differences</h2>
+<p>Banks do not face one global AI market. Their feasible uses are
+shaped by language, payment rails, customer identity systems, data
+rules, supervisory expectations, vendor concentration and the structure
+of the workforce. The table gives broad tendencies rather than a
+description of every bank in each jurisdiction.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Market</th>
+<th>Features that affect deployment</th>
+<th>Practical implication for bank analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United States</td>
+<td>Large technology ecosystem, deep cloud and model-provider markets,
+extensive consumer-credit data and a complex federal and state
+supervisory structure. Federal Reserve and other agencies have
+long-standing model-risk expectations, including SR 11-7 (Federal
+Reserve, 2011).</td>
+<td>Scale and data can support rapid pilots, but model governance,
+fair-lending obligations, privacy and third-party risk can limit where
+automated decisions are used. Examine whether productivity is reflected
+in actual operating expense and service levels.</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>Common banking supervision under the Single Supervisory Mechanism,
+but national languages, legal processes and legacy systems remain
+diverse. The AI Act, GDPR and DORA create relevant obligations; the AI
+Act applies on a phased timetable (European Union, 2024).</td>
+<td>Shared platforms can lower unit cost, while translation, data
+location, outsourcing and risk classification add work. Check whether a
+claimed group-wide process is genuinely standardised across legal
+entities.</td>
+</tr>
+<tr>
+<td>United Kingdom</td>
+<td>A concentrated banking market, strong digital usage and established
+conduct and operational-resilience supervision. PRA model-risk guidance
+for banks is set out in SS1/23 (PRA, 2023).</td>
+<td>The ability to deploy across a large domestic customer base is an
+advantage. Governance of models, outsourcing, customer treatment and
+operational resilience remains central; an efficiency claim should
+include oversight and fallback costs.</td>
+</tr>
+<tr>
+<td>Nordics</td>
+<td>High digital adoption, mature electronic identity and payment
+services, and relatively small, open banking markets. Denmark, Sweden
+and Finland are in the EU; Norway participates in the EEA
+framework.</td>
+<td>Digital identity and standardised processes can make document and
+service automation easier. Smaller national markets and language
+differences mean that scale usually comes from shared regional
+platforms, not one local market alone.</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>A concentrated, international financial centre with substantial
+wealth management and cross-border activity. FINMA has addressed
+operational and technology risks in its supervisory work.</td>
+<td>Document analysis, research support and client servicing are
+plausible areas, but confidentiality, cross-border data handling and
+reputational sensitivity make private deployments and tight access
+controls important.</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>Large incumbent banks, a mature but ageing customer base,
+Japanese-language requirements and a policy focus on digital
+transformation.</td>
+<td>Automation can address labour availability and back-office
+complexity. Japanese-language accuracy, integration with long-lived
+systems and customer accessibility are as important as model
+capability.</td>
+</tr>
+<tr>
+<td>China</td>
+<td>Large domestic digital platforms, extensive mobile payments and a
+distinct regulatory environment for data, algorithms and generative AI.
+Rules for generative AI services took effect in 2023 (CAC and other
+Chinese authorities, 2023).</td>
+<td>Strong domestic scale can support customer and payment use cases,
+but banks must work within local data, cybersecurity and service rules.
+Comparisons with Western bank deployments need to account for different
+platforms and access to data.</td>
+</tr>
+<tr>
+<td>India</td>
+<td>Rapid growth in digital payments and public digital infrastructure,
+including UPI and Aadhaar-based services, alongside wide variation in
+language, income and connectivity. RBI supervises a fast-changing
+financial system.</td>
+<td>Low-cost, high-volume service and fraud tasks can have substantial
+potential. A model must handle multiple languages and uneven data
+quality; identity, consent, fraud and consumer-protection controls
+remain essential.</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>A concentrated banking system, strong electronic payments,
+open-banking arrangements and APRA operational-risk and
+information-security standards, including CPS 230 and CPS 234.</td>
+<td>Shared infrastructure can support scale, while third-party
+concentration and resilience deserve close attention. Look for evidence
+that AI is controlled within broader service-provider and
+operational-resilience frameworks.</td>
+</tr>
+<tr>
+<td>Brazil</td>
+<td>High digital-payment usage, Pix, a large domestic retail market and
+a significant fintech presence. The data-protection framework includes
+LGPD; the Central Bank of Brazil oversees payment and financial
+stability matters.</td>
+<td>Competition makes customer acquisition, fraud prevention and service
+cost important. Digital scale is a potential advantage, but payment
+fraud, identity abuse and the economics of servicing diverse customers
+can absorb gains.</td>
+</tr>
+<tr>
+<td>Gulf</td>
+<td>Rapid investment in digital banking, high mobile usage in several
+markets, differing national rules and a substantial role for
+government-backed digital programmes. The UAE and Saudi Arabia are
+important centres, but the region is not a single regulatory
+jurisdiction.</td>
+<td>Newer platforms can avoid some legacy constraints and support
+multilingual service. Smaller domestic markets, reliance on external
+technology providers and differing data rules mean that governance and
+vendor exit plans are key.</td>
+</tr>
+</tbody>
+</table>
+<p>The comparison is not a league table. An excellent identity system
+can reduce onboarding friction but does not itself prove that an AI
+model makes better decisions. A large home market can support fixed-cost
+investment, yet also attract stronger price competition. A bank analyst
+should distinguish three types of advantage: data access under lawful
+authority, process standardisation, and purchasing or engineering scale.
+Each can be replicated or constrained in a different way.</p>
+<p>Regional comparisons should also adjust for the work being automated.
+A bank with a large branch network may show less immediate reduction in
+central processing costs than a bank with a highly digital customer
+base. A cross-border bank can have a large apparent opportunity in
+translation and document review, but local rules and language-specific
+error rates may require separate systems and review. For a
+vendor-dependent bank, the important question is not only the vendor’s
+model quality but also its ability to change providers, export records
+and maintain service during an outage.</p>
+</section>
+<section
+id="the-2026-debate-a-productivity-engine-or-a-costly-transfer-to-customers-and-suppliers"
+class="level2">
+<h2>21.12 The 2026 debate: a productivity engine, or a costly transfer
+to customers and suppliers?</h2>
+<p>The live question is whether AI will raise the average bank’s durable
+return on tangible equity, rather than whether it can improve selected
+tasks. The two sides are both credible.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>The productivity case</th>
+<th>The leakage and risk case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Many bank processes are information-heavy and repeatable. A small
+reduction in handling time across millions of cases can create material
+capacity.</td>
+<td>Capacity is not automatically cash. Banks may retain staff, serve
+more volume, or use time savings to clear backlogs without reducing
+expense.</td>
+</tr>
+<tr>
+<td>Software assistance, document interpretation and customer support
+can shorten delivery cycles and broaden service.</td>
+<td>Cloud, model, integration, security, testing and specialist
+oversight costs recur. Dependence on a small number of providers can
+weaken bargaining power.</td>
+</tr>
+<tr>
+<td>Better detection may reduce fraud and operational losses; faster
+service may protect customers and balances.</td>
+<td>Attackers can use the same broad technology to scale social
+engineering and automate discovery. A single major incident can erase
+years of incremental operating savings.</td>
+</tr>
+<tr>
+<td>Large banks can spread fixed investment across more customers and
+processes.</td>
+<td>Standard tools diffuse, and price, deposit rates and service
+expectations compete away part of the benefit. The customer may capture
+more value than the bank.</td>
+</tr>
+</tbody>
+</table>
+<p>Our quantified stance is cautious: an industry-wide AI contribution
+of 0–2% to annual net income by 2030, after running costs, controls and
+competitive pass-through, is a more defensible central range than
+assuming a wholesale transformation of bank profitability. The lower end
+corresponds to gross time savings that are mostly absorbed by higher
+service volumes, investment and competition. The upper end requires
+measurable expense removal, better loss outcomes or revenue retention at
+banks with the operational capacity to scale. This is our judgement, not
+an output calculated directly by AGG.</p>
+<p>AGG provides a useful scale check, but it does not contain AI
+adoption, expense, productivity or cyber-loss measures. Its 143-bank
+global model has 2028 net income of US$1,048.7bn and market
+capitalisation of US$10,091.7bn. One per cent of modelled 2028 net
+income is US$1,048.7bn × 0.01 = US$10.487bn. Two per cent is
+US$1,048.7bn × 0.02 = US$20.974bn. The proposed 0–2% range therefore
+corresponds to US$0–21.0bn a year at that earnings scale. It should not
+be read as a forecast embedded in AGG or as a claim that AI explains the
+model’s earnings growth.</p>
+<p>For context, AGG’s global net income rises from US$966.7bn at the
+starting point to US$1,048.7bn in 2028, an increase of US$82.0bn. The
+arithmetic is US$1,048.7bn − US$966.7bn = US$82.0bn. AI’s plausible
+contribution in our range would thus be modest compared with the full
+movement in modelled earnings, and other forces such as rates, credit,
+fees, wages and capital distributions dominate the near-term forecast.
+The regional data also show why one global AI margin is implausible:
+AGG’s 2028 median RoTE ranges from 12.24% in Asia-Pacific to 18.9% in
+the Americas, while Europe is 15.53% and Middle East and Africa is
+17.28%. Those differences are not evidence of AI effects; they indicate
+differing starting economics against which any benefit must be
+tested.</p>
+<p>The debate is sometimes framed as a choice between a
+five-to-ten-point cost-to-income improvement and no benefit at all. That
+is too blunt. The right outcome can be higher throughput, fewer service
+failures or lower loss rates without a large near-term expense decline.
+Equally, a bank can report lower handling time while its economics
+worsen if model and cyber costs rise, or if customers use automation to
+obtain better prices.</p>
+<p>A useful test for claims is to demand a three-part bridge: (1) gross
+process benefit with volume and error rates stated; (2) cash retained
+after technology, control and implementation costs; and (3) value
+retained after customer repricing, competitive response and risk losses.
+If management provides only user counts, hours reportedly saved or a
+long list of use cases, the evidence is not yet sufficient to assign a
+durable earnings contribution.</p>
+</section>
+<section
+id="from-now-to-2035-indicators-to-monitor-and-actions-for-finance-professionals"
+class="level2">
+<h2>21.13 From now to 2035: indicators to monitor and actions for
+finance professionals</h2>
+<p>The next decade is likely to be a contest in operating design as much
+as model quality. Models will improve, but they will also become cheaper
+and more widely available. The scarce capabilities are likely to be
+well-governed data, clean process ownership, reliable identity and
+permissions, the ability to measure outcomes, and the discipline to stop
+systems from taking actions beyond their authority.</p>
+<section id="forces-through-203035" class="level3">
+<h3>Forces through 2030–35</h3>
+<p>First, agents may move from answering a question to completing a
+bounded workflow: collecting evidence, checking required fields,
+preparing a case and requesting approval. The control challenge rises
+with the duration and authority of the task. A bank should expect
+separate limits for reading, drafting, changing a record, initiating a
+payment and making a credit decision. The more consequential the action,
+the more important human approval, transaction limits and a complete
+audit trail become.</p>
+<p>Second, customer agents may alter distribution. An assistant acting
+for a customer could compare deposit rates, loan terms or payment
+services across providers. Whether that produces a major change depends
+on customer permissions, access to account data, provider interfaces and
+liability when an agent makes a mistake. Banks may respond with their
+own assistants, but the commercial question is who owns the customer
+relationship and who pays for distribution.</p>
+<p>Third, suppliers will embed AI in core platforms, payment services
+and customer-management software. This can extend capability to smaller
+banks, but it may also concentrate operational dependencies. A model or
+cloud outage can become a bank-service outage. Migration rights, data
+portability, audit access, subcontractor visibility and tested
+continuity arrangements therefore have economic value, not just
+compliance value.</p>
+<p>Fourth, regulation and assurance will mature unevenly across
+jurisdictions. Financial institutions will need to map the intended use
+of each system to privacy, consumer, credit, employment,
+operational-resilience and model-risk requirements. A general-purpose
+model may be low consequence in internal summarisation and high
+consequence when used to determine eligibility or block a payment.
+Governance should follow the use and the impact, not merely the model
+label.</p>
+<p>Fifth, workforce effects will be gradual and uneven. Reduced
+entry-level work can weaken the future pipeline of experienced
+operations specialists if junior employees no longer learn how
+exceptions arise. Banks will need to decide which activities to
+automate, which to redesign and which to retain as training grounds for
+judgement. A short-term reduction in processing expense can carry a
+longer-term cost if expertise disappears.</p>
+</section>
+<section id="indicators-to-watch" class="level3">
+<h3>Indicators to watch</h3>
+<ul>
+<li>Cash expense removed: staff expense, contractor expense and external
+processing costs, reported separately from estimated hours
+released.</li>
+<li>Unit economics: cost per case and end-to-end resolution time, split
+by product, language, customer type and exception status.</li>
+<li>Quality: error, override, complaint, remediation and repeat-contact
+rates. Faster completion is not an improvement if correction work
+rises.</li>
+<li>Revenue and balance outcomes: customer retention, deposits, product
+conversion and pricing differences between assisted and unassisted
+journeys. Separate genuine incremental outcomes from customers who would
+have acted anyway.</li>
+<li>Technology economics: annual model and cloud spend, inference cost
+per completed case, implementation expense, vendor concentration and the
+cost of independent testing.</li>
+<li>Risk: incidents involving unauthorised access, data leakage, fraud,
+model misuse or service failure; time to detect and recover; and the
+losses and customer remediation attached to them.</li>
+<li>Workforce: hiring plans, attrition, redeployment and the proportion
+of released capacity converted into lower expense or greater verified
+output.</li>
+<li>Supervisory evidence: findings on model inventories, third-party
+oversight, data governance, resilience, explainability and customer
+treatment.</li>
+</ul>
+</section>
+<section id="what-a-treasurer-structurer-or-analyst-should-do"
+class="level3">
+<h3>What a treasurer, structurer or analyst should do</h3>
+<p>A treasurer should treat AI as a possible change in balance-sheet
+behaviour, not merely an expense programme. Scenario analysis should
+vary deposit retention, customer repricing and funding substitution
+separately. In the worked deposit example, changing the repricing
+response on the US$76bn base from 10 to 20 basis points turns a US$78m
+residual benefit into US$2m. That sensitivity is more decision-useful
+than a single adoption forecast. Treasurers should also test whether
+customers can compare and move balances faster, whether bank-specific
+loyalty remains valuable, and how liquidity assumptions behave in a
+stressed digital run.</p>
+<p>A structurer should identify where AI changes the underlying
+contractual or operational risk. For a product with optional prepayment
+or deposit withdrawal, faster customer comparison may change behaviour
+even where the legal terms are unchanged. For a transaction that relies
+on model-based monitoring, define responsibility for data quality,
+review, escalation and outages. When models affect eligibility, pricing
+or limits, stress testing should include correlated errors and sharp
+changes in customer behaviour, not only an average accuracy score.</p>
+<p>A bank analyst should build a small evidence ledger for each material
+claim. Record the process, baseline period, annual volume, old and new
+unit cost, error and exception rates, annual recurring costs, one-off
+investment, staff actions and the date when cash effects appear. Keep
+management estimates separate from reported expense movements. Compare
+like with like across banks: a bank that moves work to a vendor may
+report lower staff expense while total processing expense remains
+unchanged.</p>
+<p>For valuation and earnings work, use scenarios rather than a single
+AI uplift. A downside case can combine modest realised productivity with
+higher control costs and stronger price competition. A base case can
+credit only benefits supported by operating data and cash conversion. An
+upside case can allow additional share gains where the bank demonstrates
+scalable distribution or materially better risk outcomes. Do not assign
+the whole theoretical time value to earnings, and do not count the same
+efficiency benefit in both lower expenses and higher growth.</p>
+<p>The practical conclusion to 2035 is not that every bank will become
+an AI winner. It is that the technology will increasingly be part of the
+operating baseline, much as digital payments and online servicing became
+ordinary infrastructure. The differentiators will be execution, customer
+trust, risk control and the ability to keep a share of the value. The
+best evidence will remain operational: lower total cost for an
+equivalent service, or better service and risk outcomes at a cost
+customers are willing to fund.</p>
+</section>
 </section>
 <section id="recap" class="level2">
 <h2>Recap</h2>

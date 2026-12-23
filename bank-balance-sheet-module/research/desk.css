@@ -69,3 +69,10 @@ input[type=range]{accent-color:var(--teal)}
 @media(max-width:600px){.sl{grid-template-columns:1fr 60px}.sl span{grid-column:1/3}}
 #valuation #vhedge,#valuation #vseg,#valuation .scroll{overflow-x:auto;max-width:100%}#valuation .controls{flex-wrap:wrap}#valuation svg{max-width:100%}
 #valuation .grid2>div{min-width:0}#valuation .card{overflow-x:auto}
+#vmgk .kpis{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0}
+#vmgk .kpi b,#vmgk .kpi span{display:block}
+#vwa{overflow-x:auto}#vwa table{min-width:640px}
+.cushs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cush{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}
+.cush .cv{font:600 22px 'IBM Plex Mono';color:var(--navy)}.cush .cl{font-size:12px;color:var(--mute)}
+#vbz table{min-width:720px}#vmgc table{min-width:420px}

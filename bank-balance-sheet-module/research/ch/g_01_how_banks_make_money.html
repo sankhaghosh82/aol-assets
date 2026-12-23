@@ -535,6 +535,616 @@ engines:</p>
 <p>Learning to weigh engines against brakes — and to see which ones the
 market is already pricing — is the skill the rest of this primer
 builds.</p>
+<!--g5-->
+</section>
+<section
+id="the-banking-model-under-stress-how-each-era-changed-the-economics"
+class="level2">
+<h2>1.10 The banking model under stress: how each era changed the
+economics</h2>
+<p>The broad history in section 1.7 describes the main eras. For an
+analyst, the sharper question is what each episode changed in the bank’s
+funding, pricing or risk-management machinery. The sequence below
+follows those mechanisms rather than treating crises as isolated
+events.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Date and episode</th>
+<th>Named institutions or systems</th>
+<th>Lasting change to bank economics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1973–74: oil shock, inflation and the Herstatt failure</td>
+<td>Bankhaus Herstatt; the correspondent-banking and foreign-exchange
+settlement system</td>
+<td>Herstatt failed after accepting Deutsche marks in Europe but before
+paying US dollars in New York. The resulting settlement exposure showed
+that a bank could be solvent on a balance-sheet view yet unable to
+complete a payment on time. Cross-border payment risk became a distinct
+control problem.</td>
+</tr>
+<tr>
+<td>1982–84: sovereign debt stress and a US banking failure</td>
+<td>Continental Illinois; the US interbank market</td>
+<td>Continental Illinois’ rapid wholesale funding outflows demonstrated
+that large banks could be vulnerable to concentrated institutional
+funding, not only retail runs. The episode strengthened supervisory
+attention to liquidity concentration and emergency support (Federal
+Reserve, 1984).</td>
+</tr>
+<tr>
+<td>1988–95: common capital measures and trading losses</td>
+<td>Basel I; Barings; ING Barings</td>
+<td>Basel I introduced a common international framework based on
+risk-weighted assets, giving banks a measurable capital constraint
+across borders (Basel Committee, 1988). Barings’ 1995 collapse, after
+unauthorised derivatives positions built up at its Singapore operation,
+showed that capital ratios do not substitute for position limits,
+independent control and timely management information.</td>
+</tr>
+<tr>
+<td>1997–98: currency and market-liquidity shocks</td>
+<td>Thai baht; Long-Term Capital Management (LTCM); major US and
+European dealer banks</td>
+<td>The Asian crisis exposed banks’ indirect exposure to
+foreign-currency mismatches among borrowers. LTCM’s near-collapse
+revealed how leverage and crowded trading positions could turn market
+losses into a threat to counterparties. The Federal Reserve Bank of New
+York coordinated private-sector action, while later reforms focused more
+closely on derivatives counterparty risk (Federal Reserve Bank of New
+York, 1998).</td>
+</tr>
+<tr>
+<td>2007–09: wholesale funding, securitisation and resolution</td>
+<td>Northern Rock; Lehman Brothers; Washington Mutual; the dollar swap
+lines</td>
+<td>Northern Rock’s run in 2007 made visible the fragility of a mortgage
+bank reliant on wholesale markets. Lehman’s failure in 2008 showed how
+derivatives, short-term funding and uncertainty about legal claims could
+transmit distress. Post-crisis rules added liquidity standards, recovery
+and resolution planning, and loss-absorbing debt; Basel III followed in
+2010 (Basel Committee, 2010).</td>
+</tr>
+<tr>
+<td>2011–12: sovereign-bank feedback in the euro area</td>
+<td>Dexia; Greek sovereign debt; TARGET2; the European Stability
+Mechanism</td>
+<td>Banks held large quantities of domestic sovereign debt, while
+governments were expected to support banks. Weak sovereigns therefore
+weakened banks, and weak banks increased contingent public liabilities.
+The European Banking Union subsequently created common supervision and a
+resolution framework, although national deposit-insurance arrangements
+remained important.</td>
+</tr>
+<tr>
+<td>2020: the pandemic shock</td>
+<td>Federal Reserve, ECB and Bank of England facilities;
+government-guaranteed lending schemes</td>
+<td>Central-bank facilities, fiscal guarantees and payment deferrals
+limited immediate funding and credit stress. The episode underlined that
+a bank’s earnings response to a shock can differ sharply from its
+liquidity response: funding may remain available while borrower
+repayment capacity deteriorates.</td>
+</tr>
+<tr>
+<td>2022–23: fast repricing and confidence shocks</td>
+<td>UK liability-driven investment (LDI); Silicon Valley Bank; Signature
+Bank; First Republic; Credit Suisse; UBS</td>
+<td>The UK gilt-market dislocation showed how collateral calls can force
+asset sales across connected institutions. Silicon Valley Bank
+demonstrated the interaction between long-duration securities, uninsured
+deposits and fast digital withdrawals. Credit Suisse’s emergency
+transfer to UBS showed that resolution tools and public liquidity
+arrangements differ materially by jurisdiction (Bank of England, 2022;
+Federal Reserve, 2023; FINMA, 2023).</td>
+</tr>
+<tr>
+<td>2024–26: divergent rules and business models</td>
+<td>Basel 3.1 implementation; private-credit funds; tokenised cash
+products</td>
+<td>The structural question is whether stricter bank requirements shift
+lending to less-regulated vehicles or whether banks retain the exposure
+through credit lines, warehouses and derivatives. The answer depends on
+the full chain of risk, not the legal name of the lender. The 2026
+aggregate model used later in this chapter is a forward-looking bank
+sample, not a record of a single realised outcome.</td>
+</tr>
+</tbody>
+</table>
+<p>The repeated lesson is that the bank model changes at the boundary
+between two systems: deposits and wholesale markets, banks and
+non-banks, or domestic and cross-border payments. When examining a new
+product, ask what obligation the bank has actually assumed, who can
+demand cash, and whether the bank can control the timing of that
+demand.</p>
+</section>
+<section
+id="the-mechanics-beneath-nii-repricing-hedges-and-credit-losses"
+class="level2">
+<h2>1.11 The mechanics beneath NII: repricing, hedges and credit
+losses</h2>
+<p>A bank’s reported margin is the result of different assets and
+liabilities resetting at different times. A one-percentage-point
+policy-rate move does not pass evenly through the balance sheet. The key
+objects are repricing dates, contractual floors, customer behaviour,
+hedge cash flows and the volume of each product. The examples below use
+annual run rates and US$ throughout; actual accounting results also
+reflect timing, day counts, accounting classification and management
+actions.</p>
+<section id="worked-example-1.4-a-100bp-rate-cut-through-a-large-bank"
+class="level3">
+<h3>Worked example 1.4 — a 100bp rate cut through a large bank</h3>
+<p>Consider a bank with US$500bn of assets: US$300bn of loans, US$100bn
+of securities, US$50bn of central-bank balances and US$50bn of other
+non-interest-earning assets. Funding comprises US$400bn of deposits,
+US$60bn of wholesale borrowing, US$15bn of other liabilities and US$25bn
+of equity.</p>
+<p>At the starting point, assume:</p>
+<ul>
+<li>US$300bn of loans earns 6.0%: US$300bn × 0.060 = US$18.00bn.</li>
+<li>US$100bn of securities earns 4.5%: US$100bn × 0.045 =
+US$4.50bn.</li>
+<li>US$50bn of cash earns 4.2%: US$50bn × 0.042 = US$2.10bn.</li>
+<li>Total interest income = US$18.00bn + US$4.50bn + US$2.10bn =
+US$24.60bn.</li>
+<li>US$280bn of interest-bearing deposits costs 3.2%: US$280bn × 0.032 =
+US$8.96bn.</li>
+<li>US$120bn of non-interest-bearing deposits costs an average 0.1%:
+US$120bn × 0.001 = US$0.12bn.</li>
+<li>US$60bn of wholesale funding costs 4.5%: US$60bn × 0.045 =
+US$2.70bn.</li>
+<li>Total interest expense = US$8.96bn + US$0.12bn + US$2.70bn =
+US$11.78bn.</li>
+<li>NII = US$24.60bn − US$11.78bn = US$12.82bn.</li>
+<li>NIM on US$450bn of interest-earning assets = US$12.82bn ÷ US$450bn =
+2.85%.</li>
+</ul>
+<p>Now apply a 100bp market-rate fall. Assume US$180bn of loans reset
+fully during the year, US$50bn of cash resets fully, and the securities
+are fixed-rate for this exercise. Loan income falls by US$180bn × 1.0% =
+US$1.80bn. Cash income falls by US$50bn × 1.0% = US$0.50bn. Total asset
+income falls by US$2.30bn.</p>
+<p>Assume a 60% deposit beta on the US$280bn interest-bearing deposit
+base. A 100bp market move then reduces the deposit rate by 100bp × 60% =
+60bp. Deposit expense falls by US$280bn × 0.60% = US$1.68bn. Assume half
+the wholesale funding reprices, so its expense falls by US$60bn × 50% ×
+1.0% = US$0.30bn. Total funding expense falls by US$1.68bn + US$0.30bn =
+US$1.98bn.</p>
+<p>The net annual NII change is −US$2.30bn + US$1.98bn = −US$0.32bn. New
+NII is US$12.82bn − US$0.32bn = US$12.50bn, a reduction of US$0.32bn ÷
+US$12.82bn = 2.5%. This is why the words asset-sensitive and
+liability-sensitive are shorthand, not conclusions: the answer depends
+on which balances reset, how quickly deposits reprice and which
+contracts have floors.</p>
+</section>
+<section
+id="worked-example-1.5-hedge-income-rolling-off-then-a-credit-shock"
+class="level3">
+<h3>Worked example 1.5 — hedge income rolling off, then a credit
+shock</h3>
+<p>Take a second bank with US$20bn of annual NII and US$100bn of
+notional in a portfolio of swaps and structural hedges. Suppose the old
+portfolio contributes an annual net spread of 1.0% to NII: US$100bn ×
+1.0% = US$1.00bn. As contracts mature, replacement hedges contribute
+only 0.2%: US$100bn × 0.2% = US$0.20bn. The run-rate loss when the whole
+portfolio has reset is US$1.00bn − US$0.20bn = US$0.80bn. Relative to
+US$20bn of NII, that is US$0.80bn ÷ US$20bn = 4.0%.</p>
+<p>This simplified calculation isolates roll-off. In a real hedge book,
+maturities are staggered; hedge earnings depend on the curve, the
+instrument and the deposit behaviour being hedged. A reported hedge
+contribution is not free income: it is compensation for a chosen
+exposure profile and may reduce earnings under a different rate
+path.</p>
+<p>Now add a separate credit shock. Assume US$250bn of average loans and
+an initial cost of risk of 30bp. Initial provisions are US$250bn × 0.30%
+= US$0.750bn. If cost of risk rises to 55bp, provisions become US$250bn
+× 0.55% = US$1.375bn. The increase is US$1.375bn − US$0.750bn =
+US$0.625bn. At a 25% tax rate, the after-tax profit reduction is
+US$0.625bn × (1 − 0.25) = US$0.469bn. On US$20bn of tangible equity, the
+RoTE reduction is US$0.469bn ÷ US$20bn = 2.35 percentage points, before
+any change in income or equity.</p>
+<p>If risk-weighted assets are US$180bn, the pre-tax extra provision
+equals US$0.625bn ÷ US$180bn = 0.35 percentage points of RWAs. The
+after-tax reduction in retained capital is US$0.469bn ÷ US$180bn = 0.26
+percentage points, assuming no distribution or other offset. This links
+the income statement to capital planning: a credit shock is
+simultaneously a profit event and, through retained earnings, a capital
+event.</p>
+</section>
+</section>
+<section
+id="why-the-same-bank-model-behaves-differently-by-jurisdiction"
+class="level2">
+<h2>1.12 Why the same bank model behaves differently by
+jurisdiction</h2>
+<p>The balance-sheet identity is universal; the customer contract,
+market infrastructure and policy framework are not. A mortgage bank
+funded by sticky current accounts is not economically equivalent to a
+mortgage bank funded by wholesale bonds, even if both report the same
+headline NIM. The table gives a comparative starting point, not a claim
+that every bank in a region follows the same pattern.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Market</th>
+<th>Typical funding and asset features</th>
+<th>What most changes the earnings or risk analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United States</td>
+<td>Large, diverse deposit base; substantial capital-markets funding;
+fixed-rate mortgages often carry long contractual duration.</td>
+<td>Deposit competition varies by institution and customer type.
+Securities duration, uninsured deposits and the availability of Federal
+Reserve facilities matter in liquidity analysis. The Federal Reserve,
+FDIC and OCC share supervisory responsibilities.</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>Bank lending is central to company finance; deposits coexist with
+covered bonds and senior funding. Mortgage fixation differs by
+country.</td>
+<td>The ECB sets common monetary policy and supervises significant
+banks. National insolvency, tax and mortgage systems still shape credit
+losses. Sovereign holdings and the bank–sovereign link remain
+relevant.</td>
+</tr>
+<tr>
+<td>United Kingdom</td>
+<td>Retail deposits and mortgage lending are prominent; fixed-rate
+mortgages commonly reprice at renewal rather than continuously.</td>
+<td>Mortgage refixing creates a lagged income and affordability channel.
+The Bank of England and PRA oversee prudential matters; the Financial
+Services Compensation Scheme supports eligible depositors.</td>
+</tr>
+<tr>
+<td>Nordics</td>
+<td>Mortgage-heavy balance sheets, covered-bond markets and high
+household debt are common. Pension and investment assets can be
+important alternatives to deposits.</td>
+<td>Property prices, household leverage, wholesale-market access and
+foreign-currency exposures deserve close attention. Funding structures
+vary by country, with Denmark’s mortgage-credit system distinctive.</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>Large internationally active banks alongside domestically focused
+lenders; wealth management and cross-border services are material.</td>
+<td>Concentration, foreign-currency activity, resolution capacity and
+the treatment of globally systemic banks are central. The Credit
+Suisse–UBS combination changed the scale of the largest domestic banking
+group.</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>Long-standing low-rate experience, extensive domestic savings and
+substantial holdings of government securities.</td>
+<td>A shift away from very low rates changes both deposit costs and bond
+valuations. Demographics, regional-bank consolidation and the pace of
+loan repricing shape the earnings response.</td>
+</tr>
+<tr>
+<td>China</td>
+<td>Large state-owned commercial banks, policy-directed lending and a
+significant role for state-linked borrowers.</td>
+<td>Policy objectives, administered pricing, property exposure and
+local-government-related risk affect margins and credit recognition.
+Reported NIM is not directly comparable with a purely commercial bank’s
+margin.</td>
+</tr>
+<tr>
+<td>India</td>
+<td>Deposit-led funding, a growing formal financial system and a mix of
+public, private and foreign banks.</td>
+<td>Deposit mobilisation can constrain loan growth when credit demand
+rises quickly. Asset quality, provisioning, priority-sector rules and
+digital-payment infrastructure are important analytical variables.</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>Housing loans are a large asset class; variable-rate mortgages are
+more prevalent than in many other developed markets.</td>
+<td>Household cash-flow sensitivity to policy rates is high. Wholesale
+funding and offshore markets matter for major banks, while regulatory
+mortgage serviceability tests influence growth and losses.</td>
+</tr>
+<tr>
+<td>Brazil</td>
+<td>High nominal rates, inflation-linked contracts and a concentrated
+banking system sit alongside a substantial public-bank presence.</td>
+<td>Policy-rate volatility and inflation indexation can make nominal NII
+comparisons misleading. Sovereign exposure, tax treatment and
+competition from digital entrants also matter.</td>
+</tr>
+<tr>
+<td>Gulf</td>
+<td>Banks often combine conventional and Islamic operations;
+public-sector, energy and infrastructure relationships can be
+significant.</td>
+<td>Deposit concentration, government-related entities, oil-linked
+fiscal conditions and the structure of Sharia-compliant financing shape
+funding and asset quality. Currency pegs in several economies influence
+monetary conditions.</td>
+</tr>
+</tbody>
+</table>
+<p>For cross-market work, normalise definitions before comparing
+outcomes. Check whether NIM uses average earning assets or total assets;
+whether credit cost is gross or net of recoveries; whether capital
+ratios include transitional rules; and whether reported deposits include
+interbank balances. Then identify the local marginal funding source.
+That source, rather than a global policy rate in isolation, is often the
+best guide to the next turn in bank earnings.</p>
+</section>
+<section
+id="the-2026-debates-questions-opposing-cases-and-our-quantified-stance"
+class="level2">
+<h2>1.13 The 2026 debates: questions, opposing cases and our quantified
+stance</h2>
+<p>The AGG model covers 143 banks across four regions. It is an
+aggregate forecasting framework, not a guarantee of results for any one
+bank. Its clearest message is that NII can continue to grow while
+profits remain exposed to deposit pricing and credit normalisation. The
+following debates are framed as questions; the quantified view is the
+model’s central arithmetic, not a market call.</p>
+<section
+id="debate-1-is-the-nii-recovery-durable-or-mostly-a-repricing-phase"
+class="level3">
+<h3>Debate 1: Is the NII recovery durable, or mostly a repricing
+phase?</h3>
+<p>The case for durability is that customer balances continue to grow,
+loan books reset at higher yields and structural hedges extend income
+visibility. The case against is that deposit rates catch up, competition
+for savings intensifies and high-cost funding replaces maturing cheap
+deposits.</p>
+<p>AGG projects global NII of US$1,817.4bn in the base year,
+US$1,905.2bn in 2027 and US$1,978.9bn in 2028. The arithmetic is
+US$1,905.2bn − US$1,817.4bn = US$87.8bn, or 4.8%; then US$1,978.9bn −
+US$1,905.2bn = US$73.7bn, or 3.9%. Growth continues, but the
+deceleration from 4.8% to 3.9% is material. Regional 2028 NII growth is
+3.3% in the Americas, 4.2% in Europe, 3.8% in Asia-Pacific and 5.4% in
+the Middle East and Africa. Our quantified stance is therefore continued
+positive aggregate NII growth, with a lower growth rate in 2028 than
+2027; the regional range is wide enough that a single global margin
+assumption is inappropriate.</p>
+</section>
+<section
+id="debate-2-can-deposit-beta-absorb-a-further-10-increase-in-deposit-pricing"
+class="level3">
+<h3>Debate 2: Can deposit beta absorb a further 10% increase in deposit
+pricing?</h3>
+<p>The optimistic case is that a large share of transaction deposits
+remains low-cost and that banks can manage offers by segment. The
+sceptical case is that digital switching and higher-yield alternatives
+make historical customer inertia less reliable.</p>
+<p>AGG estimates that a 10% deposit-beta shock reduces global net income
+by 14.3%. Regional impacts are −12.5% in the Americas, −11.4% in Europe,
+−18.0% in Asia-Pacific and −8.2% in the Middle East and Africa. The
+dispersion is the useful result: the same repricing shock does not have
+a uniform effect. Our stance is that the deposit franchise remains a key
+earnings variable, not a stable background assumption. A treasurer
+should stress customer segments separately rather than applying one
+portfolio-wide beta.</p>
+</section>
+<section
+id="debate-3-are-current-credit-loss-assumptions-adequately-conservative"
+class="level3">
+<h3>Debate 3: Are current credit-loss assumptions adequately
+conservative?</h3>
+<p>The case for restraint is that many banks still have low reported
+arrears, strong borrower equity and provisioning buffers. The opposing
+case is that refinancing costs, commercial-property weakness and slower
+growth can lift losses with a lag.</p>
+<p>In AGG, a 25bp increase in cost of risk reduces global net income by
+12.7%. The regional effects are −7.2% in the Americas, −13.9% in Europe,
+−16.3% in Asia-Pacific and −7.3% in the Middle East and Africa. Modelled
+2028 median cost of risk ranges from 28.33bp in Europe to 88.33bp in the
+Americas; median breakeven cost of risk ranges from 47.96bp in
+Asia-Pacific to 111.28bp in the Middle East and Africa. These are sample
+medians, not directly comparable country forecasts. Our stance is that
+credit sensitivity is large enough to offset a substantial portion of
+the projected NII growth in vulnerable portfolios. Analysts should
+compare a bank’s stressed loss rate with its own breakeven, not simply
+with a global median.</p>
+</section>
+<section id="debate-4-does-the-rate-path-matter-more-than-credit"
+class="level3">
+<h3>Debate 4: Does the rate path matter more than credit?</h3>
+<p>A steeper curve or higher rates can support asset yields, but they
+can also lift deposit costs and borrower stress. A rate cut may help
+credit quality while reducing asset income. AGG estimates that a 100bp
+rate decline reduces global net income by 1.3%, with regional results of
+−3.3% in the Americas, −4.4% in Europe, +1.8% in Asia-Pacific and −1.2%
+in the Middle East and Africa. The positive Asia-Pacific result
+illustrates that balance-sheet structure can dominate a simple
+direction-of-rates narrative. Our stance is that rate sensitivity is
+bank-specific and can be smaller than the earnings effect of deposit
+beta or credit stress in the model’s aggregate shocks.</p>
+</section>
+<section
+id="debate-5-is-the-market-discount-a-valuation-error-or-compensation-for-risk"
+class="level3">
+<h3>Debate 5: Is the market discount a valuation error or compensation
+for risk?</h3>
+<p>AGG’s median model-versus-market measure is +18.0% globally, with
++29.0% in Europe, +22.5% in Asia-Pacific, +11.0% in the Middle East and
+Africa, and −17.0% in the Americas. Median modelled 2028 RoTE is 15.0%
+globally, while median implied cost of equity is 11.7%. The opposing
+interpretation is that the valuation gap reflects earnings uncertainty,
+capital intensity or governance risk not captured fully by the model.
+Our stance is deliberately conditional: the aggregate gap is largest
+where modelled returns exceed the market’s implied assessment, but the
+model does not establish that the gap will close. The key test is
+whether realised earnings, capital distributions and credit costs track
+the assumptions.</p>
+</section>
+</section>
+<section id="from-now-to-203035-forces-scenarios-and-indicators"
+class="level2">
+<h2>1.14 From now to 2030–35: forces, scenarios and indicators</h2>
+<p>The next decade is unlikely to remove the basic bank model. It is
+more likely to change which customer balances are valuable, which assets
+remain on bank balance sheets and how much capital and technology are
+needed to support each unit of income. The useful forecast is therefore
+a set of transmission mechanisms and observable indicators, not a single
+point estimate.</p>
+<section id="five-forces-to-track" class="level3">
+<h3>Five forces to track</h3>
+<ol type="1">
+<li>Deposit portability. Faster account opening and switching, payment
+wallets, tokenised deposits and money-market alternatives could make
+customer balances more rate-sensitive. The key signal is not the number
+of digital accounts but the share of deposits that actually moves when
+relative rates change. Track deposit beta by customer segment, account
+attrition, the share of non-interest-bearing balances and the cost of
+new deposits versus the average book.</li>
+<li>Credit intermediation beyond banks. Private-credit funds and other
+non-bank lenders can take direct loans, but banks may retain warehouse,
+subscription, liquidity, hedging and counterparty exposures. Track bank
+commitments to non-bank financial institutions, collateral terms,
+covenant quality, maturity mismatch and the extent to which exposures
+are funded or undrawn.</li>
+<li>Automation and technology concentration. Process automation may
+lower servicing costs, but cloud reliance, cyber defence, data controls
+and model governance add expenses and operational dependencies. Track
+cost per account, staff costs as a share of revenue, system outages,
+fraud losses, third-party concentration and the proportion of technology
+spending that is maintenance rather than new capability.</li>
+<li>Capital-rule divergence. Different implementation choices can change
+the relative cost of mortgages, trading and corporate lending across
+jurisdictions. Track binding capital constraints, management buffers,
+stress-test outcomes, leverage ratios and the gap between reported
+capital and the level needed to sustain distributions during a severe
+but plausible shock.</li>
+<li>Climate, insurance and physical risk. Heat, flood, fire and
+transition policy can alter collateral values, insurance availability
+and borrower cash flows. Track exposures by location and sector,
+insurance coverage, collateral haircuts, property impairment and the
+cost of adaptation. These effects may appear first in concentration and
+collateral data, before they appear in aggregate arrears.</li>
+</ol>
+</section>
+<section id="three-conditional-outcomes" class="level3">
+<h3>Three conditional outcomes</h3>
+<p>A utility-bank outcome would combine persistently high funding
+competition, modest fee growth and limited cost savings. NII growth
+would slow, while operational resilience and capital consume more of the
+revenue base. A central outcome would combine normalising margins,
+gradual automation gains and credit costs close to through-cycle levels.
+A platform outcome would require banks to retain primary customer
+relationships, use technology to lower unit costs and monetise payment
+or data services without losing trust or regulatory control. These are
+strategic cases, not earnings forecasts.</p>
+<p>The AGG model provides a near-term anchor rather than a 2035 answer:
+global NII growth moderates from 4.8% in 2027 to 3.9% in 2028, while
+median 2028 RoTE is 15.0%. The path beyond 2028 depends on how quickly
+the five forces above change the unit economics. Each year, update the
+forecast with actual deposit migration, credit losses, operating-cost
+productivity and capital requirements; do not extend a temporary margin
+tailwind as though it were a permanent franchise advantage.</p>
+</section>
+</section>
+<section id="what-a-treasurer-structurer-or-bank-analyst-should-do"
+class="level2">
+<h2>1.15 What a treasurer, structurer or bank analyst should do</h2>
+<p>The same bank can look attractive on earnings and fragile on funding.
+A useful working discipline is to connect each proposed trade,
+balance-sheet change or valuation assumption to its cash-flow timing,
+capital use and behaviour under stress. The checklist below is designed
+for that purpose.</p>
+<section id="treasurer-manage-the-whole-funding-curve" class="level3">
+<h3>Treasurer: manage the whole funding curve</h3>
+<ul>
+<li>Build a monthly cash-flow ladder across currencies, legal entities
+and secured versus unsecured funding. Separate contractual maturities
+from behavioural assumptions, and identify the first date on which a
+stress creates a cash need.</li>
+<li>Segment deposits by customer, product, size, insurance status and
+operational use. Estimate balances that are stable in a normal
+environment separately from balances that may move quickly under stress.
+Re-estimate beta and attrition after each meaningful change in relative
+rates.</li>
+<li>Test parallel rate shifts and curve twists, but also test deposit
+migration without a policy-rate move. Include collateral calls, rating
+triggers, intraday payment needs and the ability to transfer liquidity
+across legal entities.</li>
+<li>Treat a hedge as a cash-flow profile, not a label. Show maturity
+ladders, replacement assumptions, basis risk, option risk and the NII
+effect of a range of deposit behaviours. Explain which risk the hedge
+reduces and which risk it leaves behind.</li>
+</ul>
+</section>
+<section id="structurer-price-the-balance-sheet-consumed"
+class="level3">
+<h3>Structurer: price the balance sheet consumed</h3>
+<ul>
+<li>For every product, trace the full chain from customer cash flow to
+bank funding, market risk, counterparty exposure, capital and liquidity
+treatment. A fee-generating transaction can still consume scarce
+balance-sheet capacity.</li>
+<li>Show economics under at least three customer behaviours: expected,
+adverse and early termination or non-renewal. Add collateral haircuts,
+margin timing and market-liquidity assumptions where relevant.</li>
+<li>Distinguish accounting earnings from economic value. A hedge may
+stabilise reported NII while creating valuation changes, basis risk or
+future replacement costs. A loan sale may reduce on-balance-sheet
+exposure while leaving servicing, repurchase or liquidity
+commitments.</li>
+<li>Do not infer low risk from a low risk weight alone. Compare
+regulatory capital, leverage exposure, stress loss, liquidity usage and
+operational requirements.</li>
+</ul>
+</section>
+<section id="analyst-make-sensitivities-comparable" class="level3">
+<h3>Analyst: make sensitivities comparable</h3>
+<ul>
+<li>Rebuild NII from average balances, yields and funding costs.
+Reconcile the change to volume, customer pricing, asset repricing,
+hedges and one-off items. A headline NIM change without that bridge is
+weak evidence about the next year.</li>
+<li>Run a common set of shocks across banks: a 10% deposit-beta
+increase, a 25bp cost-of-risk rise and a 100bp rate decline. AGG’s
+global net-income impacts of −14.3%, −12.7% and −1.3%, respectively,
+give a useful reference scale, but replace them with each bank’s own
+balance-sheet sensitivities.</li>
+<li>Compare stressed cost of risk with a bank-specific breakeven.
+Include collateral values, refinancing dates, borrower affordability and
+the speed at which provisions reach reported earnings. Separate expected
+credit loss from the timing of recognition.</li>
+<li>Reconcile capital from profit to distributions. Model retained
+earnings, risk-weighted-asset growth, valuation reserves, regulatory
+deductions and management buffers. A high current ratio may provide less
+protection if assets are growing quickly or the bank faces a binding
+leverage constraint.</li>
+<li>Keep valuation assumptions internally consistent. A higher
+sustainable RoTE should be supported by a credible earnings mix, capital
+requirement and cost of equity. AGG’s global median model-versus-market
+gap of +18.0% is a prompt to examine assumptions, not proof that the
+market is mispricing a bank.</li>
+</ul>
+<p>A concise decision record should state the balance-sheet exposure,
+the base case, the two largest adverse sensitivities, the management
+actions available and the evidence that would change the view. Revisit
+it when customer behaviour, funding spreads, credit performance or
+regulation changes. In banking, a small change in a large balance can
+matter more than a sophisticated forecast built on the wrong
+balance.</p>
+</section>
 </section>
 <section id="recap" class="level2">
 <h2>Recap</h2>

@@ -437,6 +437,630 @@ can signal broader underwriting laxity.</li>
 <li><strong>Translate into RoTE</strong>: each doubling of cost of risk
 from about 25bp costs about 2 points of RoTE (Chapter 0).</li>
 </ol>
+<!--g5-->
+</section>
+<section id="how-credit-loss-measurement-evolved" class="level2">
+<h2>10.9 How credit-loss measurement evolved</h2>
+<p>Credit analysis has moved from asking whether a borrower has already
+missed a payment towards estimating how losses change under different
+economic paths. That shift altered not just accounting, but the timing
+of earnings, the design of data systems and the way supervisors compare
+banks.</p>
+<p>The first major step was the creation of common prudential measures.
+The Basel Committee was formed in 1974 after the failure of Bankhaus
+Herstatt disrupted cross-border payments. Basel I, agreed in 1988, set a
+common minimum capital framework based on broad risk weights. It did not
+estimate expected credit losses, but it made the connection between loan
+risk and capital more explicit (Basel Committee, 1988). Banks still
+relied heavily on arrears, collateral values and judgement to determine
+when an impairment had occurred.</p>
+<p>In the 1990s and early 2000s, internal rating systems and portfolio
+models became more important. Basel II, published in 2004, allowed
+qualifying banks to use internal estimates of probability of default,
+loss given default and exposure at default for regulatory capital. This
+encouraged more granular data and measurement, but created a distinction
+that remains important: regulatory capital models and accounting
+allowances serve different purposes, use different horizons and need not
+produce the same number (Basel Committee, 2004).</p>
+<p>The global financial crisis exposed the cost of recognising losses
+too late. In the United States, the incurred-loss approach generally
+required evidence of a loss event before a provision could be
+recognised. In 2009, the Financial Crisis Advisory Group called for
+accounting standards to address delayed recognition and the complexity
+of impairment rules (Financial Crisis Advisory Group, 2009). The
+International Accounting Standards Board issued IFRS 9 in 2014, with
+expected-credit-loss requirements effective from 2018. The US Financial
+Accounting Standards Board issued its current expected credit losses
+standard in 2016, effective for most large US banks from 2020 (IASB,
+2014; FASB, 2016).</p>
+<p>The systems supporting analysis also became more granular. The US
+Shared National Credit programme has long allowed supervisors to examine
+large syndicated credits across participating lenders. In Europe, the
+European Central Bank’s AnaCredit dataset began collecting granular
+credit data from 2018, improving the ability to analyse exposures by
+borrower, lender and instrument (Federal Reserve, 2024; ECB, 2018).
+Credit bureaux, loan-servicing platforms and bank transaction data now
+add frequency and detail, although data definitions still differ across
+jurisdictions and products.</p>
+<p>Three dated episodes show how the toolkit changed. First, the 1990s
+Nordic clean-ups demonstrated the value of transferring impaired assets
+to specialist vehicles: Sweden established Securum in 1992 to manage
+assets from the failed Nordbanken. Second, the 2008 crisis showed that
+sophisticated securitisation and ratings did not remove the need to
+understand the underlying borrower, collateral and refinancing path.
+Third, during 2020, expected-loss frameworks brought forward allowance
+building as economic forecasts deteriorated, even though fiscal support
+and payment relief subsequently limited realised defaults. The key
+distinction is between a forecasted loss allowance and a loss ultimately
+charged off.</p>
+<p>By 2026, the practical frontier is not simply a more accurate PD. It
+is the reconciliation of borrower-level risk, portfolio scenarios,
+collateral recovery, accounting allowances and regulatory capital. A
+bank may have a low reported NPL ratio and still face a material
+lifetime loss estimate if many performing borrowers have moved into a
+higher-risk category. Conversely, a high allowance does not prove that
+cash losses will occur: it can reflect uncertainty, a conservative
+scenario mix or a long expected recovery period.</p>
+</section>
+<section id="loss-mechanics-from-borrower-data-to-earnings-and-capital"
+class="level2">
+<h2>10.10 Loss mechanics: from borrower data to earnings and
+capital</h2>
+<p>The simplest intuition is that expected loss is the average cost of
+lending across many possible outcomes. The calculation becomes useful
+only when the exposure, time horizon, default definition and recovery
+assumptions are aligned. A one-year PD cannot be multiplied by a
+lifetime LGD and presented as a lifetime allowance without explaining
+the mismatch.</p>
+<section id="from-facility-to-expected-loss" class="level3">
+<h3>From facility to expected loss</h3>
+<p>For each exposure, start with the balance that could be outstanding
+when default occurs. For a drawn loan, this is usually close to the
+balance, adjusted for expected amortisation or additional drawings. For
+an undrawn commitment, the bank estimates how much the borrower is
+likely to draw before default. That amount is converted into exposure at
+default (EAD). The loss after default is then estimated from the unpaid
+exposure, less collateral proceeds and other recoveries, after costs and
+delays. This is LGD. PD measures the chance of default over the matching
+horizon.</p>
+<p>Consider a US$40bn corporate portfolio with US$8bn of undrawn
+commitments. Assume a 50% credit-conversion factor on the undrawn
+commitments. The calculations are:</p>
+<ol type="1">
+<li>Expected drawing on commitments = US$8bn × 50% = US$4bn.</li>
+<li>EAD = US$40bn drawn + US$4bn expected additional drawings =
+US$44bn.</li>
+<li>In the base scenario, lifetime PD is 2.0% and LGD is 35%: US$44bn ×
+2.0% = US$0.88bn expected defaulted exposure; US$0.88bn × 35% =
+US$0.308bn expected loss, or US$308m.</li>
+<li>In the downside scenario, PD is 4.0% and LGD is 45%: US$44bn × 4.0%
+= US$1.76bn; US$1.76bn × 45% = US$0.792bn, or US$792m.</li>
+<li>In the severe scenario, PD is 7.0% and LGD is 55%: US$44bn × 7.0% =
+US$3.08bn; US$3.08bn × 55% = US$1.694bn.</li>
+<li>Weight the scenario losses at 60%, 25% and 15% respectively: US$308m
+× 60% = US$184.8m; US$792m × 25% = US$198m; US$1,694m × 15% =
+US$254.1m.</li>
+<li>Total weighted allowance = US$184.8m + US$198m + US$254.1m =
+US$636.9m.</li>
+</ol>
+<p>This is an illustration, not a universal IFRS 9 or CECL calculation.
+IFRS 9 Stage 1 generally measures 12-month expected credit losses, while
+Stages 2 and 3 use lifetime expected losses. CECL generally recognises
+lifetime expected losses from initial recognition. The detailed models
+also account for discounting, contractual cash flows, prepayments,
+collateral, expected cures and the timing of recoveries. The example
+makes two structural points: undrawn facilities can materially increase
+EAD, and stress can raise PD and LGD together. Treating them as
+independent is often too optimistic.</p>
+</section>
+<section id="from-allowance-to-the-income-statement" class="level3">
+<h3>From allowance to the income statement</h3>
+<p>Now consider a bank with average loans of US$250bn, an opening
+allowance of US$2.00bn, gross write-offs of US$1.30bn and recoveries of
+US$0.15bn during the year. Assume the bank books a US$1.15bn
+provision.</p>
+<ol type="1">
+<li>Net write-offs = US$1.30bn − US$0.15bn = US$1.15bn.</li>
+<li>Closing allowance = opening allowance + provision − gross write-offs
++ recoveries.</li>
+<li>Closing allowance = US$2.00bn + US$1.15bn − US$1.30bn + US$0.15bn =
+US$2.00bn.</li>
+<li>Cost of risk = provision ÷ average loans = US$1.15bn ÷ US$250bn =
+0.0046.</li>
+<li>Convert to basis points: 0.0046 × 10,000 = 46bp.</li>
+<li>Net charge-off rate = US$1.15bn ÷ US$250bn = 0.0046, also 46bp in
+this example.</li>
+</ol>
+<p>The two rates happen to match because the provision equals net
+write-offs. In a real year they can diverge sharply. A provision may
+exceed write-offs while the bank builds reserves ahead of expected
+losses. Alternatively, write-offs may exceed the provision, drawing down
+the allowance. A write-off is not necessarily a fresh earnings shock: if
+the loss was previously provided for, the write-off reduces the
+allowance. Earnings are hit when the estimate of required losses rises
+or when realised losses exceed the amount already reserved.</p>
+</section>
+<section id="translating-a-credit-shock-into-capital" class="level3">
+<h3>Translating a credit shock into capital</h3>
+<p>Suppose the same bank’s cost of risk rises by 25bp. The incremental
+pre-tax provision is:</p>
+<ol type="1">
+<li>25bp = 25 ÷ 10,000 = 0.0025.</li>
+<li>US$250bn average loans × 0.0025 = US$0.625bn, or US$625m.</li>
+<li>At a 21% tax rate, the after-tax reduction in earnings is US$625m ×
+(1 − 0.21) = US$493.75m.</li>
+<li>If risk-weighted assets are US$1.5tn and the reduction is borne
+fully by retained earnings, the CET1 ratio effect is US$493.75m ÷
+US$1,500bn = 0.000329.</li>
+<li>Convert to percentage points: 0.000329 × 100 = 0.0329 percentage
+points, or about 3.3bp.</li>
+</ol>
+<p>This simplified bridge excludes tax deductibility limits, capital
+filters, distributions, changes in risk-weighted assets and any
+transitional rules. It is nevertheless useful for structuring: a credit
+shock reduces earnings first, and only then affects capital through
+retained profit, unless capital rules or distributions change the
+timing. A bank with a thin allowance may suffer a larger earnings hit
+than a peer with similar eventual defaults, because more of the loss
+remains to be recognised.</p>
+</section>
+</section>
+<section
+id="regional-comparison-the-same-loss-equation-different-transmission"
+class="level2">
+<h2>10.11 Regional comparison: the same loss equation, different
+transmission</h2>
+<p>The formula for expected loss travels across borders; the meaning of
+its components does not. Mortgage recourse, court speed, collateral
+enforcement, restructuring rules, household debt structures and state
+support all affect recoveries and the time needed to realise them.
+Accounting standards also affect when an allowance appears. The table is
+a guide to analytical emphasis, not a claim that every bank in a
+jurisdiction shares the same profile.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Market</th>
+<th>Typical features that matter for credit analysis</th>
+<th>Practical focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United States</td>
+<td>CECL recognises lifetime expected losses broadly from loan
+origination. Large card and auto markets produce observable delinquency
+and charge-off series. Mortgage recourse and foreclosure practice vary
+by state.</td>
+<td>Track early-stage delinquency, vintage curves, utilisation and
+losses by product. Separate large-bank exposure from community-bank CRE
+concentration.</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>IFRS 9 staging sits alongside diverse insolvency systems, national
+mortgage structures and uneven corporate restructuring speeds. Banks
+have reduced legacy NPLs substantially since the sovereign crisis, but
+national differences remain.</td>
+<td>Compare Stage 2 migration and coverage as well as NPL ratios.
+Distinguish secured household lending from SME and commercial property
+books.</td>
+</tr>
+<tr>
+<td>United Kingdom</td>
+<td>IFRS 9 applies. Mortgage lending is predominantly secured, while
+household affordability is sensitive to refinancing dates and the share
+of fixed-rate deals. Insolvency outcomes and collateral timelines differ
+from those in the US.</td>
+<td>Analyse mortgage maturity and reset cohorts, interest coverage for
+companies, and the difference between arrears and expected lifetime
+losses.</td>
+</tr>
+<tr>
+<td>Nordics</td>
+<td>Mortgage markets are large relative to the economy, with distinctive
+covered-bond systems and, in some countries, high household leverage.
+Housing collateral can be strong, but correlated household and
+commercial property exposures matter.</td>
+<td>Test house-price declines alongside unemployment and funding costs.
+Examine borrower amortisation, collateral valuation lags and
+commercial-property refinancing.</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>Large internationally active banks sit beside a domestic market with
+substantial mortgage exposure. Borrower affordability tests and
+collateral valuation are central; foreign-currency and cross-border
+corporate exposures add complexity.</td>
+<td>Separate domestic mortgage risk from global corporate and
+counterparty exposures. Check how conservative affordability assumptions
+interact with changing rates and property values.</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>Long experience of low nominal growth and restructuring has shaped
+loan classification and workout practice. Large banks have extensive
+corporate relationships, while regional banks can have concentrated
+local exposures.</td>
+<td>Look beyond headline NPLs to borrower support, repeated refinancing
+and the viability of regional borrowers. Track overseas credit
+separately from domestic corporate credit.</td>
+</tr>
+<tr>
+<td>China</td>
+<td>State influence, policy-directed lending, property-sector adjustment
+and local-government-related exposures make reported classifications
+difficult to compare directly with market-based systems.</td>
+<td>Examine restructurings, extensions, collateral values and
+concentration by developer or local-government financing channel, not
+only reported NPL ratios.</td>
+</tr>
+<tr>
+<td>India</td>
+<td>Bank balance sheets include material corporate and retail lending,
+with public and private banks operating under different ownership and
+portfolio mixes. Insolvency reform has improved the formal resolution
+framework, but outcomes and timing vary.</td>
+<td>Review slippages, restructuring, provisioning coverage and
+concentration by sector. For retail, compare growth, borrower vintage
+and unsecured exposure.</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>Housing loans are a dominant asset class, with household debt high
+by international standards. Variable-rate borrowing and refinancing
+exposure can transmit policy changes quickly, although borrower and
+lender characteristics differ.</td>
+<td>Map repayment buffers, arrears by origination cohort and the timing
+of fixed-rate expiries. Stress unemployment and living costs alongside
+property prices.</td>
+</tr>
+<tr>
+<td>Brazil</td>
+<td>Higher nominal rates, inflation volatility and a large unsecured
+consumer-credit market influence both affordability and loss severity.
+Court processes and collateral recovery vary by product.</td>
+<td>Analyse delinquency roll rates, payroll-deducted lending, card and
+vehicle recoveries, and the effect of nominal rates on interest burden.
+Compare cost of risk only after adjusting for product mix.</td>
+</tr>
+<tr>
+<td>Gulf</td>
+<td>Banking systems are closely linked to hydrocarbons,
+government-related entities, construction and rapidly developing private
+sectors. Currency pegs in several economies influence monetary
+conditions; state support can shape restructuring outcomes.</td>
+<td>Test borrower concentration and connected exposures, contractor
+payment chains, property supply and fiscal sensitivity to energy prices.
+Distinguish explicit support from an assumed recovery.</td>
+</tr>
+</tbody>
+</table>
+<p>A cross-border comparison should therefore normalise at least four
+things before interpreting a cost-of-risk spread: the accounting
+horizon, the loan mix, the denominator used for average loans, and
+whether the metric is provision expense or realised net charge-offs. A
+40bp cost of risk in a mortgage-heavy system is not directly comparable
+with 40bp in a card-led lender. Nor is a low NPL ratio conclusive where
+forbearance, extensions or rapid loan growth delay classification.</p>
+<p>Collateral is not the same as recovery. A secured lender still faces
+legal cost, time to possession, maintenance expenses, senior claims and
+a potentially falling sale price. For a commercial property loan, a
+borrower can remain current through extensions while the collateral’s
+refinancing value deteriorates. For a household mortgage, a forced sale
+may take months and may be politically or legally constrained. The
+analyst should model both the collateral shortfall and the period over
+which cash is recovered.</p>
+<p>Public sources help establish comparable definitions but cannot
+remove local judgement. IFRS 9 is a common accounting framework across
+many markets, not a common insolvency regime. CECL is a distinct US
+accounting framework. Supervisory loan classifications may also differ
+from financial-reporting stages. The sound approach is to identify the
+relevant measure, reconcile it to the bank’s allowance and then compare
+borrower economics on a consistent basis.</p>
+</section>
+<section
+id="the-live-2026-debates-questions-opposing-cases-and-our-quantified-stance"
+class="level2">
+<h2>10.12 The live 2026 debates: questions, opposing cases and our
+quantified stance</h2>
+<p>The central question is not whether losses will rise somewhere. It is
+whether plausible credit normalisation consumes enough earnings to alter
+capital generation, distributions or the ability to lend. AGG is our
+model of 143 banks. It reports forecast earnings and cost-of-risk
+sensitivities; it is not a loan-level loss database and does not provide
+a complete global allowance-to-exposure reconciliation. The figures
+below should be read as model outputs, not as observed system-wide
+realised losses.</p>
+<section
+id="question-one-are-current-earnings-resilient-to-an-ordinary-rise-in-credit-costs"
+class="level3">
+<h3>Question one: are current earnings resilient to an ordinary rise in
+credit costs?</h3>
+<p>The case for resilience is that most banks enter the period with
+profitable core operations, diversified portfolios and provisions
+already above realised losses in some recent years. The case against is
+that low loss experience can anchor forecasts too low, while funding,
+wages and borrower costs can weaken at the same time.</p>
+<p>AGG’s global 2028 median cost of risk is 38.33bp, against a median
+breakeven cost of risk of 63.18bp. The gap is 63.18bp − 38.33bp =
+24.85bp. That is meaningful room on the model’s median measure, but not
+a system-wide guarantee: a median says nothing about the tail of weak
+banks, and the breakeven measure depends on each bank’s earnings and
+balance-sheet assumptions.</p>
+<p>AGG estimates that a 25bp cost-of-risk increase reduces modelled
+global net income by US$132.9bn, or 12.7% of the US$1,048.7bn 2028
+net-income aggregate. The arithmetic is US$132.9bn ÷ US$1,048.7bn =
+12.67%. Our stance is that a 25bp shock is absorbable at the aggregate
+level but material for earnings and distribution capacity. It is not a
+trivial rounding error, and the global aggregate must not be used to
+dismiss concentrated weak points.</p>
+</section>
+<section
+id="question-two-is-the-risk-principally-american-or-is-the-pressure-broader"
+class="level3">
+<h3>Question two: is the risk principally American, or is the pressure
+broader?</h3>
+<p>The US-centred case points to large revolving-credit exposures,
+commercial property concentration at some smaller lenders and the
+possibility that cumulative financing costs reveal stress as loans
+refinance. The broader case points to Europe’s corporate and property
+exposures, Asian household and developer risk, Australia’s mortgage
+sensitivity and emerging-market borrower affordability.</p>
+<p>AGG’s regional medians show very different buffers. Americas has a
+2028 median cost of risk of 88.33bp and a median breakeven level of
+99.60bp, leaving 11.27bp between them. Europe has 28.33bp versus
+74.89bp, a 46.56bp gap. Asia-Pacific has 39.00bp versus 47.96bp, only
+8.96bp. Middle East and Africa has 47.00bp versus 111.28bp, a 64.28bp
+gap. On the model medians, Asia-Pacific and the Americas have the least
+room for a further rise, while Europe and Middle East and Africa have
+more. This is a relative earnings-buffer measure, not a ranking of asset
+quality: the underlying loan mix, data quality and state support differ
+materially.</p>
+<p>The regional sensitivity to a 25bp increase also matters. AGG
+estimates the effect on net income at −7.2% for Americas, −13.9% for
+Europe, −16.3% for Asia-Pacific and −7.3% for Middle East and Africa.
+The apparently larger percentage impact in Asia-Pacific reflects the
+model’s relationship between provisions and earnings, not a claim that
+that region has the largest absolute losses. The global estimate is
+−12.7%.</p>
+</section>
+<section
+id="question-three-do-accounting-reserves-reveal-the-cycle-early-enough"
+class="level3">
+<h3>Question three: do accounting reserves reveal the cycle early
+enough?</h3>
+<p>The case that they do is that IFRS 9 and CECL require forward-looking
+estimates, while portfolio reporting can show Stage 2 migration, early
+arrears and vintage deterioration before charge-offs peak. The opposing
+case is that scenario weights, model overlays, cures, collateral
+valuations and restructuring can defer recognition or make allowances
+hard to compare. A downturn can also make many portfolios deteriorate
+together, weakening the diversification assumed in benign periods.</p>
+<p>Our stance is that accounting allowances are an early-warning
+measure, but not a stand-alone measure of loss-absorbing capacity.
+Analysts should compare allowance coverage with stressed loss estimates,
+not simply compare allowance-to-loan ratios between banks. A rising
+Stage 2 share alongside flat provisions is more concerning than either
+measure alone; a falling NPL ratio during rapid credit growth needs to
+be tested against origination vintages and restructuring volumes.</p>
+</section>
+<section
+id="question-four-can-aggregate-profitability-obscure-the-weak-institution"
+class="level3">
+<h3>Question four: can aggregate profitability obscure the weak
+institution?</h3>
+<p>Yes. AGG’s global 143-bank model has US$1,048.7bn of 2028 net income
+and a 15.0% median return on tangible equity, but those aggregates and
+medians are not interchangeable. The global median breakeven cost of
+risk is 63.18bp; the corresponding regional medians range from 47.96bp
+in Asia-Pacific to 111.28bp in Middle East and Africa. A high-earning,
+diversified bank can absorb a shock that would undermine a smaller
+lender with concentrated property exposures, thin pre-provision earnings
+or limited access to capital.</p>
+<p>Our quantified stance is therefore moderate rather than alarmist: the
+AGG central case retains positive loss-cost headroom, but a 25bp rise
+removes about one-eighth of modelled global net income and leaves some
+regional medians with less than 10bp of room. The decisive evidence is
+likely to be the combination of early delinquency, refinancing outcomes,
+Stage 2 migration, collateral marks and the direction of provisioning.
+Headline aggregate profitability alone is insufficient.</p>
+</section>
+</section>
+<section
+id="through-2035-indicators-and-practical-use-for-market-professionals"
+class="level2">
+<h2>10.13 Through 2035: indicators and practical use for market
+professionals</h2>
+<p>The next decade is likely to change where credit losses are booked
+and how quickly they become visible, more than it changes the underlying
+arithmetic of default and recovery. Banks will remain central to
+payments, deposits and credit intermediation, but more lending, leverage
+and credit risk will sit across funds, insurers, securitisations and
+other non-bank channels. That creates a measurement problem: the legal
+lender may not be the ultimate risk-bearer, while a bank may retain
+exposure through credit lines, derivatives, servicing, liquidity
+facilities or commitments.</p>
+<section id="forces-shaping-credit-quality" class="level3">
+<h3>Forces shaping credit quality</h3>
+<p>First, refinancing will remain a key transmission channel. Fixed-rate
+lending delays the effect of higher rates until maturity or reset;
+floating-rate lending passes it through quickly. This creates a
+multi-year sequence rather than one clean peak in defaults. For
+corporate borrowers, track debt maturities, interest coverage and the
+proportion of debt that must be refinanced. For households, track
+mortgage reset dates, payment-to-income ratios and liquid buffers.</p>
+<p>Second, climate and physical risk will increasingly affect
+collateral, insurance availability and local economic resilience. Flood,
+fire and heat exposure can influence property values and insurance
+premiums before a mortgage becomes delinquent. Transition policy can
+affect carbon-intensive borrowers through capital expenditure, demand
+and asset-stranding risk. The key credit question is not a general
+climate score; it is whether projected cash flows and collateral
+recoveries remain credible across the loan’s life.</p>
+<p>Third, demographic change and public finances will alter sector and
+regional risk. Ageing populations can affect housing turnover,
+healthcare demand and labour supply. Governments with less fiscal room
+may have reduced capacity to support households or strategic companies
+during a downturn. Conversely, explicit guarantees and public programmes
+can reduce losses, but should be separated from an assumption of
+implicit support.</p>
+<p>Fourth, data and modelling will become more granular, with potential
+benefits in early-warning detection and borrower-level cash-flow
+assessment. The corresponding danger is model concentration: if many
+lenders rely on similar external signals, sector classifications or
+automated limits, they may all tighten at once when the same indicator
+moves. Better prediction does not remove uncertainty around
+unprecedented shocks, legal recovery or collateral liquidity.</p>
+</section>
+<section id="indicators-to-watch-through-20302035" class="level3">
+<h3>Indicators to watch through 2030–2035</h3>
+<p>A useful monitoring set combines leading indicators, loss recognition
+and balance-sheet capacity:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Why it matters</th>
+<th>What deterioration looks like</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30- and 60-day arrears by origination vintage</td>
+<td>Often turns before non-performing loans and charge-offs</td>
+<td>Several newer vintages weaken at once, rather than one isolated
+cohort</td>
+</tr>
+<tr>
+<td>Stage 2 share and migration rate</td>
+<td>Shows significant increases in credit risk before Stage 3</td>
+<td>Stage 2 rises while coverage or provisions per Stage 2 exposure
+fall</td>
+</tr>
+<tr>
+<td>Restructured and extended loans</td>
+<td>Distinguishes genuine borrower recovery from delayed
+classification</td>
+<td>Extensions grow, but cash interest, principal payments or collateral
+values do not recover</td>
+</tr>
+<tr>
+<td>Net charge-offs and recoveries</td>
+<td>Measures realised outcomes and workout effectiveness</td>
+<td>Charge-offs rise while recoveries and collateral proceeds fall</td>
+</tr>
+<tr>
+<td>Credit growth and underwriting standards</td>
+<td>Rapid growth can create a poor vintage before defaults appear</td>
+<td>Fast growth coincides with lower spreads, weaker covenants or higher
+loan-to-value ratios</td>
+</tr>
+<tr>
+<td>Refinancing and interest coverage</td>
+<td>Identifies borrowers facing a near-term debt-service step-up</td>
+<td>Maturities cluster where coverage is already thin and market access
+is limited</td>
+</tr>
+<tr>
+<td>Collateral liquidity and insurance cost</td>
+<td>Affects both LGD and time to recovery</td>
+<td>Valuations weaken, sale periods lengthen or insurance becomes
+unavailable or unaffordable</td>
+</tr>
+<tr>
+<td>Bank-to-non-bank exposures</td>
+<td>Captures indirect leverage and contingent liquidity risk</td>
+<td>Fund-finance and liquidity commitments grow faster than transparent
+loss data</td>
+</tr>
+<tr>
+<td>Provision overlays and scenario weights</td>
+<td>Reveals management judgement in estimated losses</td>
+<td>Allowances fall despite weaker borrower indicators or less
+favourable forecasts</td>
+</tr>
+<tr>
+<td>Capital and pre-provision earnings</td>
+<td>Determines capacity to absorb a loss cycle</td>
+<td>Lower earnings and distributions leave little buffer before minimum
+requirements or internal limits</td>
+</tr>
+</tbody>
+</table>
+<p>The measures should be read together. A rise in arrears with stable
+employment may be temporary; the same rise alongside falling collateral
+values, higher refinancing costs and declining recoveries is more
+consequential. Data quality is itself an indicator. A bank unable to
+reconcile commitments, collateral, restructurings and borrower groups
+may be less able to control risk, even if reported arrears are low.</p>
+</section>
+<section id="what-a-treasurer-structurer-or-bank-analyst-should-do"
+class="level3">
+<h3>What a treasurer, structurer or bank analyst should do</h3>
+<p>A treasurer should translate credit scenarios into a cash and capital
+path, not stop at an earnings estimate. Identify concentrations by
+borrower group, sector, collateral and maturity. Ask how a 25bp or 50bp
+cost-of-risk increase affects pre-provision profit, retained earnings,
+CET1 headroom, planned distributions and funding needs. Distinguish an
+accounting allowance from cash loss timing: provisions can weaken
+reported earnings before cash leaves the bank, while drawdowns on
+committed facilities can create immediate liquidity needs before
+defaults occur.</p>
+<p>A structurer should map the full waterfall of contractual and
+contingent exposures. For each transaction, identify who bears first
+loss, who controls servicing and restructuring, the triggers that
+redirect cash, and the circumstances in which a liquidity facility or
+repurchase obligation could be called. Test recoveries under slower
+enforcement and lower collateral prices, not just under a higher PD. In
+portfolios with undrawn commitments, stress both utilisation and
+borrower default: a borrower under pressure may draw before the facility
+is cancelled. For secured transactions, test correlation between default
+rates and collateral liquidation values.</p>
+<p>A bank analyst should build a bridge from reported provisions to the
+allowance stock. Reconcile opening allowance, provision expense,
+write-offs, recoveries, foreign-exchange effects, acquisitions and other
+movements. Then compare provision expense with average loans, and
+compare the allowance with plausible stress losses by product. Examine
+Stage 2 inflows and outflows, cure rates, write-offs and the share of
+exposure dependent on collateral. Check whether loan growth changes the
+portfolio denominator enough to make ratios look better without reducing
+absolute risk.</p>
+<p>For every bank, construct at least three cases: a central path, a
+moderate deterioration and a severe but plausible case. Change PD, LGD,
+EAD and recovery timing explicitly. Do not multiply the central expected
+loss by a single factor if that hides interaction effects. A higher
+unemployment rate may increase defaults, reduce collateral values and
+lengthen recovery times together. Report both the annual provision flow
+and the allowance stock after write-offs; they answer different
+questions.</p>
+<p>For market-level work, use AGG as a starting point for earnings
+sensitivity, not as a substitute for institution-level exposure data.
+Its global 25bp cost-of-risk sensitivity is US$132.9bn, equal to 12.7%
+of the modelled US$1,048.7bn 2028 net-income aggregate. Its regional
+cost-of-risk headroom varies materially. A structurer can use those
+outputs to frame scenarios, then replace broad sensitivities with a
+bank’s own average loan balance, portfolio mix, tax rate and capital
+structure. A treasurer can test whether the same scenario coincides with
+deposit pressure, funding-market closure or larger committed
+drawdowns.</p>
+<p>The discipline is simple: locate the exposure, identify when the
+borrower must refinance or pay, estimate both loss severity and recovery
+time, and then trace the result through provisions, earnings, capital
+and liquidity. Credit analysis is strongest when it can explain not only
+how much a bank might lose, but when the loss becomes visible and which
+balance-sheet constraint binds first.</p>
+</section>
 </section>
 <section id="recap" class="level2">
 <h2>Recap</h2>

@@ -307,6 +307,473 @@ H.4.1 discount window data).</li>
 <li>For emerging markets, check <strong>FX liquidity</strong>: dollar
 assets vs dollar deposits and swap lines.</li>
 </ol>
+<!--g5-->
+</section>
+<section
+id="from-cash-management-to-collateral-mobility-how-liquidity-practice-evolved"
+class="level2">
+<h2>14.10 From cash management to collateral mobility: how liquidity
+practice evolved</h2>
+<p>Liquidity management has changed from maintaining a cash reserve to
+managing a network of payment, funding and collateral options. The
+regulatory ratios described above are one layer of that system; they do
+not themselves make cash arrive in the right account, currency or
+hour.</p>
+<p>The 1970s exposed how quickly a bank could fail through wholesale
+funding and settlement. Franklin National Bank failed in 1974 after
+losses and funding pressure; the same year, the collapse of Bankhaus
+Herstatt left counterparties having paid Deutsche marks but not received
+US dollars. The Herstatt episode gave its name to settlement risk: one
+leg of a foreign-exchange trade can settle while the other remains
+unpaid. CHIPS, the Clearing House Interbank Payments System, began
+operating in 1970, while SWIFT was founded in 1973 and began its
+messaging service in 1977. These systems improved the scale and
+standardisation of payments, but a message is not money and a payment
+instruction does not remove settlement exposure (Federal Reserve Bank of
+New York, 2008; SWIFT, 2023).</p>
+<p>The 1980s showed that deposit confidence and payment access could
+disappear together. Continental Illinois suffered a rapid loss of
+wholesale funding in 1984 and became the largest US bank failure to that
+date. Its rescue demonstrated that a bank with a large corporate funding
+base could be vulnerable even without a conventional retail queue. The
+operational lesson was to monitor funding concentration and the
+reliability of market access, not only the total volume of liabilities
+(Federal Deposit Insurance Corporation, 1997).</p>
+<p>In the 1990s and 2000s, faster payment systems, larger derivatives
+books and globalised balance sheets increased the importance of intraday
+cash. CHAPS began high-value sterling settlement in 1984; TARGET started
+euro settlement in 1999. CLS began settling foreign-exchange
+transactions in 2002 using payment-versus-payment, reducing principal
+risk in participating currencies. TARGET2 replaced the original TARGET
+system in 2007. These were important risk controls, but they made the
+timing of liquidity more visible: a bank could have adequate end-of-day
+assets yet lack the cash needed to meet a payment deadline during the
+day (CLS, 2023; European Central Bank, 2023).</p>
+<p>Northern Rock’s 2007 failure showed the fragility of a business model
+dependent on securitisation and short-term wholesale markets. Lehman
+Brothers’ collapse in 2008 then connected bank funding stress to
+money-market funds, repo and dollar funding across borders. Central-bank
+swap lines provided dollars to foreign central banks, which in turn lent
+to institutions in their jurisdictions. The arrangement addressed a
+currency-specific shortage that a pool of euro or sterling assets could
+not automatically solve (Federal Reserve, 2008).</p>
+<p>The post-crisis rulebook added the LCR and NSFR, but the next
+episodes tested their assumptions. In March 2020, investors sold even
+highly marketable assets to obtain cash, prompting large-scale Federal
+Reserve purchases and other central-bank action. In March 2023, Silicon
+Valley Bank suffered a run concentrated in a connected, uninsured
+depositor base; social media and online banking compressed the time
+available to respond. Credit Suisse’s crisis later that month ended in
+its acquisition by UBS, supported by Swiss authorities and central-bank
+liquidity. Those events put collateral mobilisation, depositor
+concentration and operational preparedness alongside the formal ratios
+(Basel Committee on Banking Supervision, 2013; Financial Stability
+Board, 2023).</p>
+<p>The institutional progression is therefore: cash balances;
+diversified funding; payment and settlement controls; collateral that
+can be pledged; and tested access to central-bank facilities. Each layer
+addresses a different failure mode. A bank may own eligible collateral
+but be unable to transfer it, may have a facility but lack the necessary
+legal documentation, or may have both and still be short of the currency
+required for settlement. The expert question is not simply “How much
+liquidity is there?” It is “How much can be made usable, where, in which
+currency, and by what deadline?”</p>
+</section>
+<section
+id="the-mechanics-beyond-the-ratios-cash-ladders-collateral-and-worked-stress-tests"
+class="level2">
+<h2>14.11 The mechanics beyond the ratios: cash ladders, collateral and
+worked stress tests</h2>
+<p>A treasury desk should organise its view by time, entity, currency
+and payment system. A consolidated month-end ratio can hide a shortfall
+in a subsidiary, a nostro account or an intraday settlement window. The
+practical tool is a cash-flow ladder: opening cash plus reliably
+available inflows, less contractual and behavioural outflows, for
+successive time buckets. Stress assumptions should distinguish a payment
+that can be delayed from one that must settle on time.</p>
+<p>Collateral is not cash until it has been mobilised. For each asset,
+the treasury function needs to know its legal owner, location,
+eligibility, haircut, encumbrance, settlement time and currency of
+proceeds. The usable amount is generally market value less the lender’s
+haircut and any additional operational or legal constraint. A security
+may be high quality but unavailable because it is pledged elsewhere,
+held in the wrong entity, or cannot be delivered before the payment
+cut-off. Central-bank collateral schedules and market repo haircuts also
+differ; do not assume that regulatory HQLA value equals same-day
+borrowing capacity.</p>
+<p>Worked example 1: a large bank’s one-day cash ladder</p>
+<p>Assume a hypothetical US bank with US$620bn of assets. At 07:00 it
+has US$18.0bn of reserves at the Federal Reserve and US$2.0bn of
+immediately available correspondent balances, giving opening cash of
+US$20.0bn. It owns US$32.0bn market value of unencumbered Treasury
+securities that can be delivered to repo counterparties that day. At a
+2% haircut, repo proceeds are:</p>
+<ul>
+<li>Haircut: US$32.0bn × 2% = US$0.64bn.</li>
+<li>Same-day repo cash: US$32.0bn − US$0.64bn = US$31.36bn.</li>
+<li>Cash plus repo capacity: US$20.0bn + US$31.36bn = US$51.36bn.</li>
+</ul>
+<p>It also has US$18.0bn market value of agency mortgage-backed
+securities. Assume a 6% stressed haircut and that only US$12.0bn can be
+mobilised before the relevant cut-off. Proceeds are US$12.0bn × (1 −
+0.06) = US$11.28bn. The remaining US$6.0bn cannot be counted for this
+day’s test because it is not operationally available in time. Total
+same-day sources are therefore US$51.36bn + US$11.28bn = US$62.64bn.</p>
+<p>Now apply a severe but plausible one-day outflow scenario: US$24.0bn
+of uninsured corporate deposits leave; US$9.0bn of committed credit
+lines are drawn; US$6.0bn of payments are due on behalf of customers;
+and US$4.0bn of secured funding does not roll. Total uses equal
+US$24.0bn + US$9.0bn + US$6.0bn + US$4.0bn = US$43.0bn. The remaining
+liquidity is US$62.64bn − US$43.0bn = US$19.64bn. A further US$15.0bn of
+outflows on day two would leave US$4.64bn, before any new inflows or
+facility borrowing.</p>
+<p>This calculation is not an LCR. It is an execution test. If the
+US$11.28bn of agency proceeds arrive after the payment cut-off, day-one
+sources fall to US$51.36bn and the residual falls to US$8.36bn. If the
+bank has not completed repo documentation or pre-positioned the
+securities, the US$31.36bn should also be excluded until it is genuinely
+available. The point is to make the operational assumptions explicit
+rather than to award a liquidity label to an asset.</p>
+<p>Worked example 2: a euro-area bank’s dollar gap</p>
+<p>Assume a hypothetical international bank has US$45.0bn of dollar
+payments due over five business days. Its dollar cash is US$12.0bn;
+expected, contractually reliable dollar receipts are US$8.0bn; and it
+has US$10.0bn of dollar deposits that treasury judges likely to remain
+through the stress. The cumulative dollar gap is:</p>
+<ul>
+<li>Dollar uses: US$45.0bn.</li>
+<li>Dollar sources before collateral: US$12.0bn + US$8.0bn + US$10.0bn =
+US$30.0bn.</li>
+<li>Uncovered gap: US$45.0bn − US$30.0bn = US$15.0bn.</li>
+</ul>
+<p>The bank holds €20.0bn of unencumbered euro-area government bonds.
+For illustration, use an exchange rate of US$1.08 per euro and a 5%
+haircut in a cross-currency funding transaction. The dollar value before
+haircut is €20.0bn × US$1.08/€ = US$21.6bn. Net capacity is US$21.6bn ×
+(1 − 0.05) = US$20.52bn. After covering the US$15.0bn gap, the remaining
+dollar headroom is US$20.52bn − US$15.0bn = US$5.52bn.</p>
+<p>That answer depends on the transaction being available for the full
+five-day horizon, on the collateral being legally transferable, and on
+the bank being able to renew or term the funding. If only 60% of the
+bonds can be mobilised in time, available dollars are US$20.52bn × 60% =
+US$12.312bn, leaving a gap of US$15.0bn − US$12.312bn = US$2.688bn. The
+bank must then identify another source: term dollar funding, a currency
+swap, asset sales, or a suitable central-bank arrangement. A surplus of
+euro liquidity does not on its own settle a dollar obligation.</p>
+<p>These examples also show why liquidity stress tests need more than a
+single outflow percentage. They should combine deposit withdrawals,
+committed-line drawings, collateral haircuts, payment timing, market
+closure, foreign-exchange basis moves and facility access. Avoid
+double-counting the same security as both a saleable asset and
+collateral for borrowing. Run the test at legal-entity level as well as
+group level, because cash may not be freely transferable across
+subsidiaries or jurisdictions.</p>
+</section>
+<section
+id="country-differences-the-same-liquidity-problem-different-plumbing"
+class="level2">
+<h2>14.12 Country differences: the same liquidity problem, different
+plumbing</h2>
+<p>The Basel standards provide a common reference point, but local
+rules, central-bank facilities, deposit structures, payment systems and
+sovereign-market depth shape how liquidity behaves. The table is a guide
+to analytical emphasis, not a claim that every bank in a jurisdiction
+has the same balance sheet. National implementation and the scope of
+each rule can change over time (Basel Committee on Banking Supervision,
+2013; European Banking Authority, 2024).</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Market</th>
+<th>Main institutional feature</th>
+<th>What to examine beyond the headline ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US</td>
+<td>Large, diverse deposit base; Federal Reserve discount window and
+standing repo facility; major banks settle through Fedwire and private
+payment systems.</td>
+<td>Uninsured and concentrated deposits, discount-window operational
+readiness, Treasury and agency collateral location, and the difference
+between group liquidity and bank-subsidiary liquidity. Regional-bank
+business models can differ sharply from globally active banks.</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>Common ECB monetary policy and supervisory framework, with national
+resolution and deposit-guarantee arrangements; T2 provides central-bank
+money settlement.</td>
+<td>Country and sovereign concentration, cross-border transferability,
+euro-versus-dollar needs, and how collateral is distributed among
+national central banks. A euro surplus cannot automatically fill a
+dollar gap.</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Bank of England facilities include the Sterling Monetary Framework
+and the Discount Window Facility; CHAPS is the high-value sterling
+payment system.</td>
+<td>Sterling intraday needs, access arrangements for the relevant legal
+entity, wholesale-market reliance and the interaction between UK
+requirements and international groups’ home-country rules.</td>
+</tr>
+<tr>
+<td>Nordics</td>
+<td>Large mortgage markets, covered-bond funding and interconnected
+domestic payment systems; the region spans EU and non-EU supervisory
+arrangements.</td>
+<td>Covered-bond encumbrance, mortgage prepayment and collateral timing,
+concentrated wholesale maturities, and foreign-currency funding. A
+high-quality covered-bond pool may already support secured
+creditors.</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>A concentrated banking system with a central role for the Swiss
+National Bank; the 2023 Credit Suisse episode sharpened attention to
+emergency liquidity.</td>
+<td>CHF and foreign-currency needs, collateral readiness,
+resolution-period liquidity and the distinction between ordinary
+central-bank facilities and exceptional public-sector support.</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>A large domestic deposit base and substantial government-bond
+holdings; the Bank of Japan operates domestic funding facilities and
+payment infrastructure.</td>
+<td>Regional-bank concentration, market value and duration of
+securities, deposit stability, and the capacity to monetise assets
+without disrupting the bank’s interest-rate risk position.</td>
+</tr>
+<tr>
+<td>China</td>
+<td>Liquidity is shaped by the People’s Bank of China, state-linked
+institutions, capital controls and a large domestic banking system.</td>
+<td>The difference between onshore renminbi liquidity and offshore
+foreign currency, policy-directed funding channels, local interbank
+access and the convertibility or transferability of resources.</td>
+</tr>
+<tr>
+<td>India</td>
+<td>The Reserve Bank of India sets domestic liquidity and prudential
+requirements; retail deposits and wholesale funding vary by bank
+type.</td>
+<td>Deposit concentration, government-security stock and statutory
+constraints, payment-system timing, and access to foreign currency for
+banks with cross-border obligations. Rupee liquidity cannot settle
+dollar liabilities without conversion and market access.</td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>The Reserve Bank of Australia operates domestic settlement and
+liquidity arrangements; major banks have sizeable housing exposures and
+offshore wholesale funding.</td>
+<td>Offshore currency maturity gaps, collateral available to the RBA,
+term funding resilience and concentration in residential mortgage
+funding. Test whether foreign-currency funding remains available under a
+global market shock.</td>
+</tr>
+<tr>
+<td>Brazil</td>
+<td>The Central Bank of Brazil operates the domestic payment and
+settlement framework; local markets include a significant domestic
+government-securities market.</td>
+<td>Repricing and market liquidity under high-rate volatility,
+local-currency versus hard-currency funding, collateral eligibility and
+the effect of sovereign-market stress on repo capacity.</td>
+</tr>
+<tr>
+<td>Gulf</td>
+<td>Banking liquidity can be influenced by hydrocarbon revenues,
+government-related entities and exchange-rate regimes; national
+central-bank frameworks differ.</td>
+<td>Concentration of public-sector and related-party deposits, oil-price
+and fiscal cycles, local-currency versus US-dollar funding, and the
+timing of government deposits. A deposit that is stable in normal
+conditions may be correlated with the same shock affecting the
+economy.</td>
+</tr>
+</tbody>
+</table>
+<p>For cross-border groups, jurisdiction is not a footnote. Local
+liquidity rules may require resources to be held where the legal entity
+operates, while group treasury may plan to move them elsewhere.
+Resolution authorities may restrict transfers precisely when the group
+most wants to centralise cash. Analysts should therefore map liquidity
+by currency and legal entity, identify transfer limits, and ask which
+payment system and cut-off govern the obligation. A group-wide total can
+be mathematically correct and still be unusable for the entity facing
+the run.</p>
+</section>
+<section
+id="the-2026-debate-how-much-liquidity-should-be-pre-funded-and-how-much-can-be-borrowed"
+class="level2">
+<h2>14.13 The 2026 debate: how much liquidity should be pre-funded, and
+how much can be borrowed?</h2>
+<p>The central policy question is whether a bank should meet a larger
+share of stress outflows with assets already held as liquid buffers, or
+whether supervisors should give meaningful credit to collateral that can
+be pledged quickly to a central bank. The first approach emphasises
+certainty before stress. The second recognises that central banks exist
+to convert eligible collateral into cash and that maintaining a very
+large idle buffer has costs.</p>
+<p>The case for more recognition of central-bank capacity is that it may
+reduce the need for banks to hold duplicate pools of cash and
+securities. If collateral is pre-positioned, tested and legally
+available, a facility can supply cash against assets that a bank might
+otherwise hold solely for stress. In principle, this could moderate the
+opportunity cost of liquidity rules and reduce pressure to sell assets
+in a dislocated market. Standing facilities and established collateral
+operations can also make access more predictable than improvised
+emergency lending.</p>
+<p>The case against generous recognition is that facility access is not
+equivalent to cash already on the balance sheet. Banks may face stigma,
+operational delay, collateral disputes or uncertainty about the terms
+available in a severe event. Some collateral may be ineligible or
+already encumbered. A public facility can also transfer risk to the
+central bank and, indirectly, the public sector. If banks rely on
+anticipated borrowing, they may reduce buffers in the same conditions in
+which the central bank is facing market-wide demand.</p>
+<p>A second question is whether the 30-day framework should give more
+weight to fast, concentrated digital withdrawals. One side argues that a
+30-day horizon and standard runoff categories can understate the first
+hours of a run, particularly for uninsured or connected commercial
+depositors. The other warns that making every deposit behave like the
+fastest observed run would produce a costly, pro-cyclical requirement
+and could encourage firms to move deposits outside banks. The practical
+middle ground is more granular concentration data, short-horizon
+cash-flow testing and operational standards, alongside rather than
+instead of a common regulatory floor.</p>
+<p>Our quantified stance must distinguish earnings sensitivity from
+liquidity evidence. AGG covers 143 banks and provides income,
+capital-market and rate-sensitivity aggregates; it does not provide
+deposit runoff, HQLA, collateral availability, LCR or facility usage. It
+cannot support a claim that the system has a specified liquidity surplus
+or deficit. It can, however, indicate how much flexibility earnings may
+offer and how unevenly rate shocks affect institutions.</p>
+<p>Across the model, net interest income rises from US$1,817.4bn at the
+base to US$1,905.2bn in 2027: US$1,905.2bn − US$1,817.4bn = US$87.8bn,
+or US$87.8bn ÷ US$1,817.4bn = 4.8%. It rises to US$1,978.9bn in 2028, an
+increase of US$161.5bn, or 8.9% from the base. Yet the model’s
+100-basis-point rate-down sensitivity is a 1.3% reduction in global net
+income, with regional variation: −3.3% in the Americas, −4.4% in Europe,
+and +1.8% in Asia-Pacific. These figures are not liquidity forecasts,
+but they caution against assuming that higher aggregate earnings
+translate into equal funding resilience across banks.</p>
+<p>The model also records aggregate AOCI of US$84.9bn and a stressed
+AOCI figure of −US$424.4bn, a US$509.3bn adverse difference. That is an
+accounting and valuation signal, not a cash shortfall: actual liquidity
+impact depends on asset classification, sale decisions, collateral rules
+and market depth. Our stance is consequently to retain robust,
+entity-specific pre-funded capacity while giving carefully bounded
+recognition to collateral only when access has been demonstrated in
+timed exercises. We would not lower buffers merely because the aggregate
+earnings outlook is positive, nor count theoretical facility capacity as
+cash. The more convincing reform is better measurement of very
+short-horizon outflows and compulsory operational testing of borrowing
+capacity, with transparent treatment of collateral haircuts and
+encumbrance.</p>
+<p>For a structurer, this debate has direct implications for the value
+of collateral and funding options. A security’s economic value includes
+its capacity to support secured borrowing, but that option has value
+only if the security is eligible, unencumbered, in the right place and
+available at the required time. For a treasurer, the policy question
+becomes a daily control question: what proportion of stressed sources
+can be activated without management discretion, and what proportion
+depends on a functioning market or an exceptional public decision?</p>
+</section>
+<section id="through-20302035-indicators-and-actions-for-practitioners"
+class="level2">
+<h2>14.14 Through 2030–2035: indicators and actions for
+practitioners</h2>
+<p>The next decade is likely to make liquidity more operationally
+intensive, even if the basic ratios remain recognisable. Four forces
+matter. First, faster payments and digital access can compress the time
+between a confidence shock and a material outflow. Second, market-based
+finance and derivatives can create cash calls that are correlated across
+firms. Third, balance-sheet changes at central banks can alter the
+quantity and distribution of reserves. Fourth, tokenised deposits and
+extended payment hours may increase the number of hours during which
+banks must manage settlement and intraday liquidity. The exact pace is
+uncertain; the direction of travel is towards more continuous
+monitoring.</p>
+<p>By 2030–2035, supervisory attention is likely to focus increasingly
+on whether a bank can demonstrate access, not merely report eligible
+assets. This means repeatable collateral tests, clearer inventories of
+encumbrance, short-horizon stress scenarios, and governance for
+decisions made outside normal market hours. Central-bank facilities may
+become more operationally familiar, but that does not make them a
+substitute for private liquidity planning. The distinction between
+ordinary access, crisis support and exceptional intervention will remain
+important for incentives and public risk.</p>
+<p>Indicators to watch include:</p>
+<ul>
+<li>The share of deposits that is uninsured, concentrated by depositor
+and correlated by sector, as well as the speed at which balances can be
+moved through online channels.</li>
+<li>The gap between stated collateral capacity and cash actually raised
+in timed tests; settlement failures, documentation exceptions and
+securities that are double-counted or encumbered.</li>
+<li>Intraday peak liquidity needs, payment delays and the distribution
+of balances across nostro accounts, central-bank accounts and legal
+entities.</li>
+<li>Secured-funding haircuts, repo-market depth, cross-currency basis
+and the maturity profile of wholesale funding. A functioning market in
+normal conditions is not proof of capacity during a common shock.</li>
+<li>Central-bank reserve distribution as well as aggregate reserves. A
+system can have ample total reserves while individual institutions face
+access or distribution constraints.</li>
+<li>Supervisory changes to runoff assumptions, facility recognition,
+collateral frameworks and reporting frequency. Compare the rule on paper
+with actual operating arrangements.</li>
+</ul>
+<p>What practitioners should do differs by role.</p>
+<p>A treasurer should maintain a daily ladder by currency, legal entity
+and time bucket, with a specific first-day and intraday view. Separate
+cash already available from funding that depends on a sale, repo or
+central-bank draw. Keep a collateral inventory with location, owner,
+eligibility, market value, stressed haircut, encumbrance and tested
+settlement time. Pre-position a range of eligible collateral, but also
+test that operations, legal authority and signatories work. Run
+scenarios with the largest depositors leaving together, committed lines
+being drawn, market funding closing and collateral haircuts widening.
+Establish explicit escalation triggers for payment delays, abnormal
+deposit concentration and falling headroom.</p>
+<p>A structurer should assess liquidity as a feature of the contract,
+not just of the underlying security. Examine whether collateral can be
+substituted, whether margin calls are one-way or two-way, how thresholds
+and minimum transfer amounts behave under stress, and whether payment
+dates coincide with market holidays or currency cut-offs. For a repo,
+covered bond or securitisation, identify who controls the collateral,
+whether it is reusable, how quickly it can be valued and delivered, and
+what happens if a settlement system is unavailable. Stress price
+haircuts and funding tenor separately: a small haircut increase can be
+manageable, while a refusal to roll can create an immediate cash
+need.</p>
+<p>A bank analyst should distinguish regulatory liquidity from usable
+liquidity and reported liquidity from operationally tested liquidity.
+Read the maturity ladder, deposit concentration, encumbrance, currency
+mismatch and collateral disclosures together. Ask whether management’s
+stress case assumes that assets can be sold without depressing prices,
+whether central-bank access is demonstrated, and whether group resources
+can legally move to the stressed entity. Compare those answers with the
+bank’s business model: a lender funded by stable granular deposits has a
+different liquidity profile from one reliant on a few corporate balances
+or short wholesale markets.</p>
+<p>For all three roles, keep earnings and liquidity evidence separate.
+AGG’s global 2027 net-interest-income growth of 4.8% and 2028 growth of
+3.9% describe the model’s income path, not cash available on a crisis
+day. The model’s regional rate sensitivity also argues for bank-level
+analysis rather than reliance on global averages. Liquidity is an option
+that must be operationally exercisable; earnings can help replenish
+buffers over time, but cannot settle a payment that is due now.</p>
 </section>
 <section id="recap" class="level2">
 <h2>Recap</h2>
